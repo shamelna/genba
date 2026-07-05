@@ -497,69 +497,15 @@
         <div class="cond" id="enrolTeam">
           <label class="sub-lbl" for="teamSize">Q7. Approximately how many people are you thinking of?</label>
           <input type="number" id="teamSize" class="narrow" min="2" max="10" placeholder="e.g. 5">
-          <!-- Q8 reach out -->
-          <div style="margin-top:16px">
-            <label class="sub-lbl">Q8. Would you like someone from the Kaizen Academy team to reach out to discuss your options?</label>
-            <div class="radio-group" id="reachTeamGroup" style="margin-top:6px">
-              <div class="radio-opt" onclick="reachPick('reachTeamGroup',this,'reachTeamContact')">
-                <div class="dot"><div class="dot-inner"></div></div>
-                <div class="radio-copy"><strong>Yes, please contact me</strong></div>
-              </div>
-              <div class="radio-opt" onclick="reachPick('reachTeamGroup',this,'')">
-                <div class="dot"><div class="dot-inner"></div></div>
-                <div class="radio-copy"><strong>No, I'll reach out when I'm ready</strong></div>
-              </div>
-            </div>
-            <div class="cond" id="reachTeamContact" style="margin-top:8px">
-              <label class="sub-lbl" for="teamContact">Q9. Best way to reach you?</label>
-              <input type="text" id="teamContact" placeholder="Email, phone, or LinkedIn URL">
-            </div>
-          </div>
         </div>
 
         <div class="cond" id="enrolCohort">
           <label class="sub-lbl" for="cohortSize">Q7. Approximately how many people are you thinking of?</label>
           <input type="number" id="cohortSize" class="narrow" min="10" placeholder="e.g. 25">
-          <!-- Q8 reach out -->
-          <div style="margin-top:16px">
-            <label class="sub-lbl">Q8. Would you like someone from the Kaizen Academy team to reach out to discuss your options?</label>
-            <div class="radio-group" id="reachCohortGroup" style="margin-top:6px">
-              <div class="radio-opt" onclick="reachPick('reachCohortGroup',this,'reachCohortContact')">
-                <div class="dot"><div class="dot-inner"></div></div>
-                <div class="radio-copy"><strong>Yes, please contact me</strong></div>
-              </div>
-              <div class="radio-opt" onclick="reachPick('reachCohortGroup',this,'')">
-                <div class="dot"><div class="dot-inner"></div></div>
-                <div class="radio-copy"><strong>No, I'll reach out when I'm ready</strong></div>
-              </div>
-            </div>
-            <div class="cond" id="reachCohortContact" style="margin-top:8px">
-              <label class="sub-lbl" for="cohortContact">Q9. Best way to reach you?</label>
-              <input type="text" id="cohortContact" placeholder="Email, phone, or LinkedIn URL">
-              <p class="note">Or reach the team directly at <a href="mailto:learn@continuousimprovement.education">learn@continuousimprovement.education</a></p>
-            </div>
-          </div>
         </div>
 
         <div class="cond" id="enrolIndividual">
-          <label class="sub-lbl">Q8. Would you like someone from the Kaizen Academy team to reach out?</label>
-          <div class="radio-group" id="reachIndGroup" style="margin-top:6px">
-            <div class="radio-opt" onclick="reachPick('reachIndGroup',this,'reachIndContact')">
-              <div class="dot"><div class="dot-inner"></div></div>
-              <div class="radio-copy"><strong>Yes, please contact me</strong></div>
-            </div>
-            <div class="radio-opt" onclick="reachPick('reachIndGroup',this,'')">
-              <div class="dot"><div class="dot-inner"></div></div>
-              <div class="radio-copy"><strong>No, I'll reach out when I'm ready</strong></div>
-            </div>
-          </div>
-          <div class="cond" id="reachIndContact" style="margin-top:8px">
-            <label class="sub-lbl" for="indContact">Q9. Best way to reach you?</label>
-            <input type="text" id="indContact" placeholder="Email, phone, or LinkedIn URL">
-          </div>
         </div>
-
-      </div>
     </div>
 
   </div><!-- /step2 -->
@@ -690,20 +636,6 @@
     });
     enrolCondIds.forEach(function(id) {
       document.getElementById(id).classList.remove('show');
-    });
-    el.classList.add('sel');
-    if (condId) document.getElementById(condId).classList.add('show');
-  }
-
-  /* ── REACH-OUT PICK ──────────────────────── */
-  function reachPick(groupId, el, condId) {
-    document.getElementById(groupId).querySelectorAll('.radio-opt').forEach(function(o) {
-      o.classList.remove('sel');
-    });
-    // hide all reach-out contact conds in this branch
-    ['reachIndContact','reachTeamContact','reachCohortContact'].forEach(function(id) {
-      var el = document.getElementById(id);
-      if (el) el.classList.remove('show');
     });
     el.classList.add('sel');
     if (condId) document.getElementById(condId).classList.add('show');
