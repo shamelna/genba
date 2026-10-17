@@ -1,4 +1,5 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
+import { useAuth } from '../contexts/AuthContext';
 
 /**
  * ActReflectionModal
@@ -9,23 +10,61 @@ import React, { useState } from 'react';
  *   onSave(answers) — called with array of { question, answer } objects
  *   onSkip()        — called when user skips without answering
  */
-export default function ActReflectionModal({ actReflection, onSave, onSkip }) {
+export default function ActReflectionModal({ actReflection, moduleId, onSave, onSkip, onDismiss }) {
+  const { currentUser } = useAuth();
   const [answers, setAnswers] = useState(
     actReflection.questions.map(q => ({ question: q.question, answer: '' }))
   );
   const [saving, setSaving] = useState(false);
+  const firstSave = useRef(true);
 
   const setAnswer = (index, value) => {
     setAnswers(prev => prev.map((a, i) => i === index ? { ...a, answer: value } : a));
   };
 
-  const hasAnyAnswer = answers.some(a => a.answer.trim().length > 0);
+  const allAnswered = answers.every(a => a.answer.trim().length > 0);
+  const answeredCount = answers.filter(a => a.answer.trim().length > 0).length;
+
+  // Load any unsaved draft answers on mount
+  useEffect(() => {
+    if (!currentUser?.uid || !moduleId) return;
+    try {
+      const draft = localStorage.getItem(`gi-draft-act-${currentUser.uid}-${moduleId}-${actReflection.actNumber}`);
+      if (draft) {
+        const parsed = JSON.parse(draft);
+        if (parsed.some(a => a.answer?.trim())) {
+          setAnswers(parsed);
+        }
+      }
+    } catch (e) {
+      console.error('Error loading act reflection draft:', e);
+    }
+  }, [currentUser, moduleId, actReflection.actNumber]);
+
+  // Auto-save answers to localStorage with a debounce
+  useEffect(() => {
+    if (!currentUser?.uid || !moduleId) return;
+    if (firstSave.current) {
+      firstSave.current = false;
+      return;
+    }
+    const timer = setTimeout(() => {
+      localStorage.setItem(`gi-draft-act-${currentUser.uid}-${moduleId}-${actReflection.actNumber}`, JSON.stringify(answers));
+    }, 1500);
+    return () => clearTimeout(timer);
+  }, [currentUser, moduleId, actReflection.actNumber, answers]);
+
+  // onDismiss closes modal without advancing (go back to story); fall back to onSkip if not provided
+  const handleDismiss = onDismiss || onSkip;
 
   const handleSave = async () => {
     if (saving) return;
     setSaving(true);
     try {
       await onSave(answers);
+      localStorage.removeItem(`gi-draft-act-${currentUser.uid}-${moduleId}-${actReflection.actNumber}`);
+    } catch (err) {
+      console.error('Error saving act reflection:', err);
     } finally {
       setSaving(false);
     }
@@ -60,9 +99,9 @@ export default function ActReflectionModal({ actReflection, onSave, onSkip }) {
             </p>
           </div>
           <button
-            onClick={onSkip}
+            onClick={handleDismiss}
             className="text-gi-mist hover:text-gi-white transition-colors w-8 h-8 flex items-center justify-center rounded-lg hover:bg-gi-slate text-lg leading-none ml-3"
-            aria-label="Close"
+            aria-label="Go back"
           >
             ×
           </button>
@@ -77,7 +116,10 @@ export default function ActReflectionModal({ actReflection, onSave, onSkip }) {
           }}
         >
           <p className="text-gi-gold text-xs">
-            Answer one, some, or all. There's no wrong way. You can also skip — and come back anytime.
+            Answer all {actReflection.questions.length} questions to continue.{' '}
+            <span style={{ color: allAnswered ? '#4AB3A0' : '#F59E0B' }}>
+              {answeredCount}/{actReflection.questions.length} answered
+            </span>
           </p>
         </div>
 
@@ -111,16 +153,10 @@ export default function ActReflectionModal({ actReflection, onSave, onSkip }) {
         <div className="flex flex-col gap-2 px-5 pb-8 pt-4">
           <button
             onClick={handleSave}
-            disabled={saving}
+            disabled={saving || !allAnswered}
             className="w-full bg-gi-gold text-gi-deep font-semibold py-4 rounded-gi hover:opacity-90 transition-opacity disabled:opacity-40"
           >
-            {saving ? 'Saving…' : hasAnyAnswer ? 'Save Reflection & Continue' : 'Save & Continue →'}
-          </button>
-          <button
-            onClick={onSkip}
-            className="w-full text-gi-horizon text-sm py-2 hover:text-gi-white transition-colors"
-          >
-            Continue Without Reflecting
+            {saving ? 'Saving…' : !allAnswered ? `Answer all ${actReflection.questions.length} questions to continue` : 'Save Reflection & Continue →'}
           </button>
         </div>
       </div>

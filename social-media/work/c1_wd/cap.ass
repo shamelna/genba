@@ -1,0 +1,76 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Arial,64,&H0000A5F0&,&H00F5F5F5&,&H8010141B,&H64000000,-1,0,0,0,100,100,0,0,1,5,0,2,60,60,81,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.62,0:00:01.40,Cap,,0,0,0,,{\k30}with {\k36}difficulty.
+Dialogue: 0,0:00:01.68,0:00:02.34,Cap,,0,0,0,,{\k21}If {\k8}you {\k14}have {\k10}a
+Dialogue: 0,0:00:02.22,0:00:03.90,Cap,,0,0,0,,{\k48}strategy {\k65}which {\k18}says {\k23}we
+Dialogue: 0,0:00:03.78,0:00:04.48,Cap,,0,0,0,,{\k23}want {\k12}to {\k12}be {\k10}a
+Dialogue: 0,0:00:04.36,0:00:05.10,Cap,,0,0,0,,{\k13}bigger {\k48}organisation,
+Dialogue: 0,0:00:05.26,0:00:06.06,Cap,,0,0,0,,{\k12}make {\k25}more {\k30}profit,
+Dialogue: 0,0:00:06.04,0:00:06.44,Cap,,0,0,0,,{\k28}whatever,
+Dialogue: 0,0:00:06.62,0:00:08.04,Cap,,0,0,0,,{\k62}and {\k13}you {\k20}have {\k33}internal
+Dialogue: 0,0:00:07.92,0:00:08.50,Cap,,0,0,0,,{\k46}politics,
+Dialogue: 0,0:00:08.80,0:00:10.00,Cap,,0,0,0,,{\k17}you {\k21}have {\k20}a {\k48}toxic
+Dialogue: 0,0:00:09.88,0:00:10.86,Cap,,0,0,0,,{\k85}environment,
+Dialogue: 0,0:00:11.34,0:00:12.84,Cap,,0,0,0,,{\k38}you {\k19}are {\k38}not {\k41}going
+Dialogue: 0,0:00:12.72,0:00:15.20,Cap,,0,0,0,,{\k35}to {\k95}arrive {\k86}with {\k17}your
+Dialogue: 0,0:00:15.08,0:00:15.90,Cap,,0,0,0,,{\k35}sailing {\k33}boat,
+Dialogue: 0,0:00:16.00,0:00:17.10,Cap,,0,0,0,,{\k32}with {\k23}your {\k42}crew,
+Dialogue: 0,0:00:17.30,0:00:18.52,Cap,,0,0,0,,{\k41}at {\k16}the {\k30}port {\k21}that
+Dialogue: 0,0:00:18.40,0:00:18.92,Cap,,0,0,0,,{\k40}you've,
+Dialogue: 0,0:00:18.80,0:00:20.26,Cap,,0,0,0,,{\k51}destination {\k41}that {\k18}you {\k21}have
+Dialogue: 0,0:00:20.14,0:00:21.24,Cap,,0,0,0,,{\k53}decided {\k44}on,
+Dialogue: 0,0:00:21.32,0:00:22.62,Cap,,0,0,0,,{\k50}if {\k19}you {\k19}got {\k28}have
+Dialogue: 0,0:00:22.50,0:00:24.88,Cap,,0,0,0,,{\k19}a {\k62}political {\k83}toxic {\k60}environment.
+Dialogue: 0,0:00:25.18,0:00:26.50,Cap,,0,0,0,,{\k24}And {\k31}now {\k32}the {\k32}question
+Dialogue: 0,0:00:26.38,0:00:27.32,Cap,,0,0,0,,{\k22}you {\k16}have {\k19}to {\k23}ask
+Dialogue: 0,0:00:27.20,0:00:28.36,Cap,,0,0,0,,{\k40}yourself {\k33}is {\k29}this,
+Dialogue: 0,0:00:28.90,0:00:31.90,Cap,,0,0,0,,{\k204}everyone's {\k25}job {\k30}gets {\k28}them
+Dialogue: 0,0:00:31.78,0:00:34.20,Cap,,0,0,0,,{\k35}down {\k70}sometimes {\k75}for {\k47}various
+Dialogue: 0,0:00:34.08,0:00:34.70,Cap,,0,0,0,,{\k50}reasons.
+Dialogue: 0,0:00:34.80,0:00:35.62,Cap,,0,0,0,,{\k10}One {\k16}of {\k17}them {\k25}is
+Dialogue: 0,0:00:35.50,0:00:36.54,Cap,,0,0,0,,{\k92}politics,
+Dialogue: 0,0:00:36.82,0:00:38.14,Cap,,0,0,0,,{\k39}toxic {\k80}environment,
+Dialogue: 0,0:00:39.26,0:00:40.94,Cap,,0,0,0,,{\k106}we {\k17}don't {\k15}have {\k16}the
+Dialogue: 0,0:00:40.82,0:00:42.30,Cap,,0,0,0,,{\k47}right {\k26}self {\k61}-development,
+Dialogue: 0,0:00:42.58,0:00:43.48,Cap,,0,0,0,,{\k7}but {\k24}one {\k24}thing {\k21}is
+Dialogue: 0,0:00:43.36,0:00:44.26,Cap,,0,0,0,,{\k38}you've {\k7}got {\k11}to {\k20}remember
+Dialogue: 0,0:00:44.14,0:00:44.62,Cap,,0,0,0,,{\k35}this,
+Dialogue: 0,0:00:44.92,0:00:46.12,Cap,,0,0,0,,{\k46}everyone's {\k19}job {\k21}gets {\k20}them
+Dialogue: 0,0:00:46.00,0:00:46.76,Cap,,0,0,0,,{\k20}down {\k43}sometimes.
+Dialogue: 0,0:00:46.98,0:00:47.90,Cap,,0,0,0,,{\k22}But {\k14}if {\k15}your {\k28}job
+Dialogue: 0,0:00:47.78,0:00:48.74,Cap,,0,0,0,,{\k19}gets {\k16}you {\k20}down {\k27}all
+Dialogue: 0,0:00:48.62,0:00:49.20,Cap,,0,0,0,,{\k14}the {\k32}time,
+Dialogue: 0,0:00:49.92,0:00:51.22,Cap,,0,0,0,,{\k93}get {\k24}out,
+Dialogue: 0,0:00:52.18,0:00:52.72,Cap,,0,0,0,,{\k42}leave.
+Dialogue: 0,0:00:53.24,0:00:54.48,Cap,,0,0,0,,{\k19}It's {\k35}not {\k38}for {\k17}you.
+Dialogue: 0,0:00:54.80,0:00:56.06,Cap,,0,0,0,,{\k14}Now {\k40}going {\k25}back {\k33}more
+Dialogue: 0,0:00:55.94,0:00:57.62,Cap,,0,0,0,,{\k28}to {\k78}the {\k29}question {\k20}of
+Dialogue: 0,0:00:57.50,0:00:58.10,Cap,,0,0,0,,{\k11}what {\k14}do {\k6}you {\k15}do,
+Dialogue: 0,0:00:58.28,0:00:59.36,Cap,,0,0,0,,{\k21}I {\k21}come {\k25}across {\k26}this
+Dialogue: 0,0:00:59.24,0:01:01.14,Cap,,0,0,0,,{\k43}situation {\k50}sometimes {\k61}and {\k22}out
+Dialogue: 0,0:01:01.02,0:01:03.58,Cap,,0,0,0,,{\k13}of {\k96}146 {\k53}companies {\k80}I
+Dialogue: 0,0:01:03.46,0:01:05.70,Cap,,0,0,0,,{\k61}left {\k40}three {\k65}organisations {\k43}because
+Dialogue: 0,0:01:05.58,0:01:06.50,Cap,,0,0,0,,{\k20}they {\k14}were {\k45}toxic.
+Dialogue: 0,0:01:06.94,0:01:08.02,Cap,,0,0,0,,{\k14}It {\k18}doesn't {\k25}matter {\k38}what
+Dialogue: 0,0:01:07.90,0:01:08.96,Cap,,0,0,0,,{\k23}you {\k23}said {\k18}to {\k28}people,
+Dialogue: 0,0:01:09.04,0:01:10.12,Cap,,0,0,0,,{\k31}it {\k15}doesn't {\k24}matter {\k23}what
+Dialogue: 0,0:01:10.00,0:01:11.12,Cap,,0,0,0,,{\k51}credentials {\k26}you {\k21}had,
+Dialogue: 0,0:01:11.30,0:01:12.74,Cap,,0,0,0,,{\k29}they {\k35}knew {\k42}better {\k24}and
+Dialogue: 0,0:01:12.62,0:01:13.48,Cap,,0,0,0,,{\k9}they {\k23}wanted {\k18}to {\k21}play
+Dialogue: 0,0:01:13.36,0:01:14.06,Cap,,0,0,0,,{\k28}their {\k29}game.
+Dialogue: 0,0:01:14.36,0:01:15.96,Cap,,0,0,0,,{\k29}They're {\k42}sandpit {\k62}and {\k14}I
+Dialogue: 0,0:01:15.84,0:01:16.64,Cap,,0,0,0,,{\k20}just {\k15}said {\k21}it's {\k9}your
+Dialogue: 0,0:01:16.52,0:01:17.06,Cap,,0,0,0,,{\k42}sandpit,
+Dialogue: 0,0:01:17.28,0:01:17.90,Cap,,0,0,0,,{\k9}you {\k12}want {\k7}to {\k20}play
+Dialogue: 0,0:01:17.78,0:01:18.18,Cap,,0,0,0,,{\k12}in {\k15}it,
+Dialogue: 0,0:01:18.32,0:01:19.40,Cap,,0,0,0,,{\k48}they {\k24}walk {\k23}out.

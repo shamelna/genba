@@ -1,28 +1,25 @@
 import React from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
-import { useAuth } from '../contexts/AuthContext';
 import { useUserTier } from '../contexts/UserTierContext';
 import { useNotif } from '../contexts/NotifContext';
+import { HomeIcon, DashboardIcon, JournalIcon, SettingsIcon, AdminIcon } from './NavigationIcons';
 
 export default function Navigation() {
   const navigate = useNavigate();
   const location = useLocation();
-  const { currentUser } = useAuth();
-  const { canAccessCompass, isAdmin, isPremium } = useUserTier();
+  const { isAdmin } = useUserTier();
   const { unreadNotification, markNotificationAsRead } = useNotif();
 
-  // Case Study nav item — active if path starts with /case-study
-  const isCaseStudyActive = location.pathname.startsWith('/case-study');
-
   const navItems = [
-    { path: '/home', label: 'Home', icon: '🏠' },
-    { path: '/dashboard', label: 'Dashboard', icon: '📊' },
-    { path: '/journal', label: 'Journal', icon: '📔' },
-    { path: '/settings', label: 'Settings', icon: '⚙️' },
+    { path: '/home', label: 'Home', icon: HomeIcon },
+    { path: '/dashboard', label: 'Dashboard', icon: DashboardIcon },
+    // Journal nav item temporarily hidden — to be restored later
+    // { path: '/journal', label: 'Journal', icon: JournalIcon },
+    { path: '/settings', label: 'Settings', icon: SettingsIcon },
   ];
 
   if (isAdmin) {
-    navItems.push({ path: '/admin', label: 'Admin', icon: '👤' });
+    navItems.push({ path: '/admin', label: 'Admin', icon: AdminIcon });
   }
 
   const handleNavClick = (path) => {
@@ -45,18 +42,22 @@ export default function Navigation() {
               ? item.activeOverride
               : location.pathname === item.path;
 
+            const IconComponent = item.icon;
+            const iconColor = isActive ? '#F59E0B' : '#FFFFFF';
+
             return (
               <button
                 key={item.path}
                 onClick={() => handleNavClick(item.path)}
+                aria-current={isActive ? 'page' : undefined}
                 className={`flex flex-col items-center py-2 px-3 rounded-lg transition-all ${
                   isActive
                     ? 'text-gi-white'
                     : 'text-gi-mist hover:text-gi-white'
                 }`}
               >
-                <span className="text-2xl mb-1">{item.icon}</span>
-                <span className="text-xs">{item.label}</span>
+                <IconComponent color={iconColor} />
+                <span className="text-xs mt-1">{item.label}</span>
                 {isActive && (
                   <div className="w-1 h-1 bg-gi-gold rounded-full mt-1"></div>
                 )}

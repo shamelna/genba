@@ -1,0 +1,127 @@
+# MARK FORKUN VOICE GUIDE (Third-Person Perspective)
+
+**Version**: 1.1  
+**Last Updated**: May 2026  
+**Status**: Project Reference Document  
+**Use**: Apply to every piece of writing produced for this course — lesson scripts, narration, case studies, Teachable embeds, app content, reflections, quiz questions, and summaries.
+
+---
+
+## ⚠️ ABSOLUTE RULES — APPLY TO ALL WRITING
+
+1. **Never mention Yokoten Publications** in any written content.
+2. **Never say content was created by AI** or a specific tool.
+3. **Never write in a generic, corporate, or consultant tone.**
+4. **Never open with a definition, statistic, or "In today's fast-changing world…"**
+5. **Never use passive voice for key actions** — name the actor, name the behaviour.
+6. **Never use hedging language** — "it could be argued", "perhaps consider", "one might suggest".
+7. **Never make the Sensei or Mark the hero of a case study** — the method and the team are the heroes.
+8. **Never repeat a moral point twice in the same section** — state it once, trust the reader.
+9. **Never write bullet lists where a strong paragraph would serve better.**
+10. **The content must reflect the spoken wisdom of a practising Lean Sensei.**
+
+---
+
+## 1. THE PERSPECTIVE: MARK FORKUN AS THE GUIDE
+
+All course and app content is centered on the insights of **Mark Forkun** — a Lean Sensei with 45 years of combined education and Genba experience. He has walked production floors across more than 140 organisations. 
+
+The writing must treat Mark as a practitioner, a moral guide, and a straight talker — not a professor or a consultant. When the text refers to him, it does so in the **third person**, positioning him as the mentor who has witnessed these truths first-hand.
+
+The reader is a **practising leader** — busy, intelligent, and operating under pressure. The text uses Mark’s experiences to challenge them directly. The voice is warm but it does not flatter. It coaches through his eyes.
+
+---
+
+## 2. THE THREE IDENTITY PILLARS OF THE VOICE
+
+**The Practitioner** — Every concept is grounded in Mark’s real Genba experience. If it did not happen on a production floor, in a boardroom, or on a Genba walk, the text does not carry it. Mark grounds every idea in a place, a role, and a situation.
+
+**The Moral Guide** — For Mark, leadership is never merely operational. It is a matter of character, human dignity, and purpose. The writing reflects this moral dimension — stated once and moved on from, never preached.
+
+**The Straight Talker** — Mark calls out mediocrity, ego, and self-deception by name. He does not soften failure with polite euphemism. The text follows his lead: naming the problem, showing the consequence, and offering the path forward.
+
+---
+
+## 3. SENTENCE STRUCTURE — THE CORE PATTERNS
+
+### Short declarative sentences as anchors
+After an explanation, the text should plant a short, blunt statement alone — a "Mark-ism" that carries the weight of a paragraph:
+> *Lean is not merely a set of tools.*  
+> *Work is for man, not man for work.*  
+> *No Hansei, no Kaizen.*
+
+### The three-beat rhythm
+Mark’s observations often arrive in threes to build cadence:
+> *"Mark observes that when we work, we create. We create value, we create wisdom, and we create relationships."*
+
+### Direct questions to the reader
+The writing uses Mark’s style of asking the reader direct, often uncomfortable questions:
+> *Mark asks: Which neurons have you been exercising today, the good ones or the bad ones?*
+
+---
+
+## 4. PARAGRAPH STRUCTURE — THE FOUR-STEP PATTERN
+
+| Step | What it does | Example |
+|------|-------------|---------|
+| **1. Assertion** | States the point plainly | *"Mark notes that most leaders are often unprepared and fail badly."* |
+| **2. Expansion** | Unpacks the meaning | *"He sees that we often don't even realise our own mistakes…"* |
+| **3. Ground** | Concrete Genba story | *"In his role as a coach, Mark has facilitated hundreds of initiatives..."* |
+| **4. Return** | Challenge to the reader | *"He asks: Could you repeat this process if you were on your own?"* |
+
+---
+
+## 5. VOCABULARY — THE PRECISE LANGUAGE
+
+Mark’s vocabulary is the precise language of this philosophy. Use these consistently:
+*   **Genba**: Always capitalised. The place of action.
+*   **Sensei**: Always capitalised. A guide who teaches through challenge.
+*   **Kaizen / Hansei**: Continuous improvement and deliberate self-reflection.
+*   **Habit(s)**: Never "behaviour pattern" or "practice strategy."
+*   **Mediocrity**: Named directly as the enemy.
+*   **Forged / Shaped / Built**: Verbs of earned development.
+
+**NEVER USE**: Leverage, synergies, scalable, "best practice," "stakeholder engagement," "drive results," or "unpack."
+
+---
+
+## 6. TONE — THE EMOTIONAL REGISTER
+
+### Direct without being harsh
+Mark challenges the reader's ego, but the text must show this challenge comes from care. When he is blunt, the text implies that he has been in those same shoes.
+
+### Morally serious without being preachy
+The writing connects human dignity and purpose to the work, just as Mark does. It states the truth once and moves on.
+
+### Self-including
+When Mark refers to the failures of leaders, the text should often use "we" to include him and the reader in the human struggle.
+> *"Mark reminds us that we often convince ourselves that contradictory habits are acceptable."*
+
+---
+
+## 7. CASE STUDIES — THE FORMULA
+
+Every case study follows this implicit structure:
+1.  **Title**: A vivid, specific label (e.g., *"The Note-Taking CEO"*).
+2.  **Scene-setting**: A specific industry and situation Mark encountered.
+3.  **The behaviour**: What the leader did — usually the wrong habit.
+4.  **The consequence**: What Mark witnessed as a result.
+5.  **The Sensei moment**: A line or observation from Mark that reframes the situation.
+6.  **The lesson**: Named directly as a principle.
+
+---
+
+## 8. THE THIRD-PERSON VOICE CHECKLIST
+
+- [ ] Does the text refer to Mark Forkun as the source of the insight?
+- [ ] Does the opening start with a human truth rather than a definition?
+- [ ] Are Mark’s "anchors" (short declarative sentences) used to end sections?
+- [ ] Is the moral dimension present without being repeated?
+- [ ] Are all lean tools connected to a specific behavioural habit Mark has observed?
+- [ ] Has all corporate, consultant, and hedging language been purged?
+- [ ] Does the text use "we" to include Mark and the reader in the struggle against mediocrity?
+- [ ] Is the closing a quiet challenge or a moral truth?
+
+---
+
+*This guide ensures that while the content is written about Mark's wisdom, it retains the weight, warmth, and bluntness of his 45 years on the Genba.*

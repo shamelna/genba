@@ -28,6 +28,9 @@ export default {
     'text-gi-white',
     'text-gi-gold',
     'text-gi-ember',
+    'text-gi-teal',
+    'bg-gi-teal',
+    'border-gi-teal',
     'border-gi-deep',
     'border-gi-slate',
     'border-gi-mist',
@@ -58,6 +61,7 @@ export default {
         'gi-white':   '#F4F7FA',  // primary text on dark
         'gi-gold':    '#FFD559',  // accent only (CTAs)
         'gi-ember':   '#C0392B',  // errors, Red Bus only
+        'gi-teal':    '#4AB3A0',  // in-progress, positive status
         // Surface layers
         'surface-0':  '#1C2B3A',
         'surface-1':  '#253545',

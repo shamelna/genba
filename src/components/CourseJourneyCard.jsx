@@ -1,7 +1,6 @@
-import React, { useState, useEffect } from 'react';
+import React from 'react';
 import { useNavigate } from 'react-router-dom';
-import { useAuth } from '../contexts/AuthContext';
-import { getCourseProgress } from '../services/firestoreService';
+import { useProgress } from '../contexts/ProgressContext';
 import { caseStudies, MODULE_ORDER, MODULE_LABELS } from '../data/caseStudies';
 
 const STATUS = {
@@ -24,7 +23,7 @@ function getCurrentModule(progress) {
 }
 
 // ── Not-onboarded prompt ─────────────────────────────────────────────────────
-function StartPrompt({ hero }) {
+function StartPrompt() {
   const navigate = useNavigate();
   return (
     <div
@@ -56,24 +55,7 @@ function StartPrompt({ hero }) {
 // ── Main card ────────────────────────────────────────────────────────────────
 export default function CourseJourneyCard({ onboardingComplete, hero = false }) {
   const navigate = useNavigate();
-  const { currentUser } = useAuth();
-  const [progress, setProgress] = useState(null);
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    const load = async () => {
-      if (!currentUser) return;
-      try {
-        const p = await getCourseProgress(currentUser.uid);
-        setProgress(p);
-      } catch (err) {
-        setProgress({});
-      } finally {
-        setLoading(false);
-      }
-    };
-    load();
-  }, [currentUser]);
+  const { progress, loading } = useProgress();
 
   if (!onboardingComplete) return <StartPrompt hero={hero} />;
 

@@ -9,7 +9,6 @@ const MAX_CHARS = 500;
  */
 export default function ReflectionPanel({ questions, onSave, onBack }) {
   const [answers, setAnswers] = useState(questions.map(() => ''));
-  const [error, setError] = useState('');
   const [saving, setSaving] = useState(false);
 
   const setAnswer = (i, val) => {
@@ -18,17 +17,13 @@ export default function ReflectionPanel({ questions, onSave, onBack }) {
       next[i] = val;
       return next;
     });
-    if (error) setError('');
   };
 
-  const skipAnswer = (i) => setAnswer(i, '');
+  const answeredCount = answers.filter((a) => a.trim().length > 0).length;
+  const allAnswered = answeredCount === questions.length;
 
   const handleSave = async () => {
-    const answered = answers.filter((a) => a.trim().length > 0);
-    if (answered.length === 0) {
-      setError('Please answer at least one question before continuing.');
-      return;
-    }
+    if (!allAnswered) return;
     setSaving(true);
     const payload = questions.map((q, i) => ({
       question: q,
@@ -52,7 +47,10 @@ export default function ReflectionPanel({ questions, onSave, onBack }) {
           Reflect.
         </h2>
         <p className="text-gi-horizon text-sm mt-1">
-          Take a moment. There are no right answers here.
+          Answer all {questions.length} questions to complete this chapter.{' '}
+          <span style={{ color: answeredCount === questions.length ? '#4AB3A0' : '#F59E0B' }}>
+            {answeredCount}/{questions.length} answered
+          </span>
         </p>
       </div>
 
@@ -76,13 +74,7 @@ export default function ReflectionPanel({ questions, onSave, onBack }) {
                 className="w-full resize-none text-gi-white text-sm leading-relaxed placeholder:text-gi-mist focus:outline-none focus:ring-1 focus:ring-gi-gold/40 rounded-lg p-3 transition-colors"
                 style={{ background: '#334155', border: 'none' }}
               />
-              <div className="flex justify-between items-center mt-2">
-                <button
-                  onClick={() => skipAnswer(i)}
-                  className="text-gi-mist text-xs hover:text-gi-horizon transition-colors"
-                >
-                  {answers[i].trim() ? 'Clear' : 'Skip this one'}
-                </button>
+              <div className="flex justify-end items-center mt-2">
                 <span className="text-gi-mist text-xs">
                   {answers[i].length}/{MAX_CHARS}
                 </span>
@@ -91,19 +83,16 @@ export default function ReflectionPanel({ questions, onSave, onBack }) {
           ))}
         </div>
 
-        {error && (
-          <p className="text-gi-ember text-sm text-center mt-4">{error}</p>
-        )}
       </div>
 
       {/* CTA */}
       <div className="px-6 pb-8 pt-4 border-t border-gi-slate">
         <button
           onClick={handleSave}
-          disabled={saving}
-          className="w-full bg-gi-gold text-gi-deep font-semibold py-4 rounded-gi hover:opacity-90 transition-opacity disabled:opacity-60"
+          disabled={saving || !allAnswered}
+          className="w-full bg-gi-gold text-gi-deep font-semibold py-4 rounded-gi hover:opacity-90 transition-opacity disabled:opacity-40"
         >
-          {saving ? 'Saving…' : 'Save reflections & open journal'}
+          {saving ? 'Saving…' : !allAnswered ? `Answer all ${questions.length} questions to continue` : 'Save reflections & open journal'}
         </button>
       </div>
     </div>

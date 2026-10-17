@@ -112,7 +112,7 @@ async function ensureKitTags() {
     existingByName.set(tag.name, tag.id);
   }
 
-  for (const [key, name] of Object.entries(KIT_TAG_NAMES)) {
+  for (const [, name] of Object.entries(KIT_TAG_NAMES)) {
     if (!existingByName.has(name)) {
       try {
         const createRes = await kitRequest('/v4/tags', {

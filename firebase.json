@@ -2,14 +2,44 @@
   "firestore": {
     "rules": "firestore.rules"
   },
+  "functions": {
+    "source": "functions"
+  },
   "hosting": {
     "public": "dist",
+    "predeploy": [
+      "npm run build:all"
+    ],
     "ignore": [
       "firebase.json",
       "**/.*",
       "**/node_modules/**"
     ],
     "rewrites": [
+      {
+        "source": "/assessment/**",
+        "destination": "/assessment/index.html"
+      },
+      {
+        "source": "/course/about/**",
+        "destination": "/course/about/index.html"
+      },
+      {
+        "source": "/course/feedback/**",
+        "destination": "/course/feedback/index.html"
+      },
+      {
+        "source": "/course/thankyou/**",
+        "destination": "/course/thankyou/index.html"
+      },
+      {
+        "source": "/course/first-ground/**",
+        "destination": "/course/first-ground/index.html"
+      },
+      {
+        "source": "/course/**",
+        "destination": "/course/index.html"
+      },
       {
         "source": "**",
         "destination": "/index.html"

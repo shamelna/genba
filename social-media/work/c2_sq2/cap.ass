@@ -1,0 +1,107 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Arial,64,&H0000A5F0&,&H00F5F5F5&,&H8010141B,&H64000000,-1,0,0,0,100,100,0,0,1,5,0,2,60,60,81,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.86,Cap,,0,0,0,,{\k74}No,
+Dialogue: 0,0:00:00.94,0:00:01.86,Cap,,0,0,0,,{\k34}there's {\k17}no {\k28}line.
+Dialogue: 0,0:00:01.96,0:00:02.54,Cap,,0,0,0,,{\k8}There's {\k12}no {\k25}barrier.
+Dialogue: 0,0:00:02.80,0:00:03.68,Cap,,0,0,0,,{\k34}It's {\k19}one {\k10}and {\k12}the
+Dialogue: 0,0:00:03.56,0:00:04.08,Cap,,0,0,0,,{\k14}same {\k25}thing.
+Dialogue: 0,0:00:04.46,0:00:05.50,Cap,,0,0,0,,{\k52}Thank {\k13}you {\k12}for {\k13}that
+Dialogue: 0,0:00:05.38,0:00:05.78,Cap,,0,0,0,,{\k28}question.
+Dialogue: 0,0:00:05.80,0:00:06.82,Cap,,0,0,0,,{\k6}That's {\k8}a {\k33}brilliant {\k41}question.
+Dialogue: 0,0:00:07.54,0:00:09.62,Cap,,0,0,0,,{\k1}This {\k81}is {\k106}why {\k8}I
+Dialogue: 0,0:00:09.50,0:00:10.88,Cap,,0,0,0,,{\k9}need {\k28}time {\k21}to {\k66}explore.
+Dialogue: 0,0:00:12.36,0:00:13.78,Cap,,0,0,0,,{\k38}If {\k17}I {\k14}have {\k59}understood
+Dialogue: 0,0:00:13.66,0:00:14.84,Cap,,0,0,0,,{\k22}the {\k29}question {\k54}correctly,
+Dialogue: 0,0:00:16.06,0:00:16.96,Cap,,0,0,0,,{\k28}many {\k50}organisations,
+Dialogue: 0,0:00:17.18,0:00:17.80,Cap,,0,0,0,,{\k12}this {\k12}is {\k11}what {\k14}they
+Dialogue: 0,0:00:17.68,0:00:18.00,Cap,,0,0,0,,{\k19}do.
+Dialogue: 0,0:00:18.22,0:00:18.68,Cap,,0,0,0,,{\k12}They {\k21}say,
+Dialogue: 0,0:00:18.68,0:00:19.70,Cap,,0,0,0,,{\k35}today {\k33}you're {\k10}going {\k9}to
+Dialogue: 0,0:00:19.58,0:00:20.66,Cap,,0,0,0,,{\k12}go {\k17}on {\k35}training {\k30}in
+Dialogue: 0,0:00:20.54,0:00:22.30,Cap,,0,0,0,,{\k17}terms {\k24}of {\k35}effective {\k85}communication,
+Dialogue: 0,0:00:22.92,0:00:24.34,Cap,,0,0,0,,{\k87}or {\k41}feedback,
+Dialogue: 0,0:00:24.92,0:00:25.92,Cap,,0,0,0,,{\k27}or {\k17}how {\k17}to {\k24}deal
+Dialogue: 0,0:00:25.80,0:00:27.32,Cap,,0,0,0,,{\k19}with {\k55}inappropriate {\k64}behaviour,
+Dialogue: 0,0:00:29.62,0:00:30.98,Cap,,0,0,0,,{\k47}and {\k47}then {\k18}they {\k9}say,
+Dialogue: 0,0:00:30.90,0:00:31.62,Cap,,0,0,0,,{\k22}here {\k21}you're {\k3}going {\k12}to
+Dialogue: 0,0:00:31.50,0:00:32.60,Cap,,0,0,0,,{\k14}go {\k33}on {\k12}a {\k37}course
+Dialogue: 0,0:00:32.48,0:00:34.34,Cap,,0,0,0,,{\k80}to {\k21}do {\k38}problem {\k33}solving,
+Dialogue: 0,0:00:34.64,0:00:35.58,Cap,,0,0,0,,{\k14}or {\k67}Kaizen,
+Dialogue: 0,0:00:35.86,0:00:36.96,Cap,,0,0,0,,{\k10}or {\k38}visual {\k50}management,
+Dialogue: 0,0:00:37.34,0:00:39.48,Cap,,0,0,0,,{\k1}or {\k175}one {\k14}of {\k11}the
+Dialogue: 0,0:00:39.36,0:00:39.64,Cap,,0,0,0,,{\k16}other
+Dialogue: 0,0:00:40.14,0:00:41.48,Cap,,0,0,0,,{\k47}180 {\k42}tools {\k20}that {\k11}we
+Dialogue: 0,0:00:41.36,0:00:43.18,Cap,,0,0,0,,{\k25}have {\k50}in {\k94}TPS.
+Dialogue: 0,0:00:43.86,0:00:44.16,Cap,,0,0,0,,{\k1}It's {\k17}like,
+Dialogue: 0,0:00:44.58,0:00:45.26,Cap,,0,0,0,,{\k16}tell {\k7}you {\k11}to {\k20}never
+Dialogue: 0,0:00:45.14,0:00:45.60,Cap,,0,0,0,,{\k15}do {\k17}that.
+Dialogue: 0,0:00:46.40,0:00:46.90,Cap,,0,0,0,,{\k14}It's {\k24}like,
+Dialogue: 0,0:00:47.00,0:00:47.38,Cap,,0,0,0,,{\k25}no.
+Dialogue: 0,0:00:48.32,0:00:49.62,Cap,,0,0,0,,{\k24}What {\k57}they {\k20}do {\k15}is
+Dialogue: 0,0:00:49.50,0:00:50.36,Cap,,0,0,0,,{\k11}they {\k16}put {\k15}the {\k30}two
+Dialogue: 0,0:00:50.24,0:00:50.78,Cap,,0,0,0,,{\k41}together.
+Dialogue: 0,0:00:51.84,0:00:52.48,Cap,,0,0,0,,{\k21}They {\k29}say,
+Dialogue: 0,0:00:53.22,0:00:54.26,Cap,,0,0,0,,{\k24}we're {\k10}in {\k9}a {\k48}business.
+Dialogue: 0,0:00:55.02,0:00:56.40,Cap,,0,0,0,,{\k58}We {\k17}have {\k17}some {\k32}goals.
+Dialogue: 0,0:00:56.94,0:00:58.12,Cap,,0,0,0,,{\k56}We {\k15}have {\k14}to {\k20}take
+Dialogue: 0,0:00:58.00,0:00:59.46,Cap,,0,0,0,,{\k10}a {\k32}journey {\k46}together {\k46}within
+Dialogue: 0,0:00:59.34,0:01:01.98,Cap,,0,0,0,,{\k73}certain {\k103}values {\k26}and {\k47}principles,
+Dialogue: 0,0:01:02.22,0:01:03.56,Cap,,0,0,0,,{\k80}and {\k11}we {\k14}have {\k15}to
+Dialogue: 0,0:01:03.44,0:01:04.48,Cap,,0,0,0,,{\k17}use {\k16}those {\k37}values {\k20}and
+Dialogue: 0,0:01:04.36,0:01:05.70,Cap,,0,0,0,,{\k48}principles {\k35}to {\k21}achieve {\k15}the
+Dialogue: 0,0:01:05.58,0:01:05.92,Cap,,0,0,0,,{\k21}goal.
+Dialogue: 0,0:01:07.38,0:01:08.08,Cap,,0,0,0,,{\k57}So,
+Dialogue: 0,0:01:07.96,0:01:09.32,Cap,,0,0,0,,{\k57}here {\k39}we're {\k14}going {\k12}to
+Dialogue: 0,0:01:09.20,0:01:10.08,Cap,,0,0,0,,{\k11}be {\k22}talking {\k41}about
+Dialogue: 0,0:01:12.70,0:01:13.96,Cap,,0,0,0,,{\k57}how {\k26}you {\k29}can
+Dialogue: 0,0:01:15.48,0:01:17.20,Cap,,0,0,0,,{\k57}better {\k57}communicate {\k31}with {\k12}your
+Dialogue: 0,0:01:17.08,0:01:18.18,Cap,,0,0,0,,{\k32}team {\k28}and {\k17}get {\k20}them
+Dialogue: 0,0:01:18.06,0:01:19.86,Cap,,0,0,0,,{\k73}to {\k34}find {\k40}meaning {\k19}and
+Dialogue: 0,0:01:19.74,0:01:20.88,Cap,,0,0,0,,{\k32}purpose {\k25}in {\k16}their {\k28}job.
+Dialogue: 0,0:01:21.30,0:01:22.50,Cap,,0,0,0,,{\k32}You {\k28}can't {\k14}give {\k33}people
+Dialogue: 0,0:01:22.38,0:01:22.98,Cap,,0,0,0,,{\k48}motivation.
+Dialogue: 0,0:01:23.12,0:01:24.04,Cap,,0,0,0,,{\k3}You {\k28}can't {\k15}give {\k32}people
+Dialogue: 0,0:01:23.92,0:01:24.76,Cap,,0,0,0,,{\k26}meaning {\k21}they {\k9}have {\k14}to
+Dialogue: 0,0:01:24.64,0:01:25.46,Cap,,0,0,0,,{\k28}find {\k14}it {\k28}yourself.
+Dialogue: 0,0:01:25.94,0:01:26.14,Cap,,0,0,0,,{\k7}So,
+Dialogue: 0,0:01:26.02,0:01:27.96,Cap,,0,0,0,,{\k34}these {\k42}are {\k57}the {\k48}habits
+Dialogue: 0,0:01:27.84,0:01:29.88,Cap,,0,0,0,,{\k42}and {\k15}the {\k56}principles {\k78}you
+Dialogue: 0,0:01:29.76,0:01:30.34,Cap,,0,0,0,,{\k45}use,
+Dialogue: 0,0:01:30.32,0:01:31.90,Cap,,0,0,0,,{\k50}but {\k18}the {\k51}reason {\k26}why
+Dialogue: 0,0:01:31.78,0:01:32.74,Cap,,0,0,0,,{\k17}we {\k22}use {\k17}them {\k26}is
+Dialogue: 0,0:01:32.62,0:01:34.06,Cap,,0,0,0,,{\k31}because {\k34}if {\k15}you {\k50}nurture
+Dialogue: 0,0:01:33.94,0:01:35.10,Cap,,0,0,0,,{\k29}the {\k74}individual,
+Dialogue: 0,0:01:35.30,0:01:36.80,Cap,,0,0,0,,{\k64}if {\k12}you {\k37}develop {\k24}the
+Dialogue: 0,0:01:36.68,0:01:38.26,Cap,,0,0,0,,{\k43}individual {\k29}through {\k28}these {\k43}soft
+Dialogue: 0,0:01:38.14,0:01:39.30,Cap,,0,0,0,,{\k67}behavioural {\k36}skills,
+Dialogue: 0,0:01:39.74,0:01:41.10,Cap,,0,0,0,,{\k40}you {\k20}will {\k23}have {\k40}better
+Dialogue: 0,0:01:40.98,0:01:42.04,Cap,,0,0,0,,{\k33}business {\k60}results.
+Dialogue: 0,0:01:42.16,0:01:42.30,Cap,,0,0,0,,{\k2}So,
+Dialogue: 0,0:01:42.18,0:01:43.58,Cap,,0,0,0,,{\k11}the {\k43}KPI {\k52}improves {\k19}the
+Dialogue: 0,0:01:43.46,0:01:44.26,Cap,,0,0,0,,{\k68}PDCA,
+Dialogue: 0,0:01:45.02,0:01:45.76,Cap,,0,0,0,,{\k16}the {\k45}SMED,
+Dialogue: 0,0:01:45.84,0:01:46.94,Cap,,0,0,0,,{\k28}the {\k69}changeover,
+Dialogue: 0,0:01:47.66,0:01:48.56,Cap,,0,0,0,,{\k26}we {\k21}take {\k14}out {\k15}the
+Dialogue: 0,0:01:48.44,0:01:48.96,Cap,,0,0,0,,{\k40}waste,
+Dialogue: 0,0:01:48.98,0:01:49.44,Cap,,0,0,0,,{\k3}and {\k16}so {\k13}on.
+Dialogue: 0,0:01:49.32,0:01:52.78,Cap,,0,0,0,,{\k86}People {\k169}will {\k43}take {\k34}on
+Dialogue: 0,0:01:52.66,0:01:55.98,Cap,,0,0,0,,{\k46}board {\k135}continuous {\k70}improvement {\k67}like
+Dialogue: 0,0:01:55.86,0:01:58.06,Cap,,0,0,0,,{\k51}fresh {\k56}water {\k48}from {\k51}a
+Dialogue: 0,0:01:57.94,0:02:00.52,Cap,,0,0,0,,{\k246}fountain
+Dialogue: 0,0:02:01.32,0:02:03.32,Cap,,0,0,0,,{\k59}if {\k62}you {\k25}give {\k40}them
+Dialogue: 0,0:02:03.20,0:02:04.74,Cap,,0,0,0,,{\k84}meaning {\k25}and {\k18}if {\k14}you
+Dialogue: 0,0:02:04.62,0:02:06.04,Cap,,0,0,0,,{\k21}give {\k23}them {\k20}the {\k64}environment
+Dialogue: 0,0:02:05.92,0:02:07.48,Cap,,0,0,0,,{\k56}where {\k17}they {\k21}can {\k48}grow.
+Dialogue: 0,0:02:07.72,0:02:09.00,Cap,,0,0,0,,{\k26}And {\k27}that's {\k32}something {\k29}we
+Dialogue: 0,0:02:08.88,0:02:10.00,Cap,,0,0,0,,{\k12}are {\k40}really {\k29}bad {\k18}at
+Dialogue: 0,0:02:09.88,0:02:10.30,Cap,,0,0,0,,{\k30}doing.

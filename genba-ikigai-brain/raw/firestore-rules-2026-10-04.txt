@@ -1,0 +1,111 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Users can read/write their own documents and all subcollections
+    // Admins can read all user documents
+    match /users/{userId} {
+      allow read: if request.auth != null && (
+        request.auth.uid == userId ||
+        request.auth.token.email in ['learn@continuousimprovement.education', 'admin@genbatest.com']
+      );
+      allow write, create: if request.auth != null && request.auth.uid == userId;
+      
+      match /{subcollection=**} {
+        allow read: if request.auth != null && (
+          request.auth.uid == userId ||
+          request.auth.token.email in ['learn@continuousimprovement.education', 'admin@genbatest.com']
+        );
+        allow write, create: if request.auth != null && request.auth.uid == userId;
+      }
+    }
+    
+    // Final exam scores - users can read/write their own exam results
+    // Admins can read all exam scores
+    match /examScores/{userId} {
+      allow read: if request.auth != null && (
+        request.auth.uid == userId ||
+        request.auth.token.email in ['learn@continuousimprovement.education', 'admin@genbatest.com']
+      );
+      allow write, create: if request.auth != null && request.auth.uid == userId;
+    }
+    
+    // Admin-only access
+    match /admin/{adminId} {
+      allow read, write: if request.auth != null && 
+        request.auth.token.email in ['learn@continuousimprovement.education', 'admin@genbatest.com'];
+    }
+    
+    match /admin/sentMessages/{messageId} {
+      allow read, write: if request.auth != null && 
+        request.auth.token.email in ['learn@continuousimprovement.education', 'admin@genbatest.com'];
+    }
+    
+    // Email templates - admin write, extension read
+    match /emailTemplates/{templateId} {
+      allow write: if request.auth != null && 
+        request.auth.token.email in ['learn@continuousimprovement.education', 'admin@genbatest.com'];
+      allow read: if true; // Extension needs to read
+    }
+    
+    // Meta collection - for seeding flags
+    match /meta/{metaId} {
+      allow read: if true;
+      allow write: if request.auth != null && 
+        request.auth.token.email in ['learn@continuousimprovement.education', 'admin@genbatest.com'];
+    }
+    
+    // Genba Progress Dashboard collections - temporarily open for testing
+    match /cohorts/{doc} {
+      allow read: if true;
+      allow write: if true;
+    }
+    match /enrollments/{doc} {
+      allow read: if true;
+      allow write: if true;
+    }
+    match /progressEvents/{doc} {
+      allow read: if true;
+      allow write: if true;
+    }
+    match /courses/{doc} {
+      allow read: if true;
+      allow write: if true;
+    }
+    match /overviewStats/{doc} {
+      allow read: if true;
+      allow write: if true;
+    }
+    match /completionDistribution/{doc} {
+      allow read: if true;
+      allow write: if true;
+    }
+    match /pillarProgress/{doc} {
+      allow read: if true;
+      allow write: if true;
+    }
+    match /atRiskStudents/{doc} {
+      allow read: if true;
+      allow write: if true;
+    }
+    match /recentCompletions/{doc} {
+      allow read: if true;
+      allow write: if true;
+    }
+    match /unmappedEnrollments/{doc} {
+      allow read: if true;
+      allow write: if true;
+    }
+    match /cohortStats/{doc} {
+      allow read: if true;
+      allow write: if true;
+    }
+    match /dashboardUsers/{doc} {
+      allow read, write: if true;
+    }
+    
+    // Deny all other reads/writes
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

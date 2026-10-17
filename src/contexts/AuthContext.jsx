@@ -1,8 +1,8 @@
 import React, { createContext, useContext, useEffect, useState } from 'react';
-import { 
+import {
   signInWithEmailAndPassword,
-  createUserWithEmailAndPassword,
   signInWithPopup,
+  signInWithCustomToken,
   GoogleAuthProvider,
   signOut,
   sendPasswordResetEmail,
@@ -36,13 +36,19 @@ export const AuthProvider = ({ children }) => {
         console.log('User constructor:', user.constructor.name);
         
         console.log('User authenticated, fetching Firestore document for UID:', user.uid);
-        const userDoc = await getDoc(doc(db, 'users', user.uid));
-        if (userDoc.exists()) {
-          console.log('User document found, merging with profile data');
-          console.log('Firestore data:', userDoc.data());
-          setCurrentUser({ ...user, ...userDoc.data() });
-        } else {
-          console.log('No user document found, using basic user data');
+        try {
+          const userDoc = await getDoc(doc(db, 'users', user.uid));
+          if (userDoc.exists()) {
+            console.log('User document found, merging with profile data');
+            console.log('Firestore data:', userDoc.data());
+            setCurrentUser({ ...user, ...userDoc.data() });
+          } else {
+            console.log('No user document found, using basic user data');
+            setCurrentUser(user);
+          }
+        } catch (error) {
+          console.log('Error fetching user document:', error.message);
+          console.log('Using basic user data due to error');
           setCurrentUser(user);
         }
       } else {
@@ -55,26 +61,9 @@ export const AuthProvider = ({ children }) => {
     return unsubscribe;
   }, []);
 
-  const signUp = async (email, password, displayName) => {
-    try {
-      const result = await createUserWithEmailAndPassword(auth, email, password);
-      
-      await setDoc(doc(db, 'users', result.user.uid), {
-        displayName,
-        email,
-        authMethod: 'email',
-        tier: 'basic',
-        status: 'active',
-        createdAt: new Date().toISOString(),
-        lastActive: new Date().toISOString(),
-        onboardingComplete: false,
-        notificationMessage: null
-      });
-
-      return result;
-    } catch (error) {
-      throw error;
-    }
+  const signUp = async () => {
+    // Disable new signups - only existing users can sign in
+    throw new Error('New registrations are currently disabled. Only existing users can sign in.');
   };
 
   const signIn = async (email, password) => {
@@ -82,30 +71,22 @@ export const AuthProvider = ({ children }) => {
   };
 
   const signInWithGoogle = async () => {
-    try {
-      const provider = new GoogleAuthProvider();
-      const result = await signInWithPopup(auth, provider);
-      
-      const userDoc = await getDoc(doc(db, 'users', result.user.uid));
-      if (!userDoc.exists()) {
-        await setDoc(doc(db, 'users', result.user.uid), {
-          displayName: result.user.displayName,
-          email: result.user.email,
-          photoURL: result.user.photoURL,
-          authMethod: 'google',
-          tier: 'basic',
-          status: 'active',
-          createdAt: new Date().toISOString(),
-          lastActive: new Date().toISOString(),
-          onboardingComplete: false,
-          notificationMessage: null
-        });
-      }
+    const provider = new GoogleAuthProvider();
+    const result = await signInWithPopup(auth, provider);
 
-      return result;
-    } catch (error) {
-      throw error;
+    const userDoc = await getDoc(doc(db, 'users', result.user.uid));
+    if (!userDoc.exists()) {
+      // Disable new Google signups - only existing Google users can sign in
+      await auth.signOut(); // Sign out the new user
+      throw new Error('New registrations are currently disabled. Only existing users can sign in.');
     }
+
+    return result;
+  };
+
+  const signInWithTeachable = async (customToken) => {
+    const result = await signInWithCustomToken(auth, customToken);
+    return result;
   };
 
   const logout = async () => {
@@ -130,6 +111,7 @@ export const AuthProvider = ({ children }) => {
     signUp,
     signIn,
     signInWithGoogle,
+    signInWithTeachable,
     logout,
     resetPassword,
     updateUserProfile

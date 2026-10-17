@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Genba Ikigai — Biotech Case Study Series · Student Reference</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    color: #E8EFF5;
+    font-size: 9.2pt;
+    line-height: 1.45;
+  }
+  .page {
+    width: 210mm; height: 297mm;
+    padding: 13mm 14mm 12mm;
+    background: #16202B;
+    page-break-after: always;
+    position: relative;
+    overflow: hidden;
+  }
+  .page:last-child { page-break-after: auto; }
+
+  /* header strip */
+  .band {
+    display: flex; justify-content: space-between; align-items: baseline;
+    border-bottom: 1.5pt solid #FFD559;
+    padding-bottom: 6pt; margin-bottom: 9pt;
+  }
+  .band .kicker { font-size: 7pt; letter-spacing: 2.2pt; text-transform: uppercase; color: #FFD559; }
+  .band .pagenum { font-size: 7pt; color: #8BA0B2; letter-spacing: 1pt; }
+  h1 { font-size: 19pt; font-weight: 700; color: #FFFFFF; line-height: 1.15; margin: 2pt 0 3pt; }
+  h2 { font-size: 12.5pt; font-weight: 700; color: #FFD559; margin: 10pt 0 4pt; }
+  h3 { font-size: 9.5pt; font-weight: 700; color: #FFFFFF; margin: 7pt 0 2.5pt; }
+  .sub { color: #8BA0B2; font-size: 9pt; margin-bottom: 4pt; }
+  p { margin-bottom: 4pt; }
+  .lead { font-size: 10pt; color: #E8EFF5; }
+
+  .panel {
+    background: #1C2B3A; border: 1px solid #2E4156; border-radius: 4pt;
+    padding: 7pt 9pt; margin-bottom: 7pt;
+  }
+  .panel.gold { border-left: 3pt solid #FFD559; }
+  .panel .ptitle { font-size: 7.5pt; letter-spacing: 1.6pt; text-transform: uppercase; color: #FFD559; margin-bottom: 3pt; }
+
+  ul { padding-left: 12pt; margin-bottom: 4pt; }
+  li { margin-bottom: 2pt; }
+  li::marker { color: #FFD559; }
+
+  table { width: 100%; border-collapse: collapse; margin: 3pt 0 6pt; }
+  th {
+    text-align: left; font-size: 7.3pt; letter-spacing: 1pt; text-transform: uppercase;
+    color: #FFD559; border-bottom: 1.2pt solid #FFD559; padding: 3pt 5pt;
+  }
+  td { border-bottom: 0.6pt solid #2E4156; padding: 3.5pt 5pt; vertical-align: top; color: #D6E1EA; }
+  tr:last-child td { border-bottom: none; }
+  td.k { color: #FFFFFF; font-weight: 600; }
+
+  .quote {
+    background: #253545; border-left: 3pt solid #FFD559; border-radius: 0 4pt 4pt 0;
+    padding: 6pt 9pt; margin: 4pt 0 7pt; font-style: italic; color: #E8EFF5;
+  }
+  .quote .from { display: block; font-style: normal; font-size: 7.5pt; letter-spacing: 1.2pt;
+    text-transform: uppercase; color: #FFD559; margin-bottom: 3pt; }
+
+  .cols { display: flex; gap: 8pt; }
+  .cols > div { flex: 1; }
+  .pdca {
+    display: inline-block; font-size: 6.8pt; font-weight: 700; letter-spacing: 1pt;
+    color: #16202B; background: #FFD559; border-radius: 2pt; padding: 0.5pt 4pt;
+    text-transform: uppercase; margin-right: 4pt;
+  }
+  .dim { color: #8BA0B2; font-size: 8pt; }
+  .foot {
+    position: absolute; bottom: 8mm; left: 14mm; right: 14mm;
+    font-size: 7pt; color: #5A7488; border-top: 0.6pt solid #2E4156; padding-top: 4pt;
+    display: flex; justify-content: space-between;
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══════════ PAGE 1 · OVERVIEW ═══════════ -->
+<div class="page">
+  <div class="band">
+    <span class="kicker">Genba Ikigai · Leading to Serve</span>
+    <span class="pagenum">Reference · 1</span>
+  </div>
+  <h1>Biotech Case Study Series<br>Student Reference</h1>
+  <p class="sub">NVX-214 — a global technology transfer · Optional case studies for middle &amp; senior management · Based on the Kaizen Academy 16 Habits programme · Mark Forkun</p>
+
+  <div class="panel gold">
+    <div class="ptitle">How the case study works</div>
+    <ul>
+      <li>Four case studies, one per course module — the same story, six months apart, told through a leadership PDCA loop.</li>
+      <li>Optional. It does not affect module completion, module unlocking or the final exam.</li>
+      <li>Allow 60–105 minutes per case (Case 4 is shorter). You can stop and continue anytime — every answer is saved.</li>
+      <li>Each answer needs ~15 characters minimum to count. Write in first person, from your chosen role.</li>
+      <li>Answer every question on a screen to move forward. The Genba Sensei gives structured feedback once per quadrant — it is advice, not a gate.</li>
+    </ul>
+  </div>
+
+  <h2>The shared scenario</h2>
+  <p><b>NVX-214</b> is a monoclonal antibody for a rare disease, due to launch in four months. Its process is being transferred from experienced <b>Site Alpha</b> to newly expanded <b>Site Beta</b>. On paper the transfer is on track; in reality two of the first three PPQ batches at Site Beta have significant deviations, the launch date is at risk, and the people who must solve it are no longer talking constructively. The technical solution is for technical experts — <b>the focus is on how you lead</b>.</p>
+
+  <h2>The five roles</h2>
+  <table>
+    <tr><th style="width:34%">Role</th><th style="width:33%">Measured on</th><th>Their story — and the blind spot</th></tr>
+    <tr><td class="k">Head of Global Biotech Manufacturing</td>
+        <td>Network output, launch readiness, COGS, compliance, return on the Site Beta investment.</td>
+        <td>"I need the sites to work as one network." — <span class="dim">The dashboard measures activity, not capability.</span></td></tr>
+    <tr><td class="k">Site Director, Site Alpha (sending site)</td>
+        <td>Supply of current products, protecting capacity, quality record.</td>
+        <td>"We transferred a robust process." — <span class="dim">Much of the knowledge was never written down.</span></td></tr>
+    <tr><td class="k">Site Director, Site Beta (receiving site)</td>
+        <td>Site start-up, the investment case, PPQ on time, cost.</td>
+        <td>"Incomplete transfer, late support, impossible schedule." — <span class="dim">The site may have accepted the schedule without escalating.</span></td></tr>
+    <tr><td class="k">Franchise Operations Director</td>
+        <td>Launch dates, supply to markets, forecast accuracy, patient access.</td>
+        <td>"Patients are waiting." — <span class="dim">Date pressure may be encouraging people to hide problems.</span></td></tr>
+    <tr><td class="k">Site Quality Director, Site Beta</td>
+        <td>GMP compliance, deviation/CAPA closure, inspection readiness, patient safety.</td>
+        <td>"We cannot release a process we do not understand." — <span class="dim">Quality is being seen as the obstacle, not a partner.</span></td></tr>
+  </table>
+
+  <div class="panel">
+    <div class="ptitle">Your Genba Sensei</div>
+    <p>Your disciplined reflective inner voice — the part willing to pause, go to the facts, challenge assumptions and ask difficult questions. It does not excuse poor leadership, does not accept blame without evidence, and does not let you confuse intention with impact. Seniority exempts no one.</p>
+  </div>
+
+  <div class="foot"><span>Keep this beside you while answering — every fact referenced in the questions appears here.</span><span>genba.kaizenacademy.education</span></div>
+</div>
+
+<!-- ═══════════ PAGE 2 · CASE 1 ═══════════ -->
+<div class="page">
+  <div class="band">
+    <span class="kicker">Case Study 1 · Leading Self</span>
+    <span class="pagenum">Reference · 2</span>
+  </div>
+  <h2 style="font-size:14pt; margin-top:0">The Launch Readiness Review</h2>
+  <p class="sub"><span class="pdca">Plan</span>Hansei · <span class="pdca">Do</span>Humility · <span class="pdca">Check</span>Integrity · <span class="pdca">Act</span>Respect</p>
+
+  <h3>The current state — Site Beta</h3>
+  <ul>
+    <li>PPQ batch 1 met specs but with a lower-than-expected titre.</li>
+    <li>PPQ batch 2: bioburden excursion during a hold step — under investigation.</li>
+    <li>PPQ batch 3: out-of-trend aggregate levels after purification.</li>
+    <li>Two single-use bioreactor bags leaked in six weeks; root cause unknown.</li>
+    <li>Extended shifts; absenteeism up; two experienced operators resigned.</li>
+    <li>Procedures translated late — operators work from mixed-language notes.</li>
+    <li>Deviation and CAPA backlog doubled in three months.</li>
+  </ul>
+  <p class="dim">If investigations cannot close, the regulatory submission for the site may be delayed — launch would depend on limited Site Alpha stock.</p>
+
+  <h3>The Launch Readiness Review — what was actually said</h3>
+  <table>
+    <tr><th style="width:26%">Who</th><th>Position taken</th></tr>
+    <tr><td class="k">Franchise Ops</td><td>"Tell me clearly — will we have commercial supply from Site Beta for the launch?"</td></tr>
+    <tr><td class="k">Site Beta</td><td>"We keep discovering things not in the transfer package; Site Alpha answers take days."</td></tr>
+    <tr><td class="k">Site Alpha</td><td>"The process runs well here. Some deviations look like execution problems, not process problems."</td></tr>
+    <tr><td class="k">Quality</td><td>"Two of three PPQ batches have open investigations. I cannot call the process under control. I raised this a month ago."</td></tr>
+    <tr><td class="k">Global Head</td><td>"I need solutions, not positions. I want a recovery plan by Friday that protects the launch date."</td></tr>
+  </table>
+  <p class="dim">The plan has no clear owner, no agreed facts and no shared definition of "protecting the launch date."</p>
+
+  <h3>What the Genba knows</h3>
+  <div class="quote"><span class="from">Night-shift team leader, Site Beta — not shared with the review</span>
+    "We keep being told the project is on track. Nobody from the transfer team has been on the night shift. The bag leaks happen when we connect the new transfer lines — we have seen it three times, but only two were recorded as deviations because we fixed the third before QA arrived. The hold step in batch 2 was longer because we were waiting for the purification suite, still being cleaned by a team two people short. People are tired. Some procedures still say one thing in English and another in our language. We want this product to succeed. We just need someone to listen."</div>
+
+  <h2>The four habits — Leading Self</h2>
+  <table>
+    <tr><th style="width:22%">Habit</th><th style="width:12%">PDCA</th><th>Question it asks of you</th></tr>
+    <tr><td class="k">Hansei</td><td>Plan</td><td>See the current state honestly — including your own contribution to it.</td></tr>
+    <tr><td class="k">Humility</td><td>Do</td><td>Go to the Genba; act on what others know that you do not.</td></tr>
+    <tr><td class="k">Integrity</td><td>Check</td><td>Check your impact honestly against your intention.</td></tr>
+    <tr><td class="k">Respect</td><td>Act</td><td>Change how you respond to every stakeholder's partial story.</td></tr>
+  </table>
+
+  <div class="foot"><span>Case 1 of 4 · "In the next case study, the same stakeholders move from leading self to leading the tribe."</span><span>Optional · ~75–105 min</span></div>
+</div>
+
+<!-- ═══════════ PAGE 3 · CASE 2 ═══════════ -->
+<div class="page">
+  <div class="band">
+    <span class="kicker">Case Study 2 · Leading the Tribe</span>
+    <span class="pagenum">Reference · 3</span>
+  </div>
+  <h2 style="font-size:14pt; margin-top:0">Building the Launch Recovery Tribe</h2>
+  <p class="sub"><span class="pdca">Plan</span>Managing through Visualisation · <span class="pdca">Do</span>Building &amp; Leading the Tribe · <span class="pdca">Check</span>Mendoumi · <span class="pdca">Act</span>Celebrating</p>
+
+  <div class="cols">
+    <div>
+      <h3>Six weeks later — the recovery</h3>
+      <ul>
+        <li>Joint 22-member Launch Recovery Team formed; Obeya room at Site Beta; 3 operators + 1 scientist seconded from Site Alpha for 8 weeks.</li>
+        <li>Bag leaks solved — the connection step the night-shift leader described; new method + one-point lesson.</li>
+        <li>Batch 2 bioburden traced to purification-suite cleaning delays — a team two people short.</li>
+        <li>Repeat PPQ (batch 4) met every specification, titre near Site Alpha level.</li>
+        <li>Launch reset six weeks later; two more PPQ batches still needed.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>The tribe — 22 members</h3>
+      <ul>
+        <li>4 Site Alpha seconded experts · 4 Site Beta team leaders + 6 operators (day &amp; night)</li>
+        <li>2 QA + 1 QC · 2 engineers · 1 supply planner · 1 global PM</li>
+        <li>Led day-to-day by the Site Beta production manager</li>
+      </ul>
+      <h3>The stand-up problem</h3>
+      <p>40 minutes; PM reads a printed dashboard facing the wall; the two sites stand apart; the night-shift leader present but unasked; nothing handwritten on the board.</p>
+    </div>
+  </div>
+
+  <h3>The Genba walk — the Head's questions, and the answers</h3>
+  <table>
+    <tr><th style="width:52%">Question</th><th>Honest answer</th></tr>
+    <tr><td>How many transfer-line connections right first time since the new method?</td><td>"I believe all fine. The engineers would know."</td></tr>
+    <tr><td>How many night-shift members are qualified to make the connection unsupervised?</td><td>"All trained. Everyone signed the procedure."</td></tr>
+    <tr><td>How many could <b>teach</b> it?</td><td>"Honestly — only the colleagues from Site Alpha."</td></tr>
+    <tr><td>Overtime hours in the last four weeks?</td><td>"Quite a lot. HR has the figures."</td></tr>
+    <tr><td>When did someone last stop the process to ask for help?</td><td>"Last week — a new operator. It delayed the batch 40 minutes. Some people were not happy."</td></tr>
+    <tr><td>What did we do to thank him?</td><td>"Thank him? Nothing, I suppose."</td></tr>
+    <tr><td>How are the seconded Site Alpha colleagues finding it?</td><td>"Professional. They don't mix outside the shift. Some feel watched."</td></tr>
+  </table>
+
+  <div class="cols">
+    <div>
+      <h3>The celebration that could damage trust</h3>
+      <p>The draft thank-you message names five senior managers — not the night shift, the seconded operators, Quality, the cleaning team, or the operator who stopped the process.</p>
+      <h3>The 180-second board test</h3>
+      <p class="dim">Could a stranger see in 3 minutes: winning/losing today · trends · S/P/Q/D/C · problems + owners + countermeasures · written by the team · skills &amp; who can teach · how members are · improvement ideas · recent thanks?</p>
+    </div>
+    <div>
+      <h3>A message from the tribe</h3>
+      <div class="quote"><span class="from">Seconded Site Alpha operator — to her own Site Director</span>
+      "We are glad to help. But it is hard — away from our families for five weeks. The Site Beta team are good people but think we are here to check on them, and sometimes we make it feel that way. The night shift are exhausted. An operator had a near miss last Tuesday with a hose under pressure; reported, but nobody talked to him. Today we heard batch 4 passed. Nobody said anything to us. We found out from the corridor."</div>
+      <p class="dim">PBP competency grades — 5: consistent, can teach · 4: consistent · 3: consistent with supervision · 2: inconsistent · 1: unaware of the gap.</p>
+    </div>
+  </div>
+
+  <div class="foot"><span>Case 2 of 4 · Forming a team is not the same as building a tribe.</span><span>Optional · ~75–105 min</span></div>
+</div>
+
+<!-- ═══════════ PAGE 4 · CASE 3 ═══════════ -->
+<div class="page">
+  <div class="band">
+    <span class="kicker">Case Study 3 · Leading through Problem-Solving</span>
+    <span class="pagenum">Reference · 4</span>
+  </div>
+  <h2 style="font-size:14pt; margin-top:0">The Yield Problem and the Hidden Fox</h2>
+  <p class="sub"><span class="pdca">Plan</span>Improving Flow · <span class="pdca">Do</span>Problem-Solving Coach · <span class="pdca">Check</span>Knowing the Numbers · <span class="pdca">Act</span>Facts &amp; Foxes</p>
+
+  <div class="cols">
+    <div>
+      <h3>What has improved</h3>
+      <ul>
+        <li>No bag leaks for nine weeks; two Site Beta leaders at grade 5, teaching every shift.</li>
+        <li>Stand-up now 15 minutes, starting with safety and people. Overtime down a third.</li>
+      </ul>
+      <h3>What is not working</h3>
+      <ul>
+        <li>PPQ batch 5 purification yield: <b>18% below</b> Site Alpha average — launch volumes at risk.</li>
+        <li>Release target 30 days; actual: <b>52, 58, 61 days</b>.</li>
+        <li>Deviation backlog stopped falling; QA reviewers on evenings/weekends; two QC analysts on sick leave.</li>
+        <li>Recovery plan grown to 27 → 31 actions; 11 overdue.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>What the leaders did — everyone busy, nobody on the same problem</h3>
+      <ul>
+        <li><b>Global Head:</b> formed a 4-expert "tiger team" to fix yield in two weeks — bypassing the Recovery Team.</li>
+        <li><b>Site Alpha:</b> sent her top scientist; he adjusted parameters himself — "leave it with me."</li>
+        <li><b>Site Beta:</b> personally chasing overdue actions every evening.</li>
+        <li><b>Franchise:</b> changed the forecast 3× in six weeks; asked to "accelerate" batch 5 through release.</li>
+        <li><b>Quality:</b> weekly report on every open deviation — a full day per week of a QA specialist's time.</li>
+      </ul>
+      <h3>Three explanations, no data</h3>
+      <ul>
+        <li>Tiger team: "a resin issue — we've seen it elsewhere."</li>
+        <li>Alpha scientist: "the parameters — trust me, six years."</li>
+        <li>Beta team leader: "maybe buffer preparation — held overnight when the room was booked. We wrote it on the A3. Nobody came to look."</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>What the numbers say — collected by hand at the board</h3>
+  <div class="cols">
+    <div>
+      <table>
+        <tr><th>End of manufacture → release</th><th>B3</th><th>B4</th><th>B5</th></tr>
+        <tr><td>Days to submit batch record to QA</td><td>6</td><td>9</td><td>8</td></tr>
+        <tr><td>Days record waited before QA review</td><td>14</td><td>19</td><td>22</td></tr>
+        <tr><td>Corrections needed per record</td><td>38</td><td>44</td><td>47</td></tr>
+        <tr><td>Days in QA review &amp; correction loops</td><td>21</td><td>20</td><td>22</td></tr>
+        <tr><td>Days waiting for QC test results</td><td>11</td><td>10</td><td>9</td></tr>
+        <tr><td class="k">Total days to release</td><td class="k">52</td><td class="k">58</td><td class="k">61</td></tr>
+      </table>
+    </div>
+    <div>
+      <table>
+        <tr><th>64 deviations, 10 weeks — by cause</th><th>N</th><th>%</th></tr>
+        <tr><td>Documentation errors — buffer preparation</td><td>22</td><td>34%</td></tr>
+        <tr><td>Documentation errors — chromatography</td><td>15</td><td>23%</td></tr>
+        <tr><td>Hold time exceeded</td><td>9</td><td>14%</td></tr>
+        <tr><td>Equipment and utilities</td><td>8</td><td>13%</td></tr>
+        <tr><td>Environmental monitoring</td><td>6</td><td>9%</td></tr>
+        <tr><td>Other</td><td>4</td><td>6%</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="quote"><span class="from">Handwritten note on the A3 board — night-shift operator, nine days earlier</span>
+    "Buffer prep record has 14 pages and three places where we write the same weight. The template was copied from Site Alpha but our balances print differently. We make mistakes when we copy the numbers across. We also prepare buffers early when the room is booked for the next day and then they wait. Maybe this is why QA sends so many records back? Happy to show anyone."</div>
+  <p class="dim">~57% of deviations are documentation errors in the two steps the shift leader raised. The numbers point to one fox — nobody saw it because nobody had the numbers in one place.</p>
+
+  <div class="foot"><span>Case 3 of 4 · Chase one fox at a time.</span><span>Optional · ~75–105 min</span></div>
+</div>
+
+<!-- ═══════════ PAGE 5 · CASE 4 ═══════════ -->
+<div class="page">
+  <div class="band">
+    <span class="kicker">Case Study 4 · Leading Culture Change</span>
+    <span class="pagenum">Reference · 5</span>
+  </div>
+  <h2 style="font-size:14pt; margin-top:0">After the Launch — Keeping the Change Real</h2>
+  <p class="sub"><span class="pdca">Plan</span>Climbing the Mountain · <span class="pdca">Do</span>Engaging Others · <span class="pdca">Check</span>Andon · <span class="pdca">Act</span>Yokoten</p>
+
+  <div class="cols">
+    <div>
+      <h3>Six months later</h3>
+      <ul>
+        <li>NVX-214 approved for commercial supply from Site Beta; first patients have the medicine.</li>
+        <li>Batch release now <b>29 days</b>; documentation errors down <b>70%</b>; the tribe thanked at the Genba, by name.</li>
+        <li>The crisis is over — and that is the new danger. Old habits are returning.</li>
+        <li>Two goals for the year: launch two more biologics "the NVX-214 way"; cut network COGS by 12%.</li>
+      </ul>
+      <h3>The quarterly network review</h3>
+      <ul>
+        <li>15 "lessons learned" turned into a new global SOP for all sites — issued next month.</li>
+        <li>Two of four grade-5 team leaders promoted away; night-shift stand-ups often skipped.</li>
+        <li>Site Alpha refuses Site Beta's new batch record format: "Our records work."</li>
+        <li>Andon calls halved in two months — good news, or not?</li>
+        <li>Nobody can say how the 12% cost cut will be reached — "each site will receive its target."</li>
+      </ul>
+    </div>
+    <div>
+      <h3>A message from the Genba</h3>
+      <div class="quote"><span class="from">Night-shift operator, Site Beta</span>
+        "Last month I stopped a buffer transfer because the reading looked wrong. The new shift manager asked me in front of everyone why I had delayed the batch. It turned out the reading was right and the balance was faulty, but nobody said thank you. Since then, people on our shift wait until the end of the shift to mention problems. We were proud of what we did for the launch. Now it feels like it was a project, not how we work."</div>
+      <h3>Where is your area on the mountain?</h3>
+      <table>
+        <tr><th>Stage</th><th>What it looks like</th></tr>
+        <tr><td class="k">1. Reactive</td><td>Firefighting; low credibility; decisions on opinion; problems hidden.</td></tr>
+        <tr><td class="k">2. Stabilising</td><td>KPIs improving; standards and boards in place; still dependent on a few people.</td></tr>
+        <tr><td class="k">3. Proactive</td><td>Habits in daily management; problems raised early; members solve most problems.</td></tr>
+        <tr><td class="k">4. Progressive</td><td>PDCA and Kaizen everywhere; learning shared across the network; meaning and purpose.</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <h2>The whole series — 16 habits in one value stream</h2>
+  <table>
+    <tr><th style="width:38%">Section &amp; case study</th><th style="width:30%">Habits</th><th>The central lesson</th></tr>
+    <tr><td class="k">1. Leading Self — the Launch Readiness Review</td><td>Hansei, Humility, Integrity, Respect</td><td>See the real current state — and your own part in it — before blaming others.</td></tr>
+    <tr><td class="k">2. Leading the Tribe — the Launch Recovery Team</td><td>Visual Management, Building the Tribe, Mendoumi, Celebrating</td><td>A team becomes a tribe through what leaders make visible, how they develop and care for members, and how sincerely they say thank you.</td></tr>
+    <tr><td class="k">3. Leading through Problem-Solving — yield &amp; release</td><td>Improving Flow, Problem-Solving Coach, Knowing the Numbers, Facts &amp; Foxes</td><td>Coach rather than fix; know the numbers; decide on facts; chase one fox at a time.</td></tr>
+    <tr><td class="k">4. Leading Culture Change — after the launch</td><td>Climbing the Mountain, Engaging Others, Andon, Yokoten</td><td>Make the change last: keep climbing, keep people engaged, make it safe to ask for help, share what you learn.</td></tr>
+  </table>
+  <p class="dim">"Leading to Serve is the journey from a toxic environment to a trust-based culture of work — one habit, one day and one member at a time."</p>
+
+  <div class="foot"><span>Case 4 of 4 · Final question for the series: which habit has changed your leadership most — and which do you still need to practise?</span><span>Optional · ~45–60 min</span></div>
+</div>
+
+</body>
+</html>

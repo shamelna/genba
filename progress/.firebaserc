@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "genba-d778a"
+  },
+  "targets": {
+    "genba-d778a": {
+      "hosting": {
+        "progress": [
+          "genba-progress"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

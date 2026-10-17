@@ -1,0 +1,1161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Genba Ikigai Foundations | Leadership Habit Development Programme</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Georgia:wght@400;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            color: #ffffff;
+            background: #0f172a;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Georgia', serif;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* HEADER / NAV */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: #0f172a;
+            border-bottom: 1px solid rgba(245, 158, 11, 0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1.5rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            font-family: 'Georgia', serif;
+            color: #f59e0b;
+            letter-spacing: 0.5px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        nav a {
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: #cbd5e1;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #f59e0b;
+        }
+
+        nav .cta-btn {
+            background: #f59e0b;
+            color: #0f172a;
+            padding: 0.75rem 1.5rem;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        nav .cta-btn:hover {
+            background: #fcd34d;
+            transform: translateY(-2px);
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            nav ul {
+                flex-direction: column;
+                gap: 1rem;
+                width: 100%;
+                text-align: center;
+            }
+        }
+
+        /* HERO SECTION */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 4rem 2rem;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            z-index: -2;
+        }
+
+        .hero-accent {
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(245, 158, 11, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+            z-index: -1;
+            animation: float 20s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-30px); }
+        }
+
+        .hero-content {
+            max-width: 900px;
+            z-index: 10;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, #ffffff 0%, #cbd5e1 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero .subtitle {
+            font-size: 1.25rem;
+            color: #cbd5e1;
+            margin-bottom: 2rem;
+            font-weight: 300;
+            line-height: 1.8;
+        }
+
+        .hero .ctas {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-bottom: 3rem;
+        }
+
+        .btn {
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-primary {
+            background: #f59e0b;
+            color: #0f172a;
+        }
+
+        .btn-primary:hover {
+            background: #fcd34d;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(245, 158, 11, 0.3);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: #f59e0b;
+            border: 2px solid #f59e0b;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(245, 158, 11, 0.1);
+            transform: translateY(-3px);
+        }
+
+        .hero .meta {
+            color: #94a3b8;
+            font-size: 0.875rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            .hero .subtitle {
+                font-size: 1rem;
+            }
+            .hero .ctas {
+                flex-direction: column;
+            }
+        }
+
+        /* SECTION CONTAINER */
+        .section {
+            padding: 5rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .section-subtitle {
+            font-size: 1.125rem;
+            color: #cbd5e1;
+            text-align: center;
+            margin-bottom: 3rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* ABOUT MARK */
+        .about-mark {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-mark-image {
+            position: relative;
+        }
+
+        .about-mark-image img {
+            width: 100%;
+            border-radius: 12px;
+            border: 4px solid #f59e0b;
+            box-shadow: 0 20px 60px rgba(245, 158, 11, 0.2);
+        }
+
+        .about-mark-content h3 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-mark-content p {
+            color: #cbd5e1;
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+            font-size: 1rem;
+        }
+
+        .mark-stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .stat {
+            background: rgba(245, 158, 11, 0.05);
+            padding: 1.5rem;
+            border-left: 4px solid #f59e0b;
+            border-radius: 6px;
+        }
+
+        .stat-number {
+            font-size: 1.75rem;
+            font-family: 'Georgia', serif;
+            font-weight: 700;
+            color: #f59e0b;
+        }
+
+        .stat-label {
+            color: #94a3b8;
+            font-size: 0.875rem;
+            margin-top: 0.5rem;
+        }
+
+        @media (max-width: 768px) {
+            .about-mark {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            .about-mark-content h3 {
+                font-size: 1.5rem;
+            }
+        }
+
+        /* VIDEO SECTION */
+        .video-section {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            border: 2px solid rgba(245, 158, 11, 0.1);
+            border-radius: 12px;
+            padding: 3rem;
+            margin: 4rem 0;
+        }
+
+        .video-section h3 {
+            font-size: 1.75rem;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .video-section p {
+            color: #cbd5e1;
+            text-align: center;
+            margin-bottom: 2rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .video-wrapper {
+            position: relative;
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 12px;
+            border: 4px solid #f59e0b;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* WHAT IS GENBA IKIGAI */
+        .genba-intro {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            margin: 3rem 0;
+        }
+
+        .genba-intro-content {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .genba-intro p {
+            font-size: 1.05rem;
+            color: #cbd5e1;
+            line-height: 1.8;
+        }
+
+        .genba-term {
+            font-weight: 600;
+            color: #f59e0b;
+        }
+
+        .genba-intro-image img {
+            width: 100%;
+            border-radius: 12px;
+            border: 2px solid rgba(245, 158, 11, 0.3);
+        }
+
+        @media (max-width: 768px) {
+            .genba-intro {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+        }
+
+        /* PROGRAMME STRUCTURE */
+        .pillars {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .pillar-card {
+            background: linear-gradient(135deg, #1e293b 0%, #162033 100%);
+            padding: 2rem;
+            border-radius: 12px;
+            border-left: 5px solid;
+            transition: all 0.3s;
+            animation: slideUp 0.6s ease-out backwards;
+        }
+
+        .pillar-card:nth-child(1) { animation-delay: 0.1s; border-left-color: #3b82f6; }
+        .pillar-card:nth-child(2) { animation-delay: 0.2s; border-left-color: #10b981; }
+        .pillar-card:nth-child(3) { animation-delay: 0.3s; border-left-color: #8b5cf6; }
+        .pillar-card:nth-child(4) { animation-delay: 0.4s; border-left-color: #f59e0b; }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .pillar-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .pillar-card h4 {
+            font-size: 1.25rem;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .pillar-card .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+        }
+
+        .pillar-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 1.5rem;
+            background: rgba(245, 158, 11, 0.05);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .pillar-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            padding: 8px;
+        }
+
+        .pillar-card ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .pillar-card li {
+            font-size: 0.9rem;
+            color: #cbd5e1;
+            display: flex;
+            align-items: flex-start;
+            gap: 0.5rem;
+        }
+
+        .pillar-card li::before {
+            content: '→';
+            color: #f59e0b;
+            font-weight: 600;
+            flex-shrink: 0;
+        }
+
+        /* WHO IS THIS FOR */
+        .audiences {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .audience-card {
+            background: rgba(245, 158, 11, 0.05);
+            padding: 2rem;
+            border-radius: 12px;
+            border: 1px solid rgba(245, 158, 11, 0.2);
+            transition: all 0.3s;
+        }
+
+        .audience-card:hover {
+            border-color: #f59e0b;
+            background: rgba(245, 158, 11, 0.1);
+            transform: translateY(-4px);
+        }
+
+        .audience-card h4 {
+            color: #f59e0b;
+            margin-bottom: 0.75rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .audience-card h4::before {
+            content: '✓';
+            font-weight: 700;
+        }
+
+        .audience-card p {
+            color: #cbd5e1;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* BENEFITS GRID */
+        .benefits {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .benefit-card {
+            background: linear-gradient(135deg, rgba(245, 158, 11, 0.1) 0%, transparent 100%);
+            padding: 2rem;
+            border-radius: 12px;
+            border-top: 4px solid #f59e0b;
+            text-align: center;
+        }
+
+        .benefit-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .benefit-card h4 {
+            font-size: 1.15rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .benefit-card p {
+            color: #cbd5e1;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        /* CONTACT FORM SECTION */
+        .contact-section {
+            background: linear-gradient(135deg, #1e293b 0%, #162033 100%);
+            padding: 3rem;
+            border-radius: 12px;
+            border-top: 4px solid #f59e0b;
+            margin: 4rem 0;
+        }
+
+        .contact-section h3 {
+            font-size: 1.75rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-section .subtitle {
+            color: #cbd5e1;
+            margin-bottom: 2rem;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group.full {
+            grid-column: 1 / -1;
+        }
+
+        .form-group label {
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: #f59e0b;
+            font-size: 0.9rem;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            background: #0f172a;
+            border: 2px solid #334155;
+            color: #ffffff;
+            padding: 0.75rem 1rem;
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 0.95rem;
+            transition: all 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #f59e0b;
+            box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-submit {
+            background: #f59e0b;
+            color: #0f172a;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            width: 100%;
+        }
+
+        .form-submit:hover {
+            background: #fcd34d;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(245, 158, 11, 0.3);
+        }
+
+        @media (max-width: 768px) {
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* PDF DOWNLOAD SECTION */
+        .pdf-section {
+            background: linear-gradient(135deg, rgba(245, 158, 11, 0.1) 0%, rgba(16, 185, 129, 0.05) 100%);
+            padding: 3rem;
+            border-radius: 12px;
+            border: 2px solid rgba(245, 158, 11, 0.2);
+            text-align: center;
+            margin: 4rem 0;
+        }
+
+        .pdf-section h3 {
+            font-size: 1.75rem;
+            margin-bottom: 1rem;
+        }
+
+        .pdf-section p {
+            color: #cbd5e1;
+            margin-bottom: 2rem;
+            font-size: 1rem;
+            line-height: 1.8;
+        }
+
+        .pdf-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 1rem 2rem;
+            background: #10b981;
+            color: white;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .pdf-btn:hover {
+            background: #059669;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(16, 185, 129, 0.3);
+        }
+
+        /* COURSE WAITLIST */
+        .waitlist-section {
+            background: linear-gradient(135deg, #f59e0b 0%, #fcd34d 100%);
+            padding: 4rem 2rem;
+            border-radius: 12px;
+            text-align: center;
+            color: #0f172a;
+            margin: 4rem 0;
+        }
+
+        .waitlist-section h3 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .waitlist-section p {
+            color: #0f172a;
+            margin-bottom: 2rem;
+            font-size: 1.05rem;
+            opacity: 0.9;
+        }
+
+        .waitlist-form {
+            max-width: 500px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .waitlist-form input {
+            padding: 0.75rem 1rem;
+            border: none;
+            border-radius: 6px;
+            background: rgba(0, 0, 0, 0.1);
+            color: #0f172a;
+            font-family: inherit;
+            font-weight: 500;
+        }
+
+        .waitlist-form input::placeholder {
+            color: rgba(15, 23, 42, 0.6);
+        }
+
+        .waitlist-form button {
+            background: #0f172a;
+            color: #f59e0b;
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 6px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .waitlist-form button:hover {
+            background: #1e293b;
+            transform: translateY(-2px);
+        }
+
+        /* FOOTER */
+        footer {
+            background: #0a0f1b;
+            border-top: 1px solid rgba(245, 158, 11, 0.1);
+            padding: 3rem 2rem;
+            text-align: center;
+            color: #94a3b8;
+            font-size: 0.875rem;
+        }
+
+        footer p {
+            margin-bottom: 1rem;
+        }
+
+        footer a {
+            color: #f59e0b;
+            transition: color 0.3s;
+        }
+
+        footer a:hover {
+            color: #fcd34d;
+        }
+
+        /* MARK'S QUOTE */
+        .quote {
+            background: linear-gradient(135deg, rgba(245, 158, 11, 0.1) 0%, transparent 100%);
+            border-left: 5px solid #f59e0b;
+            padding: 2rem;
+            margin: 3rem 0;
+            border-radius: 6px;
+            text-align: center;
+        }
+
+        .quote p {
+            font-size: 1.25rem;
+            font-family: 'Georgia', serif;
+            color: #cbd5e1;
+            font-style: italic;
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+
+        .quote-author {
+            color: #f59e0b;
+            font-weight: 600;
+        }
+
+        /* PLACEHOLDER IMAGE */
+        .placeholder {
+            background: linear-gradient(135deg, #1e293b 0%, #162033 100%);
+            border: 2px dashed #f59e0b;
+            border-radius: 12px;
+            padding: 3rem 2rem;
+            text-align: center;
+            color: #f59e0b;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 400px;
+        }
+
+        /* SCROLL REVEAL ANIMATION */
+        @media (prefers-reduced-motion: no-preference) {
+            .section {
+                opacity: 0;
+                animation: fadeIn 0.8s ease-out forwards;
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER / NAV -->
+    <header>
+        <nav>
+            <div class="logo">Genba Ikigai</div>
+            <ul>
+                <li><a href="#about">About Mark</a></li>
+                <li><a href="#structure">Programme</a></li>
+                <li><a href="#audiences">For Whom</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#" class="cta-btn">Start Assessment</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-accent"></div>
+        <div class="hero-content">
+            <h1>Leadership Transformation Through 16 Core Habits</h1>
+            <p class="subtitle">Genba Ikigai Foundations guides leaders to build self-awareness, engage their teams, and drive culture change—one habit at a time.</p>
+            <div class="ctas">
+                <a href="/assessment/" class="btn btn-primary">Take Free Assessment</a>
+                <a href="Genba Ikigai Programme Overview.pdf" download class="btn btn-secondary">Download Overview</a>
+            </div>
+            <p class="meta">4-module programme • Self-paced • Industry-proven • 45 years of Genba experience</p>
+        </div>
+    </section>
+
+    <!-- ABOUT MARK SECTION -->
+    <section class="section" id="about">
+        <div class="about-mark">
+            <div class="about-mark-image">
+                <img src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2FMark%20Forkun%20square.png?alt=media&token=1edc2e63-5658-44b7-a6ab-e31f0fc6f9c4" alt="Mark Forkun, Lean Sensei">
+            </div>
+            <div class="about-mark-content">
+                <h3>About Mark Forkun</h3>
+                <p>Mark Forkun is a Lean Sensei with 45 years of combined Genba experience walking production floors across Europe. He has worked with more than 140 organisations, transforming leaders and teams through practical, evidence-based habit development.</p>
+                <p>His approach is grounded in the Toyota Way and the philosophy that true leadership transformation begins with personal habits—the small daily choices that compound into organisational change.</p>
+                <p>Mark authored <em>Genba Ikigai — Leading to Serve</em>, a definitive guide to the 16 core leadership habits that drive sustainable results. The book draws on decades of floor-based experience and provides frameworks, case studies, and practical exercises for leaders ready to move beyond theory into daily practice.</p>
+                <div class="mark-stats">
+                    <div class="stat">
+                        <div class="stat-number">45 years</div>
+                        <div class="stat-label">Genba Experience</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">140+</div>
+                        <div class="stat-label">Organisations Transformed</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIDEO SECTION -->
+    <section class="section">
+        <div class="video-section">
+            <h3>Introduction to Genba Ikigai</h3>
+            <p>Hear directly from Mark Forkun about the philosophy, the 16 habits, and why leadership transformation begins with knowing yourself.</p>
+            <div class="video-wrapper">
+                <iframe src="https://www.youtube-nocookie.com/embed/49dsRSN_77Y?start=2" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+            <p style="font-size:11px;color:#94A3B8;text-align:center;margin-top:10px">Video not playing? <a href="https://www.youtube.com/watch?v=49dsRSN_77Y" target="_blank" rel="noopener" style="color:#F59E0B;font-weight:600">Watch it directly on YouTube</a></p>
+        </div>
+    </section>
+
+    <!-- WHAT IS GENBA IKIGAI -->
+    <section class="section">
+        <h2 class="section-title">What is Genba Ikigai?</h2>
+        <div class="genba-intro">
+            <div class="genba-intro-content">
+                <p><span class="genba-term">Genba</span> — The place of action. The production floor. The real work.</p>
+                <p><span class="genba-term">Ikigai</span> — The reason for being. The purpose that drives meaningful work.</p>
+                <p>Together, they represent a leadership philosophy: leaders who understand their purpose, walk the Genba regularly, and build teams through habits of reflection, humility, integrity, and respect.</p>
+                <p>This is not a theory course. It is a framework for habit change—grounded in 45 years of floor-based leadership transformation across industries and geographies.</p>
+            </div>
+            <div class="genba-intro-image">
+                <img src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2FLeader_walking_production_floor_202606012344.jpeg?alt=media&token=a2b9725d-a1d8-4c26-9a4d-c0c518be2787" alt="Leader walking through production floor, engaging with team">
+            </div>
+        </div>
+    </section>
+
+    <!-- PROGRAMME STRUCTURE -->
+    <section class="section" id="structure">
+        <h2 class="section-title">The 16 Leadership Habits</h2>
+        <p class="section-subtitle">Organised into four pillars, each building on the previous, forming a complete leadership transformation framework.</p>
+        
+        <div class="pillars">
+            <div class="pillar-card">
+                <div class="pillar-icon">
+                    <img src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2FICON_1_Leading_Self_Symbol_202606012344.jpeg?alt=media&token=725adf5b-b451-43f6-995c-3d0c3fad9a4a" alt="Leading Self icon">
+                </div>
+                <h4><span class="dot" style="background: #3b82f6;"></span>Leading Self</h4>
+                <ul>
+                    <li>1. Hansei</li>
+                    <li>2. Humility</li>
+                    <li>3. Integrity</li>
+                    <li>4. Respect</li>
+                </ul>
+            </div>
+
+            <div class="pillar-card">
+                <div class="pillar-icon">
+                    <img src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2FTwo_silhouettes_connected_by_lines_202606012345.jpeg?alt=media&token=dd258668-955f-46bc-9ce7-257f48b1f011" alt="Leading the Tribe icon">
+                </div>
+                <h4><span class="dot" style="background: #10b981;"></span>Leading the Tribe</h4>
+                <ul>
+                    <li>5. Listen & Understand</li>
+                    <li>6. Coach & Develop</li>
+                    <li>7. Delegate with Purpose</li>
+                    <li>8. Psychological Safety</li>
+                </ul>
+            </div>
+
+            <div class="pillar-card">
+                <div class="pillar-icon">
+                    <img src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2FLeading_Through_Problem-Solving_%E2%80%A6_202606012345.jpeg?alt=media&token=bf35dc91-d795-4461-8d86-6a5fea6e5f4a" alt="Leading Through Problem-Solving icon">
+                </div>
+                <h4><span class="dot" style="background: #8b5cf6;"></span>Leading Through Problem-Solving</h4>
+                <ul>
+                    <li>9. See the Genba</li>
+                    <li>10. Ask Why Five Times</li>
+                    <li>11. Make Data Visible</li>
+                    <li>12. Engage People in Solutions</li>
+                </ul>
+            </div>
+
+            <div class="pillar-card">
+                <div class="pillar-icon">
+                    <img src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2FSymbol_of_growth_roots_pyramid_202606012345.jpeg?alt=media&token=7159f6d6-7393-4aac-aff8-d94c52ea41ef" alt="Leading Organisational Culture Change icon">
+                </div>
+                <h4><span class="dot" style="background: #f59e0b;"></span>Leading Organisational Culture Change</h4>
+                <ul>
+                    <li>13. Establish Clear Direction</li>
+                    <li>14. Culture of Continuous Improvement</li>
+                    <li>15. Champion the Long View</li>
+                    <li>16. Lead With Purpose & Meaning</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- FOUR PILLARS VISUAL -->
+        <div style="max-width: 900px; margin: 4rem auto 0; padding: 0 2rem;">
+            <div style="border-radius: 12px; overflow: hidden; border: 2px solid rgba(245, 158, 11, 0.2); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);">
+                <img src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2F3%20THE%20FOUR%20PILLARS%20ILLUSTRATION.png?alt=media&token=da67fb73-decd-4fb9-9193-c7124a8b6a6e" alt="Four Pillars of Genba Ikigai" style="width: 100%; display: block;">
+            </div>
+        </div>
+    </section>
+
+    <!-- WHO IS THIS FOR -->
+    <section class="section" id="audiences">
+        <h2 class="section-title">Who Is This Programme For?</h2>
+        <p class="section-subtitle">Genba Ikigai Foundations is designed for leaders at every level who are serious about habit change.</p>
+        
+        <div class="audiences">
+            <div class="audience-card">
+                <h4>Operations Leaders</h4>
+                <p>Manufacturing directors, plant managers, and supply chain leaders who own production floor accountability and want to build self-aware, engaged teams.</p>
+            </div>
+
+            <div class="audience-card">
+                <h4>Team Leaders</h4>
+                <p>Supervisors, shift leaders, and frontline managers who want to understand their leadership impact and build psychological safety in their teams.</p>
+            </div>
+
+            <div class="audience-card">
+                <h4>Senior Leaders</h4>
+                <p>CEOs, COOs, and strategic leaders building organisational culture change and connecting strategy to daily operational excellence.</p>
+            </div>
+
+            <div class="audience-card">
+                <h4>Lean Practitioners</h4>
+                <p>Lean champions and improvement specialists who want to deepen habit-based leadership beyond tools and methodologies.</p>
+            </div>
+
+            <div class="audience-card">
+                <h4>HR & Development Professionals</h4>
+                <p>Learning & development teams designing leadership programmes and looking for industry-proven content grounded in real Genba experience.</p>
+            </div>
+
+            <div class="audience-card">
+                <h4>Anyone Seeking Growth</h4>
+                <p>Leaders of any level who know that transformation begins with self-awareness and are ready to commit to 16 weeks of deliberate habit change.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHAT LEADERS GAIN -->
+    <section class="section">
+        <h2 class="section-title">What Leaders Gain</h2>
+        <p class="section-subtitle">Genba Ikigai Foundations delivers measurable outcomes across four dimensions of leadership effectiveness.</p>
+        
+        <div class="benefits">
+            <div class="benefit-card">
+                <div class="benefit-icon">🧠</div>
+                <h4>Self-Awareness</h4>
+                <p>A baseline understanding of your current leadership habits across all 16 areas, plus a personalised assessment report showing your strengths and growth opportunities.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">👥</div>
+                <h4>Team Engagement</h4>
+                <p>Practical frameworks for building psychological safety, developing your team, and creating a culture where people speak up, take risks, and grow.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">📊</div>
+                <h4>Problem-Solving Mastery</h4>
+                <p>A disciplined approach to root cause analysis, visual management, and involving your team in solutions—not imposing fixes from above.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">🌱</div>
+                <h4>Sustained Culture Change</h4>
+                <p>The capability to build a culture of continuous improvement, connect work to purpose, and think long-term while executing daily excellence.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- MARK'S QUOTE -->
+    <section class="section">
+        <div class="quote">
+            <p>"Habit is not born of knowledge. It is born of repetition and truth. You cannot think your way to a new habit. You must walk your way to it."</p>
+            <div class="quote-author">— Mark Forkun</div>
+        </div>
+    </section>
+
+    <!-- CONTACT FORM -->
+    <section class="section" id="contact">
+        <div class="contact-section">
+            <h3>Request a Diagnostic Conversation</h3>
+            <p class="subtitle">Leave your contact details and we will get back to you with a proposal to schedule a 45-60-minute diagnostic conversation to explore how Genba Ikigai Foundations can serve your leadership team.</p>
+            
+            <form>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number (optional)</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="role">Role in the Company *</label>
+                        <input type="text" id="role" name="role" placeholder="e.g. Operations Director, Plant Manager..." required>
+                    </div>
+                    <div class="form-group full">
+                        <label for="challenge">Your Most Important Leadership Challenge *</label>
+                        <textarea id="challenge" name="challenge" placeholder="Briefly describe the single most important challenge your team or organisation is facing..." required></textarea>
+                    </div>
+                </div>
+                <button type="submit" class="form-submit">Request a Callback →</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- PDF DOWNLOAD -->
+    <section class="section">
+        <div class="pdf-section">
+            <h3>Genba Ikigai Programme Overview</h3>
+            <p>A comprehensive 4-page guide explaining the philosophy, the four pillars, the 16 habits, and how to use the programme to drive sustainable leadership transformation.</p>
+            <button class="pdf-btn">
+                ⬇ Download PDF Guide
+            </button>
+        </div>
+    </section>
+
+    <!-- CONTINUOUS IMPROVEMENT IN ACTION -->
+    <section class="section">
+        <h2 class="section-title" style="margin-bottom: 2rem;">Continuous Improvement In Action</h2>
+        <div style="max-width: 900px; margin: 0 auto; border-radius: 12px; overflow: hidden; border: 2px solid rgba(245, 158, 11, 0.2); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);">
+            <img src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2FContinuous_improvement_productio%E2%80%A6_202606012345.jpeg?alt=media&token=44e71d70-78cb-4079-9ae6-b81e0252abf4" alt="Continuous improvement in production environment showing PDCA cycle and team collaboration" style="width: 100%; display: block;">
+        </div>
+        <div style="text-align: center; margin-top: 2rem; max-width: 700px; margin-left: auto; margin-right: auto;">
+            <p style="color: #cbd5e1; font-size: 1rem; line-height: 1.8;">The 16 habits come alive on the Genba—where teams use PDCA cycles, visual management, and structured problem-solving to drive continuous improvement. This is not theory. It is daily practice grounded in the belief that sustainable results come from people thinking, solving problems together, and building better ways of working.</p>
+        </div>
+    </section>
+
+    <!-- COURSE WAITLIST -->
+    <section class="section">
+        <div class="waitlist-section">
+            <h3>Genba Ikigai Foundations Course</h3>
+            <p>Master the 16 habits through 4 video modules, interactive case studies, and a companion app for daily practice. Coming soon.</p>
+            <div class="waitlist-form">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit">Join the Waitlist</button>
+            </div>
+            <p style="margin-top: 1rem; font-size: 0.85rem; opacity: 0.8;">Be first to know when enrolment opens.</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Genba Ikigai. All rights reserved.</p>
+        <p>Developed by <a href="#">Kaizen Academy</a> in partnership with <a href="#">Mark Forkun</a>.</p>
+        <p><a href="https://mybook.to/MarkForkun-GenbaIkigai" target="_blank">Read Mark's Book: "Genba Ikigai — Leading to Serve"</a></p>
+    </footer>
+
+</body>
+</html>

@@ -5,6 +5,7 @@ import CheckIn from '../pages/CheckIn';
 import Journal from '../pages/Journal';
 import LearningDashboard from '../pages/LearningDashboard';
 import LeftNavigationPanel from './LeftNavigationPanel';
+import heroImage from '../../assets/ikigai-compass-background.jpg';
 
 const MainContentArea = () => {
   const location = useLocation();
@@ -40,18 +41,28 @@ const MainContentArea = () => {
   };
 
   return (
-    <div className="flex-1 lg:ml-72 min-h-screen bg-gi-deep">
-      {/* Desktop: Left Panel + Main Content */}
-      <div className="hidden lg:flex h-full">
-        <LeftNavigationPanel />
-        <div className="flex-1 overflow-hidden">
+    <div className="flex-1 lg:ml-72 min-h-screen relative">
+      {/* Background Image */}
+      <div
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: `url(${heroImage})` }}
+      />
+      <div className="absolute inset-0 bg-gradient-to-b from-gi-deep/50 via-gi-deep/70 to-gi-deep/90" />
+
+      {/* Content */}
+      <div className="relative z-10">
+        {/* Desktop: Left Panel + Main Content */}
+        <div className="hidden lg:flex h-full">
+          <LeftNavigationPanel />
+          <div className="flex-1 overflow-hidden">
+            {renderContent()}
+          </div>
+        </div>
+
+        {/* Mobile: Full-screen content */}
+        <div className="lg:hidden">
           {renderContent()}
         </div>
-      </div>
-
-      {/* Mobile: Full-screen content */}
-      <div className="lg:hidden">
-        {renderContent()}
       </div>
     </div>
   );

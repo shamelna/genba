@@ -1,0 +1,46 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Arial,64,&H0000A5F0&,&H00F5F5F5&,&H8010141B,&H64000000,-1,0,0,0,100,100,0,0,1,5,0,2,60,60,81,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.84,Cap,,0,0,0,,{\k70}how {\k32}to {\k48}give {\k21}and
+Dialogue: 0,0:00:01.72,0:00:03.48,Cap,,0,0,0,,{\k30}receive {\k48}feedback {\k64}and {\k21}how
+Dialogue: 0,0:00:03.36,0:00:04.02,Cap,,0,0,0,,{\k16}to {\k37}delegate.
+Dialogue: 0,0:00:04.52,0:00:06.74,Cap,,0,0,0,,{\k12}Toyota {\k46}has {\k108}five {\k44}stages
+Dialogue: 0,0:00:06.62,0:00:07.46,Cap,,0,0,0,,{\k24}of {\k47}delegation.
+Dialogue: 0,0:00:07.64,0:00:09.22,Cap,,0,0,0,,{\k24}Very {\k21}few {\k20}people {\k79}know
+Dialogue: 0,0:00:09.10,0:00:09.64,Cap,,0,0,0,,{\k20}about {\k21}this.
+Dialogue: 0,0:00:09.80,0:00:11.26,Cap,,0,0,0,,{\k17}The {\k33}first {\k45}stage {\k36}is
+Dialogue: 0,0:00:11.14,0:00:13.84,Cap,,0,0,0,,{\k58}called {\k105}agree {\k40}the {\k54}task
+Dialogue: 0,0:00:13.72,0:00:15.04,Cap,,0,0,0,,{\k41}with {\k43}your {\k33}member.
+Dialogue: 0,0:00:16.10,0:00:17.00,Cap,,0,0,0,,{\k35}Agree {\k19}the {\k21}task.
+Dialogue: 0,0:00:17.18,0:00:18.36,Cap,,0,0,0,,{\k19}Don't {\k32}give {\k22}the {\k31}task,
+Dialogue: 0,0:00:18.42,0:00:19.30,Cap,,0,0,0,,{\k35}agree {\k39}it.
+Dialogue: 0,0:00:19.52,0:00:20.10,Cap,,0,0,0,,{\k17}Can {\k10}you {\k5}see {\k12}the
+Dialogue: 0,0:00:19.98,0:00:20.36,Cap,,0,0,0,,{\k25}difference?
+Dialogue: 0,0:00:20.90,0:00:21.42,Cap,,0,0,0,,{\k12}One {\k28}word,
+Dialogue: 0,0:00:22.26,0:00:23.06,Cap,,0,0,0,,{\k67}agree.
+Dialogue: 0,0:00:23.84,0:00:24.04,Cap,,0,0,0,,{\k8}Yeah,
+Dialogue: 0,0:00:24.34,0:00:25.46,Cap,,0,0,0,,{\k16}so {\k44}I {\k17}think {\k21}that's
+Dialogue: 0,0:00:25.34,0:00:26.46,Cap,,0,0,0,,{\k23}just {\k14}a {\k20}quick {\k41}reply
+Dialogue: 0,0:00:26.34,0:00:27.26,Cap,,0,0,0,,{\k50}on {\k12}that {\k17}one.
+Dialogue: 0,0:00:27.76,0:00:28.10,Cap,,0,0,0,,{\k22}Yeah,
+Dialogue: 0,0:00:28.30,0:00:29.20,Cap,,0,0,0,,{\k19}so {\k26}you {\k17}need {\k13}to
+Dialogue: 0,0:00:29.08,0:00:30.12,Cap,,0,0,0,,{\k42}agree {\k50}tasks.
+Dialogue: 0,0:00:31.26,0:00:31.82,Cap,,0,0,0,,{\k44}Yes,
+Dialogue: 0,0:00:31.70,0:00:33.06,Cap,,0,0,0,,{\k44}management {\k43}often {\k24}get {\k11}it
+Dialogue: 0,0:00:32.94,0:00:33.32,Cap,,0,0,0,,{\k26}wrong.
+Dialogue: 0,0:00:33.64,0:00:34.06,Cap,,0,0,0,,{\k6}They {\k23}say,
+Dialogue: 0,0:00:34.10,0:00:34.34,Cap,,0,0,0,,{\k11}yeah,
+Dialogue: 0,0:00:34.32,0:00:34.88,Cap,,0,0,0,,{\k15}we're {\k6}gonna {\k21}do,
+Dialogue: 0,0:00:34.82,0:00:36.18,Cap,,0,0,0,,{\k35}we're {\k38}gonna {\k25}do {\k24}lean
+Dialogue: 0,0:00:36.06,0:00:37.00,Cap,,0,0,0,,{\k19}and {\k17}everyone {\k28}has {\k16}to
+Dialogue: 0,0:00:36.88,0:00:37.32,Cap,,0,0,0,,{\k11}do {\k20}lean.
+Dialogue: 0,0:00:37.32,0:00:37.82,Cap,,0,0,0,,{\k3}And {\k25}that's {\k8}it.

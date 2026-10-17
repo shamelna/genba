@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useCallback } from 'react';
-import { useNavigate, useSearchParams } from 'react-router-dom';
+import { useNavigate, useSearchParams, Link } from 'react-router-dom';
 import Navigation from '../components/Navigation';
 import NewEntryModal from '../components/NewEntryModal';
 import MyJourneyBaseline from '../components/MyJourneyBaseline';
@@ -11,9 +11,11 @@ import {
   markModuleCompleted,
 } from '../services/firestoreService';
 import { caseStudies, MODULE_LABELS } from '../data/caseStudies';
+import { Glyph } from '../components/Glyph';
+import { JournalIcon } from '../components/NavigationIcons';
 
 // ─── Case-study reflection modal (opened from case study → journal redirect) ──
-function CaseStudyReflectionModal({ moduleId, onClose, onSaved }) {
+function CaseStudyReflectionModal({ moduleId, onClose }) {
   const { currentUser } = useAuth();
   const study = caseStudies[moduleId];
   const [title, setTitle] = useState(
@@ -106,17 +108,18 @@ function CaseStudyReflectionModal({ moduleId, onClose, onSaved }) {
 
 function getEntryIcon(type) {
   switch (type) {
-    case 'habit':                  return '✓';
-    case 'bus':                    return '🚌';
-    case 'ikigai':                 return '🧭';
-    case 'intention':              return '🎯';
-    case 'case-study-reflection':  return '📖';
-    case 'genba-moment':           return '⬤';
-    case 'stop-and-think':         return '◈';
-    case 'baseline':               return '◎';
-    case 'habit-insight':          return '💡';
-    case 'daily-practice':         return '🪞';
-    default:                       return '📔';
+    case 'habit':                  return <Glyph name="check" />;
+    case 'bus':                    return <Glyph name="bus" />;
+    case 'ikigai':                 return <Glyph name="compass" />;
+    case 'intention':              return <Glyph name="target" />;
+    case 'case-study-reflection':  return <Glyph name="book" />;
+    case 'leadership-challenge':   return <Glyph name="compass" />;
+    case 'genba-moment':           return <Glyph name="spark" />;
+    case 'stop-and-think':         return <Glyph name="lightbulb" />;
+    case 'baseline':               return <Glyph name="gauge" />;
+    case 'habit-insight':          return <Glyph name="lightbulb" />;
+    case 'daily-practice':         return <Glyph name="repeat" />;
+    default:                       return <Glyph name="notebook" />;
   }
 }
 
@@ -126,8 +129,8 @@ function getEntryAccent(type) {
     case 'stop-and-think': return '#4AB3A0';
     case 'baseline':       return '#A78BFA';
     case 'case-study-reflection': return '#60A5FA';
+    case 'leadership-challenge':  return '#FFD559';
     case 'habit-insight':  return '#4AB3A0';
-    case 'daily-practice': return '#8BA0B2';
     default:               return null;
   }
 }
@@ -151,13 +154,43 @@ function formatDate(val) {
   });
 }
 
+const GENBA_MOMENT_PROMPTS = [
+  'What were you doing?',
+  'Who was involved?',
+  'Why did it matter to you?',
+  'What did you do that made a difference?',
+  'What did you learn about yourself?',
+];
+
+const BASELINE_PILLARS = [
+  'Leading Self',
+  'Leading the Tribe',
+  'Leading Through Problem-Solving',
+  'Leading Culture Change',
+];
+
 function EntryPreviewText({ entry }) {
+  const joinAnswers = (arr) =>
+    Array.isArray(arr) ? arr.map(a => a?.answer).filter(Boolean).join(' · ') : null;
+  const joinObjectValues = (obj) => {
+    if (!obj || typeof obj !== 'object') return null;
+    const values = Array.isArray(obj)
+      ? obj.map(a => typeof a === 'string' ? a : a?.answer)
+      : Object.values(obj);
+    const text = values.filter(v => typeof v === 'string' && v.trim()).join(' · ');
+    return text || null;
+  };
   const text =
     entry.freeEntry ||
     entry.reflection ||
     entry.intention ||
     entry.response ||
-    (entry.type === 'genba-moment' && entry.learned) ||
+    entry.content ||
+    entry.answer ||
+    joinAnswers(entry.reflectionAnswers) ||
+    joinAnswers(entry.promptAnswers) ||
+    joinObjectValues(entry.habitAnswers) ||
+    (entry.type === 'genba-moment' && !entry.genbaMoment && entry.learned) ||
     (entry.type === 'stop-and-think' &&
       entry.promptAnswers?.find(p => p.answer)?.answer) ||
     null;
@@ -167,6 +200,67 @@ function EntryPreviewText({ entry }) {
       <p className="text-gi-horizon text-sm leading-relaxed italic">
         "{truncate(text)}"
       </p>
+    );
+  }
+
+  if (entry.genbaMoment) {
+    return (
+      <div className="space-y-2">
+        {GENBA_MOMENT_PROMPTS.map((q, i) =>
+          entry.genbaMoment[i] ? (
+            <div key={i}>
+              <p className="text-gi-mist text-xs">{q}</p>
+              <p className="text-gi-horizon text-xs leading-relaxed italic">"{truncate(entry.genbaMoment[i])}"</p>
+            </div>
+          ) : null
+        )}
+        {entry.baselineScores && Object.keys(entry.baselineScores).length > 0 && (
+          <div className="mt-2 pt-2 border-t border-gi-slate/30">
+            <p className="text-gi-mist text-xs mb-1">Baseline Scores</p>
+            <div className="flex flex-wrap gap-2">
+              {BASELINE_PILLARS.map(pillar =>
+                entry.baselineScores[pillar] ? (
+                  <span key={pillar} className="text-xs px-2 py-0.5 rounded" style={{ background: 'rgba(167,139,250,0.12)', color: '#A78BFA' }}>
+                    {pillar.replace('Leading ', '')}: <strong>{entry.baselineScores[pillar]}/10</strong>
+                  </span>
+                ) : null
+              )}
+            </div>
+          </div>
+        )}
+      </div>
+    );
+  }
+
+  if (entry.type === 'leadership-challenge') {
+    const firstCommitment = (entry.commitments || [])
+      .flatMap(c => c.items || [])
+      .find(i => i.text)?.text;
+    return (
+      <div className="space-y-2">
+        {entry.roleLabel && (
+          <p className="text-gi-mist text-xs">Seat: {entry.roleLabel}</p>
+        )}
+        {firstCommitment && (
+          <p className="text-gi-horizon text-sm leading-relaxed italic">
+            "{truncate(firstCommitment)}"
+          </p>
+        )}
+        {entry.keyLearningPoints?.length > 0 && (
+          <p className="text-gi-mist text-xs">
+            {entry.keyLearningPoints.length} key learning point{entry.keyLearningPoints.length > 1 ? 's' : ''}
+          </p>
+        )}
+        {entry.moduleId && (
+          <Link
+            to={`/module/${entry.moduleId}`}
+            className="inline-block text-xs font-medium"
+            style={{ color: '#FFD559' }}
+          >
+            Review challenge →
+          </Link>
+        )}
+      </div>
     );
   }
 
@@ -231,7 +325,7 @@ function EntryCard({ entry }) {
           {/* Meta */}
           <div className="flex items-center gap-2 mb-2">
             <p className="text-gi-mist text-xs">{formatDate(dateVal)}</p>
-            {entry.type === 'case-study-reflection' && entry.moduleId && (
+            {((entry.type === 'case-study-reflection' || entry.type === 'leadership-challenge') && entry.moduleId) && (
               <>
                 <span className="text-gi-slate text-xs">·</span>
                 <span className="text-xs" style={{ color: '#60A5FA' }}>
@@ -239,7 +333,7 @@ function EntryCard({ entry }) {
                 </span>
               </>
             )}
-            {entry.type === 'stop-and-think' && entry.moduleLabel && (
+            {(entry.type === 'daily-practice' || entry.type === 'stop-and-think') && entry.moduleLabel && (
               <>
                 <span className="text-gi-slate text-xs">·</span>
                 <span className="text-xs" style={{ color: '#4AB3A0' }}>{entry.moduleLabel}</span>
@@ -276,6 +370,7 @@ function typeLabel(type) {
     case 'stop-and-think':        return 'Stop and Think';
     case 'baseline':              return 'Baseline Snapshot';
     case 'case-study-reflection': return 'Case Study Reflection';
+    case 'leadership-challenge':  return 'Leadership Challenge';
     case 'intention':             return 'Weekly Intention';
     case 'ikigai':                return 'Ikigai Map';
     case 'habit':                 return 'Habit Check-in';
@@ -289,9 +384,9 @@ const ALL_FILTERS = [
   { key: 'all',                   label: 'All' },
   { key: 'genba-moment',          label: 'Moments' },
   { key: 'habit-insight',         label: 'Habit Insights' },
-  { key: 'daily-practice',        label: 'Practices' },
   { key: 'stop-and-think',        label: 'Reflections' },
   { key: 'case-study-reflection', label: 'Case Study' },
+  { key: 'leadership-challenge',  label: 'Challenges' },
   { key: 'habit',                 label: 'Habits' },
   { key: 'intention',             label: 'Intentions' },
   { key: 'bus',                   label: 'Bus',    premium: true },
@@ -300,7 +395,6 @@ const ALL_FILTERS = [
 
 // ─── Main Journal Page ────────────────────────────────────────────────────────
 export default function Journal() {
-  const navigate = useNavigate();
   const [searchParams, setSearchParams] = useSearchParams();
   const { currentUser } = useAuth();
   const { canAccessCompass } = useUserTier();
@@ -404,9 +498,12 @@ export default function Journal() {
           style={{ borderBottom: '1px solid rgba(46,65,86,0.5)' }}
         >
           <div className="flex items-end justify-between mb-5">
-            <div>
-              <p className="text-gi-mist text-xs uppercase tracking-widest mb-1">Your</p>
-              <h1 className="text-2xl font-light text-gi-white tracking-wide">Journal</h1>
+            <div className="flex items-center gap-3">
+              <JournalIcon color="#FFD559" size={28} />
+              <div>
+                <p className="text-gi-mist text-xs uppercase tracking-widest mb-1">Your</p>
+                <h1 className="text-2xl font-light text-gi-white tracking-wide">Journal</h1>
+              </div>
             </div>
             <button
               onClick={() => {
@@ -501,7 +598,7 @@ export default function Journal() {
               </>
             ) : (
               <div className="flex flex-col items-center text-center py-12 px-4">
-                <div className="text-4xl mb-4">📔</div>
+                <div className="mb-4 text-gi-mist"><JournalIcon color="#4A6478" size={44} /></div>
                 <p className="text-gi-white font-medium mb-2">
                   {activeFilter === 'all' ? 'No entries yet' : `No ${activeFilter} entries`}
                 </p>

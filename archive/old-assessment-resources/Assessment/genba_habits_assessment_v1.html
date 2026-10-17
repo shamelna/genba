@@ -1,0 +1,977 @@
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    background: transparent;
+    font-family: 'DM Sans', sans-serif;
+    color: #FFFFFF;
+  }
+
+  .gi-assessment-container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0;
+    background: transparent;
+  }
+
+  .gi-assessment-header {
+    background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-top: 4px solid #F59E0B;
+    border-right: 2px solid #FCD34D;
+  }
+
+  .gi-assessment-header h1 {
+    font-family: 'Georgia', serif;
+    font-size: 28px;
+    font-weight: bold;
+    color: #FFFFFF;
+    margin-bottom: 0.5rem;
+  }
+
+  .gi-assessment-header p {
+    font-size: 13px;
+    color: #94A3B8;
+    font-weight: 400;
+    line-height: 1.5;
+  }
+
+  .gi-assessment-intro {
+    background: #1E293B;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    border-left: 4px solid #F59E0B;
+    border-radius: 4px;
+  }
+
+  .gi-assessment-intro p {
+    font-size: 13px;
+    color: #CBD5E1;
+    line-height: 1.6;
+    margin-bottom: 0.8rem;
+  }
+
+  .gi-assessment-intro p:last-child {
+    margin-bottom: 0;
+  }
+
+  .gi-assessment-intro strong {
+    color: #FCD34D;
+    font-weight: 600;
+  }
+
+  .gi-question-block {
+    background: #1E293B;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-radius: 4px;
+    border-left: 3px solid #F59E0B;
+  }
+
+  .gi-question-number {
+    font-size: 11px;
+    font-weight: 600;
+    color: #F59E0B;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 0.5rem;
+  }
+
+  .gi-question-text {
+    font-size: 14px;
+    font-weight: 500;
+    color: #FFFFFF;
+    margin-bottom: 1rem;
+    line-height: 1.5;
+  }
+
+  .gi-question-meta {
+    font-size: 11px;
+    color: #64748B;
+    margin-bottom: 1rem;
+    font-style: italic;
+  }
+
+  .gi-scale-container {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 0.5rem;
+  }
+
+  .gi-scale-label {
+    font-size: 10px;
+    color: #94A3B8;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.5rem;
+    width: 100%;
+  }
+
+  .gi-scale-btn {
+    flex: 1;
+    min-width: 50px;
+    padding: 0.6rem 0.5rem;
+    border: 2px solid #334155;
+    background: transparent;
+    color: #CBD5E1;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 3px;
+    transition: all 0.2s ease;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .gi-scale-btn:hover {
+    border-color: #F59E0B;
+    color: #F59E0B;
+  }
+
+  .gi-scale-btn.selected {
+    background: #F59E0B;
+    border-color: #F59E0B;
+    color: #0F172A;
+  }
+
+  .gi-scale-value {
+    font-size: 10px;
+    color: #64748B;
+    margin-top: 0.3rem;
+  }
+
+  .gi-button-group {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+    justify-content: center;
+  }
+
+  .gi-btn-primary {
+    padding: 0.8rem 2rem;
+    background: #F59E0B;
+    color: #0F172A;
+    border: none;
+    border-radius: 3px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: 'DM Sans', sans-serif;
+    transition: all 0.2s ease;
+  }
+
+  .gi-btn-primary:hover {
+    background: #FCD34D;
+  }
+
+  .gi-btn-secondary {
+    padding: 0.8rem 2rem;
+    background: transparent;
+    color: #F59E0B;
+    border: 2px solid #F59E0B;
+    border-radius: 3px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: 'DM Sans', sans-serif;
+    transition: all 0.2s ease;
+  }
+
+  .gi-btn-secondary:hover {
+    background: #F59E0B;
+    color: #0F172A;
+  }
+
+  /* Results Section */
+  .gi-results-container {
+    display: none;
+  }
+
+  .gi-results-container.visible {
+    display: block;
+  }
+
+  .gi-results-header {
+    background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-top: 4px solid #10B981;
+    text-align: center;
+  }
+
+  .gi-results-header h2 {
+    font-family: 'Georgia', serif;
+    font-size: 24px;
+    color: #FFFFFF;
+    margin-bottom: 0.5rem;
+  }
+
+  .gi-results-header p {
+    font-size: 13px;
+    color: #94A3B8;
+  }
+
+  .gi-pillar-result {
+    background: #1E293B;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-radius: 4px;
+    border-left: 4px solid #F59E0B;
+  }
+
+  .gi-pillar-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: #F59E0B;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 1rem;
+  }
+
+  .gi-pillar-score {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .gi-pillar-score-number {
+    font-family: 'Georgia', serif;
+    font-size: 36px;
+    font-weight: bold;
+    color: #10B981;
+  }
+
+  .gi-pillar-score-text {
+    font-size: 12px;
+    color: #CBD5E1;
+  }
+
+  .gi-pillar-habits {
+    background: #0F172A;
+    padding: 1rem;
+    border-radius: 3px;
+    margin-top: 1rem;
+  }
+
+  .gi-habit-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.6rem 0;
+    border-bottom: 1px solid #334155;
+    font-size: 12px;
+  }
+
+  .gi-habit-row:last-child {
+    border-bottom: none;
+  }
+
+  .gi-habit-name {
+    color: #CBD5E1;
+    flex: 1;
+  }
+
+  .gi-habit-score {
+    color: #10B981;
+    font-weight: 600;
+    min-width: 40px;
+    text-align: right;
+  }
+
+  .gi-overall-score {
+    background: linear-gradient(135deg, #065F46 0%, #0D2418 100%);
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 4px;
+    text-align: center;
+    border-top: 2px solid #10B981;
+  }
+
+  .gi-overall-label {
+    font-size: 12px;
+    color: #6EE7B7;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 0.5rem;
+  }
+
+  .gi-overall-number {
+    font-family: 'Georgia', serif;
+    font-size: 48px;
+    font-weight: bold;
+    color: #10B981;
+    margin-bottom: 0.5rem;
+  }
+
+  .gi-overall-text {
+    font-size: 13px;
+    color: #6EE7B7;
+  }
+
+  .gi-insight-box {
+    background: #1E293B;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    border-left: 4px solid #F59E0B;
+    border-radius: 4px;
+  }
+
+  .gi-insight-title {
+    font-family: 'Georgia', serif;
+    font-size: 14px;
+    font-weight: bold;
+    color: #FFFFFF;
+    margin-bottom: 0.8rem;
+  }
+
+  .gi-insight-text {
+    font-size: 12px;
+    color: #CBD5E1;
+    line-height: 1.6;
+  }
+
+  .gi-strength-box {
+    background: #0D2418;
+    padding: 1rem;
+    border-left: 3px solid #10B981;
+    border-radius: 3px;
+    margin-bottom: 1rem;
+  }
+
+  .gi-strength-label {
+    font-size: 11px;
+    color: #6EE7B7;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.3rem;
+  }
+
+  .gi-strength-text {
+    font-size: 12px;
+    color: #CBD5E1;
+  }
+
+  .gi-growth-box {
+    background: #1E3A8A;
+    padding: 1rem;
+    border-left: 3px solid #3B82F6;
+    border-radius: 3px;
+  }
+
+  .gi-growth-label {
+    font-size: 11px;
+    color: #93C5FD;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.3rem;
+  }
+
+  .gi-growth-text {
+    font-size: 12px;
+    color: #CBD5E1;
+  }
+
+  .gi-retake-note {
+    text-align: center;
+    font-size: 11px;
+    color: #94A3B8;
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid #334155;
+  }
+
+  /* Retake banner (shown instead of previous results in retake-mode modules) */
+  .gi-retake-banner {
+    display: none;
+    background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+    padding: 1.5rem 2rem;
+    margin-bottom: 2rem;
+    border-top: 4px solid #F59E0B;
+    border-left: 2px solid #FCD34D;
+  }
+
+  .gi-retake-banner h2 {
+    font-family: 'Georgia', serif;
+    font-size: 22px;
+    color: #FFFFFF;
+    margin-bottom: 0.4rem;
+  }
+
+  .gi-retake-banner p {
+    font-size: 12px;
+    color: #94A3B8;
+  }
+
+  @media (max-width: 480px) {
+    .gi-assessment-header,
+    .gi-assessment-intro {
+      padding: 1.2rem;
+    }
+
+    .gi-question-block {
+      padding: 1.2rem;
+    }
+
+    .gi-scale-btn {
+      min-width: 45px;
+      padding: 0.5rem 0.4rem;
+      font-size: 11px;
+    }
+
+    .gi-assessment-header h1 {
+      font-size: 22px;
+    }
+
+    .gi-results-header h2 {
+      font-size: 20px;
+    }
+
+    .gi-overall-number {
+      font-size: 40px;
+    }
+
+    .gi-button-group {
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+
+    .gi-btn-primary,
+    .gi-btn-secondary {
+      width: 100%;
+    }
+  }
+</style>
+
+<div class="gi-assessment-container">
+  <!-- Assessment Form -->
+  <div id="assessmentForm">
+    <!-- Retake banner: visible only in retake-mode modules when a previous attempt exists -->
+    <div id="retakeBanner" class="gi-retake-banner">
+      <h2>Retake the Assessment</h2>
+      <p>Rate yourself on each statement below and submit to see your updated results.</p>
+    </div>
+
+    <!-- Default header: hidden in retake-mode when a previous attempt exists -->
+    <div id="defaultHeader" class="gi-assessment-header">
+      <h1>Your Genba Ikigai Habits Assessment</h1>
+      <p>Rate your current understanding and practice of the 16 leadership habits. This assessment takes 5–7 minutes.</p>
+    </div>
+
+    <div class="gi-assessment-intro">
+      <p>
+        <strong>How to respond:</strong> For each statement below, rate yourself on a scale of 1 (Very Low — I rarely or never do this) 
+        to 5 (Very High — I consistently do this). There are no "right" answers. Your honest assessment helps you identify 
+        where your greatest opportunities for growth lie.
+      </p>
+      <p>
+        Mark Forkun says: <em>"Hansei is the beginning of all improvement. Know where you are before you can move forward."</em>
+      </p>
+    </div>
+
+    <!-- Questions will be injected here -->
+    <div id="questionsContainer"></div>
+
+    <div class="gi-button-group">
+      <button class="gi-btn-primary" onclick="submitAssessment()">View My Results</button>
+      <button class="gi-btn-secondary" onclick="resetAssessment()">Clear Responses</button>
+    </div>
+  </div>
+
+  <!-- Results Section -->
+  <div id="resultsSection" class="gi-results-container">
+    <div class="gi-results-header">
+      <h2>Your Genba Ikigai Habits Profile</h2>
+      <p>Results based on your honest assessment across all 16 habits.</p>
+    </div>
+
+    <div class="gi-overall-score">
+      <div class="gi-overall-label">Overall Genba Ikigai Habit Score</div>
+      <div class="gi-overall-number" id="overallScore">0</div>
+      <div class="gi-overall-text" id="overallInterpretation"></div>
+    </div>
+
+    <!-- Pillar Results -->
+    <div id="pillarResultsContainer"></div>
+
+    <!-- Key Insights -->
+    <div class="gi-insight-box">
+      <div class="gi-insight-title">What This Profile Tells You</div>
+      <div class="gi-insight-text" id="insightText"></div>
+    </div>
+
+    <!-- Strength & Growth -->
+    <div class="gi-strength-box">
+      <div class="gi-strength-label">Your Strongest Pillar</div>
+      <div class="gi-strength-text" id="strengthText"></div>
+    </div>
+
+    <div class="gi-growth-box">
+      <div class="gi-growth-label">Your Growth Opportunity</div>
+      <div class="gi-growth-text" id="growthText"></div>
+    </div>
+
+    <div class="gi-button-group">
+      <button class="gi-btn-primary" onclick="resetAssessment()">Retake Assessment</button>
+      <button class="gi-btn-secondary" onclick="downloadResults()">Save My Results</button>
+    </div>
+
+    <div class="gi-retake-note">
+      Retake this assessment every 30 days to track your progress across the 16 habits. 
+      Your growth is measured by consistency, not by a single score.
+    </div>
+  </div>
+</div>
+
+<script>
+  // The 16 Habits Framework
+  const habits = {
+    // Pillar 1: Leading Self (Habits 1-4)
+    leading_self: {
+      pillarName: 'Leading Self',
+      pillarCode: 'LS',
+      habits: [
+        { id: 1, name: 'Hansei', code: 'LS1' },
+        { id: 2, name: 'Humility', code: 'LS2' },
+        { id: 3, name: 'Integrity', code: 'LS3' },
+        { id: 4, name: 'Respect', code: 'LS4' }
+      ]
+    },
+    // Pillar 2: Leading the Tribe / Leading Others (Habits 5-8)
+    leading_others: {
+      pillarName: 'Leading the Tribe',
+      pillarCode: 'LT',
+      habits: [
+        { id: 5, name: 'Listen and Understand', code: 'LT1' },
+        { id: 6, name: 'Coach and Develop', code: 'LT2' },
+        { id: 7, name: 'Delegate with Purpose', code: 'LT3' },
+        { id: 8, name: 'Create Psychological Safety', code: 'LT4' }
+      ]
+    },
+    // Pillar 3: Leading Through Problem-Solving (Habits 9-12)
+    leading_problem_solving: {
+      pillarName: 'Leading Through Problem-Solving',
+      pillarCode: 'LP',
+      habits: [
+        { id: 9, name: 'See the Genba', code: 'LP1' },
+        { id: 10, name: 'Ask Why Five Times', code: 'LP2' },
+        { id: 11, name: 'Make Data Visible', code: 'LP3' },
+        { id: 12, name: 'Engage People in Solutions', code: 'LP4' }
+      ]
+    },
+    // Pillar 4: Leading Organisational Culture Change (Habits 13-16)
+    leading_culture_change: {
+      pillarName: 'Leading Organisational Culture Change',
+      pillarCode: 'LC',
+      habits: [
+        { id: 13, name: 'Establish Clear Direction', code: 'LC1' },
+        { id: 14, name: 'Build a Culture of Continuous Improvement', code: 'LC2' },
+        { id: 15, name: 'Champion the Long View', code: 'LC3' },
+        { id: 16, name: 'Lead With Purpose and Meaning', code: 'LC4' }
+      ]
+    }
+  };
+
+  // Assessment Questions
+  const questions = [
+    // Leading Self (1-4)
+    {
+      id: 1,
+      habit: 'LS1',
+      habitNumber: 1,
+      pillar: 'leading_self',
+      question: 'I regularly reflect on my own mistakes and blind spots, not to punish myself, but to understand what I can do differently.',
+      scale: ['Very Low', 'Low', 'Neutral', 'High', 'Very High']
+    },
+    {
+      id: 2,
+      habit: 'LS2',
+      habitNumber: 2,
+      pillar: 'leading_self',
+      question: 'I openly acknowledge what I don\'t know and ask for help without defensiveness.',
+      scale: ['Very Low', 'Low', 'Neutral', 'High', 'Very High']
+    },
+    {
+      id: 3,
+      habit: 'LS3',
+      habitNumber: 3,
+      pillar: 'leading_self',
+      question: 'My actions align with my stated values, even when it costs me something.',
+      scale: ['Very Low', 'Low', 'Neutral', 'High', 'Very High']
+    },
+    {
+      id: 4,
+      habit: 'LS4',
+      habitNumber: 4,
+      pillar: 'leading_self',
+      question: 'I treat all people on the Genba with equal dignity, regardless of rank or status.',
+      scale: ['Very Low', 'Low', 'Neutral', 'High', 'Very High']
+    },
+    // Leading the Tribe (5-8)
+    {
+      id: 5,
+      habit: 'LT1',
+      habitNumber: 5,
+      pillar: 'leading_others',
+      question: 'I listen to understand my team\'s perspective, not just to respond or defend my own view.',
+      scale: ['Very Low', 'Low', 'Neutral', 'High', 'Very High']
+    },
+    {
+      id: 6,
+      habit: 'LT2',
+      habitNumber: 6,
+      pillar: 'leading_others',
+      question: 'I actively invest time in developing my team members\' skills and confidence.',
+      scale: ['Very Low', 'Low', 'Neutral', 'High', 'Very High']
+    },
+    {
+      id: 7,
+      habit: 'LT3',
+      habitNumber: 7,
+      pillar: 'leading_others',
+      question: 'I delegate meaningful work with clear purpose and trust my team to solve problems.',
+      scale: ['Very Low', 'Low', 'Neutral', 'High', 'Very High']
+    },
+    {
+      id: 8,
+      habit: 'LT4',
+      habitNumber: 8,
+      pillar: 'leading_others',
+      question: 'My team feels safe speaking up, disagreeing with me, and admitting mistakes without fear.',
+      scale: ['Very Low', 'Low', 'Neutral', 'High', 'Very High']
+    },
+    // Leading Through Problem-Solving (9-12)
+    {
+      id: 9,
+      habit: 'LP1',
+      habitNumber: 9,
+      pillar: 'leading_problem_solving',
+      question: 'I spend time on the Genba regularly to see problems first-hand, not just hear about them.',
+      scale: ['Very Low', 'Low', 'Neutral', 'High', 'Very High']
+    },
+    {
+      id: 10,
+      habit: 'LP2',
+      habitNumber: 10,
+      pillar: 'leading_problem_solving',
+      question: 'When facing a problem, I dig deeper by asking "Why?" multiple times to find the root cause.',
+      scale: ['Very Low', 'Low', 'Neutral', 'High', 'Very High']
+    },
+    {
+      id: 11,
+      habit: 'LP3',
+      habitNumber: 11,
+      pillar: 'leading_problem_solving',
+      question: 'I make data and performance metrics visible to my team so we can see trends and act on them.',
+      scale: ['Very Low', 'Low', 'Neutral', 'High', 'Very High']
+    },
+    {
+      id: 12,
+      habit: 'LP4',
+      habitNumber: 12,
+      pillar: 'leading_problem_solving',
+      question: 'I involve my team in finding solutions rather than simply imposing fixes from above.',
+      scale: ['Very Low', 'Low', 'Neutral', 'High', 'Very High']
+    },
+    // Leading Organisational Culture Change (13-16)
+    {
+      id: 13,
+      habit: 'LC1',
+      habitNumber: 13,
+      pillar: 'leading_culture_change',
+      question: 'I communicate a clear, compelling direction so my team understands where we are going and why.',
+      scale: ['Very Low', 'Low', 'Neutral', 'High', 'Very High']
+    },
+    {
+      id: 14,
+      habit: 'LC2',
+      habitNumber: 14,
+      pillar: 'leading_culture_change',
+      question: 'I foster a culture where continuous improvement is expected and people are rewarded for Kaizen ideas.',
+      scale: ['Very Low', 'Low', 'Neutral', 'High', 'Very High']
+    },
+    {
+      id: 15,
+      habit: 'LC3',
+      habitNumber: 15,
+      pillar: 'leading_culture_change',
+      question: 'I think and plan for the long-term future, not just immediate quarterly results.',
+      scale: ['Very Low', 'Low', 'Neutral', 'High', 'Very High']
+    },
+    {
+      id: 16,
+      habit: 'LC4',
+      habitNumber: 16,
+      pillar: 'leading_culture_change',
+      question: 'I connect the work we do to a larger purpose that gives meaning to people\'s effort.',
+      scale: ['Very Low', 'Low', 'Neutral', 'High', 'Very High']
+    },
+    // Additional questions to reach 20
+    {
+      id: 17,
+      habit: 'LS1',
+      habitNumber: 1,
+      pillar: 'leading_self',
+      question: 'When something goes wrong, I examine my own role before pointing to external factors.',
+      scale: ['Very Low', 'Low', 'Neutral', 'High', 'Very High']
+    },
+    {
+      id: 18,
+      habit: 'LT2',
+      habitNumber: 6,
+      pillar: 'leading_others',
+      question: 'I give feedback that helps people improve, not feedback that diminishes their confidence.',
+      scale: ['Very Low', 'Low', 'Neutral', 'High', 'Very High']
+    },
+    {
+      id: 19,
+      habit: 'LP1',
+      habitNumber: 9,
+      pillar: 'leading_problem_solving',
+      question: 'I walk the Genba with genuine curiosity, asking questions and learning from the team.',
+      scale: ['Very Low', 'Low', 'Neutral', 'High', 'Very High']
+    },
+    {
+      id: 20,
+      habit: 'LC4',
+      habitNumber: 16,
+      pillar: 'leading_culture_change',
+      question: 'I inspire my organisation by living the values and behaviours I ask others to embody.',
+      scale: ['Very Low', 'Low', 'Neutral', 'High', 'Very High']
+    }
+  ];
+
+  // ── CONFIG ──────────────────────────────────────────────────────────────────
+  // Set to true in every module AFTER the introduction module.
+  // When true and a previous attempt exists, the assessment goes straight to
+  // questions (no previous-results summary) with a "Retake" banner.
+  const IS_RETAKE_MODULE = false;
+  // ────────────────────────────────────────────────────────────────────────────
+
+  const STORAGE_KEY = 'gi_assessment_completed';
+
+  // Store responses
+  const responses = {};
+
+  // Initialize assessment on load
+  window.addEventListener('DOMContentLoaded', function() {
+    const hasPreviousAttempt = !!localStorage.getItem(STORAGE_KEY);
+
+    if (IS_RETAKE_MODULE && hasPreviousAttempt) {
+      // Skip the default header; show the retake banner instead, then questions
+      document.getElementById('defaultHeader').style.display = 'none';
+      document.getElementById('retakeBanner').style.display = 'block';
+      document.getElementById('assessmentForm').style.display = 'block';
+      document.getElementById('resultsSection').classList.remove('visible');
+    }
+
+    renderQuestions();
+  });
+
+  function renderQuestions() {
+    const container = document.getElementById('questionsContainer');
+    container.innerHTML = '';
+
+    questions.forEach((q, index) => {
+      const questionHTML = `
+        <div class="gi-question-block">
+          <div class="gi-question-number">Question ${q.id} of ${questions.length}</div>
+          <div class="gi-question-text">${q.question}</div>
+          <div class="gi-question-meta">Habit: ${getHabitNameByCode(q.habit)}</div>
+          <div class="gi-scale-label">Rate yourself:</div>
+          <div class="gi-scale-container">
+            ${[1, 2, 3, 4, 5].map(score => `
+              <button class="gi-scale-btn ${responses[q.id] === score ? 'selected' : ''}" 
+                      onclick="recordResponse(${q.id}, ${score})">
+                ${score}
+              </button>
+            `).join('')}
+          </div>
+          <div class="gi-scale-value">${q.scale.join(' • ')}</div>
+        </div>
+      `;
+      container.innerHTML += questionHTML;
+    });
+  }
+
+  function getHabitNameByCode(code) {
+    for (const pillarKey in habits) {
+      const pillar = habits[pillarKey];
+      for (const habit of pillar.habits) {
+        if (habit.code === code) {
+          return habit.name;
+        }
+      }
+    }
+    return 'Unknown Habit';
+  }
+
+  function recordResponse(questionId, score) {
+    responses[questionId] = score;
+    renderQuestions();
+  }
+
+  function submitAssessment() {
+    // Check if all questions are answered
+    if (Object.keys(responses).length !== questions.length) {
+      alert('Please answer all ' + questions.length + ' questions before submitting.');
+      return;
+    }
+
+    // Calculate scores
+    const pillarScores = calculatePillarScores();
+    const overallScore = calculateOverallScore();
+
+    // Display results
+    displayResults(pillarScores, overallScore);
+  }
+
+  function calculatePillarScores() {
+    const pillarScores = {};
+
+    for (const pillarKey in habits) {
+      const pillar = habits[pillarKey];
+      let totalScore = 0;
+      let habitScores = {};
+
+      // For each habit in this pillar
+      pillar.habits.forEach(habit => {
+        const relevantQuestions = questions.filter(q => q.habit === habit.code);
+        let habitTotal = 0;
+        relevantQuestions.forEach(q => {
+          if (responses[q.id]) {
+            habitTotal += responses[q.id];
+          }
+        });
+        const habitAverage = relevantQuestions.length > 0 ? habitTotal / relevantQuestions.length : 0;
+        habitScores[habit.name] = Math.round(habitAverage * 10) / 10;
+        totalScore += habitAverage;
+      });
+
+      const pillarAverage = pillar.habits.length > 0 ? totalScore / pillar.habits.length : 0;
+      pillarScores[pillarKey] = {
+        name: pillar.pillarName,
+        score: Math.round(pillarAverage * 10) / 10,
+        habitScores: habitScores
+      };
+    }
+
+    return pillarScores;
+  }
+
+  function calculateOverallScore() {
+    let totalScore = 0;
+    Object.values(responses).forEach(score => {
+      totalScore += score;
+    });
+    return Math.round((totalScore / questions.length) * 10) / 10;
+  }
+
+  function displayResults(pillarScores, overallScore) {
+    // Remember that this student has completed at least one attempt
+    localStorage.setItem(STORAGE_KEY, '1');
+
+    // Hide form, show results
+    document.getElementById('assessmentForm').style.display = 'none';
+    document.getElementById('resultsSection').classList.add('visible');
+
+    // Overall score
+    document.getElementById('overallScore').textContent = overallScore;
+    document.getElementById('overallInterpretation').textContent = getScoreInterpretation(overallScore);
+
+    // Pillar results
+    const pillarContainer = document.getElementById('pillarResultsContainer');
+    pillarContainer.innerHTML = '';
+
+    let strongestPillar = { name: '', score: 0 };
+    let growthPillar = { name: '', score: 5 };
+
+    Object.entries(pillarScores).forEach(([key, pillar]) => {
+      if (pillar.score > strongestPillar.score) {
+        strongestPillar = pillar;
+      }
+      if (pillar.score < growthPillar.score) {
+        growthPillar = pillar;
+      }
+
+      const habitsList = Object.entries(pillar.habitScores)
+        .map(([habitName, score]) => `
+          <div class="gi-habit-row">
+            <div class="gi-habit-name">${habitName}</div>
+            <div class="gi-habit-score">${score}</div>
+          </div>
+        `).join('');
+
+      const pillarHTML = `
+        <div class="gi-pillar-result">
+          <div class="gi-pillar-title">${pillar.name}</div>
+          <div class="gi-pillar-score">
+            <div class="gi-pillar-score-number">${pillar.score}</div>
+            <div class="gi-pillar-score-text">out of 5.0</div>
+          </div>
+          <div class="gi-pillar-habits">
+            ${habitsList}
+          </div>
+        </div>
+      `;
+      pillarContainer.innerHTML += pillarHTML;
+    });
+
+    // Insights
+    document.getElementById('insightText').textContent = getInsightText(overallScore);
+    document.getElementById('strengthText').textContent = `${strongestPillar.name} (${strongestPillar.score}/5) — This is where you already show strong leadership behaviour. Build on this foundation.`;
+    document.getElementById('growthText').textContent = `${growthPillar.name} (${growthPillar.score}/5) — This is your most valuable growth area. Focus your next 30 days here.`;
+  }
+
+  function getScoreInterpretation(score) {
+    if (score >= 4.5) return 'Exceptional — You embody the 16 habits with consistency and depth.';
+    if (score >= 3.8) return 'Strong — You demonstrate solid practice across the habits. Refinement ahead.';
+    if (score >= 3.0) return 'Developing — You are building the habits. Intentional practice will accelerate growth.';
+    if (score >= 2.0) return 'Emerging — You are beginning the habit journey. Focus and discipline are your next steps.';
+    return 'Foundation — You are at the beginning. Start with one habit and build from there.';
+  }
+
+  function getInsightText(score) {
+    if (score >= 4.5) {
+      return 'Mark Forkun would recognise in you a leader who has already walked a significant part of the Genba journey. You understand that leadership is fundamentally about serving people and solving problems. Your work now is to deepen your influence and mentor others to the same standard. The 16 habits are not a destination—they are a lifelong practice.';
+    } else if (score >= 3.8) {
+      return 'You have built a solid foundation in the habits. You understand their value and are applying them regularly. The gap between where you are and where you can be is best closed through intentional, weekly practice on one habit at a time. Pick the habit with the lowest score and make it your focus for the next month.';
+    } else if (score >= 3.0) {
+      return 'You are in the learning phase. You see the value in the habits, but they are not yet automatic. Commit to one habit each week. Practice it in your daily work. Ask your team for feedback. The transformation happens not in knowledge, but in consistent action.';
+    } else {
+      return 'You are at the beginning of a significant transformation. This is not a judgment—it is an opportunity. Start with Hansei (Habit 1: Reflection). Spend one week simply reflecting on your current state without judgment. Then move to Habit 2. Growth happens one step at a time.';
+    }
+  }
+
+  function resetAssessment() {
+    // Clear responses
+    for (const key in responses) {
+      delete responses[key];
+    }
+
+    // In retake-mode modules, keep showing the retake banner (not the default header)
+    const hasPreviousAttempt = !!localStorage.getItem(STORAGE_KEY);
+    if (IS_RETAKE_MODULE && hasPreviousAttempt) {
+      document.getElementById('defaultHeader').style.display = 'none';
+      document.getElementById('retakeBanner').style.display = 'block';
+    }
+
+    // Reset display
+    document.getElementById('assessmentForm').style.display = 'block';
+    document.getElementById('resultsSection').classList.remove('visible');
+    renderQuestions();
+  }
+
+  function downloadResults() {
+    alert('Download feature coming soon. For now, take a screenshot of your results or contact support for a detailed report.');
+  }
+</script>

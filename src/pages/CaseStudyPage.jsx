@@ -1,9 +1,9 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { useAuth } from '../contexts/AuthContext';
+import { useProgress } from '../contexts/ProgressContext';
 import { caseStudies, MODULE_ORDER, MODULE_LABELS } from '../data/caseStudies';
 import {
-  getCourseProgress,
   markModuleStarted,
   saveCaseStudyReflection,
   getCaseStudyReflection,
@@ -41,7 +41,7 @@ function ProgressBar({ current, total }) {
 // ── Coming Soon ─────────────────────────────────────────────────────────────
 function ComingSoon({ moduleLabel, onBack }) {
   return (
-    <div className="min-h-screen bg-gi-deep flex flex-col items-center justify-center px-6 text-center">
+    <div className="min-h-screen bg-gi-deep/70 flex flex-col items-center justify-center px-6 text-center">
       <div className="text-5xl mb-6">🔒</div>
       <h2 className="text-2xl font-light text-gi-white mb-3 tracking-wide">{moduleLabel}</h2>
       <p className="text-gi-horizon text-sm leading-relaxed max-w-xs mb-8">
@@ -57,7 +57,7 @@ function ComingSoon({ moduleLabel, onBack }) {
 // ── Locked Module ──────────────────────────────────────────────────────────
 function LockedModule({ moduleLabel, prevLabel, onBack }) {
   return (
-    <div className="min-h-screen bg-gi-deep flex flex-col items-center justify-center px-6 text-center">
+    <div className="min-h-screen bg-gi-deep/70 flex flex-col items-center justify-center px-6 text-center">
       <div className="text-5xl mb-6">🔒</div>
       <h2 className="text-2xl font-light text-gi-white mb-3 tracking-wide">{moduleLabel}</h2>
       <p className="text-gi-horizon text-sm leading-relaxed max-w-xs mb-8">
@@ -75,12 +75,12 @@ export default function CaseStudyPage() {
   const { moduleId } = useParams();
   const navigate = useNavigate();
   const { currentUser } = useAuth();
+  const { progress, setProgress } = useProgress();
   const threadRef = useRef(null);
 
   const [visibleCount, setVisibleCount] = useState(1);
   const [showReflection, setShowReflection] = useState(false);
   const [showChecklist, setShowChecklist] = useState(false);
-  const [progress, setProgress] = useState(null);
   const [loadingProgress, setLoadingProgress] = useState(true);
   const [isReviewMode, setIsReviewMode] = useState(false);
   // completedView: 'summary' | 'story' | 'reflection'
@@ -100,11 +100,8 @@ export default function CaseStudyPage() {
     const load = async () => {
       if (!currentUser) return;
       try {
-        const p = await getCourseProgress(currentUser.uid);
-        setProgress(p);
-        
         // Check if this is a completed module
-        const isCompleted = p?.[moduleId]?.completed === true;
+        const isCompleted = progress?.[moduleId]?.completed === true;
         setIsReviewMode(isCompleted);
         
         // Load saved reflection if completed
@@ -119,18 +116,17 @@ export default function CaseStudyPage() {
           setSavedActReflections(actRefs);
         }
         
-        if (study && !study.comingSoon && !p?.[moduleId]?.started) {
+        if (study && !study.comingSoon && !progress?.[moduleId]?.started) {
           await markModuleStarted(currentUser.uid, moduleId);
         }
       } catch (err) {
         console.error('Error loading progress:', err);
-        setProgress({});
       } finally {
         setLoadingProgress(false);
       }
     };
     load();
-  }, [currentUser, moduleId]);
+  }, [currentUser, moduleId, progress]);
 
   // Update review mode when progress changes (to handle real-time updates)
   useEffect(() => {
@@ -178,7 +174,7 @@ export default function CaseStudyPage() {
 
   if (loadingProgress) {
     return (
-      <div className="min-h-screen bg-gi-deep flex items-center justify-center">
+      <div className="min-h-screen bg-gi-deep/70 flex items-center justify-center">
         <div className="text-gi-horizon text-sm">Loading…</div>
       </div>
     );
@@ -186,7 +182,7 @@ export default function CaseStudyPage() {
 
   if (!study) {
     return (
-      <div className="min-h-screen bg-gi-deep flex flex-col items-center justify-center px-6 text-center">
+      <div className="min-h-screen bg-transparent flex flex-col items-center justify-center px-6 text-center">
         <p className="text-gi-horizon mb-4">Module not found.</p>
         <button onClick={() => navigate('/home')} className="text-gi-gold text-sm">← Back to home</button>
       </div>
@@ -275,6 +271,13 @@ export default function CaseStudyPage() {
     scrollToBottom();
   };
 
+  // Closes the act reflection modal WITHOUT advancing — student goes back to reading
+  const handleActReflectionDismiss = () => {
+    setShowActModal(false);
+    setPendingActNumber(null);
+    // visibleCount stays the same; student must re-tap Continue to trigger the modal again
+  };
+
   const handleReflectionSave = async (answers) => {
     try {
       // Save reflection to reflections collection
@@ -282,8 +285,9 @@ export default function CaseStudyPage() {
       
       // Also save as journal entry for journal visibility
       await saveJournalEntryWithReflection(currentUser.uid, moduleId, {
+        type: 'case-study-reflection',
         title: `${MODULE_LABELS[moduleId]} Reflection`,
-        content: answers.map((answer, i) => 
+        content: answers.map((answer, i) =>
           `Q${i + 1}: ${study.reflectionQuestions[i]}\n\nA${i + 1}: ${answer.answer}`
         ).join('\n\n'),
         reflectionAnswers: answers,
@@ -437,7 +441,7 @@ export default function CaseStudyPage() {
   // ── Reflection Summary Modal ─────────────────────────────────────────────────────
   if (showReflectionSummary) {
     return (
-      <div className="fixed inset-0 z-50 bg-gi-deep flex flex-col">
+      <div className="fixed inset-0 z-50 bg-gi-deep/95 flex flex-col">
         <div className="px-6 py-6 border-b border-gi-slate">
           <button
             onClick={() => setShowReflectionSummary(false)}
@@ -469,7 +473,7 @@ export default function CaseStudyPage() {
                 {study.reflectionQuestions.map((question, i) => {
                   const answer = savedReflection?.reflectionAnswers?.[i]?.answer;
                   return (
-                    <div key={i} className="gi-card p-4">
+                    <div key={i} className="gi-card-translucent p-4">
                       <p className="text-gi-white text-sm font-medium mb-2">{question}</p>
                       <div className="text-gi-horizon text-sm italic">
                         {answer ? (
@@ -514,7 +518,7 @@ export default function CaseStudyPage() {
       : null;
 
     return (
-      <div className="min-h-screen bg-gi-deep flex flex-col">
+      <div className="min-h-screen bg-transparent flex flex-col">
         {/* Header */}
         <div
           className="px-5 py-4 flex items-center gap-3 flex-shrink-0"
@@ -686,8 +690,10 @@ export default function CaseStudyPage() {
       return (
         <ActReflectionModal
           actReflection={actData}
+          moduleId={moduleId}
           onSave={handleActReflectionSave}
           onSkip={handleActReflectionSkip}
+          onDismiss={handleActReflectionDismiss}
         />
       );
     }

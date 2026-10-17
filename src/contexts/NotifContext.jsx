@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useState, useEffect } from 'react';
+import React, { createContext, useContext } from 'react';
 import { useAuth } from './AuthContext';
 
 const NotifContext = createContext();
@@ -13,15 +13,10 @@ export const useNotif = () => {
 
 export const NotifProvider = ({ children }) => {
   const { currentUser, updateUserProfile } = useAuth();
-  const [unreadNotification, setUnreadNotification] = useState(null);
-
-  useEffect(() => {
-    if (currentUser?.notificationMessage && !currentUser.notificationMessage.read) {
-      setUnreadNotification(currentUser.notificationMessage);
-    } else {
-      setUnreadNotification(null);
-    }
-  }, [currentUser]);
+  const unreadNotification =
+    currentUser?.notificationMessage && !currentUser.notificationMessage.read
+      ? currentUser.notificationMessage
+      : null;
 
   const markNotificationAsRead = async () => {
     if (currentUser?.notificationMessage && !currentUser.notificationMessage.read) {
@@ -31,7 +26,6 @@ export const NotifProvider = ({ children }) => {
           read: true
         }
       });
-      setUnreadNotification(null);
     }
   };
 

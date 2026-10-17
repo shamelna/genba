@@ -1,9 +1,12 @@
 import React, { useState, useEffect } from 'react';
 import Navigation from '../components/Navigation';
-import { getAllUsers, sendAdminMessage, updateUserProfile } from '../services/firestoreService';
+import StudentEntriesViewer from '../components/StudentEntriesViewer';
+import { getAllUsers, sendAdminMessage, updateUserProfile, getUserCourseProgress, getUserExamScore } from '../services/firestoreService';
 
 export default function Admin() {
   const [users, setUsers] = useState([]);
+  const [userProgressData, setUserProgressData] = useState({});
+  const [userExamData, setUserExamData] = useState({});
   const [loading, setLoading] = useState(true);
   const [filter, setFilter] = useState('all');
   const [search, setSearch] = useState('');
@@ -11,7 +14,7 @@ export default function Admin() {
   const [messageModal, setMessageModal] = useState(false);
   const [tierModal, setTierModal] = useState(false);
   const [statusModal, setStatusModal] = useState(false);
-  const [statsModal, setStatsModal] = useState(false);
+  const [entriesModal, setEntriesModal] = useState(false);
   const [messageText, setMessageText] = useState('');
   const [messageLoading, setMessageLoading] = useState(false);
   const [selectedTier, setSelectedTier] = useState('');
@@ -25,7 +28,40 @@ export default function Admin() {
     setLoading(true);
     try {
       const userList = await getAllUsers();
+      console.log('Loaded users:', userList.length);
       setUsers(userList);
+      
+      // Load course progress and exam scores for all users
+      const progressData = {};
+      const examData = {};
+      
+      for (const user of userList) {
+        const uid = user.uid || user.id;
+        if (uid) {
+          try {
+            const progress = await getUserCourseProgress(uid);
+            if (progress) {
+              progressData[uid] = progress;
+            }
+          } catch (e) {
+            console.error(`Error loading progress for ${uid}:`, e);
+          }
+          
+          try {
+            const exam = await getUserExamScore(uid);
+            if (exam) {
+              console.log(`Found exam data for ${uid}:`, exam);
+              examData[uid] = exam;
+            }
+          } catch (e) {
+            console.error(`Error loading exam for ${uid}:`, e);
+          }
+        }
+      }
+      
+      setUserProgressData(progressData);
+      setUserExamData(examData);
+      console.log('Exam data loaded:', Object.keys(examData).length, 'users with exam data');
     } catch (error) {
       console.error('Error loading users:', error);
     } finally {
@@ -182,7 +218,10 @@ export default function Admin() {
       return lastActive > weekAgo;
     }).length;
 
-    return { total, active, basic, premium, suspended, recentActive };
+    // Count users with exam scores
+    const withExamScores = Object.keys(userExamData).length;
+
+    return { total, active, basic, premium, suspended, recentActive, withExamScores };
   };
 
   const stats = getStats();
@@ -199,17 +238,27 @@ export default function Admin() {
     <div className="min-h-screen bg-gi-deep pt-16 pb-6">
       <div className="px-4 py-6">
         {/* Header */}
-        <div className="mb-6">
-          <h1 className="text-3xl font-light text-gi-white mb-2 tracking-wide">
-            Admin Panel
-          </h1>
-          <p className="text-gi-horizon">
-            Manage users and monitor platform activity
-          </p>
+        <div className="mb-6 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+          <div>
+            <h1 className="text-3xl font-light text-gi-white mb-2 tracking-wide">
+              Admin Panel
+            </h1>
+            <p className="text-gi-horizon">
+              Manage users and monitor platform activity
+            </p>
+          </div>
+          <a
+            href="https://genba-progress.web.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center justify-center px-4 py-2 bg-gi-gold text-gi-deep rounded-lg font-medium hover:bg-gi-gold/80 transition-colors"
+          >
+            Open Cohorts →
+          </a>
         </div>
 
         {/* Stats Cards */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
+        <div className="grid grid-cols-2 md:grid-cols-5 gap-4 mb-6">
           <div className="gi-card p-4 text-center">
             <p className="text-2xl font-light text-gi-gold">{stats.total}</p>
             <p className="text-gi-mist text-sm">Total Users</p>
@@ -225,6 +274,10 @@ export default function Admin() {
           <div className="gi-card p-4 text-center">
             <p className="text-2xl font-light text-gi-gold">{stats.premium}</p>
             <p className="text-gi-mist text-sm">Premium</p>
+          </div>
+          <div className="gi-card p-4 text-center">
+            <p className="text-2xl font-light text-gi-gold">{stats.withExamScores}</p>
+            <p className="text-gi-mist text-sm">Exam Taken</p>
           </div>
         </div>
 
@@ -278,68 +331,128 @@ export default function Admin() {
                 <th className="text-left py-3 px-2 text-gi-white">Auth</th>
                 <th className="text-left py-3 px-2 text-gi-white">Tier</th>
                 <th className="text-left py-3 px-2 text-gi-white">Status</th>
+                <th className="text-left py-3 px-2 text-gi-white">Module Progress</th>
+                <th className="text-left py-3 px-2 text-gi-white">Exam Score</th>
                 <th className="text-left py-3 px-2 text-gi-white">Last Active</th>
                 <th className="text-left py-3 px-2 text-gi-white">Actions</th>
               </tr>
             </thead>
             <tbody>
-              {filteredUsers.map((user, index) => (
-                <tr key={`${user.uid}-${index}`} className="border-b border-gi-horizon/20 hover:bg-gi-slate/50">
-                  <td className="py-3 px-2 text-gi-white">{user.displayName || 'N/A'}</td>
-                  <td className="py-3 px-2 text-gi-horizon">{user.email}</td>
-                  <td className="py-3 px-2 text-gi-mist">{user.authMethod}</td>
-                  <td className="py-3 px-2">
-                    <span className={`gi-score-pill ${
-                      user.tier === 'premium' ? 'gi-score-high' :
-                      user.tier === 'admin' ? 'gi-score-high' :
-                      'gi-score-medium'
-                    }`}>
-                      {user.tier?.toUpperCase() || 'BASIC'}
-                    </span>
-                  </td>
-                  <td className="py-3 px-2">
-                    <span className={`gi-score-pill ${
-                      user.status === 'active' ? 'gi-score-high' : 'gi-score-low'
-                    }`}>
-                      {user.status?.toUpperCase() || 'ACTIVE'}
-                    </span>
-                  </td>
-                  <td className="py-3 px-2 text-gi-mist">
-                    {user.lastActive 
-                      ? new Date(user.lastActive).toLocaleDateString()
-                      : 'Never'
-                    }
-                  </td>
-                  <td className="py-3 px-2">
-                    <div className="flex space-x-1">
-                      <button
-                        key={`message-${user.uid}`}
-                        onClick={() => {
-                          setSelectedUser(user);
-                          setMessageModal(true);
-                        }}
-                        className="text-gi-horizon hover:text-gi-white text-xs"
-                      >
-                        Message
-                      </button>
-                      <button
-                        key={`tier-${user.uid}`}
-                        onClick={() => openTierModal(user)}
-                        className="text-gi-horizon hover:text-gi-white text-xs"
-                      >
-                        Tier
-                      </button>
-                      <button
-                        key={`status-${user.uid}`}
-                        onClick={() => openStatusModal(user)}
-                        className="text-gi-horizon hover:text-gi-white text-xs"
-                      >
-                        Status
-                      </button>
-                    </div>
-                  </td>
-                </tr>
-              ))}
+              {filteredUsers.map((user, index) => {
+                const uid = user.uid || user.id;
+                const progress = userProgressData[uid] || {};
+                const exam = userExamData[uid] || null;
+                
+                // Count completed modules
+                const completedModules = Object.values(progress).filter(
+                  m => m && m.completed
+                ).length;
+                
+                return (
+                  <tr key={`${uid}-${index}`} className="border-b border-gi-horizon/20 hover:bg-gi-slate/50">
+                    <td className="py-3 px-2 text-gi-white">{user.displayName || 'N/A'}</td>
+                    <td className="py-3 px-2 text-gi-horizon">{user.email}</td>
+                    <td className="py-3 px-2 text-gi-mist">{user.authMethod}</td>
+                    <td className="py-3 px-2">
+                      <span className={`gi-score-pill ${
+                        user.tier === 'premium' ? 'gi-score-high' :
+                        user.tier === 'admin' ? 'gi-score-high' :
+                        'gi-score-medium'
+                      }`}>
+                        {user.tier?.toUpperCase() || 'BASIC'}
+                      </span>
+                    </td>
+                    <td className="py-3 px-2">
+                      <span className={`gi-score-pill ${
+                        user.status === 'active' ? 'gi-score-high' : 'gi-score-low'
+                      }`}>
+                        {user.status?.toUpperCase() || 'ACTIVE'}
+                      </span>
+                    </td>
+                    <td className="py-3 px-2 text-gi-mist">
+                      {completedModules > 0 ? `${completedModules} modules` : 'Not started'}
+                    </td>
+                    <td className="py-3 px-2 text-gi-mist">
+                      {exam && exam.latestPercentage != null ? (
+                        <span className={`gi-score-pill ${
+                          exam.latestPercentage >= 80 ? 'gi-score-high' :
+                          exam.latestPercentage >= 60 ? 'gi-score-medium' :
+                          'gi-score-low'
+                        }`}>
+                          {exam.latestPercentage}%
+                        </span>
+                      ) : (
+                        <span className="text-gi-mist/50">Not taken</span>
+                      )}
+                    </td>
+                    <td className="py-3 px-2 text-gi-mist">
+                      {(() => {
+                        const formatDate = (dateValue) => {
+                          if (!dateValue) return null;
+                          try {
+                            // Handle Firestore Timestamp objects
+                            if (dateValue.toDate && typeof dateValue.toDate === 'function') {
+                              return dateValue.toDate().toLocaleDateString();
+                            }
+                            // Handle ISO strings and other date formats
+                            const date = new Date(dateValue);
+                            if (isNaN(date.getTime())) return null;
+                            return date.toLocaleDateString();
+                          } catch {
+                            return null;
+                          }
+                        };
+
+                        // Try multiple possible date fields
+                        return formatDate(user.lastActive) 
+                          || formatDate(user.lastLogin)
+                          || formatDate(user.updatedAt)
+                          || formatDate(user.createdAt)
+                          || formatDate(user.createdAt) // Try again in case it's a timestamp
+                          || 'Never';
+                      })()}
+                    </td>
+                    <td className="py-3 px-2">
+                      <div className="flex space-x-1">
+                        <button
+                          key={`entries-${uid}`}
+                          onClick={() => {
+                            setSelectedUser(user);
+                            setEntriesModal(true);
+                          }}
+                          className="text-gi-gold hover:text-gi-white text-xs font-medium"
+                        >
+                          View Entries
+                        </button>
+                        <button
+                          key={`message-${uid}`}
+                          onClick={() => {
+                            setSelectedUser(user);
+                            setMessageModal(true);
+                          }}
+                          className="text-gi-horizon hover:text-gi-white text-xs"
+                        >
+                          Message
+                        </button>
+                        <button
+                          key={`tier-${uid}`}
+                          onClick={() => openTierModal(user)}
+                          className="text-gi-horizon hover:text-gi-white text-xs"
+                        >
+                          Tier
+                        </button>
+                        <button
+                          key={`status-${uid}`}
+                          onClick={() => openStatusModal(user)}
+                          className="text-gi-horizon hover:text-gi-white text-xs"
+                        >
+                          Status
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                );
+              })}
             </tbody>
           </table>
         </div>
@@ -470,6 +583,17 @@ export default function Admin() {
               </div>
             </div>
           </div>
+        )}
+
+        {/* Student Entries Viewer Modal */}
+        {entriesModal && selectedUser && (
+          <StudentEntriesViewer
+            user={selectedUser}
+            onClose={() => {
+              setEntriesModal(false);
+              setSelectedUser(null);
+            }}
+          />
         )}
       </div>
 

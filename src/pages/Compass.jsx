@@ -1,8 +1,8 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import { useAuth } from '../contexts/AuthContext';
 import { useUserTier } from '../contexts/UserTierContext';
 import Navigation from '../components/Navigation';
-import { saveBusCheckin, saveIkigaiMap, saveWeeklyIntention, getBusCheckins, getIkigaiMap, getWeeklyIntentions } from '../services/firestoreService';
+import { saveBusCheckin, saveIkigaiMap, saveWeeklyIntention } from '../services/firestoreService';
 import { busReflectionPrompts } from '../data/habitsData';
 import compassBg from '../../assets/ikigai-compass-background.jpg';
 import redBusCard from '../../assets/red-bus-card.jpg';

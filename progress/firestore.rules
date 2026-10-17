@@ -1,0 +1,65 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isAdmin() {
+      return request.auth != null && request.auth.token.role == 'admin';
+    }
+
+    // --- Genba Progress Dashboard collections ---
+    match /cohorts/{doc} {
+      allow read, write: if true; // Dashboard facilitator tool — no auth required
+    }
+    match /enrollments/{doc} {
+      allow read, write: if true; // Dashboard facilitator tool — cohort assignment
+    }
+    match /progressEvents/{doc} {
+      allow read: if true; // Temporarily open for testing
+      allow write: if isAdmin();
+    }
+    match /courses/{doc} {
+      allow read: if true; // Temporarily open for testing
+      allow write: if isAdmin();
+    }
+    match /dashboardUsers/{doc} {
+      allow read, write: if isAdmin();
+    }
+
+    // Aggregated views the Overview screen reads (written by a
+    // scheduled aggregation function, or computed client-side —
+    // TODO: decide and adjust write access accordingly).
+    match /overviewStats/{doc} {
+      allow read: if true; // Temporarily open for testing
+      allow write: if isAdmin();
+    }
+    match /completionDistribution/{doc} {
+      allow read: if true; // Temporarily open for testing
+      allow write: if isAdmin();
+    }
+    match /pillarProgress/{doc} {
+      allow read: if true; // Temporarily open for testing
+      allow write: if isAdmin();
+    }
+    match /atRiskStudents/{doc} {
+      allow read: if true; // Temporarily open for testing
+      allow write: if isAdmin();
+    }
+    match /recentCompletions/{doc} {
+      allow read: if true; // Temporarily open for testing
+      allow write: if isAdmin();
+    }
+    match /unmappedEnrollments/{doc} {
+      allow read: if true; // Temporarily open for testing
+      allow write: if isAdmin();
+    }
+    match /cohortStats/{doc} {
+      allow read: if true; // Temporarily open for testing
+      allow write: if isAdmin();
+    }
+
+    // NOTE: existing companion-app rules for other collections
+    // should remain unchanged — merge this file with that ruleset
+    // rather than replacing it wholesale.
+  }
+}

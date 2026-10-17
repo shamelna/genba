@@ -1,0 +1,355 @@
+# TEACHABLE EMBED SYSTEM
+## Genba Ikigai Foundations — All Lessons
+
+This file is the single reference for all HTML embeds created 
+for Teachable Custom Code blocks across all course modules.
+
+---
+
+## TECHNICAL RULES
+
+Every embed must follow these rules without exception:
+
+- No <!DOCTYPE>, <html>, <head>, or <body> tags
+- One <link> tag for Google Fonts at the very top
+- One <style> block immediately after
+- One root <div> with the embed namespace class
+- Fully self-contained — no external files
+- No JavaScript unless essential (prefer pure CSS)
+- All colours defined as hex literals in CSS — no variables
+- max-width: 720px on the root div, margin: 0 auto
+- border-radius: 10px on the root div
+- Mobile breakpoint: @media(max-width:480px)
+- Paste-ready — the entire file contents go into Teachable
+
+---
+
+## NAMESPACE CONVENTION
+
+Each embed type has a unique two-letter CSS prefix.
+This prevents style conflicts when multiple embeds 
+appear in the same lesson.
+
+| Prefix | Embed type |
+|--------|-----------|
+| .qs-   | App Quick Start Guide |
+| .pd-   | PDCA Tutorial |
+| .cs-   | Case Study instruction card |
+| .ws-   | Learner Workspace card |
+| .rf-   | Reflection / Journal card |
+| .wm-   | Wrap-up / Module Summary |
+| .gi-   | Generic Genba Ikigai lesson card |
+| .kc-   | Knowledge check pre-card |
+
+When creating a new embed type, assign the next available 
+two-letter prefix and add it to this table.
+
+---
+
+## COLOR SYSTEM
+
+Use these exact hex values. Never substitute.
+```css
+Background (root):     #0F172A   /* deep navy */
+Card background:       #1E293B   /* slate */
+Divider / border:      #334155   /* light */
+Primary accent:        #F59E0B   /* amber */
+Secondary accent:      #FCD34D   /* gold */
+Primary text:          #FFFFFF   /* white */
+Secondary text:        #94A3B8   /* gray */
+Placeholder text:      #64748B   /* muted */
+Success / green:       #10B981   /* green */
+Info / blue:           #3B82F6   /* blue */
+Dark green bg:         #0D2418   /* for green callouts */
+Dark blue bg:          #1a2744   /* for blue callouts */
+Dark amber bg:         #2A1A05   /* for amber tips */
+Dark teal text:        #6EE7B7   /* on dark green bg */
+Amber text on dark:    #FDE68A   /* on dark amber bg */
+```
+
+---
+
+## TYPOGRAPHY
+```css
+font-family: 'DM Sans', sans-serif;   /* body, labels, UI */
+font-family: Georgia, serif;           /* quotes, large display */
+```
+
+Font size scale:
+```
+Section label:   10–11px, weight 600, uppercase, letter-spacing .1em
+Card heading:    13px, weight 600
+Body text:       12–13px, weight 400
+Small caption:   11px, weight 400
+Large display:   24–32px Georgia
+Quote:           13–15px Georgia italic
+```
+
+---
+
+## ROOT CONTAINER
+
+Every embed opens and closes with this structure:
+```html
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+.[ns]{font-family:'DM Sans',sans-serif;background:#0F172A;
+  color:#fff;font-size:14px;line-height:1.7;padding:32px 20px 48px;
+  max-width:720px;margin:0 auto;border-radius:10px}
+.[ns] *{box-sizing:border-box;margin:0;padding:0}
+</style>
+
+<div class="[ns]">
+  <!-- content -->
+</div>
+```
+
+Replace [ns] with the appropriate namespace prefix.
+
+---
+
+## COMPONENT LIBRARY
+
+### Header block
+```html
+<div class="[ns]-header">
+  <div class="[ns]-label">MODULE NAME — LESSON TOPIC</div>
+  <div class="[ns]-title">Main Heading</div>
+  <p class="[ns]-sub">One or two sentence description.</p>
+</div>
+```
+```css
+.[ns]-header{border-bottom:3px solid #F59E0B;padding-bottom:20px;margin-bottom:32px}
+.[ns]-label{font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#F59E0B;margin-bottom:8px}
+.[ns]-title{font-size:26px;font-weight:600;color:#fff;line-height:1.2;margin-bottom:6px}
+.[ns]-sub{font-size:13px;color:#94A3B8;line-height:1.6}
+```
+
+---
+
+### Section with label
+```html
+
+  Section heading
+  
+
+```
+```css
+.[ns]-section{margin-bottom:32px}
+.[ns]-section-title{font-size:11px;font-weight:600;letter-spacing:.1em;
+  text-transform:uppercase;color:#F59E0B;margin-bottom:12px;
+  padding-bottom:6px;border-bottom:1px solid #1E293B}
+```
+
+---
+
+### Numbered step card
+```html
+
+  1
+  
+    Step title
+    Step description.
+  
+
+```
+```css
+.[ns]-steps{display:flex;flex-direction:column;gap:8px}
+.[ns]-step{display:flex;gap:12px;align-items:flex-start;
+  background:#1E293B;border-radius:7px;padding:12px 14px}
+.[ns]-step-num{background:#F59E0B;color:#0F172A;font-size:11px;
+  font-weight:700;width:22px;height:22px;min-width:22px;
+  border-radius:50%;display:flex;align-items:center;
+  justify-content:center;margin-top:1px}
+.[ns]-step-name{font-size:13px;font-weight:600;color:#fff;margin-bottom:2px}
+.[ns]-step-desc{font-size:12px;color:#94A3B8;line-height:1.5}
+```
+
+---
+
+### Feature card (left amber border)
+```html
+
+  📱
+  Card title
+  Card description.
+
+```
+```css
+.[ns]-cards{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media(max-width:480px){.[ns]-cards{grid-template-columns:1fr}}
+.[ns]-card{background:#1E293B;border-radius:7px;padding:14px;
+  border-left:3px solid #F59E0B}
+.[ns]-card-icon{font-size:18px;margin-bottom:6px}
+.[ns]-card-name{font-size:13px;font-weight:600;color:#fff;margin-bottom:4px}
+.[ns]-card-desc{font-size:12px;color:#94A3B8;line-height:1.5}
+```
+
+---
+
+### App path card (green left border)
+
+Used when directing learners into the companion app.
+```html
+
+  📱 Companion App
+  
+    Journal → New Entry → Entry Type
+  
+  Supporting description.
+
+```
+```css
+.[ns]-app{background:#0D2418;border-left:5px solid #10B981;
+  border-top:1px solid rgba(16,185,129,.3);
+  border-bottom:1px solid rgba(16,185,129,.3);
+  border-right:1px solid rgba(16,185,129,.1);
+  border-radius:0 8px 8px 0;padding:16px 18px;margin:10px 0}
+.[ns]-app-icon{font-size:13px;font-weight:600;color:#10B981;margin-bottom:6px}
+.[ns]-app-path{font-size:13px;color:#94A3B8;margin-bottom:4px}
+.[ns]-app-path strong{color:#F59E0B}
+.[ns]-app-note{font-size:12px;color:#64748B;font-style:italic}
+```
+
+---
+
+### Callout / quote card (coloured left border)
+```html
+
+  MARK FORKUN
+  Quote or callout text here.
+
+```
+```css
+/* Blue version */
+.[ns]-callout{background:#1a2744;border-left:5px solid #3B82F6;
+  border-radius:0 8px 8px 0;padding:16px 18px;margin-bottom:20px}
+.[ns]-callout-who{font-size:10px;font-weight:600;letter-spacing:.1em;
+  text-transform:uppercase;color:#3B82F6;margin-bottom:6px}
+.[ns]-callout p{font-size:13px;color:#CBD5E1;line-height:1.65}
+.[ns]-callout strong{color:#fff}
+
+/* Amber version — change border and who color to #F59E0B, bg to #2A1A05 */
+/* Green version — change border and who color to #10B981, bg to #0D2418 */
+```
+
+---
+
+### Tip box (amber)
+```html
+
+  Tip: Tip text here.
+
+```
+```css
+.[ns]-tip{background:#2A1A05;border-left:4px solid #F59E0B;
+  border-radius:0 6px 6px 0;padding:11px 14px;margin:12px 0;
+  font-size:12px;color:#FDE68A;line-height:1.6}
+.[ns]-tip strong{color:#fff}
+```
+
+---
+
+### Pull quote
+```html
+
+  "Quote text here."
+  — Attribution
+
+```
+```css
+.[ns]-quote{border-left:4px solid #F59E0B;padding:10px 16px;
+  background:rgba(245,158,11,.05);border-radius:0 6px 6px 0;margin:16px 0}
+.[ns]-quote p{font-size:14px;font-family:Georgia,serif;
+  font-style:italic;color:#fff;line-height:1.6}
+.[ns]-attr{font-size:11px;color:#94A3B8;font-style:normal;
+  margin-top:4px;display:block}
+```
+
+---
+
+### Checklist
+```html
+
+  
+    
+    
+      Item title — description
+    
+  
+
+```
+```css
+.[ns]-checklist{border-radius:8px;overflow:hidden}
+.[ns]-check-item{display:flex;align-items:flex-start;gap:12px;
+  padding:12px 14px;border-bottom:1px solid #334155;
+  background:#1E293B}
+.[ns]-check-item:last-child{border-bottom:none}
+.[ns]-check-box{width:20px;height:20px;min-width:20px;
+  border:2px solid #F59E0B;border-radius:4px;margin-top:1px}
+.[ns]-check-text{font-size:13px;color:#94A3B8;line-height:1.5}
+.[ns]-check-text strong{color:#fff}
+```
+
+---
+
+### CTA button
+```html
+
+  Open App →
+
+```
+```css
+.[ns]-btn{display:inline-flex;align-items:center;gap:8px;
+  background:#F59E0B;color:#0F172A;font-size:13px;font-weight:600;
+  padding:11px 20px;border-radius:6px;text-decoration:none}
+.[ns]-btn:hover{opacity:.85}
+```
+
+---
+
+### Footer
+```html
+
+  
+    Genba Ikigai — Leading to Serve &nbsp;|&nbsp; Mark Forkun
+  
+
+```
+```css
+.[ns]-footer{border-top:1px solid #1E293B;padding-top:20px;
+  margin-top:32px;display:flex;justify-content:space-between;
+  align-items:center;flex-wrap:wrap;gap:8px}
+.[ns]-footer-credit{font-size:11px;color:#64748B}
+```
+
+---
+
+## WHAT NOT TO DO
+
+- Never mention Yokoten Publications
+- Never mention that content was created by an AI or a specific tool
+- Never use white or light backgrounds
+- Never use fonts other than DM Sans and Georgia
+- Never use colors outside the system above
+- Never use JavaScript libraries or frameworks
+- Never include full HTML document structure
+- Never create embeds wider than 720px
+- Never use inline styles when a class already exists for it
+- Never use gradients as backgrounds
+- Never stack more than three grid columns — two is the maximum
+- Never forget the mobile breakpoint at 480px
+
+---
+
+## FOOTER CREDIT — APPROVED FORMATS
+
+Use only one of these:
+```
+Genba Ikigai — Leading to Serve  |  Mark Forkun
+Genba Ikigai Foundations  |  Mark Forkun
+```
+
+Never include Yokoten Publications.
+Never include course platform names.

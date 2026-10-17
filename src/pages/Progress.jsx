@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import Navigation from '../components/Navigation';
-import { calculateHabitAverages, getHabitCheckins } from '../services/firestoreService';
-import { habitsData } from '../data/habitsData';
+import { calculateHabitAverages } from '../services/firestoreService';
 import { Radar, RadarChart, PolarGrid, PolarAngleAxis, PolarRadiusAxis, ResponsiveContainer } from 'recharts';
 
 export default function Progress() {

@@ -17,7 +17,8 @@ export default function CheckIn() {
   const [hanseiPrompt, setHanseiPrompt] = useState('');
   const [showCoachingTip, setShowCoachingTip] = useState(false);
   const [loading, setLoading] = useState(false);
-  const [todayCheckin, setTodayCheckin] = useState(null);
+  const [saveError, setSaveError] = useState('');
+  const [, setTodayCheckin] = useState(null);
   const [showLearnMore, setShowLearnMore] = useState(false);
 
   useEffect(() => {
@@ -55,6 +56,7 @@ export default function CheckIn() {
     if (!selectedHabit || loading) return;
 
     setLoading(true);
+    setSaveError('');
     try {
       await saveHabitCheckin(currentUser.uid, {
         habitIndex: selectedHabit.id,
@@ -72,7 +74,7 @@ export default function CheckIn() {
       });
     } catch (error) {
       console.error('Error saving checkin:', error);
-      alert('Error saving checkin. Please try again.');
+      setSaveError('Couldn\u2019t save your check-in. Check your connection and try again.');
     } finally {
       setLoading(false);
     }
@@ -102,7 +104,7 @@ export default function CheckIn() {
     <div className="min-h-screen bg-gi-deep pt-16 pb-6">
       {/* Background */}
       <div
-        className="fixed inset-0 bg-cover bg-center bg-no-repeat opacity-8"
+        className="fixed inset-0 bg-cover bg-center bg-no-repeat opacity-10"
         style={{ backgroundImage: `url(${habitCheckinBg})` }}
       />
       <div className="fixed inset-0 bg-gi-deep/90" />
@@ -236,6 +238,14 @@ export default function CheckIn() {
                 {reflection.length}/300
               </p>
             </div>
+
+            {/* Inline save error — recoverable, so inline not a modal/alert */}
+            {saveError && (
+              <p className="text-sm mb-3 px-4 py-3 rounded-lg" role="alert"
+                style={{ background: 'rgba(192,57,43,0.12)', border: '1px solid rgba(192,57,43,0.4)', color: '#F87171' }}>
+                {saveError}
+              </p>
+            )}
 
             {/* Submit Button */}
             <button

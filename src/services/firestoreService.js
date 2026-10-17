@@ -10,9 +10,11 @@ import {
   limit, 
   updateDoc,
   deleteDoc,
-  Timestamp 
+  Timestamp,
+  serverTimestamp 
 } from 'firebase/firestore';
 import { db } from '../firebase';
+import { getCommitmentSummary } from '../data/leaderChallenges';
 
 // User Services
 export const getUserDoc = (uid) => doc(db, 'users', uid);
@@ -138,6 +140,20 @@ export const getAllUsers = async () => {
   return snapshot.docs.map(doc => ({ id: doc.id, ...doc.data() }));
 };
 
+// Get course progress for a specific user (admin function)
+export const getUserCourseProgress = async (uid) => {
+  const progressRef = doc(db, 'users', uid, 'course', 'progress');
+  const snapshot = await getDoc(progressRef);
+  return snapshot.exists() ? snapshot.data() : null;
+};
+
+// Get exam score for a specific user (admin function)
+export const getUserExamScore = async (uid) => {
+  const examRef = doc(db, 'examScores', uid);
+  const snapshot = await getDoc(examRef);
+  return snapshot.exists() ? snapshot.data() : null;
+};
+
 export const sendAdminMessage = async (uid, messageData) => {
   const messageId = Date.now().toString();
   const messageRef = doc(db, 'admin', 'sentMessages', messageId);
@@ -162,7 +178,7 @@ export const getJournalEntries = async (uid, limitCount = 50) => {
   const entries = [];
 
   // Get habit checkins
-  const habitCheckins = await getHabitCheckins(uid, limitCount);
+  const habitCheckins = await getHabitCheckins(uid, limitCount).catch(() => []);
   entries.push(...habitCheckins.map(entry => ({
     ...entry,
     type: 'habit',
@@ -171,7 +187,7 @@ export const getJournalEntries = async (uid, limitCount = 50) => {
   })));
 
   // Get bus checkins
-  const busCheckins = await getBusCheckins(uid, limitCount);
+  const busCheckins = await getBusCheckins(uid, limitCount).catch(() => []);
   entries.push(...busCheckins.map(entry => ({
     ...entry,
     type: 'bus',
@@ -180,7 +196,7 @@ export const getJournalEntries = async (uid, limitCount = 50) => {
   })));
 
   // Get ikigai map (if exists)
-  const ikigaiMap = await getIkigaiMap(uid);
+  const ikigaiMap = await getIkigaiMap(uid).catch(() => null);
   if (ikigaiMap) {
     const dateStr = (ikigaiMap.updatedAt && ikigaiMap.updatedAt.toDate) ? ikigaiMap.updatedAt.toDate().toISOString().split('T')[0] : new Date().toISOString().split('T')[0];
     entries.push({
@@ -193,7 +209,7 @@ export const getJournalEntries = async (uid, limitCount = 50) => {
   }
 
   // Get weekly intentions
-  const intentions = await getWeeklyIntentions(uid, limitCount);
+  const intentions = await getWeeklyIntentions(uid, limitCount).catch(() => []);
   entries.push(...intentions.map(entry => ({
     ...entry,
     type: 'intention',
@@ -205,15 +221,20 @@ export const getJournalEntries = async (uid, limitCount = 50) => {
   // stop-and-think reflections, baseline entries)
   const journalEntriesRef = collection(db, 'users', uid, 'journalEntries');
   const jq = query(journalEntriesRef, orderBy('createdAt', 'desc'), limit(limitCount));
-  const jSnapshot = await getDocs(jq);
-  jSnapshot.docs.forEach(d => {
-    const data = d.data();
-    entries.push({
-      id: d.id,
-      ...data,
-      _sortKey: (data.createdAt && data.createdAt.toDate) ? data.createdAt.toDate().toISOString() : '',
-    });
+  const jSnapshot = await getDocs(jq).catch((e) => {
+    console.error('getJournalEntries: journalEntries read failed', e);
+    return null;
   });
+  if (jSnapshot) {
+    jSnapshot.docs.forEach(d => {
+      const data = d.data();
+      entries.push({
+        id: d.id,
+        ...data,
+        _sortKey: (data.createdAt && data.createdAt.toDate) ? data.createdAt.toDate().toISOString() : '',
+      });
+    });
+  }
 
   // Sort by _sortKey descending (most recent first)
   return entries.sort((a, b) => {
@@ -278,26 +299,102 @@ export const getCourseProgress = async (uid) => {
 };
 
 // Mark a module as started
+// Uses dot-notation with updateDoc so it only touches the `started` fields
+// and never overwrites section-completion flags set by markSectionCompleted.
 export const markModuleStarted = async (uid, moduleId) => {
   const progressRef = doc(db, 'users', uid, 'course', 'progress');
-  return await setDoc(progressRef, {
-    [moduleId]: {
-      started: true,
-      startedAt: Timestamp.now(),
-    },
-  }, { merge: true });
+  const snapshot = await getDoc(progressRef);
+  if (snapshot.exists()) {
+    // Document already exists — update only the started flags, leave everything else intact
+    return await updateDoc(progressRef, {
+      [`${moduleId}.started`]: true,
+      [`${moduleId}.startedAt`]: Timestamp.now(),
+    });
+  } else {
+    // First time — create the document
+    return await setDoc(progressRef, {
+      [moduleId]: { started: true, startedAt: Timestamp.now() },
+    });
+  }
 };
 
 // Mark a module as completed
+// For the five core modules, also mark the required sections as completed.
+// This keeps the dashboard's per-section progress rows consistent with the
+// module completion count (the dashboard reads practice/caseStudy/summary
+// flags from the same course/progress document).
 export const markModuleCompleted = async (uid, moduleId) => {
   const progressRef = doc(db, 'users', uid, 'course', 'progress');
-  return await setDoc(progressRef, {
-    [moduleId]: {
-      started: true,
-      completed: true,
-      completedAt: Timestamp.now(),
-    },
-  }, { merge: true });
+
+  const updates = {
+    [`${moduleId}.started`]: true,
+    [`${moduleId}.completed`]: true,
+    [`${moduleId}.completedAt`]: Timestamp.now(),
+  };
+
+  // Core modules have practice/caseStudy/summary sections. final-exam is
+  // tracked differently and not shown in the dashboard MODULE_ORDER.
+  if (moduleId !== 'final-exam') {
+    updates[`${moduleId}.practiceCompleted`] = true;
+    updates[`${moduleId}.caseStudyCompleted`] = true;
+    updates[`${moduleId}.summaryCompleted`] = true;
+    updates[`${moduleId}.practiceCompletedAt`] = Timestamp.now();
+    updates[`${moduleId}.caseStudyCompletedAt`] = Timestamp.now();
+    updates[`${moduleId}.summaryCompletedAt`] = Timestamp.now();
+  }
+
+  return await updateDoc(progressRef, updates);
+};
+
+// ── Section Completion Tracking ──────────────────────────────────────────────
+
+// Each field is written with dot-notation so sibling fields (other sections,
+// `started`, etc.) are never touched or erased.
+export const markSectionCompleted = async (uid, moduleId, section) => {
+  const progressRef = doc(db, 'users', uid, 'course', 'progress');
+
+  const updates = {
+    [`${moduleId}.${section}Completed`]: true,
+    [`${moduleId}.${section}CompletedAt`]: Timestamp.now(),
+  };
+
+  // Check if all sections are now complete and auto-complete the module
+  const progress = await getCourseProgress(uid);
+  const moduleProgress = progress?.[moduleId] || {};
+  const practiceDone = section === 'practice' ? true : moduleProgress.practiceCompleted;
+  const caseStudyDone = section === 'caseStudy' ? true : moduleProgress.caseStudyCompleted;
+  const summaryDone = section === 'summary' ? true : moduleProgress.summaryCompleted;
+
+  if (practiceDone && caseStudyDone && summaryDone) {
+    updates[`${moduleId}.completed`] = true;
+    updates[`${moduleId}.completedAt`] = Timestamp.now();
+  }
+
+  return await updateDoc(progressRef, updates);
+};
+
+export const resetSection = async (uid, moduleId, section) => {
+  const progressRef = doc(db, 'users', uid, 'course', 'progress');
+  return await updateDoc(progressRef, {
+    [`${moduleId}.${section}Completed`]: false,
+    [`${moduleId}.${section}CompletedAt`]: null,
+    [`${moduleId}.completed`]: false,
+    [`${moduleId}.completedAt`]: null,
+  });
+};
+
+export const resetAllSections = async (uid, moduleId) => {
+  const progressRef = doc(db, 'users', uid, 'course', 'progress');
+  return await updateDoc(progressRef, {
+    [`${moduleId}.practiceCompleted`]: false,
+    [`${moduleId}.practiceCompletedAt`]: null,
+    [`${moduleId}.caseStudyCompleted`]: false,
+    [`${moduleId}.caseStudyCompletedAt`]: null,
+    [`${moduleId}.summaryCompleted`]: false,
+    [`${moduleId}.summaryCompletedAt`]: null,
+    [`${moduleId}.completed`]: false,
+    [`${moduleId}.completedAt`]: null,
+  });
 };
 
 // Save the reflection answers from end of a case study chapter
@@ -331,13 +428,23 @@ export const getCaseStudyReflection = async (uid, moduleId) => {
 export const saveJournalEntryWithReflection = async (uid, moduleId, entryData) => {
   const entryId = `cs-${moduleId}-${Date.now()}`;
   const entryRef = doc(db, 'users', uid, 'journalEntries', entryId);
+  // moduleId is placed AFTER the spread so it can never be overridden by
+  // entryData that carries a different (shorter) moduleId value.
   return await setDoc(entryRef, {
-    type: 'case-study-reflection',
-    moduleId,
     userId: uid,
     createdAt: Timestamp.now(),
     ...entryData,
+    moduleId,
   });
+};
+
+// Get the most recent practice & reflection entry for a module
+export const getPracticeReflectionEntry = async (uid, moduleId) => {
+  const entriesRef = collection(db, 'users', uid, 'journalEntries');
+  const q = query(entriesRef, where('moduleId', '==', moduleId), where('type', '==', 'daily-practice'), orderBy('createdAt', 'desc'), limit(1));
+  const snapshot = await getDocs(q);
+  if (snapshot.empty) return null;
+  return { id: snapshot.docs[0].id, ...snapshot.docs[0].data() };
 };
 
 // Get case study journal entries for a user
@@ -346,6 +453,46 @@ export const getCaseStudyJournalEntries = async (uid) => {
   const q = query(entriesRef, orderBy('createdAt', 'desc'));
   const snapshot = await getDocs(q);
   return snapshot.docs.map(d => ({ id: d.id, ...d.data() }));
+};
+
+// Get all journal entries for a user, grouped by module
+export const getUserEntriesByModule = async (uid) => {
+  const entriesRef = collection(db, 'users', uid, 'journalEntries');
+  const q = query(entriesRef, orderBy('createdAt', 'desc'));
+  const snapshot = await getDocs(q);
+  const entries = snapshot.docs.map(d => ({ id: d.id, ...d.data() }));
+  
+  // Group by moduleId
+  const grouped = {};
+  entries.forEach(entry => {
+    const moduleId = entry.moduleId || 'unknown';
+    if (!grouped[moduleId]) {
+      grouped[moduleId] = [];
+    }
+    grouped[moduleId].push(entry);
+  });
+  
+  return grouped;
+};
+
+// Get all reflections for a user, grouped by module
+export const getUserReflectionsByModule = async (uid) => {
+  const reflectionsRef = collection(db, 'users', uid, 'reflections');
+  const q = query(reflectionsRef, orderBy('createdAt', 'desc'));
+  const snapshot = await getDocs(q);
+  const reflections = snapshot.docs.map(d => ({ id: d.id, ...d.data() }));
+  
+  // Group by moduleId
+  const grouped = {};
+  reflections.forEach(reflection => {
+    const moduleId = reflection.moduleId || 'unknown';
+    if (!grouped[moduleId]) {
+      grouped[moduleId] = [];
+    }
+    grouped[moduleId].push(reflection);
+  });
+  
+  return grouped;
 };
 
 // Save a Genba Ikigai Moment journal entry
@@ -597,7 +744,20 @@ export const calculateHabitAverages = async (uid, days = 30) => {
     habitScores[checkin.habitIndex].scores.push(checkin.score);
   });
   
+  // Import habitsData to get all 16 habits
+  const { habitsData } = await import('../data/habitsData.js');
+  
   const averages = {};
+  // Initialize all 16 habits with 0 average
+  habitsData.forEach(habit => {
+    averages[habit.id] = {
+      habitName: habit.name,
+      average: 0,
+      count: 0
+    };
+  });
+  
+  // Update with actual check-in data
   Object.keys(habitScores).forEach(habitIndex => {
     const scores = habitScores[habitIndex].scores;
     const average = scores.reduce((a, b) => a + b, 0) / scores.length;
@@ -609,4 +769,138 @@ export const calculateHabitAverages = async (uid, days = 30) => {
   });
   
   return averages;
+};
+
+// ─── Genba Ikigai Assessment Services ────────────────────────────────────────
+
+export const saveAssessment = async (uid, results) => {
+  const assessmentId = `assessment-${Date.now()}`;
+  const assessmentRef = doc(db, 'users', uid, 'assessments', assessmentId);
+  return await setDoc(assessmentRef, {
+    ...results,
+    createdAt: Timestamp.now(),
+  });
+};
+
+export const getLatestAssessment = async (uid) => {
+  const ref = collection(db, 'users', uid, 'assessments');
+  const q = query(ref, orderBy('createdAt', 'desc'), limit(1));
+  const snapshot = await getDocs(q);
+  if (snapshot.empty) return null;
+  return { id: snapshot.docs[0].id, ...snapshot.docs[0].data() };
+};
+
+export const getAssessmentHistory = async (uid) => {
+  const ref = collection(db, 'users', uid, 'assessments');
+  const q = query(ref, orderBy('createdAt', 'asc'));
+  const snapshot = await getDocs(q);
+  return snapshot.docs.map(d => ({ id: d.id, ...d.data() }));
+};
+
+// ─── Leadership Challenge Services ───────────────────────────────────────────
+// One doc per student per challenge: users/{uid}/leaderChallenges/{challengeId}
+// (e.g. 'npi-leading-self', 'biotech-leading-self' — a student may complete
+// more than one series' case for the same module). This doc is the source of
+// truth for the section — it deliberately does NOT write to course/progress,
+// so resets and auto-complete can't interfere.
+
+const lcRef = (uid, challengeId) => doc(db, 'users', uid, 'leaderChallenges', challengeId);
+
+export const getLeaderChallengeState = async (uid, challengeId) => {
+  const snap = await getDoc(lcRef(uid, challengeId));
+  if (snap.exists()) return snap.data();
+  // Legacy fallback: originally docs were keyed by moduleId ('leading-self').
+  // Migrate-on-read so existing npi progress isn't lost.
+  if (challengeId === 'npi-leading-self') {
+    const legacy = await getDoc(lcRef(uid, 'leading-self'));
+    if (legacy.exists()) return legacy.data();
+  }
+  return null;
+};
+
+// patch: { roleId?, answers?: {id: text}, feedback?, lastPage?, answeredCount?, status? }
+// isFirstSave: true only on the call that records the chosen role.
+// Callers may include `challenge` in the patch so moduleId/seriesId get
+// stamped on the doc (helps future queries); it's stripped before write.
+export const saveLeaderChallengeState = async (uid, challengeId, patch, { isFirstSave = false } = {}) => {
+  const { challenge, ...rest } = patch;
+  await setDoc(
+    lcRef(uid, challengeId),
+    {
+      ...rest,
+      challengeId,
+      ...(challenge ? { moduleId: challenge.moduleId, seriesId: challenge.seriesId || null } : {}),
+      updatedAt: serverTimestamp(),
+      ...(isFirstSave ? { status: 'in_progress', startedAt: serverTimestamp() } : {}),
+    },
+    { merge: true }
+  );
+};
+
+// Writes/updates the journal entry and marks the challenge complete.
+export const completeLeaderChallenge = async (uid, challengeId, { challenge, state }) => {
+  const id = state.journalEntryId || `lc-${challengeId}-${Date.now()}`;
+  const role = challenge.roles.find((r) => r.id === state.roleId);
+  await setDoc(
+    doc(db, 'users', uid, 'journalEntries', id),
+    {
+      type: 'leadership-challenge',
+      moduleId: challenge.moduleId,
+      seriesId: challenge.seriesId || null,
+      challengeId: challenge.id,
+      title: challenge.title,
+      roleId: state.roleId,
+      roleLabel: role?.label || '',
+      answers: state.answers,
+      feedback: state.feedback || {},
+      commitments: getCommitmentSummary(challenge, state.answers),
+      keyLearningPoints: challenge.keyLearningPoints.fields
+        .map((f) => (state.answers[f.id] || '').trim())
+        .filter(Boolean),
+      userId: uid,
+      ...(state.journalEntryId ? {} : { createdAt: serverTimestamp() }),
+      updatedAt: serverTimestamp(),
+    },
+    { merge: true }
+  );
+  await setDoc(
+    lcRef(uid, challengeId),
+    {
+      status: 'complete',
+      challengeId,
+      moduleId: challenge.moduleId,
+      seriesId: challenge.seriesId || null,
+      journalEntryId: id,
+      ...(state.completedAt ? {} : { completedAt: serverTimestamp() }),
+      updatedAt: serverTimestamp(),
+    },
+    { merge: true }
+  );
+  return id;
+};
+
+export const resetLeaderChallenge = async (uid, challengeId) => {
+  await deleteDoc(lcRef(uid, challengeId)); // journal entry is kept
+};
+
+/**
+ * Optional case study series choice (users/{uid}.optionalCaseStudySeries).
+ * Picked on the first module where a choice exists; stays prominent on later
+ * module pages. The student can switch via "set as my default".
+ */
+export const getCaseStudySeriesChoice = async (uid) => {
+  const snap = await getDoc(doc(db, 'users', uid));
+  const saved = snap.exists() ? snap.data().optionalCaseStudySeries : null;
+  if (saved) return saved;
+  // Fallback for accounts that started before the picker existed: infer the
+  // series from any challenge state doc they already have (a legacy
+  // 'leading-self' doc counts as the generic series).
+  const lcs = await getDocs(collection(db, 'users', uid, 'leaderChallenges'));
+  const doc0 = lcs.docs[0];
+  if (!doc0) return null;
+  return doc0.data().seriesId || 'generic';
+};
+
+export const saveCaseStudySeriesChoice = async (uid, seriesId) => {
+  await setDoc(doc(db, 'users', uid), { optionalCaseStudySeries: seriesId }, { merge: true });
 };

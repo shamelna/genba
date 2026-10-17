@@ -1,0 +1,37 @@
+[
+  {
+    "text": "Most leaders know the lean tools. Very few have the habits.",
+    "layout": "hook",
+    "kicker": "Genba Ikigai",
+    "line1": "The tools are known.",
+    "line2": "The habits are not."
+  },
+  {
+    "text": "In Genba Ikigai, Leading to Serve, Mark Forkun sets out sixteen habits across four pillars, from leading yourself to changing a culture.",
+    "layout": "hero",
+    "kicker": "Four pillars",
+    "word": "16 HABITS",
+    "icon": "target"
+  },
+  {
+    "text": "His claim is blunt. Lean tools do not deliver the promised results. Lean thinking does.",
+    "layout": "columns",
+    "kicker": "The blunt claim",
+    "left": ["LEAN TOOLS", "do not deliver", "dim", "text"],
+    "right": ["LEAN THINKING", "delivers", "accent", "accent"]
+  },
+  {
+    "text": "You cannot hand people motivation. Build the environment, and they find the meaning themselves.",
+    "layout": "strike",
+    "line1": "Hand them motivation",
+    "strike": "x",
+    "line2": "Build the environment"
+  },
+  {
+    "text": "It starts with you. Your habits. Your behaviours. Kaizen yourself first.",
+    "layout": "closer",
+    "line1": "Kaizen yourself first.",
+    "line2": "Enjoy the journey.",
+    "footer": "Mark Forkun — Genba Ikigai: Leading to Serve"
+  }
+]

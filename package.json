@@ -6,6 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "build:all": "npm run build && cd assessment-app && npm run build && cd .. && if exist dist\\course (rmdir /s /q dist\\course) && xcopy public\\course dist\\course /s /e /i /y",
+    "deploy:hosting": "firebase deploy --only hosting",
     "lint": "eslint .",
     "preview": "vite preview"
   },
@@ -13,6 +15,7 @@
     "@vitejs/plugin-react": "^4.7.0",
     "autoprefixer": "^10.4.27",
     "firebase": "^10.9.0",
+    "jspdf": "^4.2.1",
     "postcss": "^8.5.8",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",

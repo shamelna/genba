@@ -1,0 +1,34 @@
+[
+  {
+    "text": "At Toyota there is a hidden secret. Two wheels on one axle.",
+    "layout": "hook",
+    "kicker": "The Two-Wheel Concept",
+    "line1": "Two wheels.",
+    "line2": "One axle."
+  },
+  {
+    "text": "One wheel is the needs of the business. The other is the needs of the employee.",
+    "layout": "columns",
+    "kicker": "One axle",
+    "left": ["WHEEL ONE", "the business", "dim", "text"],
+    "right": ["WHEEL TWO", "the people", "accent", "accent"]
+  },
+  {
+    "text": "No clutch. No differential. They turn together, at the same speed, in the same direction.",
+    "layout": "plain",
+    "icon": "cycle"
+  },
+  {
+    "text": "Deliver business value by developing people in problem solving. Faster wheels mean growth for both.",
+    "layout": "hero",
+    "kicker": "The point",
+    "word": "TOGETHER"
+  },
+  {
+    "text": "That is the Two-Wheel Concept, from Mark Forkun's Genba Ikigai, Leading to Serve.",
+    "layout": "closer",
+    "line1": "Two wheels.",
+    "line2": "One axle.",
+    "footer": "Mark Forkun — Genba Ikigai: Leading to Serve"
+  }
+]

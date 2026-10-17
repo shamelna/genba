@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import { useAuth } from '../contexts/AuthContext';
 import { caseStudies, MODULE_ORDER, MODULE_LABELS } from '../data/caseStudies';
 import { habitInsightPrompts, MODULE_1_HABITS } from '../data/habitInsightPrompts';

@@ -280,7 +280,6 @@ exports.teachableCallback = functions.https.onRequest(async (req, res) => {
   const clientSecret = process.env.TEACHABLE_CLIENT_SECRET;
   const redirectUri = process.env.TEACHABLE_REDIRECT_URI;
   const schoolId = process.env.TEACHABLE_SCHOOL_ID || '2020179';
-  const schoolUrl = process.env.TEACHABLE_SCHOOL_URL || '';
 
   const tokenBody = {
     client_id: clientId,
@@ -468,9 +467,6 @@ exports.teachableCallback = functions.https.onRequest(async (req, res) => {
 
 const Resend = require('resend').Resend;
 const PDFDocument = require('pdfkit');
-const fs = require('fs');
-const path = require('path');
-const os = require('os');
 
 // Initialize Resend lazily to ensure env vars are loaded
 let resend;
@@ -548,7 +544,7 @@ async function kitRequest(path, options = {}) {
   }
   try {
     return text ? JSON.parse(text) : {};
-  } catch (parseErr) {
+  } catch {
     return {};
   }
 }
@@ -567,7 +563,7 @@ async function ensureKitTags() {
       existingByName.set(tag.name, tag.id);
     }
 
-    for (const [key, name] of Object.entries(KIT_TAG_NAMES)) {
+    for (const [, name] of Object.entries(KIT_TAG_NAMES)) {
       if (!existingByName.has(name)) {
         try {
           const createRes = await kitRequest('/v4/tags', {
@@ -1384,3 +1380,6 @@ exports.submitFeedback = functions.https.onRequest(async (req, res) => {
     res.status(500).json({ error: 'Failed to submit feedback' });
   }
 });
+
+// Leadership Challenge — per-section + closing Sensei feedback (see senseiFeedback.js)
+exports.senseiFeedback = require('./senseiFeedback').senseiFeedback;

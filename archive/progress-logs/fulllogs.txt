@@ -1,0 +1,1000 @@
+2026-06-17T11:17:41.794980Z ? manualSync:   'user_id',
+2026-06-17T11:17:41.794984Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:41.794987Z ? manualSync:   'completed_at',
+2026-06-17T11:17:41.794991Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:41.794994Z ? manualSync:   'expires_at'
+2026-06-17T11:17:41.794998Z ? manualSync: ]
+2026-06-17T11:17:41.795004Z ? manualSync: Enrollment sample: {"user_id":128960740,"enrolled_at":"2026-05-31T06:35:59Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:41.795029Z ? manualSync: No user name found for user_id 128960740, user object: undefined
+2026-06-17T11:17:41.840301Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:41.840316Z ? manualSync:   'user_id',
+2026-06-17T11:17:41.840319Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:41.840322Z ? manualSync:   'completed_at',
+2026-06-17T11:17:41.840326Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:41.840330Z ? manualSync:   'expires_at'
+2026-06-17T11:17:41.840333Z ? manualSync: ]
+2026-06-17T11:17:41.840338Z ? manualSync: Enrollment sample: {"user_id":128938819,"enrolled_at":"2026-05-28T17:53:28Z","completed_at":null,"percent_complete":35,"expires_at":null}
+2026-06-17T11:17:41.840364Z ? manualSync: No user name found for user_id 128938819, user object: undefined
+2026-06-17T11:17:41.906386Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:41.906406Z ? manualSync:   'user_id',
+2026-06-17T11:17:41.906411Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:41.906414Z ? manualSync:   'completed_at',
+2026-06-17T11:17:41.906418Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:41.906422Z ? manualSync:   'expires_at'
+2026-06-17T11:17:41.906426Z ? manualSync: ]
+2026-06-17T11:17:41.906432Z ? manualSync: Enrollment sample: {"user_id":128916700,"enrolled_at":"2026-05-27T16:42:45Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:41.906437Z ? manualSync: No user name found for user_id 128916700, user object: undefined
+2026-06-17T11:17:41.960675Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:41.960693Z ? manualSync:   'user_id',
+2026-06-17T11:17:41.960696Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:41.960700Z ? manualSync:   'completed_at',
+2026-06-17T11:17:41.960703Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:41.960707Z ? manualSync:   'expires_at'
+2026-06-17T11:17:41.960709Z ? manualSync: ]
+2026-06-17T11:17:41.960713Z ? manualSync: Enrollment sample: {"user_id":112831371,"enrolled_at":"2026-05-23T00:23:57Z","completed_at":null,"percent_complete":7,"expires_at":null}
+2026-06-17T11:17:41.960741Z ? manualSync: No user name found for user_id 112831371, user object: undefined
+2026-06-17T11:17:42.016803Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:42.016818Z ? manualSync:   'user_id',
+2026-06-17T11:17:42.016821Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:42.016823Z ? manualSync:   'completed_at',
+2026-06-17T11:17:42.016826Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:42.016828Z ? manualSync:   'expires_at'
+2026-06-17T11:17:42.016831Z ? manualSync: ]
+2026-06-17T11:17:42.016835Z ? manualSync: Enrollment sample: {"user_id":128846498,"enrolled_at":"2026-05-22T23:18:04Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:42.016862Z ? manualSync: No user name found for user_id 128846498, user object: undefined
+2026-06-17T11:17:42.060596Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:42.060611Z ? manualSync:   'user_id',
+2026-06-17T11:17:42.060614Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:42.060618Z ? manualSync:   'completed_at',
+2026-06-17T11:17:42.060622Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:42.060626Z ? manualSync:   'expires_at'
+2026-06-17T11:17:42.060629Z ? manualSync: ]
+2026-06-17T11:17:42.060634Z ? manualSync: Enrollment sample: {"user_id":118125792,"enrolled_at":"2026-05-06T22:28:59Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:42.060662Z ? manualSync: No user name found for user_id 118125792, user object: undefined
+2026-06-17T11:17:42.117602Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:42.117618Z ? manualSync:   'user_id',
+2026-06-17T11:17:42.117622Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:42.117626Z ? manualSync:   'completed_at',
+2026-06-17T11:17:42.117630Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:42.117633Z ? manualSync:   'expires_at'
+2026-06-17T11:17:42.117637Z ? manualSync: ]
+2026-06-17T11:17:42.117641Z ? manualSync: Enrollment sample: {"user_id":128455176,"enrolled_at":"2026-04-30T11:13:53Z","completed_at":null,"percent_complete":25,"expires_at":null}
+2026-06-17T11:17:42.117647Z ? manualSync: No user name found for user_id 128455176, user object: undefined
+2026-06-17T11:17:42.177129Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:42.177144Z ? manualSync:   'user_id',
+2026-06-17T11:17:42.177148Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:42.177152Z ? manualSync:   'completed_at',
+2026-06-17T11:17:42.177156Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:42.177160Z ? manualSync:   'expires_at'
+2026-06-17T11:17:42.177163Z ? manualSync: ]
+2026-06-17T11:17:42.177168Z ? manualSync: Enrollment sample: {"user_id":125468136,"enrolled_at":"2026-04-17T14:13:58Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:42.177201Z ? manualSync: No user name found for user_id 125468136, user object: undefined
+2026-06-17T11:17:42.227278Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:42.227295Z ? manualSync:   'user_id',
+2026-06-17T11:17:42.227298Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:42.227302Z ? manualSync:   'completed_at',
+2026-06-17T11:17:42.227305Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:42.227308Z ? manualSync:   'expires_at'
+2026-06-17T11:17:42.227311Z ? manualSync: ]
+2026-06-17T11:17:42.227316Z ? manualSync: Enrollment sample: {"user_id":104002146,"enrolled_at":"2026-04-16T12:09:43Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:42.227334Z ? manualSync: No user name found for user_id 104002146, user object: undefined
+2026-06-17T11:17:42.271856Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:42.271869Z ? manualSync:   'user_id',
+2026-06-17T11:17:42.271873Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:42.271877Z ? manualSync:   'completed_at',
+2026-06-17T11:17:42.271881Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:42.271884Z ? manualSync:   'expires_at'
+2026-06-17T11:17:42.271888Z ? manualSync: ]
+2026-06-17T11:17:42.271892Z ? manualSync: Enrollment sample: {"user_id":128190495,"enrolled_at":"2026-04-16T12:02:48Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:42.271912Z ? manualSync: No user name found for user_id 128190495, user object: undefined
+2026-06-17T11:17:42.323383Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:42.323399Z ? manualSync:   'user_id',
+2026-06-17T11:17:42.323403Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:42.323406Z ? manualSync:   'completed_at',
+2026-06-17T11:17:42.323410Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:42.323413Z ? manualSync:   'expires_at'
+2026-06-17T11:17:42.323417Z ? manualSync: ]
+2026-06-17T11:17:42.323421Z ? manualSync: Enrollment sample: {"user_id":118125792,"enrolled_at":"2026-04-12T08:47:18Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:42.323472Z ? manualSync: No user name found for user_id 118125792, user object: undefined
+2026-06-17T11:17:42.382575Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:42.382595Z ? manualSync:   'user_id',
+2026-06-17T11:17:42.382599Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:42.382604Z ? manualSync:   'completed_at',
+2026-06-17T11:17:42.382608Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:42.382611Z ? manualSync:   'expires_at'
+2026-06-17T11:17:42.382616Z ? manualSync: ]
+2026-06-17T11:17:42.382621Z ? manualSync: Enrollment sample: {"user_id":118125792,"enrolled_at":"2026-04-09T12:59:37Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:42.382641Z ? manualSync: No user name found for user_id 118125792, user object: undefined
+2026-06-17T11:17:42.438652Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:42.438670Z ? manualSync:   'user_id',
+2026-06-17T11:17:42.438673Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:42.438677Z ? manualSync:   'completed_at',
+2026-06-17T11:17:42.438682Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:42.438685Z ? manualSync:   'expires_at'
+2026-06-17T11:17:42.438687Z ? manualSync: ]
+2026-06-17T11:17:42.438737Z ? manualSync: Enrollment sample: {"user_id":118125792,"enrolled_at":"2026-03-31T21:59:57Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:42.438769Z ? manualSync: No user name found for user_id 118125792, user object: undefined
+2026-06-17T11:17:42.493853Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:42.493871Z ? manualSync:   'user_id',
+2026-06-17T11:17:42.493875Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:42.493879Z ? manualSync:   'completed_at',
+2026-06-17T11:17:42.493899Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:42.493902Z ? manualSync:   'expires_at'
+2026-06-17T11:17:42.493905Z ? manualSync: ]
+2026-06-17T11:17:42.493910Z ? manualSync: Enrollment sample: {"user_id":127891015,"enrolled_at":"2026-03-31T15:13:59Z","completed_at":null,"percent_complete":73,"expires_at":null}
+2026-06-17T11:17:42.493915Z ? manualSync: No user name found for user_id 127891015, user object: undefined
+2026-06-17T11:17:42.557455Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:42.557467Z ? manualSync:   'user_id',
+2026-06-17T11:17:42.557471Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:42.557475Z ? manualSync:   'completed_at',
+2026-06-17T11:17:42.557479Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:42.557482Z ? manualSync:   'expires_at'
+2026-06-17T11:17:42.557486Z ? manualSync: ]
+2026-06-17T11:17:42.557491Z ? manualSync: Enrollment sample: {"user_id":127662234,"enrolled_at":"2026-03-18T20:45:26Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:42.557521Z ? manualSync: No user name found for user_id 127662234, user object: undefined
+2026-06-17T11:17:42.616681Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:42.616697Z ? manualSync:   'user_id',
+2026-06-17T11:17:42.616701Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:42.616704Z ? manualSync:   'completed_at',
+2026-06-17T11:17:42.616707Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:42.616711Z ? manualSync:   'expires_at'
+2026-06-17T11:17:42.616714Z ? manualSync: ]
+2026-06-17T11:17:42.616718Z ? manualSync: Enrollment sample: {"user_id":126273486,"enrolled_at":"2026-01-27T22:48:14Z","completed_at":null,"percent_complete":2,"expires_at":null}
+2026-06-17T11:17:42.616762Z ? manualSync: No user name found for user_id 126273486, user object: undefined
+2026-06-17T11:17:42.663029Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:42.663043Z ? manualSync:   'user_id',
+2026-06-17T11:17:42.663046Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:42.663050Z ? manualSync:   'completed_at',
+2026-06-17T11:17:42.663054Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:42.663057Z ? manualSync:   'expires_at'
+2026-06-17T11:17:42.663060Z ? manualSync: ]
+2026-06-17T11:17:42.663064Z ? manualSync: Enrollment sample: {"user_id":125921824,"enrolled_at":"2026-01-12T09:55:53Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:42.663080Z ? manualSync: No user name found for user_id 125921824, user object: undefined
+2026-06-17T11:17:42.708091Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:42.708104Z ? manualSync:   'user_id',
+2026-06-17T11:17:42.708107Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:42.708111Z ? manualSync:   'completed_at',
+2026-06-17T11:17:42.708115Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:42.708119Z ? manualSync:   'expires_at'
+2026-06-17T11:17:42.708122Z ? manualSync: ]
+2026-06-17T11:17:42.708127Z ? manualSync: Enrollment sample: {"user_id":125570315,"enrolled_at":"2025-12-27T01:31:02Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:42.708154Z ? manualSync: No user name found for user_id 125570315, user object: undefined
+2026-06-17T11:17:42.762531Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:42.762546Z ? manualSync:   'user_id',
+2026-06-17T11:17:42.762550Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:42.762553Z ? manualSync:   'completed_at',
+2026-06-17T11:17:42.762557Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:42.762561Z ? manualSync:   'expires_at'
+2026-06-17T11:17:42.762564Z ? manualSync: ]
+2026-06-17T11:17:42.762569Z ? manualSync: Enrollment sample: {"user_id":125570315,"enrolled_at":"2025-12-27T01:31:02Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:42.762587Z ? manualSync: No user name found for user_id 125570315, user object: undefined
+2026-06-17T11:17:42.822893Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:42.822903Z ? manualSync:   'user_id',
+2026-06-17T11:17:42.822906Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:42.822910Z ? manualSync:   'completed_at',
+2026-06-17T11:17:42.822913Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:42.822917Z ? manualSync:   'expires_at'
+2026-06-17T11:17:42.822920Z ? manualSync: ]
+2026-06-17T11:17:42.822940Z ? manualSync: Enrollment sample: {"user_id":123445860,"enrolled_at":"2025-11-14T18:28:44Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:42.822969Z ? manualSync: No user name found for user_id 123445860, user object: undefined
+2026-06-17T11:17:42.886511Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:42.886528Z ? manualSync:   'user_id',
+2026-06-17T11:17:42.886531Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:42.886535Z ? manualSync:   'completed_at',
+2026-06-17T11:17:42.886539Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:42.886542Z ? manualSync:   'expires_at'
+2026-06-17T11:17:42.886546Z ? manualSync: ]
+2026-06-17T11:17:42.886551Z ? manualSync: Enrollment sample: {"user_id":123479082,"enrolled_at":"2025-11-06T22:00:51Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:42.886574Z ? manualSync: No user name found for user_id 123479082, user object: undefined
+2026-06-17T11:17:42.940317Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:42.940333Z ? manualSync:   'user_id',
+2026-06-17T11:17:42.940336Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:42.940340Z ? manualSync:   'completed_at',
+2026-06-17T11:17:42.940344Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:42.940347Z ? manualSync:   'expires_at'
+2026-06-17T11:17:42.940351Z ? manualSync: ]
+2026-06-17T11:17:42.940356Z ? manualSync: Enrollment sample: {"user_id":123445860,"enrolled_at":"2025-11-05T13:24:51Z","completed_at":null,"percent_complete":0,"expires_at":"2025-12-05T13:24:51Z"}
+2026-06-17T11:17:42.940374Z ? manualSync: No user name found for user_id 123445860, user object: undefined
+2026-06-17T11:17:42.987976Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:42.987992Z ? manualSync:   'user_id',
+2026-06-17T11:17:42.987996Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:42.987999Z ? manualSync:   'completed_at',
+2026-06-17T11:17:42.988003Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:42.988007Z ? manualSync:   'expires_at'
+2026-06-17T11:17:42.988010Z ? manualSync: ]
+2026-06-17T11:17:42.988030Z ? manualSync: Enrollment sample: {"user_id":103791511,"enrolled_at":"2025-11-05T11:44:34Z","completed_at":null,"percent_complete":0,"expires_at":"2025-12-05T11:44:34Z"}
+2026-06-17T11:17:43.030331Z ? manualSync: Processing course: Toyota Production System and Lean Fundamentals (ID: 2490283)
+2026-06-17T11:17:43.157049Z ? manualSync:   Found 25 enrollments for course 2490283
+2026-06-17T11:17:43.157118Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:43.157122Z ? manualSync:   'user_id',
+2026-06-17T11:17:43.157125Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:43.157128Z ? manualSync:   'completed_at',
+2026-06-17T11:17:43.157131Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:43.157134Z ? manualSync:   'expires_at'
+2026-06-17T11:17:43.157137Z ? manualSync: ]
+2026-06-17T11:17:43.157175Z ? manualSync: Enrollment sample: {"user_id":128818235,"enrolled_at":"2026-06-02T14:47:29Z","completed_at":null,"percent_complete":7,"expires_at":"2026-07-02T14:47:29Z"}
+2026-06-17T11:17:43.157202Z ? manualSync: No user name found for user_id 128818235, user object: undefined
+2026-06-17T11:17:43.212018Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:43.212031Z ? manualSync:   'user_id',
+2026-06-17T11:17:43.212035Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:43.212038Z ? manualSync:   'completed_at',
+2026-06-17T11:17:43.212041Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:43.212045Z ? manualSync:   'expires_at'
+2026-06-17T11:17:43.212050Z ? manualSync: ]
+2026-06-17T11:17:43.212054Z ? manualSync: Enrollment sample: {"user_id":128960740,"enrolled_at":"2026-05-30T17:46:11Z","completed_at":null,"percent_complete":1,"expires_at":null}
+2026-06-17T11:17:43.212059Z ? manualSync: No user name found for user_id 128960740, user object: undefined
+2026-06-17T11:17:43.249406Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:43.249417Z ? manualSync:   'user_id',
+2026-06-17T11:17:43.249420Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:43.249424Z ? manualSync:   'completed_at',
+2026-06-17T11:17:43.249427Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:43.249431Z ? manualSync:   'expires_at'
+2026-06-17T11:17:43.249434Z ? manualSync: ]
+2026-06-17T11:17:43.249438Z ? manualSync: Enrollment sample: {"user_id":128953048,"enrolled_at":"2026-05-29T14:12:49Z","completed_at":null,"percent_complete":12,"expires_at":null}
+2026-06-17T11:17:43.249459Z ? manualSync: No user name found for user_id 128953048, user object: undefined
+2026-06-17T11:17:43.304996Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:43.305007Z ? manualSync:   'user_id',
+2026-06-17T11:17:43.305011Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:43.305014Z ? manualSync:   'completed_at',
+2026-06-17T11:17:43.305018Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:43.305021Z ? manualSync:   'expires_at'
+2026-06-17T11:17:43.305024Z ? manualSync: ]
+2026-06-17T11:17:43.305040Z ? manualSync: Enrollment sample: {"user_id":114208729,"enrolled_at":"2026-05-29T03:59:10Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:43.305076Z ? manualSync: No user name found for user_id 114208729, user object: undefined
+2026-06-17T11:17:43.362649Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:43.362663Z ? manualSync:   'user_id',
+2026-06-17T11:17:43.362667Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:43.362671Z ? manualSync:   'completed_at',
+2026-06-17T11:17:43.362674Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:43.362678Z ? manualSync:   'expires_at'
+2026-06-17T11:17:43.362681Z ? manualSync: ]
+2026-06-17T11:17:43.362686Z ? manualSync: Enrollment sample: {"user_id":128611382,"enrolled_at":"2026-05-08T14:08:21Z","completed_at":null,"percent_complete":48,"expires_at":null}
+2026-06-17T11:17:43.362702Z ? manualSync: No user name found for user_id 128611382, user object: undefined
+2026-06-17T11:17:43.404634Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:43.404647Z ? manualSync:   'user_id',
+2026-06-17T11:17:43.404651Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:43.404655Z ? manualSync:   'completed_at',
+2026-06-17T11:17:43.404659Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:43.404662Z ? manualSync:   'expires_at'
+2026-06-17T11:17:43.404665Z ? manualSync: ]
+2026-06-17T11:17:43.404671Z ? manualSync: Enrollment sample: {"user_id":118125792,"enrolled_at":"2026-05-06T22:28:59Z","completed_at":"2026-05-15T14:32:47Z","percent_complete":100,"expires_at":null}
+2026-06-17T11:17:43.404689Z ? manualSync: No user name found for user_id 118125792, user object: undefined
+2026-06-17T11:17:43.449638Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:43.449652Z ? manualSync:   'user_id',
+2026-06-17T11:17:43.449655Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:43.449659Z ? manualSync:   'completed_at',
+2026-06-17T11:17:43.449662Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:43.449665Z ? manualSync:   'expires_at'
+2026-06-17T11:17:43.449669Z ? manualSync: ]
+2026-06-17T11:17:43.449674Z ? manualSync: Enrollment sample: {"user_id":128371535,"enrolled_at":"2026-05-06T21:45:27Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:43.449698Z ? manualSync: No user name found for user_id 128371535, user object: undefined
+2026-06-17T11:17:43.623891Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:43.623911Z ? manualSync:   'user_id',
+2026-06-17T11:17:43.623914Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:43.623917Z ? manualSync:   'completed_at',
+2026-06-17T11:17:43.623920Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:43.623923Z ? manualSync:   'expires_at'
+2026-06-17T11:17:43.623926Z ? manualSync: ]
+2026-06-17T11:17:43.623930Z ? manualSync: Enrollment sample: {"user_id":118125792,"enrolled_at":"2026-05-06T21:26:00Z","completed_at":"2026-05-15T14:32:47Z","percent_complete":100,"expires_at":null}
+2026-06-17T11:17:43.623935Z ? manualSync: No user name found for user_id 118125792, user object: undefined
+2026-06-17T11:17:43.667165Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:43.667180Z ? manualSync:   'user_id',
+2026-06-17T11:17:43.667183Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:43.667187Z ? manualSync:   'completed_at',
+2026-06-17T11:17:43.667191Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:43.667195Z ? manualSync:   'expires_at'
+2026-06-17T11:17:43.667198Z ? manualSync: ]
+2026-06-17T11:17:43.667203Z ? manualSync: Enrollment sample: {"user_id":125468136,"enrolled_at":"2026-04-17T14:13:58Z","completed_at":null,"percent_complete":1,"expires_at":null}
+2026-06-17T11:17:43.667219Z ? manualSync: No user name found for user_id 125468136, user object: undefined
+2026-06-17T11:17:43.710169Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:43.710182Z ? manualSync:   'user_id',
+2026-06-17T11:17:43.710186Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:43.710191Z ? manualSync:   'completed_at',
+2026-06-17T11:17:43.710195Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:43.710198Z ? manualSync:   'expires_at'
+2026-06-17T11:17:43.710201Z ? manualSync: ]
+2026-06-17T11:17:43.710205Z ? manualSync: Enrollment sample: {"user_id":104002146,"enrolled_at":"2026-04-16T12:09:43Z","completed_at":null,"percent_complete":3,"expires_at":null}
+2026-06-17T11:17:43.710307Z ? manualSync: No user name found for user_id 104002146, user object: undefined
+2026-06-17T11:17:43.745755Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:43.745772Z ? manualSync:   'user_id',
+2026-06-17T11:17:43.745777Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:43.745781Z ? manualSync:   'completed_at',
+2026-06-17T11:17:43.745784Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:43.745788Z ? manualSync:   'expires_at'
+2026-06-17T11:17:43.745834Z ? manualSync: ]
+2026-06-17T11:17:43.745839Z ? manualSync: Enrollment sample: {"user_id":128190495,"enrolled_at":"2026-04-16T12:02:48Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:43.745844Z ? manualSync: No user name found for user_id 128190495, user object: undefined
+2026-06-17T11:17:43.772567Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:43.772585Z ? manualSync:   'user_id',
+2026-06-17T11:17:43.772591Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:43.772596Z ? manualSync:   'completed_at',
+2026-06-17T11:17:43.772601Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:43.772605Z ? manualSync:   'expires_at'
+2026-06-17T11:17:43.772609Z ? manualSync: ]
+2026-06-17T11:17:43.772615Z ? manualSync: Enrollment sample: {"user_id":118125792,"enrolled_at":"2026-04-12T08:47:18Z","completed_at":"2026-05-15T14:32:47Z","percent_complete":100,"expires_at":null}
+2026-06-17T11:17:43.772649Z ? manualSync: No user name found for user_id 118125792, user object: undefined
+2026-06-17T11:17:43.799515Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:43.799528Z ? manualSync:   'user_id',
+2026-06-17T11:17:43.799531Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:43.799535Z ? manualSync:   'completed_at',
+2026-06-17T11:17:43.799538Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:43.799540Z ? manualSync:   'expires_at'
+2026-06-17T11:17:43.799543Z ? manualSync: ]
+2026-06-17T11:17:43.799547Z ? manualSync: Enrollment sample: {"user_id":118125792,"enrolled_at":"2026-04-09T12:59:37Z","completed_at":"2026-05-15T14:32:47Z","percent_complete":100,"expires_at":null}
+2026-06-17T11:17:43.799551Z ? manualSync: No user name found for user_id 118125792, user object: undefined
+2026-06-17T11:17:43.826755Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:43.826768Z ? manualSync:   'user_id',
+2026-06-17T11:17:43.826771Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:43.826774Z ? manualSync:   'completed_at',
+2026-06-17T11:17:43.826777Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:43.826780Z ? manualSync:   'expires_at'
+2026-06-17T11:17:43.826782Z ? manualSync: ]
+2026-06-17T11:17:43.826787Z ? manualSync: Enrollment sample: {"user_id":118125792,"enrolled_at":"2026-03-31T21:59:57Z","completed_at":"2026-05-15T14:32:47Z","percent_complete":100,"expires_at":null}
+2026-06-17T11:17:43.826808Z ? manualSync: No user name found for user_id 118125792, user object: undefined
+2026-06-17T11:17:43.883596Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:43.883614Z ? manualSync:   'user_id',
+2026-06-17T11:17:43.883618Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:43.883622Z ? manualSync:   'completed_at',
+2026-06-17T11:17:43.883626Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:43.883629Z ? manualSync:   'expires_at'
+2026-06-17T11:17:43.883633Z ? manualSync: ]
+2026-06-17T11:17:43.883638Z ? manualSync: Enrollment sample: {"user_id":127891015,"enrolled_at":"2026-03-31T15:13:59Z","completed_at":"2026-04-15T15:59:21Z","percent_complete":100,"expires_at":null}
+2026-06-17T11:17:43.883644Z ? manualSync: No user name found for user_id 127891015, user object: undefined
+2026-06-17T11:17:43.924335Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:43.924351Z ? manualSync:   'user_id',
+2026-06-17T11:17:43.924356Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:43.924360Z ? manualSync:   'completed_at',
+2026-06-17T11:17:43.924364Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:43.924368Z ? manualSync:   'expires_at'
+2026-06-17T11:17:43.924372Z ? manualSync: ]
+2026-06-17T11:17:43.924376Z ? manualSync: Enrollment sample: {"user_id":127662234,"enrolled_at":"2026-03-18T20:45:26Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:43.924382Z ? manualSync: No user name found for user_id 127662234, user object: undefined
+2026-06-17T11:17:43.951581Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:43.951597Z ? manualSync:   'user_id',
+2026-06-17T11:17:43.951601Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:43.951604Z ? manualSync:   'completed_at',
+2026-06-17T11:17:43.951606Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:43.951609Z ? manualSync:   'expires_at'
+2026-06-17T11:17:43.951612Z ? manualSync: ]
+2026-06-17T11:17:43.951615Z ? manualSync: Enrollment sample: {"user_id":125921824,"enrolled_at":"2026-01-12T09:55:53Z","completed_at":null,"percent_complete":15,"expires_at":null}
+2026-06-17T11:17:43.951622Z ? manualSync: No user name found for user_id 125921824, user object: undefined
+2026-06-17T11:17:43.977111Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:43.977125Z ? manualSync:   'user_id',
+2026-06-17T11:17:43.977128Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:43.977131Z ? manualSync:   'completed_at',
+2026-06-17T11:17:43.977134Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:43.977137Z ? manualSync:   'expires_at'
+2026-06-17T11:17:43.977139Z ? manualSync: ]
+2026-06-17T11:17:43.977143Z ? manualSync: Enrollment sample: {"user_id":125570315,"enrolled_at":"2025-12-27T01:31:02Z","completed_at":null,"percent_complete":1,"expires_at":null}
+2026-06-17T11:17:43.977158Z ? manualSync: No user name found for user_id 125570315, user object: undefined
+2026-06-17T11:17:44.006339Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:44.006351Z ? manualSync:   'user_id',
+2026-06-17T11:17:44.006354Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:44.006357Z ? manualSync:   'completed_at',
+2026-06-17T11:17:44.006360Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:44.006363Z ? manualSync:   'expires_at'
+2026-06-17T11:17:44.006365Z ? manualSync: ]
+2026-06-17T11:17:44.006369Z ? manualSync: Enrollment sample: {"user_id":123445860,"enrolled_at":"2025-11-14T18:28:44Z","completed_at":null,"percent_complete":21,"expires_at":null}
+2026-06-17T11:17:44.006374Z ? manualSync: No user name found for user_id 123445860, user object: undefined
+2026-06-17T11:17:44.033687Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:44.033700Z ? manualSync:   'user_id',
+2026-06-17T11:17:44.033703Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:44.033706Z ? manualSync:   'completed_at',
+2026-06-17T11:17:44.033708Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:44.033710Z ? manualSync:   'expires_at'
+2026-06-17T11:17:44.033712Z ? manualSync: ]
+2026-06-17T11:17:44.033715Z ? manualSync: Enrollment sample: {"user_id":123479082,"enrolled_at":"2025-11-06T22:00:51Z","completed_at":null,"percent_complete":40,"expires_at":null}
+2026-06-17T11:17:44.033730Z ? manualSync: No user name found for user_id 123479082, user object: undefined
+2026-06-17T11:17:44.077469Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:44.077487Z ? manualSync:   'user_id',
+2026-06-17T11:17:44.077498Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:44.077502Z ? manualSync:   'completed_at',
+2026-06-17T11:17:44.077507Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:44.077512Z ? manualSync:   'expires_at'
+2026-06-17T11:17:44.077515Z ? manualSync: ]
+2026-06-17T11:17:44.077521Z ? manualSync: Enrollment sample: {"user_id":123445860,"enrolled_at":"2025-11-05T13:24:51Z","completed_at":null,"percent_complete":21,"expires_at":"2025-12-05T13:24:51Z"}
+2026-06-17T11:17:44.077527Z ? manualSync: No user name found for user_id 123445860, user object: undefined
+2026-06-17T11:17:44.102788Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:44.102805Z ? manualSync:   'user_id',
+2026-06-17T11:17:44.102809Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:44.102812Z ? manualSync:   'completed_at',
+2026-06-17T11:17:44.102816Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:44.102820Z ? manualSync:   'expires_at'
+2026-06-17T11:17:44.102823Z ? manualSync: ]
+2026-06-17T11:17:44.102828Z ? manualSync: Enrollment sample: {"user_id":103791511,"enrolled_at":"2025-11-05T11:44:34Z","completed_at":null,"percent_complete":4,"expires_at":"2025-12-05T11:44:34Z"}
+2026-06-17T11:17:44.129958Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:44.129973Z ? manualSync:   'user_id',
+2026-06-17T11:17:44.129977Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:44.129981Z ? manualSync:   'completed_at',
+2026-06-17T11:17:44.129986Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:44.129994Z ? manualSync:   'expires_at'
+2026-06-17T11:17:44.129998Z ? manualSync: ]
+2026-06-17T11:17:44.130004Z ? manualSync: Enrollment sample: {"user_id":123323946,"enrolled_at":"2025-10-30T18:05:22Z","completed_at":null,"percent_complete":27,"expires_at":null}
+2026-06-17T11:17:44.130009Z ? manualSync: No user name found for user_id 123323946, user object: undefined
+2026-06-17T11:17:44.184489Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:44.184502Z ? manualSync:   'user_id',
+2026-06-17T11:17:44.184504Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:44.184508Z ? manualSync:   'completed_at',
+2026-06-17T11:17:44.184511Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:44.184513Z ? manualSync:   'expires_at'
+2026-06-17T11:17:44.184516Z ? manualSync: ]
+2026-06-17T11:17:44.184519Z ? manualSync: Enrollment sample: {"user_id":121236177,"enrolled_at":"2025-10-30T11:53:07Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:44.184522Z ? manualSync: No user name found for user_id 121236177, user object: undefined
+2026-06-17T11:17:44.222518Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:44.222533Z ? manualSync:   'user_id',
+2026-06-17T11:17:44.222536Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:44.222539Z ? manualSync:   'completed_at',
+2026-06-17T11:17:44.222542Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:44.222545Z ? manualSync:   'expires_at'
+2026-06-17T11:17:44.222548Z ? manualSync: ]
+2026-06-17T11:17:44.222552Z ? manualSync: Enrollment sample: {"user_id":116224864,"enrolled_at":"2025-08-27T07:59:19Z","completed_at":"2025-08-28T08:23:10Z","percent_complete":100,"expires_at":null}
+2026-06-17T11:17:44.222602Z ? manualSync: No user name found for user_id 116224864, user object: undefined
+2026-06-17T11:17:44.259799Z ? manualSync: Processing course: (Arabic) Lean Six Sigma Yellow Belt - IASSC (ID: 2492896)
+2026-06-17T11:17:44.386365Z ? manualSync:   Found 25 enrollments for course 2492896
+2026-06-17T11:17:44.386403Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:44.386407Z ? manualSync:   'user_id',
+2026-06-17T11:17:44.386411Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:44.386414Z ? manualSync:   'completed_at',
+2026-06-17T11:17:44.386418Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:44.386422Z ? manualSync:   'expires_at'
+2026-06-17T11:17:44.386426Z ? manualSync: ]
+2026-06-17T11:17:44.386431Z ? manualSync: Enrollment sample: {"user_id":123908200,"enrolled_at":"2025-11-26T19:22:24Z","completed_at":null,"percent_complete":5,"expires_at":null}
+2026-06-17T11:17:44.386473Z ? manualSync: No user name found for user_id 123908200, user object: undefined
+2026-06-17T11:17:44.419833Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:44.419849Z ? manualSync:   'user_id',
+2026-06-17T11:17:44.419853Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:44.419856Z ? manualSync:   'completed_at',
+2026-06-17T11:17:44.419860Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:44.419863Z ? manualSync:   'expires_at'
+2026-06-17T11:17:44.419865Z ? manualSync: ]
+2026-06-17T11:17:44.419869Z ? manualSync: Enrollment sample: {"user_id":123452176,"enrolled_at":"2025-11-05T18:25:35Z","completed_at":null,"percent_complete":11,"expires_at":null}
+2026-06-17T11:17:44.419873Z ? manualSync: No user name found for user_id 123452176, user object: undefined
+2026-06-17T11:17:44.450830Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:44.450842Z ? manualSync:   'user_id',
+2026-06-17T11:17:44.450844Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:44.450847Z ? manualSync:   'completed_at',
+2026-06-17T11:17:44.450850Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:44.450852Z ? manualSync:   'expires_at'
+2026-06-17T11:17:44.450855Z ? manualSync: ]
+2026-06-17T11:17:44.450859Z ? manualSync: Enrollment sample: {"user_id":122024318,"enrolled_at":"2025-09-06T00:34:03Z","completed_at":"2025-12-12T18:15:38Z","percent_complete":100,"expires_at":null}
+2026-06-17T11:17:44.450878Z ? manualSync: No user name found for user_id 122024318, user object: undefined
+2026-06-17T11:17:44.500212Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:44.500223Z ? manualSync:   'user_id',
+2026-06-17T11:17:44.500226Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:44.500229Z ? manualSync:   'completed_at',
+2026-06-17T11:17:44.500232Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:44.500236Z ? manualSync:   'expires_at'
+2026-06-17T11:17:44.500238Z ? manualSync: ]
+2026-06-17T11:17:44.500242Z ? manualSync: Enrollment sample: {"user_id":118449408,"enrolled_at":"2025-05-27T07:14:52Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:44.500246Z ? manualSync: No user name found for user_id 118449408, user object: undefined
+2026-06-17T11:17:44.527963Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:44.527976Z ? manualSync:   'user_id',
+2026-06-17T11:17:44.527979Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:44.527982Z ? manualSync:   'completed_at',
+2026-06-17T11:17:44.527985Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:44.527988Z ? manualSync:   'expires_at'
+2026-06-17T11:17:44.527990Z ? manualSync: ]
+2026-06-17T11:17:44.527993Z ? manualSync: Enrollment sample: {"user_id":118440192,"enrolled_at":"2025-05-26T21:08:47Z","completed_at":null,"percent_complete":6,"expires_at":null}
+2026-06-17T11:17:44.527996Z ? manualSync: No user name found for user_id 118440192, user object: undefined
+2026-06-17T11:17:44.552471Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:44.552483Z ? manualSync:   'user_id',
+2026-06-17T11:17:44.552486Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:44.552489Z ? manualSync:   'completed_at',
+2026-06-17T11:17:44.552492Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:44.552495Z ? manualSync:   'expires_at'
+2026-06-17T11:17:44.552497Z ? manualSync: ]
+2026-06-17T11:17:44.552501Z ? manualSync: Enrollment sample: {"user_id":118418809,"enrolled_at":"2025-05-26T12:02:31Z","completed_at":null,"percent_complete":11,"expires_at":null}
+2026-06-17T11:17:44.552521Z ? manualSync: No user name found for user_id 118418809, user object: undefined
+2026-06-17T11:17:44.586354Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:44.586369Z ? manualSync:   'user_id',
+2026-06-17T11:17:44.586372Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:44.586375Z ? manualSync:   'completed_at',
+2026-06-17T11:17:44.586378Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:44.586380Z ? manualSync:   'expires_at'
+2026-06-17T11:17:44.586382Z ? manualSync: ]
+2026-06-17T11:17:44.586386Z ? manualSync: Enrollment sample: {"user_id":118266750,"enrolled_at":"2025-05-21T04:46:33Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:44.586390Z ? manualSync: No user name found for user_id 118266750, user object: undefined
+2026-06-17T11:17:44.624746Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:44.624761Z ? manualSync:   'user_id',
+2026-06-17T11:17:44.624765Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:44.624769Z ? manualSync:   'completed_at',
+2026-06-17T11:17:44.624773Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:44.624776Z ? manualSync:   'expires_at'
+2026-06-17T11:17:44.624779Z ? manualSync: ]
+2026-06-17T11:17:44.624783Z ? manualSync: Enrollment sample: {"user_id":117560132,"enrolled_at":"2025-04-28T21:46:19Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:44.624794Z ? manualSync: No user name found for user_id 117560132, user object: undefined
+2026-06-17T11:17:44.652957Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:44.652970Z ? manualSync:   'user_id',
+2026-06-17T11:17:44.652974Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:44.652977Z ? manualSync:   'completed_at',
+2026-06-17T11:17:44.652980Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:44.652983Z ? manualSync:   'expires_at'
+2026-06-17T11:17:44.652986Z ? manualSync: ]
+2026-06-17T11:17:44.652990Z ? manualSync: Enrollment sample: {"user_id":116735469,"enrolled_at":"2025-03-30T02:00:34Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:44.652995Z ? manualSync: No user name found for user_id 116735469, user object: undefined
+2026-06-17T11:17:44.680398Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:44.680411Z ? manualSync:   'user_id',
+2026-06-17T11:17:44.680416Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:44.680420Z ? manualSync:   'completed_at',
+2026-06-17T11:17:44.680424Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:44.680427Z ? manualSync:   'expires_at'
+2026-06-17T11:17:44.680431Z ? manualSync: ]
+2026-06-17T11:17:44.680436Z ? manualSync: Enrollment sample: {"user_id":112866938,"enrolled_at":"2025-03-09T18:42:11Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:44.680440Z ? manualSync: No user name found for user_id 112866938, user object: undefined
+2026-06-17T11:17:44.708740Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:44.708756Z ? manualSync:   'user_id',
+2026-06-17T11:17:44.708761Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:44.708766Z ? manualSync:   'completed_at',
+2026-06-17T11:17:44.708771Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:44.708776Z ? manualSync:   'expires_at'
+2026-06-17T11:17:44.708780Z ? manualSync: ]
+2026-06-17T11:17:44.708800Z ? manualSync: Enrollment sample: {"user_id":116045798,"enrolled_at":"2025-03-06T05:08:34Z","completed_at":null,"percent_complete":44,"expires_at":null}
+2026-06-17T11:17:44.708806Z ? manualSync: No user name found for user_id 116045798, user object: undefined
+2026-06-17T11:17:44.785120Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:44.785134Z ? manualSync:   'user_id',
+2026-06-17T11:17:44.785138Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:44.785141Z ? manualSync:   'completed_at',
+2026-06-17T11:17:44.785145Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:44.785148Z ? manualSync:   'expires_at'
+2026-06-17T11:17:44.785151Z ? manualSync: ]
+2026-06-17T11:17:44.785156Z ? manualSync: Enrollment sample: {"user_id":115638946,"enrolled_at":"2025-02-20T10:53:13Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:44.785162Z ? manualSync: No user name found for user_id 115638946, user object: undefined
+2026-06-17T11:17:44.835313Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:44.835327Z ? manualSync:   'user_id',
+2026-06-17T11:17:44.835330Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:44.835333Z ? manualSync:   'completed_at',
+2026-06-17T11:17:44.835335Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:44.835338Z ? manualSync:   'expires_at'
+2026-06-17T11:17:44.835341Z ? manualSync: ]
+2026-06-17T11:17:44.835344Z ? manualSync: Enrollment sample: {"user_id":115638947,"enrolled_at":"2025-02-20T10:53:13Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:44.835369Z ? manualSync: No user name found for user_id 115638947, user object: undefined
+2026-06-17T11:17:44.874743Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:44.874752Z ? manualSync:   'user_id',
+2026-06-17T11:17:44.874756Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:44.874759Z ? manualSync:   'completed_at',
+2026-06-17T11:17:44.874761Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:44.874766Z ? manualSync:   'expires_at'
+2026-06-17T11:17:44.874769Z ? manualSync: ]
+2026-06-17T11:17:44.874773Z ? manualSync: Enrollment sample: {"user_id":115479261,"enrolled_at":"2025-02-15T04:39:00Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:44.874803Z ? manualSync: No user name found for user_id 115479261, user object: undefined
+2026-06-17T11:17:44.902622Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:44.902633Z ? manualSync:   'user_id',
+2026-06-17T11:17:44.902636Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:44.902640Z ? manualSync:   'completed_at',
+2026-06-17T11:17:44.902643Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:44.902646Z ? manualSync:   'expires_at'
+2026-06-17T11:17:44.902648Z ? manualSync: ]
+2026-06-17T11:17:44.902651Z ? manualSync: Enrollment sample: {"user_id":103791511,"enrolled_at":"2025-01-21T20:30:28Z","completed_at":null,"percent_complete":0,"expires_at":"2025-02-04T20:30:28Z"}
+2026-06-17T11:17:44.939054Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:44.939065Z ? manualSync:   'user_id',
+2026-06-17T11:17:44.939068Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:44.939072Z ? manualSync:   'completed_at',
+2026-06-17T11:17:44.939075Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:44.939078Z ? manualSync:   'expires_at'
+2026-06-17T11:17:44.939080Z ? manualSync: ]
+2026-06-17T11:17:44.939084Z ? manualSync: Enrollment sample: {"user_id":104002146,"enrolled_at":"2025-01-05T09:07:15Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:44.939089Z ? manualSync: No user name found for user_id 104002146, user object: undefined
+2026-06-17T11:17:44.966722Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:44.966734Z ? manualSync:   'user_id',
+2026-06-17T11:17:44.966738Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:44.966741Z ? manualSync:   'completed_at',
+2026-06-17T11:17:44.966745Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:44.966749Z ? manualSync:   'expires_at'
+2026-06-17T11:17:44.966752Z ? manualSync: ]
+2026-06-17T11:17:44.966756Z ? manualSync: Enrollment sample: {"user_id":103791511,"enrolled_at":"2025-01-04T08:37:51Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:45.002304Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:45.002314Z ? manualSync:   'user_id',
+2026-06-17T11:17:45.002317Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:45.002320Z ? manualSync:   'completed_at',
+2026-06-17T11:17:45.002324Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:45.002326Z ? manualSync:   'expires_at'
+2026-06-17T11:17:45.002328Z ? manualSync: ]
+2026-06-17T11:17:45.002332Z ? manualSync: Enrollment sample: {"user_id":113692919,"enrolled_at":"2024-12-19T07:49:05Z","completed_at":null,"percent_complete":6,"expires_at":null}
+2026-06-17T11:17:45.002348Z ? manualSync: No user name found for user_id 113692919, user object: undefined
+2026-06-17T11:17:45.029686Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:45.029700Z ? manualSync:   'user_id',
+2026-06-17T11:17:45.029704Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:45.029708Z ? manualSync:   'completed_at',
+2026-06-17T11:17:45.029716Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:45.029719Z ? manualSync:   'expires_at'
+2026-06-17T11:17:45.029722Z ? manualSync: ]
+2026-06-17T11:17:45.029725Z ? manualSync: Enrollment sample: {"user_id":112980064,"enrolled_at":"2024-11-24T13:26:41Z","completed_at":null,"percent_complete":6,"expires_at":null}
+2026-06-17T11:17:45.029741Z ? manualSync: No user name found for user_id 112980064, user object: undefined
+2026-06-17T11:17:45.094129Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:45.094140Z ? manualSync:   'user_id',
+2026-06-17T11:17:45.094143Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:45.094145Z ? manualSync:   'completed_at',
+2026-06-17T11:17:45.094148Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:45.094151Z ? manualSync:   'expires_at'
+2026-06-17T11:17:45.094153Z ? manualSync: ]
+2026-06-17T11:17:45.094156Z ? manualSync: Enrollment sample: {"user_id":108641242,"enrolled_at":"2024-07-22T00:04:11Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:45.094160Z ? manualSync: No user name found for user_id 108641242, user object: undefined
+2026-06-17T11:17:45.125077Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:45.125098Z ? manualSync:   'user_id',
+2026-06-17T11:17:45.125102Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:45.125106Z ? manualSync:   'completed_at',
+2026-06-17T11:17:45.125110Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:45.125113Z ? manualSync:   'expires_at'
+2026-06-17T11:17:45.125117Z ? manualSync: ]
+2026-06-17T11:17:45.125122Z ? manualSync: Enrollment sample: {"user_id":108626800,"enrolled_at":"2024-07-21T07:34:08Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:45.125126Z ? manualSync: No user name found for user_id 108626800, user object: undefined
+2026-06-17T11:17:45.151752Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:45.151763Z ? manualSync:   'user_id',
+2026-06-17T11:17:45.151766Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:45.151769Z ? manualSync:   'completed_at',
+2026-06-17T11:17:45.151773Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:45.151775Z ? manualSync:   'expires_at'
+2026-06-17T11:17:45.151779Z ? manualSync: ]
+2026-06-17T11:17:45.151799Z ? manualSync: Enrollment sample: {"user_id":105944261,"enrolled_at":"2024-07-20T22:59:25Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:45.151824Z ? manualSync: No user name found for user_id 105944261, user object: undefined
+2026-06-17T11:17:45.197080Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:45.197093Z ? manualSync:   'user_id',
+2026-06-17T11:17:45.197096Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:45.197099Z ? manualSync:   'completed_at',
+2026-06-17T11:17:45.197102Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:45.197105Z ? manualSync:   'expires_at'
+2026-06-17T11:17:45.197107Z ? manualSync: ]
+2026-06-17T11:17:45.197111Z ? manualSync: Enrollment sample: {"user_id":108617680,"enrolled_at":"2024-07-20T18:40:52Z","completed_at":null,"percent_complete":6,"expires_at":null}
+2026-06-17T11:17:45.197115Z ? manualSync: No user name found for user_id 108617680, user object: undefined
+2026-06-17T11:17:45.248020Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:45.248037Z ? manualSync:   'user_id',
+2026-06-17T11:17:45.248041Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:45.248044Z ? manualSync:   'completed_at',
+2026-06-17T11:17:45.248048Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:45.248051Z ? manualSync:   'expires_at'
+2026-06-17T11:17:45.248055Z ? manualSync: ]
+2026-06-17T11:17:45.248059Z ? manualSync: Enrollment sample: {"user_id":108613551,"enrolled_at":"2024-07-20T14:45:04Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:45.248102Z ? manualSync: No user name found for user_id 108613551, user object: undefined
+2026-06-17T11:17:45.355356Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:45.355372Z ? manualSync:   'user_id',
+2026-06-17T11:17:45.355375Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:45.355380Z ? manualSync:   'completed_at',
+2026-06-17T11:17:45.355384Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:45.355387Z ? manualSync:   'expires_at'
+2026-06-17T11:17:45.355390Z ? manualSync: ]
+2026-06-17T11:17:45.355395Z ? manualSync: Enrollment sample: {"user_id":108613511,"enrolled_at":"2024-07-20T14:42:16Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:45.355418Z ? manualSync: No user name found for user_id 108613511, user object: undefined
+2026-06-17T11:17:45.384362Z ? manualSync: Processing course: 5S Learning Course (ID: 2859803)
+2026-06-17T11:17:45.487763Z ? manualSync:   Found 3 enrollments for course 2859803
+2026-06-17T11:17:45.487823Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:45.487826Z ? manualSync:   'user_id',
+2026-06-17T11:17:45.487829Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:45.487832Z ? manualSync:   'completed_at',
+2026-06-17T11:17:45.487835Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:45.487837Z ? manualSync:   'expires_at'
+2026-06-17T11:17:45.487840Z ? manualSync: ]
+2026-06-17T11:17:45.487861Z ? manualSync: Enrollment sample: {"user_id":122237035,"enrolled_at":"2025-09-13T20:01:15Z","completed_at":null,"percent_complete":45,"expires_at":null}
+2026-06-17T11:17:45.487890Z ? manualSync: No user name found for user_id 122237035, user object: undefined
+2026-06-17T11:17:45.513426Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:45.513441Z ? manualSync:   'user_id',
+2026-06-17T11:17:45.513445Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:45.513448Z ? manualSync:   'completed_at',
+2026-06-17T11:17:45.513451Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:45.513455Z ? manualSync:   'expires_at'
+2026-06-17T11:17:45.513458Z ? manualSync: ]
+2026-06-17T11:17:45.513461Z ? manualSync: Enrollment sample: {"user_id":122229669,"enrolled_at":"2025-09-13T11:16:14Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:45.513483Z ? manualSync: No user name found for user_id 122229669, user object: undefined
+2026-06-17T11:17:45.550417Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:45.550429Z ? manualSync:   'user_id',
+2026-06-17T11:17:45.550433Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:45.550437Z ? manualSync:   'completed_at',
+2026-06-17T11:17:45.550441Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:45.550444Z ? manualSync:   'expires_at'
+2026-06-17T11:17:45.550448Z ? manualSync: ]
+2026-06-17T11:17:45.550453Z ? manualSync: Enrollment sample: {"user_id":122071879,"enrolled_at":"2025-09-07T13:14:59Z","completed_at":null,"percent_complete":55,"expires_at":null}
+2026-06-17T11:17:45.550478Z ? manualSync: No user name found for user_id 122071879, user object: undefined
+2026-06-17T11:17:45.609268Z ? manualSync: Processing course: TPM Fundamentals (ID: 2862081)
+2026-06-17T11:17:45.714057Z ? manualSync:   Found 3 enrollments for course 2862081
+2026-06-17T11:17:45.714155Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:45.714159Z ? manualSync:   'user_id',
+2026-06-17T11:17:45.714163Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:45.714168Z ? manualSync:   'completed_at',
+2026-06-17T11:17:45.714174Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:45.714178Z ? manualSync:   'expires_at'
+2026-06-17T11:17:45.714182Z ? manualSync: ]
+2026-06-17T11:17:45.714188Z ? manualSync: Enrollment sample: {"user_id":122237035,"enrolled_at":"2025-09-13T20:01:15Z","completed_at":null,"percent_complete":25,"expires_at":null}
+2026-06-17T11:17:45.714214Z ? manualSync: No user name found for user_id 122237035, user object: undefined
+2026-06-17T11:17:45.768202Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:45.768215Z ? manualSync:   'user_id',
+2026-06-17T11:17:45.768219Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:45.768223Z ? manualSync:   'completed_at',
+2026-06-17T11:17:45.768226Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:45.768230Z ? manualSync:   'expires_at'
+2026-06-17T11:17:45.768235Z ? manualSync: ]
+2026-06-17T11:17:45.768763Z ? manualSync: Enrollment sample: {"user_id":122229669,"enrolled_at":"2025-09-13T11:16:14Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:45.769260Z ? manualSync: No user name found for user_id 122229669, user object: undefined
+2026-06-17T11:17:45.818241Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:45.818258Z ? manualSync:   'user_id',
+2026-06-17T11:17:45.818262Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:45.818265Z ? manualSync:   'completed_at',
+2026-06-17T11:17:45.818269Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:45.818273Z ? manualSync:   'expires_at'
+2026-06-17T11:17:45.818276Z ? manualSync: ]
+2026-06-17T11:17:45.818280Z ? manualSync: Enrollment sample: {"user_id":122071879,"enrolled_at":"2025-09-13T03:27:23Z","completed_at":null,"percent_complete":45,"expires_at":null}
+2026-06-17T11:17:45.818620Z ? manualSync: No user name found for user_id 122071879, user object: undefined
+2026-06-17T11:17:45.864734Z ? manualSync: Processing course: Business Process Mapping Fundamentals (ID: 2989906)
+2026-06-17T11:17:46.073854Z ? manualSync:   Found 0 enrollments for course 2989906
+2026-06-17T11:17:46.073873Z ? manualSync: Processing course: Business Process Management  (ID: 2872795)
+2026-06-17T11:17:46.209841Z ? manualSync:   Found 25 enrollments for course 2872795
+2026-06-17T11:17:46.209937Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:46.209941Z ? manualSync:   'user_id',
+2026-06-17T11:17:46.209945Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:46.209949Z ? manualSync:   'completed_at',
+2026-06-17T11:17:46.209952Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:46.209956Z ? manualSync:   'expires_at'
+2026-06-17T11:17:46.209959Z ? manualSync: ]
+2026-06-17T11:17:46.209973Z ? manualSync: Enrollment sample: {"user_id":128818235,"enrolled_at":"2026-06-02T14:47:29Z","completed_at":null,"percent_complete":0,"expires_at":"2026-07-02T14:47:29Z"}
+2026-06-17T11:17:46.210001Z ? manualSync: No user name found for user_id 128818235, user object: undefined
+2026-06-17T11:17:46.283636Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:46.283650Z ? manualSync:   'user_id',
+2026-06-17T11:17:46.283653Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:46.283656Z ? manualSync:   'completed_at',
+2026-06-17T11:17:46.283659Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:46.283662Z ? manualSync:   'expires_at'
+2026-06-17T11:17:46.283665Z ? manualSync: ]
+2026-06-17T11:17:46.283669Z ? manualSync: Enrollment sample: {"user_id":128960740,"enrolled_at":"2026-05-31T06:44:13Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:46.283693Z ? manualSync: No user name found for user_id 128960740, user object: undefined
+2026-06-17T11:17:46.311179Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:46.311196Z ? manualSync:   'user_id',
+2026-06-17T11:17:46.311200Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:46.311203Z ? manualSync:   'completed_at',
+2026-06-17T11:17:46.311208Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:46.311212Z ? manualSync:   'expires_at'
+2026-06-17T11:17:46.311215Z ? manualSync: ]
+2026-06-17T11:17:46.311219Z ? manualSync: Enrollment sample: {"user_id":128953048,"enrolled_at":"2026-05-29T17:53:38Z","completed_at":null,"percent_complete":28,"expires_at":null}
+2026-06-17T11:17:46.311244Z ? manualSync: No user name found for user_id 128953048, user object: undefined
+2026-06-17T11:17:46.363750Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:46.363769Z ? manualSync:   'user_id',
+2026-06-17T11:17:46.363773Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:46.363777Z ? manualSync:   'completed_at',
+2026-06-17T11:17:46.363781Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:46.363785Z ? manualSync:   'expires_at'
+2026-06-17T11:17:46.363789Z ? manualSync: ]
+2026-06-17T11:17:46.363794Z ? manualSync: Enrollment sample: {"user_id":128941246,"enrolled_at":"2026-05-28T20:19:42Z","completed_at":null,"percent_complete":46,"expires_at":null}
+2026-06-17T11:17:46.363798Z ? manualSync: No user name found for user_id 128941246, user object: undefined
+2026-06-17T11:17:46.444413Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:46.444425Z ? manualSync:   'user_id',
+2026-06-17T11:17:46.444429Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:46.444432Z ? manualSync:   'completed_at',
+2026-06-17T11:17:46.444436Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:46.444439Z ? manualSync:   'expires_at'
+2026-06-17T11:17:46.444443Z ? manualSync: ]
+2026-06-17T11:17:46.444459Z ? manualSync: Enrollment sample: {"user_id":128916700,"enrolled_at":"2026-05-27T16:38:42Z","completed_at":null,"percent_complete":7,"expires_at":null}
+2026-06-17T11:17:46.444486Z ? manualSync: No user name found for user_id 128916700, user object: undefined
+2026-06-17T11:17:46.488123Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:46.488135Z ? manualSync:   'user_id',
+2026-06-17T11:17:46.488138Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:46.488141Z ? manualSync:   'completed_at',
+2026-06-17T11:17:46.488144Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:46.488147Z ? manualSync:   'expires_at'
+2026-06-17T11:17:46.488150Z ? manualSync: ]
+2026-06-17T11:17:46.488153Z ? manualSync: Enrollment sample: {"user_id":128911402,"enrolled_at":"2026-05-27T10:11:01Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:46.488157Z ? manualSync: No user name found for user_id 128911402, user object: undefined
+2026-06-17T11:17:46.527845Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:46.527861Z ? manualSync:   'user_id',
+2026-06-17T11:17:46.527865Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:46.527868Z ? manualSync:   'completed_at',
+2026-06-17T11:17:46.527872Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:46.527876Z ? manualSync:   'expires_at'
+2026-06-17T11:17:46.527879Z ? manualSync: ]
+2026-06-17T11:17:46.527896Z ? manualSync: Enrollment sample: {"user_id":128877927,"enrolled_at":"2026-05-25T14:55:46Z","completed_at":null,"percent_complete":22,"expires_at":null}
+2026-06-17T11:17:46.527918Z ? manualSync: No user name found for user_id 128877927, user object: undefined
+2026-06-17T11:17:46.586789Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:46.586806Z ? manualSync:   'user_id',
+2026-06-17T11:17:46.586811Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:46.586818Z ? manualSync:   'completed_at',
+2026-06-17T11:17:46.586823Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:46.586828Z ? manualSync:   'expires_at'
+2026-06-17T11:17:46.586832Z ? manualSync: ]
+2026-06-17T11:17:46.586838Z ? manualSync: Enrollment sample: {"user_id":122229669,"enrolled_at":"2026-05-24T04:18:38Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:46.586858Z ? manualSync: No user name found for user_id 122229669, user object: undefined
+2026-06-17T11:17:46.640158Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:46.640175Z ? manualSync:   'user_id',
+2026-06-17T11:17:46.640179Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:46.640182Z ? manualSync:   'completed_at',
+2026-06-17T11:17:46.640186Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:46.640190Z ? manualSync:   'expires_at'
+2026-06-17T11:17:46.640194Z ? manualSync: ]
+2026-06-17T11:17:46.640199Z ? manualSync: Enrollment sample: {"user_id":128858300,"enrolled_at":"2026-05-23T23:44:02Z","completed_at":null,"percent_complete":59,"expires_at":null}
+2026-06-17T11:17:46.640230Z ? manualSync: No user name found for user_id 128858300, user object: undefined
+2026-06-17T11:17:46.664901Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:46.664917Z ? manualSync:   'user_id',
+2026-06-17T11:17:46.664922Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:46.664928Z ? manualSync:   'completed_at',
+2026-06-17T11:17:46.664934Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:46.664939Z ? manualSync:   'expires_at'
+2026-06-17T11:17:46.664945Z ? manualSync: ]
+2026-06-17T11:17:46.664966Z ? manualSync: Enrollment sample: {"user_id":118125792,"enrolled_at":"2026-05-06T22:28:59Z","completed_at":null,"percent_complete":89,"expires_at":null}
+2026-06-17T11:17:46.664984Z ? manualSync: No user name found for user_id 118125792, user object: undefined
+2026-06-17T11:17:46.725915Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:46.725931Z ? manualSync:   'user_id',
+2026-06-17T11:17:46.725935Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:46.725939Z ? manualSync:   'completed_at',
+2026-06-17T11:17:46.725947Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:46.725951Z ? manualSync:   'expires_at'
+2026-06-17T11:17:46.725956Z ? manualSync: ]
+2026-06-17T11:17:46.725960Z ? manualSync: Enrollment sample: {"user_id":128308321,"enrolled_at":"2026-04-22T13:04:02Z","completed_at":"2026-05-12T15:57:38Z","percent_complete":100,"expires_at":null}
+2026-06-17T11:17:46.725965Z ? manualSync: No user name found for user_id 128308321, user object: undefined
+2026-06-17T11:17:46.755635Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:46.755656Z ? manualSync:   'user_id',
+2026-06-17T11:17:46.755661Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:46.755666Z ? manualSync:   'completed_at',
+2026-06-17T11:17:46.755671Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:46.755675Z ? manualSync:   'expires_at'
+2026-06-17T11:17:46.755679Z ? manualSync: ]
+2026-06-17T11:17:46.755686Z ? manualSync: Enrollment sample: {"user_id":125468136,"enrolled_at":"2026-04-17T14:13:58Z","completed_at":"2026-03-30T14:43:23Z","percent_complete":100,"expires_at":null}
+2026-06-17T11:17:46.755692Z ? manualSync: No user name found for user_id 125468136, user object: undefined
+2026-06-17T11:17:46.792204Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:46.792221Z ? manualSync:   'user_id',
+2026-06-17T11:17:46.792225Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:46.792228Z ? manualSync:   'completed_at',
+2026-06-17T11:17:46.792232Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:46.792235Z ? manualSync:   'expires_at'
+2026-06-17T11:17:46.792238Z ? manualSync: ]
+2026-06-17T11:17:46.792243Z ? manualSync: Enrollment sample: {"user_id":104002146,"enrolled_at":"2026-04-16T12:09:43Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:46.792250Z ? manualSync: No user name found for user_id 104002146, user object: undefined
+2026-06-17T11:17:46.837464Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:46.837483Z ? manualSync:   'user_id',
+2026-06-17T11:17:46.837489Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:46.837494Z ? manualSync:   'completed_at',
+2026-06-17T11:17:46.837501Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:46.837506Z ? manualSync:   'expires_at'
+2026-06-17T11:17:46.837512Z ? manualSync: ]
+2026-06-17T11:17:46.837519Z ? manualSync: Enrollment sample: {"user_id":128190495,"enrolled_at":"2026-04-16T12:02:48Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:46.837528Z ? manualSync: No user name found for user_id 128190495, user object: undefined
+2026-06-17T11:17:46.874017Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:46.874032Z ? manualSync:   'user_id',
+2026-06-17T11:17:46.874038Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:46.874043Z ? manualSync:   'completed_at',
+2026-06-17T11:17:46.874048Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:46.874055Z ? manualSync:   'expires_at'
+2026-06-17T11:17:46.874060Z ? manualSync: ]
+2026-06-17T11:17:46.874070Z ? manualSync: Enrollment sample: {"user_id":118125792,"enrolled_at":"2026-04-12T08:47:18Z","completed_at":null,"percent_complete":89,"expires_at":null}
+2026-06-17T11:17:46.874076Z ? manualSync: No user name found for user_id 118125792, user object: undefined
+2026-06-17T11:17:46.931055Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:46.931075Z ? manualSync:   'user_id',
+2026-06-17T11:17:46.931079Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:46.931083Z ? manualSync:   'completed_at',
+2026-06-17T11:17:46.931088Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:46.931092Z ? manualSync:   'expires_at'
+2026-06-17T11:17:46.931096Z ? manualSync: ]
+2026-06-17T11:17:46.931101Z ? manualSync: Enrollment sample: {"user_id":118125792,"enrolled_at":"2026-04-09T12:59:37Z","completed_at":null,"percent_complete":89,"expires_at":null}
+2026-06-17T11:17:46.931106Z ? manualSync: No user name found for user_id 118125792, user object: undefined
+2026-06-17T11:17:46.967070Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:46.967087Z ? manualSync:   'user_id',
+2026-06-17T11:17:46.967090Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:46.967094Z ? manualSync:   'completed_at',
+2026-06-17T11:17:46.967098Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:46.967101Z ? manualSync:   'expires_at'
+2026-06-17T11:17:46.967104Z ? manualSync: ]
+2026-06-17T11:17:46.967109Z ? manualSync: Enrollment sample: {"user_id":118125792,"enrolled_at":"2026-03-31T21:59:57Z","completed_at":null,"percent_complete":89,"expires_at":null}
+2026-06-17T11:17:46.967113Z ? manualSync: No user name found for user_id 118125792, user object: undefined
+2026-06-17T11:17:47.026040Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:47.026055Z ? manualSync:   'user_id',
+2026-06-17T11:17:47.026058Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:47.026061Z ? manualSync:   'completed_at',
+2026-06-17T11:17:47.026065Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:47.026068Z ? manualSync:   'expires_at'
+2026-06-17T11:17:47.026072Z ? manualSync: ]
+2026-06-17T11:17:47.026127Z ? manualSync: Enrollment sample: {"user_id":127891015,"enrolled_at":"2026-03-31T15:13:59Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:47.026154Z ? manualSync: No user name found for user_id 127891015, user object: undefined
+2026-06-17T11:17:47.054028Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:47.054041Z ? manualSync:   'user_id',
+2026-06-17T11:17:47.054044Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:47.054048Z ? manualSync:   'completed_at',
+2026-06-17T11:17:47.054053Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:47.054056Z ? manualSync:   'expires_at'
+2026-06-17T11:17:47.054059Z ? manualSync: ]
+2026-06-17T11:17:47.054099Z ? manualSync: Enrollment sample: {"user_id":127662234,"enrolled_at":"2026-03-18T20:45:26Z","completed_at":null,"percent_complete":37,"expires_at":null}
+2026-06-17T11:17:47.054131Z ? manualSync: No user name found for user_id 127662234, user object: undefined
+2026-06-17T11:17:47.098541Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:47.098557Z ? manualSync:   'user_id',
+2026-06-17T11:17:47.098561Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:47.098565Z ? manualSync:   'completed_at',
+2026-06-17T11:17:47.098569Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:47.098573Z ? manualSync:   'expires_at'
+2026-06-17T11:17:47.098577Z ? manualSync: ]
+2026-06-17T11:17:47.098582Z ? manualSync: Enrollment sample: {"user_id":126810848,"enrolled_at":"2026-02-20T12:20:54Z","completed_at":null,"percent_complete":26,"expires_at":null}
+2026-06-17T11:17:47.098586Z ? manualSync: No user name found for user_id 126810848, user object: undefined
+2026-06-17T11:17:47.134868Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:47.134882Z ? manualSync:   'user_id',
+2026-06-17T11:17:47.134886Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:47.134890Z ? manualSync:   'completed_at',
+2026-06-17T11:17:47.134894Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:47.134897Z ? manualSync:   'expires_at'
+2026-06-17T11:17:47.134901Z ? manualSync: ]
+2026-06-17T11:17:47.134906Z ? manualSync: Enrollment sample: {"user_id":126771522,"enrolled_at":"2026-02-18T14:25:53Z","completed_at":null,"percent_complete":89,"expires_at":null}
+2026-06-17T11:17:47.134963Z ? manualSync: No user name found for user_id 126771522, user object: undefined
+2026-06-17T11:17:47.192053Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:47.192067Z ? manualSync:   'user_id',
+2026-06-17T11:17:47.192070Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:47.192073Z ? manualSync:   'completed_at',
+2026-06-17T11:17:47.192076Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:47.192080Z ? manualSync:   'expires_at'
+2026-06-17T11:17:47.192083Z ? manualSync: ]
+2026-06-17T11:17:47.192086Z ? manualSync: Enrollment sample: {"user_id":126736536,"enrolled_at":"2026-02-17T13:27:15Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:47.192102Z ? manualSync: No user name found for user_id 126736536, user object: undefined
+2026-06-17T11:17:47.224261Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:47.224273Z ? manualSync:   'user_id',
+2026-06-17T11:17:47.224277Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:47.224281Z ? manualSync:   'completed_at',
+2026-06-17T11:17:47.224284Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:47.224288Z ? manualSync:   'expires_at'
+2026-06-17T11:17:47.224291Z ? manualSync: ]
+2026-06-17T11:17:47.224296Z ? manualSync: Enrollment sample: {"user_id":126736015,"enrolled_at":"2026-02-17T12:54:10Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:47.224316Z ? manualSync: No user name found for user_id 126736015, user object: undefined
+2026-06-17T11:17:47.263783Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:47.263795Z ? manualSync:   'user_id',
+2026-06-17T11:17:47.263798Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:47.263801Z ? manualSync:   'completed_at',
+2026-06-17T11:17:47.263804Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:47.263807Z ? manualSync:   'expires_at'
+2026-06-17T11:17:47.263809Z ? manualSync: ]
+2026-06-17T11:17:47.263813Z ? manualSync: Enrollment sample: {"user_id":125921824,"enrolled_at":"2026-01-12T09:55:53Z","completed_at":null,"percent_complete":0,"expires_at":null}
+2026-06-17T11:17:47.263843Z ? manualSync: No user name found for user_id 125921824, user object: undefined
+2026-06-17T11:17:47.297035Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:47.297047Z ? manualSync:   'user_id',
+2026-06-17T11:17:47.297050Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:47.297053Z ? manualSync:   'completed_at',
+2026-06-17T11:17:47.297056Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:47.297058Z ? manualSync:   'expires_at'
+2026-06-17T11:17:47.297061Z ? manualSync: ]
+2026-06-17T11:17:47.297065Z ? manualSync: Enrollment sample: {"user_id":125828202,"enrolled_at":"2026-01-07T21:53:34Z","completed_at":null,"percent_complete":52,"expires_at":null}
+2026-06-17T11:17:47.297104Z ? manualSync: No user name found for user_id 125828202, user object: undefined
+2026-06-17T11:17:47.323175Z ? manualSync: Processing course: Biological Outbreak Management, Assessment, and Support (BIOMASS) (ID: 2897487)
+2026-06-17T11:17:47.425340Z ? manualSync:   Found 1 enrollments for course 2897487
+2026-06-17T11:17:47.425422Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:47.425426Z ? manualSync:   'user_id',
+2026-06-17T11:17:47.425430Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:47.425433Z ? manualSync:   'completed_at',
+2026-06-17T11:17:47.425437Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:47.425440Z ? manualSync:   'expires_at'
+2026-06-17T11:17:47.425443Z ? manualSync: ]
+2026-06-17T11:17:47.425464Z ? manualSync: Enrollment sample: {"user_id":123339446,"enrolled_at":"2025-10-31T12:56:50Z","completed_at":"2025-11-01T08:02:37Z","percent_complete":100,"expires_at":null}
+2026-06-17T11:17:47.425523Z ? manualSync: No user name found for user_id 123339446, user object: undefined
+2026-06-17T11:17:47.456464Z ? manualSync: Processing course: Genba Ikigai Foundations for Lean Leaders (ID: 2959484)
+2026-06-17T11:17:47.569182Z ? manualSync:   Found 3 enrollments for course 2959484
+2026-06-17T11:17:47.569264Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:47.569268Z ? manualSync:   'user_id',
+2026-06-17T11:17:47.569270Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:47.569273Z ? manualSync:   'completed_at',
+2026-06-17T11:17:47.569277Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:47.569280Z ? manualSync:   'expires_at'
+2026-06-17T11:17:47.569289Z ? manualSync: ]
+2026-06-17T11:17:47.569293Z ? manualSync: Enrollment sample: {"user_id":127739533,"enrolled_at":"2026-04-26T10:04:46Z","completed_at":"2026-05-08T08:42:15Z","percent_complete":67,"expires_at":null}
+2026-06-17T11:17:47.569332Z ? manualSync: No user name found for user_id 127739533, user object: undefined
+2026-06-17T11:17:47.605111Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:47.605125Z ? manualSync:   'user_id',
+2026-06-17T11:17:47.605129Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:47.605132Z ? manualSync:   'completed_at',
+2026-06-17T11:17:47.605136Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:47.605139Z ? manualSync:   'expires_at'
+2026-06-17T11:17:47.605142Z ? manualSync: ]
+2026-06-17T11:17:47.605147Z ? manualSync: Enrollment sample: {"user_id":128371535,"enrolled_at":"2026-04-25T23:13:09Z","completed_at":null,"percent_complete":39,"expires_at":null}
+2026-06-17T11:17:47.605189Z ? manualSync: No user name found for user_id 128371535, user object: undefined
+2026-06-17T11:17:47.650076Z ? manualSync: Enrollment object keys: [
+2026-06-17T11:17:47.650091Z ? manualSync:   'user_id',
+2026-06-17T11:17:47.650094Z ? manualSync:   'enrolled_at',
+2026-06-17T11:17:47.650097Z ? manualSync:   'completed_at',
+2026-06-17T11:17:47.650101Z ? manualSync:   'percent_complete',
+2026-06-17T11:17:47.650104Z ? manualSync:   'expires_at'
+2026-06-17T11:17:47.650107Z ? manualSync: ]
+2026-06-17T11:17:47.650111Z ? manualSync: Enrollment sample: {"user_id":127771600,"enrolled_at":"2026-03-24T21:18:52Z","completed_at":null,"percent_complete":30,"expires_at":null}
+2026-06-17T11:17:47.650150Z ? manualSync: No user name found for user_id 127771600, user object: undefined
+2026-06-17T11:17:47.675383Z ? manualSync: Sync complete: 11 courses, 160 total enrollments
+2026-06-17T11:17:53.352378Z ? manualSync: Processing 144 enrollments for aggregation
+2026-06-17T11:17:56.152701Z ? manualSync: Overview data aggregated successfully
+2026-06-17T11:17:56.654967Z ? manualSync: Processing 144 enrollments for course aggregation
+2026-06-17T11:17:56.655224Z ? manualSync: Found 10 unique courses
+2026-06-17T11:17:57.168797Z ? manualSync: Created course document: 2477525 - Data-Driven Problem Solving: A3 Thinking & the 7 QC Tools
+2026-06-17T11:17:57.193385Z ? manualSync: Created course document: 2481605 - Value Stream Mapping | The Ultimate Guide
+2026-06-17T11:17:57.219203Z ? manualSync: Created course document: 2484211 - Data-Driven Problem Solving: A3 Thinking & the 7 QC Tools (Arabic) 
+2026-06-17T11:17:57.244744Z ? manualSync: Created course document: 2490283 - Toyota Production System and Lean Fundamentals
+2026-06-17T11:17:57.271032Z ? manualSync: Created course document: 2492896 - (Arabic) Lean Six Sigma Yellow Belt - IASSC
+2026-06-17T11:17:57.352597Z ? manualSync: Created course document: 2859803 - 5S Learning Course
+2026-06-17T11:17:57.386378Z ? manualSync: Created course document: 2862081 - TPM Fundamentals
+2026-06-17T11:17:57.429664Z ? manualSync: Created course document: 2872795 - Business Process Management 
+2026-06-17T11:17:57.481101Z ? manualSync: Created course document: 2897487 - Biological Outbreak Management, Assessment, and Support (BIOMASS)
+2026-06-17T11:17:57.507673Z ? manualSync: Created course document: 2959484 - Genba Ikigai Foundations for Lean Leaders
+2026-06-17T11:17:57.507686Z ? manualSync: Course data aggregated: 10 courses
+2026-06-17T11:17:57.511382077Z D manualSync: Function execution took 26144 ms, finished with status code: 200

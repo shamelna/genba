@@ -1,5 +1,4 @@
 import React, { useState, useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
 import { useAuth } from '../contexts/AuthContext';
 import {
   getPracticeByIndex,
@@ -26,14 +25,13 @@ function PracticeTextarea({ value, onChange, placeholder }) {
 }
 
 export default function DailyPracticeCard() {
-  const navigate = useNavigate();
   const { currentUser } = useAuth();
 
   const [practice, setPractice] = useState(null);
   const [practiceIndex, setPracticeIndex] = useState(0);
   const [expanded, setExpanded] = useState(false);
   const [completedToday, setCompletedToday] = useState(false);
-  const [journaledToday, setJournaledToday] = useState(false);
+  const [, setJournaledToday] = useState(false);
   const [showJournalInput, setShowJournalInput] = useState(false);
   const [reflectionText, setReflectionText] = useState('');
   const [saving, setSaving] = useState(false);
