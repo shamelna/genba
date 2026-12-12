@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Genba Ikigai Foundations — Pilot Feedback</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy:  #0F172A;
+      --slate: #1E293B;
+      --amber: #F59E0B;
+      --gold:  #FCD34D;
+      --white: #FFFFFF;
+      --light: #CBD5E1;
+      --gray:  #94A3B8;
+      --muted: #64748B;
+      --r:     6px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--navy);
+      color: var(--white);
+      font-family: 'DM Sans', Arial, Helvetica, sans-serif;
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+
+    /* ── BARS ────────────────────────────────── */
+    .top-bar { height: 6px; background: var(--amber); }
+    .bot-bar { height: 4px; background: var(--amber); }
+
+    /* ── HEADER ──────────────────────────────── */
+    header {
+      background: var(--slate);
+      border-bottom: 1px solid var(--amber);
+      padding: 20px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .header-brand .eyebrow {
+      color: var(--gold);
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    .header-brand h1 {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 19px;
+      font-weight: 400;
+      color: var(--white);
+    }
+    .header-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+    .header-author .author-text { text-align: right; }
+    .header-author strong { display: block; font-size: 13px; font-weight: 600; color: var(--white); }
+    .header-author span { display: block; font-size: 11px; color: var(--gray); line-height: 1.5; }
+    .author-avatar {
+      width: 48px; height: 48px;
+      border-radius: 50%;
+      border: 2px solid var(--amber);
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    /* ── PROGRESS ─────────────────────────────── */
+    .progress-wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 28px 40px 0;
+    }
+    .progress-track { height: 3px; background: var(--slate); border-radius: 2px; }
+    .progress-fill {
+      height: 3px; background: var(--amber);
+      border-radius: 2px; transition: width 0.4s ease; width: 0%;
+    }
+    .progress-labels {
+      display: flex; justify-content: space-between; margin-top: 8px;
+    }
+    .progress-labels span {
+      font-size: 11px; letter-spacing: 1.5px;
+      text-transform: uppercase; color: var(--muted); transition: color 0.3s;
+    }
+    .progress-labels span.active { color: var(--amber); }
+
+    /* ── INTRO PANEL ─────────────────────────── */
+    .intro-panel {
+      max-width: 720px; margin: 0 auto;
+      padding: 24px 40px 0;
+    }
+    .intro-card {
+      background: var(--slate);
+      border-left: 3px solid var(--amber);
+      border-radius: 0 var(--r) var(--r) 0;
+      padding: 18px 20px;
+    }
+    .intro-card p {
+      font-size: 14px; color: var(--light); line-height: 1.75;
+    }
+
+    /* ── MAIN ────────────────────────────────── */
+    main { max-width: 720px; margin: 0 auto; padding: 0 40px 48px; }
+
+    /* ── STEPS ───────────────────────────────── */
+    .step { display: none; }
+    .step.active { display: block; animation: fadeUp 0.25s ease both; }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(8px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .step-header { padding: 28px 0 20px; }
+    .step-header .eyebrow {
+      color: var(--amber); font-size: 11px;
+      letter-spacing: 2px; text-transform: uppercase; margin-bottom: 8px;
+    }
+    .step-header h2 {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 24px; font-weight: 400; color: var(--white); line-height: 1.35;
+    }
+
+    /* ── CARDS ───────────────────────────────── */
+    .card {
+      background: var(--slate);
+      border-radius: var(--r);
+      padding: 24px;
+      margin-bottom: 14px;
+    }
+    .card.accent {
+      background: rgba(245,158,11,0.06);
+      border: 1px solid rgba(245,158,11,0.25);
+    }
+    .divider { height: 1px; background: rgba(255,255,255,0.08); margin: 18px 0; }
+
+    /* ── FIELDS ──────────────────────────────── */
+    .field { margin-bottom: 20px; }
+    .field:last-child { margin-bottom: 0; }
+    label.lbl {
+      display: block; font-size: 14px; font-weight: 500;
+      color: var(--white); margin-bottom: 8px;
+    }
+    label.lbl .opt { color: var(--muted); font-weight: 400; }
+    label.lbl .sub { display: block; font-size: 12px; color: var(--gray); margin-top: 2px; font-weight: 400; }
+
+    textarea, input[type="text"], input[type="email"], input[type="number"] {
+      width: 100%;
+      background: var(--navy);
+      border: 1px solid var(--muted);
+      border-radius: var(--r);
+      color: var(--white);
+      font-family: 'DM Sans', Arial, sans-serif;
+      font-size: 14px;
+      padding: 12px 14px;
+      transition: border-color 0.2s;
+      outline: none;
+      line-height: 1.6;
+    }
+    textarea:focus, input[type="text"]:focus,
+    input[type="email"]:focus, input[type="number"]:focus {
+      border-color: var(--amber);
+    }
+    textarea { resize: vertical; min-height: 88px; }
+    input.narrow { max-width: 120px; }
+
+    /* ── NAME FIELD ──────────────────────────── */
+    .name-wrap {
+      background: var(--slate);
+      border-radius: var(--r);
+      padding: 20px 24px;
+      margin-bottom: 14px;
+      border-left: 3px solid var(--amber);
+      border-radius: 0 var(--r) var(--r) 0;
+    }
+
+    /* ── RATING ──────────────────────────────── */
+    .rating-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-top: 6px; }
+    .star-btn {
+      width: 44px; height: 44px; border-radius: var(--r);
+      background: var(--navy); border: 1px solid var(--muted);
+      color: var(--gray); font-size: 14px; font-weight: 600;
+      cursor: pointer; display: flex; align-items: center; justify-content: center;
+      transition: all 0.15s; font-family: 'DM Sans', Arial, sans-serif;
+    }
+    .star-btn:hover, .star-btn.sel {
+      background: var(--amber); border-color: var(--amber); color: var(--navy);
+    }
+    .rating-hint { font-size: 12px; color: var(--gray); margin-left: 4px; }
+
+    /* ── RADIO ───────────────────────────────── */
+    .radio-group { display: flex; flex-direction: column; gap: 8px; margin-top: 6px; }
+    .radio-opt {
+      display: flex; align-items: flex-start; gap: 12px;
+      padding: 13px 14px;
+      background: var(--navy); border: 1px solid var(--muted);
+      border-radius: var(--r); cursor: pointer;
+      transition: border-color 0.2s, background 0.2s; user-select: none;
+    }
+    .radio-opt:hover { border-color: var(--amber); }
+    .radio-opt.sel {
+      border-color: var(--amber); background: rgba(245,158,11,0.06);
+    }
+    .dot {
+      width: 18px; height: 18px; flex-shrink: 0; border-radius: 50%;
+      border: 2px solid var(--muted); margin-top: 2px;
+      display: flex; align-items: center; justify-content: center;
+      transition: all 0.15s;
+    }
+    .radio-opt.sel .dot { border-color: var(--amber); background: var(--amber); }
+    .dot-inner {
+      width: 6px; height: 6px; background: var(--navy);
+      border-radius: 50%; display: none;
+    }
+    .radio-opt.sel .dot-inner { display: block; }
+    .radio-copy strong { display: block; font-size: 14px; color: var(--white); }
+    .radio-copy small { font-size: 12px; color: var(--gray); line-height: 1.5; }
+
+    /* ── CONDITIONALS ────────────────────────── */
+    .cond {
+      background: rgba(245,158,11,0.05);
+      border: 1px solid rgba(245,158,11,0.2);
+      border-radius: var(--r); padding: 16px;
+      margin-top: 10px; display: none;
+    }
+    .cond.show { display: block; animation: fadeUp 0.2s ease both; }
+    .cond .sub-lbl {
+      display: block; font-size: 13px; font-weight: 500;
+      color: var(--light); margin-bottom: 8px;
+    }
+    .cond .note { font-size: 12px; color: var(--gray); margin-top: 8px; }
+    .cond .note a { color: var(--amber); text-decoration: none; }
+    .cond + .cond-gap { margin-top: 6px; }
+
+    /* ── THANK YOU ───────────────────────────── */
+    #thanks {
+      display: none; text-align: center;
+      padding: 64px 40px 48px;
+      max-width: 720px; margin: 0 auto;
+      animation: fadeUp 0.3s ease both;
+    }
+    #thanks.active { display: block; }
+    .thanks-ring {
+      width: 76px; height: 76px; border-radius: 50%;
+      border: 2px solid var(--amber); background: rgba(245,158,11,0.08);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 32px; color: var(--amber);
+      margin: 0 auto 24px;
+    }
+    #thanks h2 {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 28px; font-weight: 400; margin-bottom: 14px;
+    }
+    #thanks .thanks-body {
+      font-size: 15px; color: var(--light);
+      line-height: 1.75; max-width: 440px; margin: 0 auto;
+    }
+    .thanks-sig {
+      margin-top: 36px;
+      display: flex; flex-direction: column;
+      align-items: center; gap: 10px;
+    }
+    .thanks-sig img {
+      width: 56px; height: 56px; border-radius: 50%;
+      border: 2px solid var(--amber); object-fit: cover;
+    }
+    .thanks-sig .sig-name { font-size: 14px; font-weight: 600; color: var(--white); }
+    .thanks-sig .sig-role { font-size: 12px; color: var(--gray); }
+    .thanks-close {
+      margin-top: 20px;
+      font-family: Georgia, 'Times New Roman', serif;
+      font-style: italic; font-size: 14px; color: var(--muted);
+    }
+
+    /* ── NAVIGATION ──────────────────────────── */
+    .form-nav {
+      display: flex; align-items: center;
+      justify-content: space-between;
+      padding: 20px 40px 0;
+      max-width: 720px; margin: 0 auto;
+    }
+    .btn-back {
+      background: transparent; border: 1px solid var(--muted);
+      color: var(--gray); padding: 12px 24px; border-radius: var(--r);
+      font-size: 14px; cursor: pointer;
+      font-family: 'DM Sans', Arial, sans-serif; transition: all 0.2s;
+    }
+    .btn-back:hover { border-color: var(--white); color: var(--white); }
+    .btn-next, .btn-submit {
+      background: var(--amber); border: none; color: var(--navy);
+      padding: 12px 32px; border-radius: var(--r);
+      font-size: 14px; font-weight: 600; cursor: pointer;
+      font-family: 'DM Sans', Arial, sans-serif; transition: background 0.2s;
+      letter-spacing: 0.2px;
+    }
+    .btn-submit { padding: 13px 40px; font-size: 15px; }
+    .btn-next:hover, .btn-submit:hover { background: var(--gold); }
+    .spacer { visibility: hidden; }
+
+    /* ── FOOTER ──────────────────────────────── */
+    footer {
+      text-align: center; padding: 20px 40px;
+      border-top: 1px solid var(--slate); margin-top: 8px;
+    }
+    footer p { font-size: 12px; color: var(--muted); line-height: 1.7; }
+
+    /* ── RESPONSIVE ──────────────────────────── */
+    @media (max-width: 600px) {
+      header { padding: 16px 20px; flex-direction: column; align-items: flex-start; }
+      .header-author { align-self: flex-end; }
+      .progress-wrap, .intro-panel, main, .form-nav, footer {
+        padding-left: 20px; padding-right: 20px;
+      }
+      .step-header h2 { font-size: 20px; }
+      .rating-hint { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="top-bar"></div>
+
+<header>
+  <div class="header-brand">
+    <div class="eyebrow">Genba Ikigai Foundations</div>
+    <h1>Pilot Feedback</h1>
+  </div>
+  <div class="header-author">
+    <div class="author-text">
+      <strong>Mark Forkun</strong>
+      <span>Lean-TPS Sensei &amp; Genba Coach<br>Author, <em>Genba Ikigai — Leading to Serve</em></span>
+    </div>
+    <img class="author-avatar"
+         src="https://genba.kaizenacademy.education/author-mark-forkun-portrait-5b5c9985.jpg"
+         alt="Mark Forkun">
+  </div>
+</header>
+
+<!-- PROGRESS -->
+<div class="progress-wrap" id="progressWrap">
+  <div class="progress-track">
+    <div class="progress-fill" id="progressFill"></div>
+  </div>
+  <div class="progress-labels">
+    <span id="pl1" class="active">Your experience</span>
+    <span id="pl2">Enrolment</span>
+    <span id="pl3">Testimonial</span>
+  </div>
+</div>
+
+<!-- INTRO CARD -->
+<div class="intro-panel" id="introPanel">
+  <div class="intro-card">
+    <p>Mark Forkun built these habits from forty-five years on the Genba. He designed this pilot to hear the truth — not a polished rating, but an honest read from leaders working in the real world. This form takes around 5 minutes. Every answer shapes what happens next.</p>
+  </div>
+</div>
+
+<main>
+
+  <!-- ══════════════════════════════════════════
+       STEP 1 — EXPERIENCE
+  ══════════════════════════════════════════ -->
+  <div class="step active" id="step1">
+
+    <div class="step-header">
+      <div class="eyebrow">Section 1 of 3</div>
+      <h2>Your experience of the programme</h2>
+    </div>
+
+    <!-- Name -->
+    <div class="name-wrap">
+      <label class="lbl" for="nameInput" style="margin-bottom:8px">Please enter your name</label>
+      <input type="text" id="nameInput" placeholder="Your full name">
+    </div>
+
+    <!-- Q1 Rating -->
+    <div class="card">
+      <div class="field">
+        <label class="lbl">
+          Q1. Overall, how would you rate your experience of the Genba Ikigai Foundations pilot?
+          <span class="sub">1 = not what I expected &nbsp;·&nbsp; 5 = exceeded expectations</span>
+        </label>
+        <div class="rating-row">
+          <button type="button" class="star-btn" data-v="1" onclick="rate(1)">1</button>
+          <button type="button" class="star-btn" data-v="2" onclick="rate(2)">2</button>
+          <button type="button" class="star-btn" data-v="3" onclick="rate(3)">3</button>
+          <button type="button" class="star-btn" data-v="4" onclick="rate(4)">4</button>
+          <button type="button" class="star-btn" data-v="5" onclick="rate(5)">5</button>
+          <span class="rating-hint" id="ratingHint"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Q2 Habit resonance -->
+    <div class="card">
+      <div class="field">
+        <label class="lbl" for="habitText">
+          Q2. Which of the 16 habits resonated most strongly with you, and why?
+        </label>
+        <textarea id="habitText" placeholder="Name the habit and describe briefly what it brought up for you..."></textarea>
+      </div>
+    </div>
+
+    <!-- Q3 Application -->
+    <div class="card">
+      <div class="field">
+        <label class="lbl">Q3. In the past two weeks, did you catch yourself applying any of the habits at work?</label>
+        <div class="radio-group" id="applyGroup">
+          <div class="radio-opt" onclick="pick('applyGroup',this,'applyDetail')">
+            <div class="dot"><div class="dot-inner"></div></div>
+            <div class="radio-copy"><strong>Yes — and I'd like to describe what happened</strong></div>
+          </div>
+          <div class="radio-opt" onclick="pick('applyGroup',this,'')">
+            <div class="dot"><div class="dot-inner"></div></div>
+            <div class="radio-copy"><strong>Yes — but I'm still working out how to apply them</strong></div>
+          </div>
+          <div class="radio-opt" onclick="pick('applyGroup',this,'')">
+            <div class="dot"><div class="dot-inner"></div></div>
+            <div class="radio-copy"><strong>Not yet — still processing</strong></div>
+          </div>
+          <div class="radio-opt" onclick="pick('applyGroup',this,'')">
+            <div class="dot"><div class="dot-inner"></div></div>
+            <div class="radio-copy"><strong>No</strong></div>
+          </div>
+        </div>
+        <div class="cond" id="applyDetail">
+          <label class="sub-lbl" for="applyStory">Describe what happened:</label>
+          <textarea id="applyStory" style="min-height:72px" placeholder="Briefly describe the situation and which habit you noticed..."></textarea>
+        </div>
+      </div>
+    </div>
+
+    <!-- Q4 Improve -->
+    <div class="card">
+      <div class="field">
+        <label class="lbl" for="improveText">Q4. What would you change, add, or improve about the programme?</label>
+        <textarea id="improveText" placeholder="Your honest view is more useful than a polite one..."></textarea>
+      </div>
+      <div class="divider"></div>
+      <div class="field">
+        <label class="lbl" for="gapText">
+          Q5. Was there a leadership challenge you expected the programme to address that wasn't covered?
+          <span class="opt">(optional)</span>
+        </label>
+        <textarea id="gapText" style="min-height:70px" placeholder="Any gap you noticed..."></textarea>
+      </div>
+    </div>
+
+  </div><!-- /step1 -->
+
+  <!-- ══════════════════════════════════════════
+       STEP 2 — ENROLMENT
+  ══════════════════════════════════════════ -->
+  <div class="step" id="step2">
+
+    <div class="step-header">
+      <div class="eyebrow">Section 2 of 3</div>
+      <h2>Enrolment interest</h2>
+    </div>
+
+    <!-- Q6 -->
+    <div class="card">
+      <div class="field">
+        <label class="lbl">Q6. Based on your experience of this pilot, are you interested in officially enrolling in Genba Ikigai Foundations?</label>
+        <div class="radio-group" id="enrolGroup">
+          <div class="radio-opt" onclick="enrolPick(this,'enrolIndividual')">
+            <div class="dot"><div class="dot-inner"></div></div>
+            <div class="radio-copy"><strong>Yes — I'd like to enrol individually</strong></div>
+          </div>
+          <div class="radio-opt" onclick="enrolPick(this,'enrolTeam')">
+            <div class="dot"><div class="dot-inner"></div></div>
+            <div class="radio-copy">
+              <strong>Yes — I'd like to discuss enrolling my team (up to 10 people)</strong>
+            </div>
+          </div>
+          <div class="radio-opt" onclick="enrolPick(this,'enrolCohort')">
+            <div class="dot"><div class="dot-inner"></div></div>
+            <div class="radio-copy">
+              <strong>Yes — I'm interested in a company or cohort option (10+ people)</strong>
+            </div>
+          </div>
+          <div class="radio-opt" onclick="enrolPick(this,'')">
+            <div class="dot"><div class="dot-inner"></div></div>
+            <div class="radio-copy"><strong>Not at this time</strong></div>
+          </div>
+        </div>
+
+        <!-- Q7 — team/cohort size (shown for team or cohort) -->
+        <div class="cond" id="enrolTeam">
+          <label class="sub-lbl" for="teamSize">Q7. Approximately how many people are you thinking of?</label>
+          <input type="number" id="teamSize" class="narrow" min="2" max="10" placeholder="e.g. 5">
+        </div>
+
+        <div class="cond" id="enrolCohort">
+          <label class="sub-lbl" for="cohortSize">Q7. Approximately how many people are you thinking of?</label>
+          <input type="number" id="cohortSize" class="narrow" min="10" placeholder="e.g. 25">
+        </div>
+
+        <div class="cond" id="enrolIndividual">
+        </div>
+    </div>
+
+  </div><!-- /step2 -->
+
+  <!-- ══════════════════════════════════════════
+       STEP 3 — TESTIMONIAL
+  ══════════════════════════════════════════ -->
+  <div class="step" id="step3">
+
+    <div class="step-header">
+      <div class="eyebrow">Section 3 of 3</div>
+      <h2>Your testimonial <span style="font-size:16px;color:var(--muted);font-family:'DM Sans',Arial,sans-serif">(optional)</span></h2>
+    </div>
+
+    <div class="card">
+      <div class="field">
+        <label class="lbl" for="testimonialText">
+          Write down your honest testimonial of your overall experience with the programme.
+          <span class="sub">Optional — share only what feels genuine to you.</span>
+        </label>
+        <textarea id="testimonialText" style="min-height:130px" placeholder="Your experience in your own words..."></textarea>
+      </div>
+    </div>
+
+    <!-- Closing quote -->
+    <div class="card accent">
+      <p style="font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:16px;color:var(--gold);line-height:1.75;margin-bottom:10px">
+        "Thank you. Mark reads these. Your honest answer is more useful than a polite one."
+      </p>
+      <p style="font-size:12px;color:var(--muted)">Genba Ikigai — Leading to Serve &nbsp;|&nbsp; Mark Forkun</p>
+    </div>
+
+    <!-- Submit nav inside step3 -->
+    <div style="display:flex;align-items:center;justify-content:space-between;padding-top:20px">
+      <button type="button" class="btn-back" onclick="goStep(2)">&#8592; Back</button>
+      <button type="button" class="btn-submit" onclick="submitForm()">Submit feedback</button>
+    </div>
+
+  </div><!-- /step3 -->
+
+</main>
+
+<!-- NAV — steps 1 & 2 -->
+<div class="form-nav" id="nav1">
+  <span class="spacer">placeholder</span>
+  <button type="button" class="btn-next" onclick="goStep(2)">Continue &#8594;</button>
+</div>
+
+<div class="form-nav" id="nav2" style="display:none">
+  <button type="button" class="btn-back" onclick="goStep(1)">&#8592; Back</button>
+  <button type="button" class="btn-next" onclick="goStep(3)">Continue &#8594;</button>
+</div>
+
+<!-- THANK YOU -->
+<div id="thanks">
+  <div class="thanks-ring">&#10003;</div>
+  <h2>Thank you.</h2>
+  <p class="thanks-body">Mark does not take your honesty lightly. Your feedback goes directly into shaping what comes next for the Genba Ikigai Foundations programme.</p>
+  <div class="thanks-sig">
+    <img src="https://genba.kaizenacademy.education/author-mark-forkun-portrait-5b5c9985.jpg" alt="Mark Forkun">
+    <span class="sig-name">Mark Forkun</span>
+    <span class="sig-role">Lean-TPS Sensei &amp; Genba Coach &nbsp;·&nbsp; Ahmed Radwan, Kaizen Academy</span>
+  </div>
+  <p class="thanks-close">Genba Ikigai — Leading to Serve | Mark Forkun</p>
+</div>
+
+<footer id="siteFooter">
+  <p>
+    Genba Ikigai — Leading to Serve &nbsp;|&nbsp; Mark Forkun<br>
+    This form is for pilot participants only. Responses are confidential.
+  </p>
+</footer>
+
+<div class="bot-bar"></div>
+
+<script>
+  /* ── STATE ───────────────────────────────── */
+  var cur = 1;
+  var ratingVal = 0;
+  var ratingHints = ['','Not what I expected','Below expectations','Met expectations','Above expectations','Exceeded expectations'];
+  var enrolCondIds = ['enrolIndividual','enrolTeam','enrolCohort'];
+
+  /* ── PROGRESS ────────────────────────────── */
+  function setProgress(n) {
+    var pct = { 1: 10, 2: 50, 3: 90 };
+    document.getElementById('progressFill').style.width = pct[n] + '%';
+    ['pl1','pl2','pl3'].forEach(function(id, i) {
+      document.getElementById(id).classList.toggle('active', i + 1 === n);
+    });
+  }
+
+  /* ── GO STEP ─────────────────────────────── */
+  function goStep(n) {
+    document.getElementById('step' + cur).classList.remove('active');
+    if (cur < 3) document.getElementById('nav' + cur).style.display = 'none';
+    cur = n;
+    document.getElementById('step' + cur).classList.add('active');
+    if (cur < 3) document.getElementById('nav' + cur).style.display = 'flex';
+    setProgress(cur);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  /* ── RATING ──────────────────────────────── */
+  function rate(v) {
+    ratingVal = v;
+    document.querySelectorAll('.star-btn').forEach(function(b) {
+      b.classList.toggle('sel', parseInt(b.dataset.v) <= v);
+    });
+    document.getElementById('ratingHint').textContent = ratingHints[v];
+  }
+
+  /* ── GENERIC RADIO PICK ──────────────────── */
+  function pick(groupId, el, condId) {
+    document.getElementById(groupId).querySelectorAll('.radio-opt').forEach(function(o) {
+      o.classList.remove('sel');
+    });
+    if (groupId === 'applyGroup') {
+      document.getElementById('applyDetail').classList.remove('show');
+    }
+    el.classList.add('sel');
+    if (condId) document.getElementById(condId).classList.add('show');
+  }
+
+  /* ── ENROLMENT PICK ──────────────────────── */
+  function enrolPick(el, condId) {
+    document.getElementById('enrolGroup').querySelectorAll('.radio-opt').forEach(function(o) {
+      o.classList.remove('sel');
+    });
+    enrolCondIds.forEach(function(id) {
+      document.getElementById(id).classList.remove('show');
+    });
+    el.classList.add('sel');
+    if (condId) document.getElementById(condId).classList.add('show');
+  }
+
+  /* ── SUBMIT ──────────────────────────────── */
+  function submitForm() {
+    /* Collect all form data — wire to Firebase Firestore here */
+    var data = {
+      name:          document.getElementById('nameInput').value,
+      rating:        ratingVal,
+      habitText:     document.getElementById('habitText').value,
+      applyStory:    document.getElementById('applyStory').value,
+      improveText:   document.getElementById('improveText').value,
+      gapText:       document.getElementById('gapText').value,
+      testimonial:   document.getElementById('testimonialText').value,
+      timestamp:     new Date().toISOString()
+    };
+
+    /*
+    ┌─────────────────────────────────────────────────────────────┐
+    │  TODO: Replace with Firebase Firestore write, e.g.:         │
+    │  db.collection('pilotFeedback').add(data)                   │
+    │    .then(() => showThanks())                                 │
+    │    .catch(err => console.error(err));                        │
+    │  return; // prevent showThanks() being called twice         │
+    └─────────────────────────────────────────────────────────────┘
+    */
+    console.log('Pilot feedback submitted:', data);
+    showThanks();
+  }
+
+  function showThanks() {
+    ['step3','progressWrap','introPanel','nav1','nav2','siteFooter'].forEach(function(id) {
+      var el = document.getElementById(id);
+      if (el) { el.style.display = 'none'; el.classList.remove('active'); }
+    });
+    document.getElementById('thanks').classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  /* ── INIT ────────────────────────────────── */
+  setProgress(1);
+</script>
+
+</body>
+</html>
