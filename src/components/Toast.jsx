@@ -61,7 +61,7 @@ export default function Toast({ message, type = 'success', duration, onDone }) {
     startTimer(remainingRef.current || 1);
   };
 
-  const accent = isError ? '#F87171' : '#4AB3A0';
+  const accent = isError ? '#F87171' : '#10B981';
 
   return (
     <div
@@ -69,7 +69,7 @@ export default function Toast({ message, type = 'success', duration, onDone }) {
       className={`gi-toast flex items-center gap-3 pl-3 pr-2 py-2.5 rounded-lg max-w-[calc(100vw-40px)]${leaving ? ' gi-toast-leaving' : ''}`}
       style={{
         background: 'rgba(22,34,46,0.97)',
-        border: '1px solid #2E4156',
+        border: '1px solid #1E293B',
         borderLeft: `3px solid ${accent}`,
         boxShadow: '0 8px 30px rgba(0,0,0,0.5)',
       }}
@@ -79,14 +79,14 @@ export default function Toast({ message, type = 'success', duration, onDone }) {
       <span style={{ fontSize: 15, color: accent }} aria-hidden="true">
         {isError ? '✕' : '✓'}
       </span>
-      <span className="text-sm font-medium" style={{ color: '#E8EFF5' }}>
+      <span className="text-sm font-medium" style={{ color: '#FFFFFF' }}>
         {message}
       </span>
       <button
         onClick={dismiss}
         aria-label="Dismiss notification"
         className="flex-shrink-0 w-7 h-7 flex items-center justify-center rounded-md text-xs transition-colors hover:bg-white/10"
-        style={{ color: '#7A9BB0' }}
+        style={{ color: '#94A3B8' }}
       >
         ✕
       </button>

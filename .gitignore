@@ -18,6 +18,9 @@ dist-ssr
 functions/.env
 functions/.env.*
 
+# Junction to OneDrive Foundation production corpus (not repo content)
+Foundation/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
@@ -28,3 +31,4 @@ functions/.env.*
 *.njsproj
 *.sln
 *.sw?
+/social-media/mark-reels/work/v1_archive/r04-the-end-of-day-question.gif

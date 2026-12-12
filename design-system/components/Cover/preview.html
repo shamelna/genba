@@ -1,0 +1,32 @@
+<!-- @dsCard height=340 -->
+<div class="cv">
+  <style>
+    .cv { position: relative; width: 960px; height: 340px; background: var(--deep); overflow: hidden; }
+    .cv svg { position: absolute; inset: 0; }
+    .cv .bar { fill: var(--amber); }
+    .cv .corner { fill: var(--gold); }
+    .cv .panel { fill: var(--overlay-panel); }
+    .cv .veil { fill: var(--overlay-veil); }
+    .cv .edge { fill: var(--amber); }
+    .cv .name { position: absolute; left: 48px; bottom: 76px; margin: 0; font: 700 96px/0.95 var(--font-display); color: var(--white); letter-spacing: -0.01em; }
+    .cv .tag { position: absolute; left: 50px; bottom: 44px; margin: 0; max-width: 440px; font: 400 14px/20px var(--font-ui); color: var(--gray); }
+  </style>
+  <svg width="960" height="340" viewBox="0 0 960 340" aria-hidden="true">
+    <!--
+      blocks: amber top bar (960 x space-2), gold L corner (space-16 x space-2 + space-2 x space-16*1.5)
+      arrangement: the dusk photograph fills x 480-960 under overlay-veil; the sky of the same photograph continues on the left under overlay-panel and carries the name
+      pattern: the brand's own slide anchors (top bar + corner) — the literal motif (the cairn) is carried by the photograph itself, so no drawn pattern competes with it
+      scales: space-2 8px, space-12 48px, space-16 64px; square corners (slides are square)
+    -->
+    <image href="../../imagery/photography/dusk-cairn-on-water.jpg" x="0" y="-40" width="480" height="667" preserveAspectRatio="xMidYMid slice"/>
+    <rect class="panel" x="0" y="0" width="480" height="340"/>
+    <image href="../../imagery/photography/dusk-cairn-on-water.jpg" x="480" y="-300" width="480" height="667" preserveAspectRatio="xMidYMid slice"/>
+    <rect class="veil" x="480" y="0" width="480" height="340"/>
+    <rect class="edge" x="480" y="8" width="4" height="332"/>
+    <rect class="bar" x="0" y="0" width="960" height="8"/>
+    <rect class="corner" x="896" y="0" width="64" height="8"/>
+    <rect class="corner" x="952" y="0" width="8" height="96"/>
+  </svg>
+  <h1 class="name">Genba<br>Ikigai</h1>
+  <p class="tag">Leading to Serve</p>
+</div>

@@ -1,0 +1,19 @@
+# Source: OneDrive Foundation\Pilot List.xlsx
+# Extracted text digest (original stays in OneDrive)
+
+=== SHEET: Sheet1 ===
+Name | Email | First Name
+Dr. Antonio Kreß | antonio.kress@gmail.com | Dr. Antonio
+Olaf Boettger | o.boettger@web.de | Olaf
+Sergio D'Amico | smdamico@gmail.com | Sergio
+Krzysztof Skrabalak | kskrabalak77@gmail.com | Krzysztof
+Jason Neal | jason_e_neal@yahoo.com | Jason
+Mark DeLuzio | mark.deluzio@leanhorizons.com | Mark
+Marko Raski | marko.raski@oras.com | Marko
+Bradley Logsdon | blogsdon@ttna.com | Bradley
+Chad Moertl | cmoertl@tyri.us | Chad
+Mark Rogovoi | mark.rogovoi.mr@gmail.com | Mark
+Randy Kesterson | kesterson.randy@gmail.com | Randy
+Mohamed | mohamed.a.momen@gmail.com | Mo
+Mark Forkun | mark.forkun@llw-institute.com | Mark
+Bjorn Dietens | dietens.bjorn@gmail.com | Bjorn

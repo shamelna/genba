@@ -54,12 +54,12 @@ https://genba.kaizenacademy.education/assets/Images/PDCA.png
 
 | Variant | URL | Use |
 |---|---|---|
-| Full colour (primary) | `https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2Flogo.png?alt=media&token=e6517a97-7236-4e1d-b6c7-663f6acac850` | Dark navy/slate backgrounds — landing header, Teachable card, app, social profile |
+| On-dark (white stones + amber capstone) | `https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2Flogo.png?alt=media&token=e6517a97-7236-4e1d-b6c7-663f6acac850` | Dark navy/slate backgrounds — landing header, Teachable card, app, social profile. Overwritten 2026-11-13 with canonical traced mark-on-dark (was old navy-stones mark — invisible on dark) |
 | White version (amber capstone) | `https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2FWhite%20version.png?alt=media&token=9e3a7c90-ec5c-4711-b5a0-0c9eb7624bd3` | Slide decks, dark section backgrounds, video overlays, footer |
 | All-white monochrome | `https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2FAll-white%20monochrome.png?alt=media&token=f3677669-6f0c-4b81-8142-2f393d222556` | Nav bar, favicon source |
 | Dark on light | `https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2Fdark%20on%20light.png?alt=media&token=dc5fcd80-39e2-41b4-bb43-f6a945da407e` | Email headers, print/PDF exports |
-| Genba Ikigai icon mark | `https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2FGenba%20Ikigai.png?alt=media&token=19be5c3f-85e4-47e7-abaf-cb249eb4475e` | — |
-| Ikigai symbol | `https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2Fikigai.png?alt=media&token=d5f2b581-1ce8-49bb-b889-c7c18e1de500` | — |
+| Cairn illustration (dark) | `https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2FGenba%20Ikigai.png?alt=media&token=19be5c3f-85e4-47e7-abaf-cb249eb4475e` | Brand square — overwritten 2026-11-13 (was the retired four-circle Venn) |
+| Cairn mark on-light (navy stones) | `https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2Fikigai.png?alt=media&token=d5f2b581-1ce8-49bb-b889-c7c18e1de500` | Light grounds — overwritten 2026-11-13 (was the retired light-blue/red house diagram) |
 | Kaizen Academy round logo | `https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Default%2Flogo_round.png?alt=media&token=5da7babb-b626-4f31-83b6-2075fa0be3bf` | Certificate top-left, partners bar |
 | Lean Leadership Way Institute logo | `https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2Flean%20leadership%20insititute%20logo.png?alt=media&token=2509daa5-c2ea-4b4f-910f-3cff95518090` | Certificate top-right (wide rectangle — never circular-cropped) |
 

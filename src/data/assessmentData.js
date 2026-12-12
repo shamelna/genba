@@ -3,7 +3,7 @@ export const PILLARS = [
     key: 'leading_self',
     name: 'Leading Self',
     code: 'LS',
-    color: '#FFD559',
+    color: '#F59E0B',
     habits: [
       { id: 'LS1', name: 'Hansei' },
       { id: 'LS2', name: 'Humility' },
@@ -15,7 +15,7 @@ export const PILLARS = [
     key: 'leading_others',
     name: 'Leading the Tribe',
     code: 'LT',
-    color: '#4AB3A0',
+    color: '#10B981',
     habits: [
       { id: 'LT1', name: 'Listen and Understand' },
       { id: 'LT2', name: 'Coach and Develop' },
@@ -39,7 +39,7 @@ export const PILLARS = [
     key: 'leading_culture_change',
     name: 'Leading Culture Change',
     code: 'LC',
-    color: '#A78BFA',
+    color: '#8B5CF6',
     habits: [
       { id: 'LC1', name: 'Establish Clear Direction' },
       { id: 'LC2', name: 'Build Continuous Improvement' },

@@ -92,7 +92,7 @@ export default function SectionFeedback({
         entry.insufficient ? (
           <div
             className="rounded-lg p-5 text-sm leading-relaxed text-gi-white"
-            style={{ background: '#16222E', borderLeft: '3px solid #8BA0B2' }}
+            style={{ background: '#0F172A', borderLeft: '3px solid #94A3B8' }}
           >
             <p className="text-gi-mist text-xs font-semibold uppercase tracking-widest mb-2">Genba Sensei</p>
             {entry.message}
@@ -100,7 +100,7 @@ export default function SectionFeedback({
         ) : (
           <div
             className="rounded-lg p-5 space-y-4"
-            style={{ background: '#16222E', borderLeft: '3px solid #FFD559' }}
+            style={{ background: '#0F172A', borderLeft: '3px solid #F59E0B' }}
           >
             <p className="text-gi-gold text-xs font-semibold uppercase tracking-widest">Genba Sensei</p>
             {[
@@ -109,7 +109,7 @@ export default function SectionFeedback({
               { label: 'Sit with this', text: entry.sitWith },
             ].map((row) => (
               <div key={row.label}>
-                <p className="text-xs font-semibold uppercase tracking-widest mb-1" style={{ color: '#4AB3A0' }}>
+                <p className="text-xs font-semibold uppercase tracking-widest mb-1" style={{ color: '#10B981' }}>
                   {row.label}
                 </p>
                 <p className="text-gi-white text-sm leading-relaxed">{row.text}</p>
@@ -121,7 +121,7 @@ export default function SectionFeedback({
 
       {/* Stale notice */}
       {entry && stale && canRegenerate && (
-        <p className="text-xs italic" style={{ color: '#B58900' }}>
+        <p className="text-xs italic" style={{ color: '#B45309' }}>
           Feedback is out of date — get it again.
         </p>
       )}
@@ -138,9 +138,9 @@ export default function SectionFeedback({
           disabled={loading}
           className="inline-flex items-center justify-center gap-2 text-sm font-semibold px-4 py-2.5 rounded-lg transition-all hover:opacity-90 disabled:opacity-50"
           style={{
-            background: 'rgba(255,213,89,0.14)',
-            color: '#FFD559',
-            border: '1px solid rgba(255,213,89,0.4)',
+            background: 'rgba(245,158,11,0.14)',
+            color: '#F59E0B',
+            border: '1px solid rgba(245,158,11,0.4)',
             minWidth: 300, // locked — the label swap must not shift layout
           }}
         >

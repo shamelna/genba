@@ -1,0 +1,36 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,TertiaryColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Cap,Trebuchet MS,64,&H00F8FAFC,&H000B9EF5,&H00F8FAFC,&H9612170F,-1,0,0,0,100,100,0,0,1,3,0,2,30,30,60,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:02.00,0:00:03.58,Cap,,0,0,0,,{\k28}talks {\k30}about {\k46}reducing {\k54}inventory,
+Dialogue: 0,0:00:03.78,0:00:04.74,Cap,,0,0,0,,{\k4}but {\k38}no {\k22}one {\k32}talks
+Dialogue: 0,0:00:04.74,0:00:06.78,Cap,,0,0,0,,{\k34}about {\k46}reducing {\k70}inventory {\k54}in
+Dialogue: 0,0:00:06.78,0:00:07.46,Cap,,0,0,0,,{\k18}terms {\k18}of {\k14}what {\k18}we
+Dialogue: 0,0:00:07.46,0:00:08.36,Cap,,0,0,0,,{\k30}keep {\k18}in {\k20}our {\k22}hearts
+Dialogue: 0,0:00:08.36,0:00:09.86,Cap,,0,0,0,,{\k24}and {\k28}our {\k32}minds {\k66}as
+Dialogue: 0,0:00:09.86,0:00:12.66,Cap,,0,0,0,,{\k22}a {\k44}warehouse {\k44}filled {\k170}with
+Dialogue: 0,0:00:12.66,0:00:14.78,Cap,,0,0,0,,{\k70}malevolence {\k20}and {\k76}mediocrity {\k46}and
+Dialogue: 0,0:00:14.78,0:00:16.78,Cap,,0,0,0,,{\k72}uncertainty {\k58}and {\k20}bad {\k50}feelings
+Dialogue: 0,0:00:16.78,0:00:20.48,Cap,,0,0,0,,{\k68}and {\k58}resentment {\k184}towards {\k60}ourselves
+Dialogue: 0,0:00:20.48,0:00:23.30,Cap,,0,0,0,,{\k138}and {\k36}also {\k58}towards {\k50}other
+Dialogue: 0,0:00:23.30,0:00:23.72,Cap,,0,0,0,,{\k42}people.
+Dialogue: 0,0:00:24.10,0:00:25.72,Cap,,0,0,0,,{\k6}So {\k74}reduce {\k28}that {\k54}warehouse
+Dialogue: 0,0:00:25.72,0:00:27.24,Cap,,0,0,0,,{\k58}of {\k56}inventory {\k24}which {\k14}you
+Dialogue: 0,0:00:27.24,0:00:28.28,Cap,,0,0,0,,{\k16}have {\k28}towards {\k40}yourself {\k20}and
+Dialogue: 0,0:00:28.28,0:00:28.74,Cap,,0,0,0,,{\k22}other {\k24}people.
+Dialogue: 0,0:00:28.74,0:00:29.36,Cap,,0,0,0,,{\k12}If {\k12}you {\k16}have {\k22}any
+Dialogue: 0,0:00:29.36,0:00:30.66,Cap,,0,0,0,,{\k38}negative {\k92}thoughts, {\k1}that {\k1}means
+Dialogue: 0,0:00:30.66,0:00:31.78,Cap,,0,0,0,,{\k26}you're {\k22}feeding {\k22}the {\k18}bad {\k24}wolf.
+Dialogue: 0,0:00:31.94,0:00:32.54,Cap,,0,0,0,,{\k8}This {\k12}is {\k18}not {\k22}going
+Dialogue: 0,0:00:32.54,0:00:33.32,Cap,,0,0,0,,{\k14}in {\k10}the {\k16}right {\k38}direction.
+Dialogue: 0,0:00:33.50,0:00:34.50,Cap,,0,0,0,,{\k14}Feed {\k20}the {\k36}positive {\k30}wolf,
+Dialogue: 0,0:00:34.94,0:00:35.60,Cap,,0,0,0,,{\k8}the {\k16}one {\k28}that's {\k14}going
+Dialogue: 0,0:00:35.60,0:00:36.92,Cap,,0,0,0,,{\k26}to {\k26}bring {\k28}us {\k52}results.

@@ -1,0 +1,308 @@
+# Source: OneDrive Foundation\Module 3\M3_H11_Knowing_the_Numbers.pptx
+# Extracted text digest (original stays in OneDrive)
+
+--- SLIDE 1 ---
+HABIT 11
+Knowing the Numbers
+Data created by the team creates ownership.
+Data gathered by management creates compliance.
+Pillar 3 — Leading Through Problem-Solving
+Genba Ikigai Foundations  |  Mark Forkun
+Ownership vs Compliance
+Numbers created by the team behave differently to numbers gathered by management. The difference is not data — it is psychology.
+What the Numbers Must Do
+Genba numbers must be honest, current, visual, and owned by the people doing the work — not the people reporting on it.
+Report vs Board
+A report tells you what happened. A board tells you what is happening. The leader who relies on reports is always reacting to the past.
+Numbers and Coaching
+Habit 11 feeds Habit 10. The leader who owns honest numbers can coach with precision — not with assumptions.
+1
+[NOTES] [direct, floor-based]
+
+Every leader has access to numbers. Sales figures, defect rates, output targets, cycle times — the data exists on every floor in every organisation. [pause]
+
+Habit 11 is not about having data. It is about a completely different relationship with data — one that most leaders have never experienced, because it requires giving up control of something that feels fundamental to leadership. [pause]
+
+The central distinction in Habit 11 is this: data created by the people doing the work creates ownership. Data gathered by management creates compliance. These are not interchangeable. They produce different behaviours, different cultures, and different results — from the same floor, with the same people, measuring the same things. [pause]
+
+This session explores what it means for a leader to truly own the numbers on their Genba — and what it looks like when the team owns them instead.
+
+PRONUNCIATION: Genba = GEN-ba. Genchi Genbutsu = GEN-chee GEN-boots-oo.
+--- SLIDE 2 ---
+TWO TYPES OF DATA — ONE CRITICAL DIFFERENCE
+Ownership vs Compliance
+DATA GATHERED BY MANAGEMENT
+Collected upstream, away from where the work happens
+Arrives as a report — after the fact, often summarised
+The team sees the number as something done to them
+Discrepancies are hidden — because the number judges performance
+Action is driven by the report cycle — weekly, monthly
+The team learns to manage the number, not the work
+RESULT: Compliance. The number improves. The work may not.
+DATA CREATED BY THE TEAM
+Created at the point of work — by the people doing the work
+Visible on the board — updated in real time by the team
+The team sees the number as something they own
+Discrepancies are surfaced — because the number serves improvement
+Action is driven by the work — immediate, not cycle-lagged
+The team learns to improve the work, not manage the number
+RESULT: Ownership. The work improves. The number follows.
+GENBA IKIGAI FOUNDATIONS  |  HABIT 11 — KNOWING THE NUMBERS
+Mark Forkun
+2
+[NOTES] [direct, building]
+
+The same metric. The same floor. The same team. Two completely different outcomes — depending on who creates the data and where it lives. [pause]
+
+When management gathers the data — pulls it from systems, compiles it into reports, presents it in meetings — the team experiences that number as an external judgement. Something that happens to them. And very quickly, they learn to manage the number rather than the work. [pause]
+
+When the team creates the data — records it themselves, at the point of work, on a board they own — the number becomes something different. It is theirs. They trust it. They update it honestly. And when it moves in the wrong direction, they want to know why — because it reflects their work, not management's view of their work. [pause]
+
+[direct] This is not a small distinction. It is the difference between a team that improves and a team that performs when observed. Mark Forkun has seen it on every floor he has walked.
+--- SLIDE 3 ---
+THE TEAM'S BOARD — OUR NUMBERS
+Where Ownership Lives
+The board is the physical home of team-owned data. When it is designed and updated correctly, it is the most powerful management tool on any Genba.
+01
+The team creates it
+Every number on the board is entered by the team — not transferred from a system report. The act of recording is the act of owning.
+02
+It lives at the Genba
+Not in an office, not on a screen, not in a shared drive. On the floor, visible to everyone doing the work.
+03
+It is updated in real time
+Not at the end of shift. Not weekly. At the point of occurrence — so the data reflects what is actually happening, not what happened.
+04
+It shows trend, not just status
+A single number tells you where you are. A trend tells you where you are going. The board must show movement over time.
+05
+It is honest — especially when bad
+A board that only shows good numbers is a compliance tool, not an ownership tool. The test of team ownership is whether the team reports bad data accurately.
+GENBA IKIGAI FOUNDATIONS  |  HABIT 11 — KNOWING THE NUMBERS
+Mark Forkun
+3
+[NOTES] [floor-based, direct]
+
+The board. Not the system. Not the dashboard. Not the weekly report. The board — physical, on the floor, updated by the people doing the work. [pause]
+
+Mark Forkun walks into a Genba and one of the first things he looks for is whether there is a board — and who updates it. If the answer is "the team leader updates it at the end of shift from the system data," that is a compliance tool. [pause]
+
+If the answer is "each team member records their own data at the point of occurrence," that is an ownership tool. [pause]
+
+And the most important principle on this list: the board must be honest when the numbers are bad. [pause]
+
+A team that only records good data has learned that the board is used to judge them. A team that records honestly — including failures, stoppages, and defects — has learned that the board is used to improve the work. The leader's response to bad data determines which culture exists.
+--- SLIDE 4 ---
+WHAT NUMBERS BELONG ON THE BOARD
+The Right Data — in the Right Place
+Principle: the board should answer the question 'how is the work going?' — not 'how are we performing against target?' The first question serves improvement. The second serves reporting.
+SAFETY
+Near-misses and incidents recorded by the team
+Unsafe conditions identified and raised
+Safety data on the board signals that the team is trusted with the most important information — and that management listens when it appears.
+QUALITY
+Defects and errors recorded at point of occurrence
+First-time-right rate by shift or by person
+Quality data recorded by the team reveals patterns invisible in system reports — because the team records what actually happened, not what was formally logged.
+DELIVERY
+Output against target by hour or by day
+Delays and their causes, in the team's own words
+Delivery data shows flow in real time. When the team records it, they see immediately when something is going wrong — before the end-of-shift report.
+PEOPLE
+Ideas raised and status
+Skills and cross-training progress
+People data closes the loop between Habit 11 and Habit 10. The coaching conversations that Habit 10 generates should leave a visible trace.
+GENBA IKIGAI FOUNDATIONS  |  HABIT 11 — KNOWING THE NUMBERS
+Mark Forkun
+4
+[NOTES] [direct, practical]
+
+Four categories — Safety, Quality, Delivery, and People. These are the four dimensions of team-owned data that belong on any Genba board. [pause]
+
+The question that determines what goes on the board is not "what does management need to see?" The question is: "what does the team need to see in order to improve their own work?" These are very different questions with very different answers. [pause]
+
+Safety data on the board is particularly important — because it signals trust. When a team records near-misses and unsafe conditions on the board, and leadership responds with support rather than blame, it establishes that the board is a tool for improvement. That signal propagates to every other category. [pause]
+
+And the People category — skills, ideas, coaching conversations — connects directly to Habit 10. The coaching moments that Habit 10 generates should leave a visible trace. A board with a skills matrix and an ideas column tells the team: your development is visible, it matters, and it is part of how we measure progress here.
+--- SLIDE 5 ---
+THE LEADER'S RELATIONSHIP WITH THE NUMBERS
+Owning the Genba Through the Data
+The leader who owns the Genba numbers owns the Genba — but only if those numbers are truthful. A leader who owns sanitised data owns a fiction.
+Walk the board daily — before anything else
+The board walk is not a ceremony. It is a diagnosis. Every morning, before the inbox and before the meetings, the leader reads the numbers on the floor. Not the report — the board. The difference is: the board is now.
+Ask about trends — not just today's number
+A single data point is a fact. A trend is a story. The leader's question at the board is never 'what was the output yesterday?' It is 'what is this number doing over time — and does that tell us something we need to act on?'
+Respond to bad data with curiosity — not judgement
+The moment a leader responds to bad numbers with blame or disappointment, the team learns to hide them. The coaching question — 'what do you think caused that?' — is the only response that keeps the data honest.
+Never adjust the number — question the work
+When a number looks wrong, the instinct is to question the data. The discipline is to go to the Genba and question the work. Adjusting the number solves nothing. Understanding the work solves everything.
+GENBA IKIGAI FOUNDATIONS  |  HABIT 11 — KNOWING THE NUMBERS
+Mark Forkun
+5
+[NOTES] [direct, measured]
+
+Owning the numbers does not mean being responsible for them in the reporting sense. It means having a live, honest, daily relationship with what is actually happening on the floor. [pause]
+
+The daily board walk is the most important habit within Habit 11. Twenty minutes, before anything else. Not reviewing the report from yesterday — reading the board that reflects today. [pause]
+
+The question about trends is equally important. Leaders who look at single data points make decisions based on noise. Leaders who read trends make decisions based on signal. The board must show trend — and the leader must train themselves to read it. [pause]
+
+And the most critical discipline: responding to bad data with curiosity, not judgement. [pause]
+
+[direct] Mark Forkun has seen boards where every number is green, every day. He calls these boards the most expensive management tool on the floor — because they are giving the leader false confidence while the real problems accumulate invisibly. A board full of green numbers that nobody trusts is worse than no board at all.
+--- SLIDE 6 ---
+THE REPORT VS THE BOARD
+Yesterday's Truth vs Today's Reality
+Both tools use data. But they serve completely different purposes — and produce completely different leadership behaviours:
+DIMENSION
+REPORT
+BOARD
+Time
+Past — what happened in the last period
+Present — what is happening right now
+Creator
+Management or system — away from the work
+Team — at the point of the work
+Purpose
+Accountability and performance review
+Improvement and problem identification
+Response
+Reactive — after the cycle has closed
+Proactive — while the cycle is open
+Honesty
+Optimised — because it is used for judgement
+Raw — because it is used for learning
+Ownership
+Management owns the interpretation
+Team owns the data and the action
+GENBA IKIGAI FOUNDATIONS  |  HABIT 11 — KNOWING THE NUMBERS
+Mark Forkun
+6
+[NOTES] [direct]
+
+The report and the board both use data. But they are different tools serving different masters. [pause]
+
+The report serves accountability. It tells management what happened — in the last shift, the last week, the last quarter. It is always historical. And because it is used for judgement, the data that flows into it is always, to some degree, managed. [pause]
+
+The board serves improvement. It shows what is happening — now, in this shift, at this workstation. And because it is used for learning rather than judgement, the data it contains can be — and must be — honest. [pause]
+
+The critical difference is in the time dimension. A leader who relies on the report is always reacting to history. A leader who reads the board every morning is operating in the present. [pause]
+
+[direct] Both tools have a place. But the leader who has only the report and not the board is always at least one cycle behind the reality of their Genba. In a world where problems compound quickly, that lag is expensive.
+--- SLIDE 7 ---
+THE HONESTY PROBLEM
+When Numbers Stop Telling the Truth
+A board full of green numbers that nobody trusts is more dangerous than no board at all — because it gives the leader false confidence while the real problems accumulate unseen.
+CAUSE: Leader responds to bad data with blame
+→ Team learns to hide problems. Numbers improve. Work does not.
+FIX: Respond to every bad data point with a coaching question — never with judgement.
+CAUSE: Numbers are used purely for performance assessment
+→ Team optimises the number, not the work. The metric disconnects from reality.
+FIX: Separate improvement data from performance assessment. The board serves improvement only.
+CAUSE: Targets are set without team input
+→ Team experiences targets as imposed, not owned. They report to the target, not to the truth.
+FIX: Involve the team in setting improvement targets. Ownership of the target precedes ownership of the data.
+CAUSE: Historical data is never discussed or acted upon
+→ Team stops seeing the point of accurate recording. 'Nothing changes anyway.'
+FIX: Close the loop every time: data observed → question asked → action taken → result recorded.
+GENBA IKIGAI FOUNDATIONS  |  HABIT 11 — KNOWING THE NUMBERS
+Mark Forkun
+7
+[NOTES] [direct, serious]
+
+Data honesty is not a data problem. It is a leadership problem. [pause]
+
+When the numbers on the board stop telling the truth — and they will, if the leader creates the conditions for it — the board becomes worse than useless. It creates false confidence. The leader believes things are going well because the numbers say so. Meanwhile, the team knows exactly what is going wrong and has learned not to say. [pause]
+
+The single most common cause of dishonest data is leadership response. The moment a bad number is met with blame, disappointment, or pressure — the team learns to manage the number rather than the work. That lesson is learned in a single incident and remembered for months. [pause]
+
+The fix in every case is the same: coaching response. "What do you think caused that?" Not "why is this number down?" Not "who is responsible?" What do you think caused that? [pause]
+
+[direct] Honest data is a direct reflection of the leader's response to honest data. It is entirely within the leader's control.
+--- SLIDE 8 ---
+HABIT 11 FEEDS HABIT 10
+Numbers That Enable Coaching
+CONNECTION TO HABIT 10
+The Problem-Solving Coach cannot coach with precision without honest, current data. Habit 11 provides the foundation that makes Habit 10 effective. A coach without numbers is guessing. A coach with owned, honest numbers is diagnosing.
+H10 without H11
+SITUATION: A coach approaches the board. The numbers are three days old, entered by the team leader from the system. Three green boxes.
+COACHING: The coach asks 'what do you see?' The team member looks at three green numbers and says 'everything looks fine.' The coaching conversation ends before it begins.
+OUTCOME: No development. No improvement. The problem stays invisible.
+H10 with H11
+SITUATION: A coach approaches the board. The numbers are current — entered by the team this shift. A yellow box shows a quality dip at 14:00.
+COACHING: The coach asks 'what do you see?' The team member points to the dip. 'It went up after the changeover.' The coaching conversation has a real problem to work with.
+OUTCOME: Development happens. The root cause is investigated. The work improves.
+GENBA IKIGAI FOUNDATIONS  |  HABIT 11 — KNOWING THE NUMBERS
+Mark Forkun
+8
+[NOTES] [direct, connecting the habits]
+
+Habit 11 and Habit 10 are inseparable. A Problem-Solving Coach without honest, current, team-owned data is working blind. [pause]
+
+The contrast on this slide is the clearest way to see why. [pause]
+
+Without Habit 11: the coach approaches the board, sees three green numbers entered three days ago by the team leader from the system, and asks the coaching question — "what do you see?" The team member looks at the numbers and says "everything looks fine." The coaching conversation has nowhere to go. There is no visible problem to work with. [pause]
+
+With Habit 11: the coach approaches the board and the numbers are current. A quality dip at 14:00 is visible — entered by the team member who recorded it when it happened. The coaching question — "what do you see?" — now has a real, honest, current problem to work with. [pause]
+
+[direct] Habit 11 creates the conditions in which Habit 10 can function. They are not two separate habits — they are two parts of the same system.
+--- SLIDE 9 ---
+WHAT KNOWING THE NUMBERS LOOKS LIKE
+The Leader Who Owns the Genba
+When Habit 11 is working, the Genba has a different quality of conversation:
+The team references the board, not the report
+When asked how things are going, the team walks to the board — not to a file or a system.
+Bad numbers appear before problems escalate
+Because the team records honestly, problems are visible early — while they are still small and tractable.
+The leader is not the only one who reads the numbers
+Every team member updates and reads the board. The data belongs to all of them.
+Numbers prompt questions, not just responses
+When a number changes, the first question is 'what caused that?' — not 'what do we do about it?' The analysis precedes the action.
+The leader can articulate the current state without looking
+Not from memory — from daily board walks. The leader who owns the numbers can describe them because they live in the data.
+GENBA IKIGAI FOUNDATIONS  |  HABIT 11 — KNOWING THE NUMBERS
+Mark Forkun
+9
+[NOTES] [warmly, direct]
+
+When Habit 11 is working — really working, not just in place as a structure — the Genba has a different quality of conversation. [pause]
+
+The first sign is the most immediate: when you ask a team member how things are going, they do not give you a verbal summary. They walk to the board. Because the board is the truth, and they own it. [pause]
+
+The second sign is the most valuable: bad numbers appear before problems escalate. A team that records honestly gives the leader a diagnostic window — a moment when the problem is small enough to coach through rather than escalate past. [pause]
+
+And the last sign is the clearest test of Habit 11: the leader who can describe the current state of their Genba from daily engagement with the numbers — not from having read a report, but from having walked the board every morning — is a leader who truly owns the Genba. [pause]
+
+[direct] That is the standard Habit 11 is building toward. Not a board on the wall — a leader who lives in the data.
+--- SLIDE 10 ---
+YOUR PRACTICE — HABIT 11
+What to Do This Week
+01
+Audit your current numbers
+Look at every number your team tracks. For each one: who creates it — the team or management? How current is it? Does the team reference it or ignore it? Is it honest when bad? Write down what you find.
+02
+Walk the board — before anything else
+For five consecutive mornings this week, read the board before your inbox or any meeting. If there is no board, note what a board for your team would show. What questions would you ask if the numbers were visible?
+03
+Respond to one bad number with a question
+This week, when a number shows something unwanted, resist the instinct to respond with disappointment or pressure. Ask: 'What do you think caused that?' Write down the team member's answer.
+04
+Identify one number the team should own — but doesn't
+Find one metric that currently lives in a report or system — and that your team would benefit from creating and owning themselves. Make a plan to move it to the board.
+Kaizen yourself first. Enjoy the journey.
+GENBA IKIGAI FOUNDATIONS  |  HABIT 11 — KNOWING THE NUMBERS
+Mark Forkun
+10
+[NOTES] [direct, warmly at the close]
+
+Four practices — concrete, this week. [pause]
+
+The audit is the most revealing. Most leaders, when they look at every number their team tracks and ask who creates it and whether it is honest, find that the majority of their data is management-gathered, historical, and optimised. That is not a failure — it is a starting point. [pause]
+
+The daily board walk is the most immediately impactful. Five mornings. Before the inbox. Before the meetings. Just read the board. If there is no board, notice what you wish you could see — because that is the data your team needs to own. [pause]
+
+The response to bad data is the most important behavioural shift. One instance this week. One bad number. One coaching question instead of a judgement response. Write down what the team member says. [pause]
+
+And finding one number the team should own: this is the long-game practice. Every number that moves from management report to team board is a step toward the culture that Habit 11 builds. [pause]
+
+[warmly] The numbers will take care of themselves when hands, hearts, and neurons are engaged. Kaizen yourself first. Enjoy the journey.

@@ -1,0 +1,266 @@
+# Source: OneDrive Foundation\genba-ikigai-webinar-slides version 2.pptx
+# Extracted text digest (original stays in OneDrive)
+
+--- SLIDE 1 ---
+LIVE WEBINAR
+The 16 Habits of Lean Leaders
+A Genba Ikigai Preview with Mark Forkun
+Tuesday 25 August  •  9:00 PM AEST  •  Live on Microsoft Teams
+[NOTES] Good evening everyone, and thank you for joining us. I know it's been a busy week for a lot of you, so we really appreciate you carving out this hour. My name's Ahmed Radwan, I work alongside Mark Forkun on the Genba Ikigai programme through Kaizen Academy, and tonight the two of us are going to walk you through something Mark's spent more than four decades building toward.
+
+Tonight's session is called The 16 Habits of Lean Leaders — A Genba Ikigai Preview. We're calling it a preview because what we're covering tonight is the framework underneath Mark's book, Genba Ikigai — Leading to Serve, and the course we've built from it. It's not a sales pitch dressed up as a webinar. It's a genuine look at the sixteen habits that Mark has found, across more than a hundred and forty organisations, separate the leaders whose Lean and continuous improvement work actually lasts from the leaders whose initiatives quietly fade within a year or two.
+
+Over the next hour we'll go through a few foundational models first — how organisations actually develop, what really drives a system like Toyota's underneath all the tools, and a way of thinking about leadership that might turn a few assumptions upside down. Then we'll spend the bulk of our time on the sixteen habits themselves, grouped into four pillars. Mark will lead most of the content, and I'll be jumping in with questions along the way to pull out the practical side of things.
+
+We've got live Q&A built in near the end, so if something sparks a question, hold onto it — we genuinely want to hear what's on your mind. And stick around to the very end, because we've got a couple of offers open only to people who join us tonight.
+
+Let's get into it. Mark, over to you to kick things off.
+--- SLIDE 2 ---
+WHO'S HERE TONIGHT
+Your hosts
+Mark Forkun
+Lean-TPS Sensei and Genba Coach with 45+ years of experience across 140+ organisations. Author of Genba Ikigai — Leading to Serve.
+Ahmed Radwan
+Continuous Improvement Professional, 20+ years of experience
+Founder, Kaizen Academy
+Co-Founder Kaizen Made Easy
+[NOTES] Ahmed: Before we dive into the content, let's do quick introductions so you know whom you're spending the next hour with. Mark, why don't you start — tell everyone a bit about your background.
+
+Mark: Thanks, Ahmed. So, I've been doing this work for a little over forty years now, which sometimes surprises me when I say it out loud. 
+I started on the shop floor, not in a classroom, and that's really shaped everything about how I coach and how I teach. 
+Over the years I've had the chance to work inside more than a hundred and forty organisations — factories, hospitals, distribution centres, all sorts of operations — helping leaders build the kind of culture where continuous improvement actually sticks rather than fading out after the initial excitement wears off. 
+A few years back, I put a lot of what I'd learned into a book, Genba Ikigai — Leading to Serve, and that book is really the foundation for everything we're covering tonight. 
+
+I'm currently working on a follow-up, a smaller pocket-book called Mendoumi, which goes deeper into one specific habit that I think doesn't get enough attention. 
+
+But enough about me — Ahmed, tell everyone what you do.
+
+Ahmed: Sure — I'm Ahmed Radwan……….
+--- SLIDE 3 ---
+WHAT THIS HOUR COVERS
+Tonight's agenda
+The four stages every organisation moves through
+The two forces that actually drive the Toyota system
+Why leadership sits at the base of the pyramid, not the top
+A walkthrough of the 16 habits across four pillars
+Live Q&A, then how to go deeper
+[NOTES] Quick run-through of what's ahead so you know the shape of the hour. First, we're going to look at the four stages every organisation moves through — reactive, stable, proactive, and progressive — and why knowing which stage you're in changes how you should even approach a Lean initiative in the first place. From there we'll get into a concept Mark calls the two wheels — this is the idea that actually drives the entire Toyota system underneath all the tools most people associate with Lean, and it's barely been written about anywhere.
+
+Third, we'll look at something Mark calls the inverted pyramid, which flips the usual picture of where leadership sits in an organisation, and ties directly into why his book is called Leading to Serve. Then we get into the main event — a walkthrough of the sixteen habits, grouped into four pillars: Leading Self, Leading the Tribe, Leading Through Problem-Solving, and Leading Organisational Culture Change. We won't go into exhaustive depth on every single habit tonight — that's genuinely what the course is for — but you'll walk away with a real sense of the framework and a few habits explained in detail.
+
+After that we'll open it up for live questions, and then before we close I'll cover a couple of things we're opening up specifically for people who've joined us tonight.
+
+A quick note before we start: everyone on this call is at a different point in their Lean or continuous improvement journey. Some of you have read the book already, some of you are hearing about Genba Ikigai for the first time tonight, and some of you have been doing this work for years and are here to see whether Mark's framework adds something new to what you already know. Wherever you're starting from, the four models we're about to walk through are designed to stand on their own — you don't need prior context to follow along. Let's get started with the four stages model.
+--- SLIDE 4 ---
+FOUNDATIONAL MODEL
+The 4 Stages of Organisation Development
+Reactive → Stable → Proactive → Progressive
+Before starting any initiative — a client proposal, an internal Lean programme — knowing which stage an organisation sits in changes everything about how you approach it.
+Concept first published in Carl Klemm, The Balance of Excellence, 2022.
+[NOTES] Ahmed: So tell us, Mark — why do we need to understand something about the four stages of an organisation before we even do anything, before we start a proposal for a client or engage in some internal Lean initiative? Is there some kind of audit or due diligence you do around this? Tell us more.
+
+Mark: It's one of the first things I look at, honestly, before I say a word about tools or techniques. 
+If you walk into an organisation that's still reactive — putting out fires, no real stability in how work gets done day to day — and you start talking to them about advanced problem-solving or long-term culture change, you're going to lose them. They're not ready to hear it, and worse, you'll set the whole engagement up to fail because you're solving for a stage they haven't reached yet.
+
+So the first thing I do, almost like a due diligence step, is get a sense of where an organisation actually sits. 
+Are they reactive, just surviving day to day? 
+Are they stable, where the basics are under control, but there's no real momentum? 
+Are they proactive, where people are starting to anticipate problems before they happen? 
+Or are they progressive, where continuous improvement is genuinely part of how the place breathes? Each stage needs a different starting point, a different kind of conversation, even a different pace.
+
+For each of the four sections there is a list of very specific questions, that need answering. In total there are some 50 questions which need clarity.
+Sometimes, I ask the company to do the DD themselves too. This is good, because it shows a 360 type feedback from all of us.
+Perhaps, we might do na webinar on the 4 stages in the future if there is interest.
+By the way, real TPS actually starts at stage 3 – Proactive, and in my view even in Automotive industry some 10% of firms reach this stage and only 2% reach most of stage 4 – Progressive. 
+
+I've seen so many well-intentioned Lean rollouts fail simply because someone tried to install stage-four thinking into a stage-one organisation. It's not that the tools were wrong — it's that nobody checked where the organisation actually stood first. So whether it's a client proposal or an internal initiative I'm running myself, this is always step one for me.
+--- SLIDE 5 ---
+FOUNDATIONAL MODEL
+The Two Wheels
+Business Progress  +  Employee Development
+Only two books have brought this concept into the open. It's what actually drives the entire Toyota system of working — production, design, everything underneath it.
+“Worldly wisdom will teach you to improve the business, to solve the problem. Genba Ikigai will teach you to develop the people — and the results will take care of themselves.”
+Concept first published in Carl Klemm, The Balance of Excellence, 2022.
+[NOTES] Ahmed: So many books have been written about Toyota and about Lean, and yet there are only really two books out there that recently bring this particular concept out into the open. How important is this model to you?
+
+Mark: It's central, honestly — I'd go as far as saying it's the piece most people miss entirely. 
+Picture two wheels on an axle. One wheel is business progress — the results, the metrics, the things everyone in a boardroom wants to talk about. 
+The other wheel is employee development — the people actually doing the work, growing in capability, growing in ownership. 
+Here's the thing: those two wheels are connected by the same axle. You cannot turn one without turning the other.
+The Direction and speed of the two wheels then determine the strategy’s success.
+My ex-CEO coach from Toyota said it took him 20 minutes to understand the concept and 20 years to really understand it in practice.
+I firmly believe that the 16 habits will open your mindset to applying the two-wheel model much faster.
+The two-wheel model, the book, and the online course are all about driving the two wheels in parallel. If you focus on one, the two wheels will not go forward but will be swerving along and miss the target.
+
+What I see constantly, in organisation after organisation, is leaders trying to spin the business progress wheel on its own — chase the metric, hit the target, solve the problem — while completely neglecting the development wheel. 
+And it works, for a while. But eventually that mismatch causes real loss, because the people side was never actually built to sustain the gains.
+
+Worldly wisdom will teach you to improve the business, to solve the problem in front of you. Genba Ikigai will teach you to develop the people first, and the results will take care of themselves — because a developed workforce solves problems that leadership doesn't even see yet. This is really the engine underneath everything Toyota does, underneath every one of the sixteen habits we're going to walk through tonight. 
+
+If you take one thing away from this whole session, I'd want it to be this: you cannot get sustainable business results by ignoring the development wheel. They turn together, or the whole thing wobbles.
+I had three KPI at Toyota: employee engagement, self-reliance, and problem-solving skills. That’s it. What else would you want to realise the strategy?.
+--- SLIDE 6 ---
+A GENBA IKIGAI CONCEPT
+The Inverted Pyramid
+Leadership role, upside down
+The higher you sit in an organisation, the more your job is to support the people below you — not the other way around.
+[NOTES] Ahmed: I guess looking at the inverted pyramid, and the title of your book, Leading to Serve, we get an idea that somehow the higher you are in an organisation, the more you need to be — I suppose the word is humble — to accept that you need to support the people below you. Does this have anything to do with the story about the Toyota founder watching his grandmother labouring under the spinning wheel every time it broke, wanting to make her work easier? Is there a deeper meaning behind why you decided to call the book Genba Ikigai — Leading to Serve?
+
+Mark: There is, yes, and I'm glad you brought that story up because it really is the seed of all of this. That image — a founder watching someone he loved struggle with broken equipment, and deciding his job was to make her life easier, not the other way around — that's the entire inverted pyramid in one moment.
+
+Most organisations run on the traditional pyramid: the CEO at the top, everyone else beneath, and if you're honest about it, an awful lot of ego sitting right at that peak. 
+Everything flows upward — reports, praise, decision-making power — and the people actually doing the work, the ones closest to the customer, sit at the bottom carrying the weight of it all. 
+I flip that on purpose. In the inverted pyramid, the CEO sits at the bottom, supporting everyone above them, and the people closest to the customer — the clients, the frontline — sit at the top, where the weight and the attention should actually be.
+
+The higher you climb in an organisation, the more your job becomes about serving the people below you, not commanding them. 
+That's not a soft idea; it's a demanding one. 
+It takes real humility to lead that way consistently. And that's exactly why I called the book Leading to Serve — because if you're not leading to serve, in my experience, you're not really leading at all.
+--- SLIDE 7 ---
+THE BOOK'S STRUCTURE
+Four Sections, Sixteen Habits
+Leading Self
+Leading the Tribe
+Leading Through Problem-Solving
+Leading Organisational Culture Change
+[NOTES] Ahmed: Our book is divided into four sections, and each section covers four habits. Given the limited time we've got tonight, I do want to flag that the course goes into real depth on every single one of these habits — but for now, let's hear your brief overview of the four sections, Mark.
+
+Mark: Sure. The first section is Leading Self, and this one comes first for a reason — you cannot lead anyone else authentically until you've done the work on yourself. It covers habits like self-reflection, humility, and integrity. 
+The second section is Leading the Tribe, which is about how you build and care for the people directly around you — your team, your department, the people who show up every day because of you, not just for a paycheck.
+
+The third section is Leading Through Problem-Solving, and this is where a lot of the technical Lean skill lives, but taught in a way that develops people rather than just fixing the immediate issue. 
+And the fourth section is Leading Organisational Culture Change, which is about spreading what works beyond your own team, into the wider organisation, and making it stick over time rather than fading after the initial push. 
+
+Four sections, sixteen habits, and each one builds on the one before it — and that ordering isn't arbitrary. You lead yourself first, because nothing else holds up otherwise. You build your tribe second, because you need people around you before you can solve problems together. You lead through problem-solving third, because that's where the visible, measurable work happens. And only then, once the first three are genuinely in place, can culture change spread beyond your own team and actually survive contact with the rest of the organisation. 
+Skip a step, and the ones after it tend to wobble. Let's go through each section in a bit more detail, starting with Leading Self.
+
+Time check: should be 16 minutes into then webinar.
+--- SLIDE 8 ---
+SECTION 1 OF 4
+Leading Self
+Hansei — Self-Reflection
+Humility and Gratitude
+Respect and Mutual Trust
+Integrity
+“You cannot Kaizen an organisation, a factory, a department or a person, until you kaizen yourself first.”
+[NOTES] Ahmed: Let's start with the first section then — Leading Self.
+
+Mark: This is where everything begins, and I mean that literally — it's the first section of the book for a reason. Leading Self covers four habits: 
+Hansei, which is a Japanese term for honest self-reflection; Humility and Gratitude; Respect and Mutual Trust; and Integrity.
+
+Of the four, Hansei is probably the one people underestimate the most. It's not about beating yourself up over mistakes — it's about looking honestly at your own role in a problem before you look anywhere else. Most leaders I've worked with are very good at analysing what went wrong on the floor, in the process, with the team. Far fewer are willing to turn that same honest lens on their own leadership. But that's exactly where it has to start.
+If you want to change or impact the organisation, the team, then the first place to start is with yourself. 
+
+Be the change first, so others can see the benefits of where they should be going too. You have to hold the light so as to see where you are going and they will follow. And this is as it is at Toyota with any leader.
+
+
+I have a line I say to leaders more than almost anything else: you cannot Kaizen an organisation, a factory, a department, or a person, until you Kaizen yourself first. 
+That's not a throwaway line — it's the whole foundation of this section, and honestly, of the entire book. 
+Humility and gratitude, respect and mutual trust, integrity — none of those hold up if the person practising them hasn't first been honest with themselves about where they actually stand. I've seen brilliant, technically skilled leaders fail because they skipped this step, and I've seen far less experienced leaders succeed because they never stopped doing it.
+
+From people who have read the book or attended the online programme, they all say that the first section had the most profound impact on them, and they learnt a lot. 
+We are all born with a limp to the left, if you like, I am referring to our character, to our thoughts, to our actions, which of course become our Daily Habits. 
+Sincere, conscientious time-out each day is necessary for nourishing our Soul and mind.
+
+One thing I'd add — respect and mutual trust and integrity aren't separate from Hansei; they're downstream of it. You can't genuinely respect someone else's contribution if you've never been honest about your own shortcomings, because that honesty is what makes you actually see other people clearly instead of through the lens of your own ego. That's the thread that runs through this whole section.
+--- SLIDE 9 ---
+SECTION 2 OF 4
+Leading the Tribe
+Manage through Visualization — Genba
+Mendoumi — Care for the Tribe
+Learn to Celebrate
+Build and Develop your Tribe
+“You need to build your tribe — not to be subservient to you, but to serve each other unconditionally. You need to be the example others can follow.”
+[NOTES] Ahmed: Section two — Leading the Tribe.
+
+Mark: Once you've done the work on yourself ( this is a lifetime set of habits, each day, every day), the next question is how you build the people around you — and I deliberately use the word tribe here rather than team, because a tribe implies something deeper than a reporting structure. 
+This section covers managing through visualization, which we call Genba — making the real state of work visible rather than hidden in reports; It does not matter if you are in an IT room, a design department, a Logistics warehouse or in production or maintenance, what you see in People and processes and what you see on the white-board and/or screen are key to seeing the truth, the facts. The book and course also go throught the Macbeth syndrome which I am sure you will find very enlightening. 
+
+Mendoumi, which is about genuinely caring for your tribe, not managing them from a distance; Mendoumi has two distinct elements: seeing with feeling and then being proactive in helping that person. 
+
+Learning to celebrate, which sounds simple but is one of the most neglected habits I see; Learn to celebrate often, celebrate even the failures because someone genuinely actually tried but didn’t quite make it. Yes, at Toyota we celebrated every day.. Every day. We are happy to complain and push and expect every day, but we celebrate much to often. „Work is for man, not man for work; work is to be a gift, and it should be a joy, and it should be offered up as such every day. Mark Forkun. 
+
+and building and developing your tribe over time. Here I go into Monozukuri – the art. And craft of making things. Hitozukuri – the art of developing People. Kotozukuri – making things happen and how they impact engagement, self-reliance and problem-solving skills, as a tribe. 
+
+The line I'd want you to hold onto from this section is this: you need to build your tribe not to be subservient to you, but to serve each other unconditionally. 
+You need to be the example others can follow. That last part is the part people skip — you can't ask a team to serve each other unconditionally if they've never once seen you do it yourself.
+
+I'm actually writing my next book, a smaller pocket book, specifically on Mendoumi, because I think it's the habit in this section that gets talked about least and matters most. When a tribe genuinely cares for each other, the visual management, the celebrating, all of it becomes so much easier to sustain.
+
+And I want to be clear about something — celebrating isn't about big events or expensive gestures. It's about noticing, consistently, when something's gone well, and saying so out loud. I've watched teams transform simply because a leader started doing that one thing consistently. It costs nothing and it's the habit leaders drop first when things get busy — which is exactly when a tribe needs it most.
+--- SLIDE 10 ---
+SECTION 3 OF 4
+Leading Through Problem-Solving
+Improving Flow
+Being a Problem-Solving Coach
+Knowing the Numbers
+Facts and Foxes
+“Don't go to the Genba to solve a problem unless it has to be your monkey on the shoulder — go to set the standard on how the team will solve it. Teach them to fish.”
+[NOTES] Ahmed: Section three — Leading Through Problem-Solving.
+
+Mark: This is probably the section people expect most from a Lean programme, and it's where a lot of the technical skill lives — improving flow, being a problem-solving coach, knowing the numbers, and separating facts from what I call foxes, which is really about not letting assumptions or convenient stories pass as fact.
+
+But here's the shift I want leaders to make in this section: your job isn't to solve every problem yourself. I say it like this — don't go to the Genba to solve a problem, unless it genuinely has to be your monkey on the shoulder. 
+Go to the Genba to set the standard for how the team will solve problems. Teach them to fish. That's the real skill in this whole section — being a coach who builds problem-solving capability in others, rather than a hero who swoops in and fixes things personally.
+
+Leaders who solve every problem themselves feel productive in the moment, but they're quietly making their team weaker and more dependent over time. Knowing the numbers matters too — you need a genuine, honest read on what's actually happening, not a version that's been softened on the way up to you. And Facts and Foxes is about protecting that honesty, making sure what gets reported as a fact has actually been verified at the Genba, not just repeated because it's convenient.
+
+This is really where the two wheels concept we talked about earlier comes back into play. Improving flow and knowing the numbers are the business progress wheel. Coaching people to solve their own problems is the employee development wheel. You can't separate them — a leader who's excellent technically but never teaches anyone else to fish just becomes a bottleneck the organisation depends on, which is fragile, not strong.
+
+We should be 35 minutes into the webinar……………
+--- SLIDE 11 ---
+SECTION 4 OF 4
+Leading Organisational Culture Change
+Climbing the Mountain — PDCA - Kaizen
+Engaging Others
+Andon
+Yokoten
+“Be the change wherever you go in the organisation — the kind of leader every person longs to see and work with.”
+[NOTES] Ahmed: And the fourth and final section — Leading Organisational Culture Change.
+
+Mark: This is where everything from the first three sections has to scale, emanating from you,  beyond your own immediate team, out into the wider organisation, and survive over time. 
+It covers Climbing the Mountain, which is really PDCA applied as a leadership discipline, not just a problem-solving tool (course covers PDCA in a great deal of depth as part of each section)
+Engaging Others; shows how the previous habits are the ingredients to engaged People. You cannot give someone engagement but the habits create the environmental mental conditions for a person say, yes, I’m going in, Im going to do this, I can do this and I feel safe doing it. I go into a lot of detail on how Toyota actually develops its members so engagement is there. 
+
+Andon, which is about surfacing problems the moment they happen rather than letting them hide; here I go to pains to show that Andon is not a quality stop tool but a fundamental culture mindset of behaving. My Toyota x CEO said andon is not a line cord its a state of mind and a state of being which means behaving. 
+
+and Yokoten, which means sharing what works so good practice actually spreads instead of staying trapped in one team or one site. Today, during this webinar, our linkedin posts are all Yokoten activities. 
+
+This section is really the answer to the question we opened tonight's session with — why do so many Lean initiatives fade after six months or a year? It's almost always because culture change was treated as an event rather than a sustained practice. Climbing a mountain isn't a single push to the summit — it's a slow, deliberate climb with a plan, a check, and an adjustment at every stage, over and over.
+
+The line I'd leave you with from this whole section, and honestly from the whole book, is this: be the change wherever you go in the organisation — the kind of leader every person in every organisation longs to see and work with. That's not a slogan for me. After forty years of doing this work, I genuinely believe that's the whole job.
+
+Change (lean-TPS) sticks, does not fade away if you have nurtured (nemawashi) People you work with so they continue holding the baton after you have left. That is what I do, I look for my shadow replacement. 
+
+And that brings us right back to where we started tonight — the six-month fade. Every organisation I've watched slide backward did it quietly, one skipped huddle, one deprioritised walk of the floor at a time. Culture change that lasts isn't dramatic. It's the accumulation of these sixteen habits, practised consistently, long after the initial energy of a launch has worn off.
+--- SLIDE 12 ---
+WHERE THIS GOES NEXT
+Go Deeper
+Genba Ikigai
+Leading to Serve
+Genba Ikigai
+Mendoumi (pocket book)
+Genba Ikigai Foundations
+The full course — 16 habits,
+case studies, and practice work
+[NOTES] Ahmed: So that's the framework — four sections, sixteen habits, and a lot more depth in each one than we could cover in an hour. If tonight's resonated with you, there are a few ways to go further.
+
+Mark: The book, Genba Ikigai — Leading to Serve, covers the full framework in detail, with case studies and stories from the organisations I've worked with over the years. I'm also close to finishing a third book — a smaller pocket book called Mendoumi, which goes deep into that one habit from the Leading the Tribe section that I mentioned earlier. And then there's the course itself, Genba Ikigai Foundations, which Ahmed's built out properly — it takes you through all sixteen habits with real depth, case studies, and practical exercises you actually do, not just watch. Reading about a habit and building it into how you lead are two very different things, and the course is built for the second one.
+
+Ahmed: And speaking of the course — before we wrap up, I want to cover something specific for anyone who's here tonight, because Mark's offering something he doesn't usually offer, and I don't want anyone who's stayed with us this long to miss it.
+
+Mark: That's a good way to put it. I don't do giveaways often, but everyone who's given up an hour of their evening to be here tonight has earned a bit of extra consideration from us — so let's get into it.
+--- SLIDE 13 ---
+BEFORE WE GO
+Individual & Corporate Offers
+For individuals
+Complete the form within 24 hours of tonight and get an exclusive link locking in tonight's price, claimable within 7 days. The first 3 to purchase receive a personally signed copy of the book.
+For organisations
+5+ seats: one free 90-minute coaching session on any topic you choose. 20+ seats: 1.5 days of onsite Genba coaching, no fee — you cover travel, hotel and food. Fill in the form and let's talk.
+A short feedback survey and the session recording will follow by email — your input genuinely shapes what comes next.
+[NOTES] Ahmed: Before we close out, I want to cover two things — one for individuals, one for organisations, both open specifically to people who've joined us tonight.
+
+If you're here as an individual and this resonates with you, here's what's available: complete a short form within twenty-four hours of tonight's session, and we'll send you an exclusive link that locks in tonight's price. You'll have seven days to claim it from there, so there's no pressure to decide on the spot. And as a personal gesture from Mark, the first three people to actually complete their enrolment will each receive a copy of the book, personally signed and sent directly to you.
+
+If you're here representing an organisation and thinking about bringing your team through this — the offer scales with group size. Bring five or more people through the course, and Mark will run one free ninety-minute coaching session with your team on any topic you choose. Bring twenty or more, and Mark will come onsite for a day and a half of Genba coaching, completely free of charge — you'd only need to cover his travel, hotel, and meals. If that's something worth exploring, fill in the form and we'll set up a proper conversation about what you're trying to achieve.
+
+One last thing — shortly after tonight's session wraps up, you'll get an email with the recording, all of these offer details again in writing, and a short feedback survey. We genuinely read every single response, and it shapes what we build next. Thank you all so much for being here tonight — it's meant a lot to both of us.

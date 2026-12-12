@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enrolment Confirmed | Genba Ikigai</title>
+    <meta name="description" content="Confirming your Genba Ikigai enrolment and course access.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #0F172A;
+            --amber: #F59E0B;
+            --gold: #FBBF24;
+            --light: #CBD5E1;
+            --muted: #94A3B8;
+            --white: #F8FAFC;
+            --green: #10B981;
+            --red: #EF4444;
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            color: var(--white);
+            background:
+                radial-gradient(circle at 18% 18%, rgba(245,158,11,.14), transparent 31rem),
+                radial-gradient(circle at 84% 72%, rgba(16,185,129,.08), transparent 28rem),
+                linear-gradient(135deg, #080D18 0%, var(--navy) 55%, #111827 100%);
+            display: grid;
+            place-items: center;
+            padding: 2rem;
+        }
+        main {
+            width: min(100%, 680px);
+            border: 1px solid rgba(245,158,11,.22);
+            border-radius: 24px;
+            background: rgba(15,23,42,.84);
+            box-shadow: 0 24px 80px rgba(0,0,0,.42);
+            overflow: hidden;
+        }
+        .brand {
+            padding: 1.5rem 2rem;
+            border-bottom: 1px solid rgba(255,255,255,.08);
+            background: rgba(255,255,255,.025);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+        .brand-mark {
+            color: var(--amber);
+            font-size: .86rem;
+            font-weight: 800;
+            letter-spacing: .22em;
+            text-transform: uppercase;
+        }
+        .brand-sub {
+            color: var(--muted);
+            font-size: .72rem;
+            letter-spacing: .18em;
+            text-transform: uppercase;
+        }
+        .content { padding: 2.6rem 2.2rem; text-align: center; }
+        .icon-ring {
+            width: 82px;
+            height: 82px;
+            margin: 0 auto 1.5rem;
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            background: rgba(16,185,129,.1);
+            border: 1px solid rgba(16,185,129,.3);
+        }
+        .icon-ring.pending {
+            background: rgba(245,158,11,.1);
+            border-color: rgba(245,158,11,.28);
+        }
+        .icon-ring svg { color: var(--green); }
+        .icon-ring.pending svg { color: var(--amber); }
+        h1 {
+            margin: 0 0 .9rem;
+            font-size: clamp(1.8rem, 4vw, 2.55rem);
+            line-height: 1.12;
+            letter-spacing: -.035em;
+        }
+        p {
+            margin: 0 auto 1.15rem;
+            max-width: 43rem;
+            color: var(--light);
+            line-height: 1.7;
+        }
+        .status {
+            display: inline-flex;
+            align-items: center;
+            gap: .65rem;
+            margin: .65rem 0 1.4rem;
+            padding: .65rem .95rem;
+            border-radius: 999px;
+            background: rgba(255,255,255,.06);
+            color: var(--muted);
+            font-size: .88rem;
+            font-weight: 600;
+        }
+        .spinner {
+            width: 16px;
+            height: 16px;
+            border: 2px solid rgba(245,158,11,.24);
+            border-top-color: var(--amber);
+            border-radius: 50%;
+            animation: spin .85s linear infinite;
+        }
+        @keyframes spin { to { transform: rotate(360deg); } }
+        .steps {
+            margin: 1.7rem auto 0;
+            padding: 1.2rem;
+            max-width: 520px;
+            text-align: left;
+            border-radius: 16px;
+            background: rgba(255,255,255,.045);
+            border: 1px solid rgba(255,255,255,.08);
+        }
+        .step {
+            display: grid;
+            grid-template-columns: 30px 1fr;
+            gap: .75rem;
+            padding: .55rem 0;
+            color: var(--light);
+            line-height: 1.55;
+            font-size: .94rem;
+        }
+        .step-number {
+            width: 26px;
+            height: 26px;
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            color: var(--navy);
+            background: var(--amber);
+            font-size: .78rem;
+            font-weight: 800;
+        }
+        .actions {
+            display: flex;
+            justify-content: center;
+            gap: .8rem;
+            flex-wrap: wrap;
+            margin-top: 1.7rem;
+        }
+        .button {
+            appearance: none;
+            border: 0;
+            border-radius: 10px;
+            padding: .95rem 1.25rem;
+            color: var(--navy);
+            background: var(--amber);
+            font-weight: 800;
+            font-size: .95rem;
+            text-decoration: none;
+            cursor: pointer;
+            transition: transform .2s, background .2s;
+        }
+        .button:hover { background: var(--gold); transform: translateY(-1px); }
+        .button.secondary {
+            color: var(--white);
+            background: rgba(255,255,255,.08);
+            border: 1px solid rgba(255,255,255,.14);
+        }
+        .button.secondary:hover { background: rgba(255,255,255,.12); }
+        .error {
+            display: none;
+            margin: 1rem auto 0;
+            max-width: 520px;
+            padding: 1rem;
+            border: 1px solid rgba(239,68,68,.38);
+            border-radius: 12px;
+            background: rgba(239,68,68,.1);
+            color: #FCA5A5;
+            line-height: 1.55;
+        }
+        .fine-print {
+            margin-top: 2rem;
+            padding-top: 1.3rem;
+            border-top: 1px solid rgba(255,255,255,.08);
+            color: var(--muted);
+            font-size: .82rem;
+        }
+        [hidden] { display: none !important; }
+        @media (max-width: 560px) {
+            body { padding: 1rem; }
+            .content { padding: 2rem 1.2rem; }
+            .brand { padding: 1.25rem 1.2rem; }
+            .brand-sub { display: none; }
+        }
+    </style>
+</head>
+<body>
+<main aria-live="polite">
+    <div class="brand">
+        <div class="brand-mark">Genba Ikigai</div>
+        <div class="brand-sub">Enrolment activation</div>
+    </div>
+    <div class="content">
+        <div class="icon-ring pending" id="icon-ring" aria-hidden="true">
+            <svg id="pending-icon" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M12 7v5l3 3"></path>
+            </svg>
+            <svg id="success-icon" hidden width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 6 9 17l-5-5"></path>
+            </svg>
+        </div>
+        <h1 id="headline">Confirming your enrolment</h1>
+        <p id="summary">Your Stripe payment is complete. We are activating your Teachable course access now — this usually takes only a few seconds.</p>
+        <div class="status" id="status"><span class="spinner" aria-hidden="true"></span><span id="status-text">Activating course access…</span></div>
+
+        <section class="steps" id="next-steps" hidden>
+            <div class="step">
+                <div class="step-number">1</div>
+                <div>Open the course and sign in with the same email address you used at checkout.</div>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <div>If this is your first time on the school, choose <strong>Forgot password</strong> on the sign-in page to set your password.</div>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <div>Use the same Teachable account to sign in to the companion app.</div>
+            </div>
+        </section>
+
+        <div class="error" id="error"></div>
+        <div class="actions" id="actions" hidden>
+            <a class="button" href="https://academy.continuousimprovement.education/sign_in">Open Your Course</a>
+            <a class="button secondary" href="https://genba.kaizenacademy.education">Open Companion App</a>
+        </div>
+        <div class="fine-print">
+            Stripe will send your payment receipt separately. If you need help, contact <a href="mailto:learn@kaizenacademy.com.au" style="color:var(--amber);text-decoration:none;">learn@kaizenacademy.com.au</a>.
+        </div>
+    </div>
+</main>
+<script>
+(function () {
+    const params = new URLSearchParams(window.location.search);
+    const sessionId = params.get('session_id');
+    const endpoint = 'https://us-central1-genba-d778a.cloudfunctions.net/verifyStripeCheckoutSession';
+    const headline = document.getElementById('headline');
+    const summary = document.getElementById('summary');
+    const status = document.getElementById('status');
+    const statusText = document.getElementById('status-text');
+    const errorEl = document.getElementById('error');
+    const actions = document.getElementById('actions');
+    const nextSteps = document.getElementById('next-steps');
+    const iconRing = document.getElementById('icon-ring');
+    const pendingIcon = document.getElementById('pending-icon');
+    const successIcon = document.getElementById('success-icon');
+
+    const offers = {
+        foundations: 'Genba Ikigai Foundations',
+        'first-ground': 'Genba Ikigai: First Ground — Module 1'
+    };
+
+    function wait(ms) {
+        return new Promise((resolve) => setTimeout(resolve, ms));
+    }
+
+    function showReady(offerKey) {
+        const offerName = offers[offerKey] || 'your Genba Ikigai programme';
+        document.title = 'Enrolment Confirmed — ' + offerName + ' | Genba Ikigai';
+        headline.textContent = 'Your enrolment is active';
+        summary.textContent = offerName + ' is now attached to your Teachable account. Your access email is also on its way.';
+        status.style.display = 'none';
+        nextSteps.hidden = false;
+        actions.hidden = false;
+        iconRing.classList.remove('pending');
+        pendingIcon.hidden = true;
+        successIcon.hidden = false;
+    }
+
+    function showError(message) {
+        headline.textContent = 'Payment received — activation needs attention';
+        summary.textContent = 'Your Stripe payment was received, but the automatic enrolment step has not confirmed yet. The team has the tools to reconcile this quickly.';
+        status.style.display = 'none';
+        errorEl.style.display = 'block';
+        errorEl.textContent = message;
+    }
+
+    async function verify() {
+        if (!sessionId || sessionId.indexOf('cs_') !== 0) {
+            showError('This confirmation link is missing a valid Stripe session reference. If you have just paid, contact learn@kaizenacademy.com.au and we will activate your access manually.');
+            return;
+        }
+
+        let lastError = 'Activation is taking longer than expected.';
+        for (let attempt = 0; attempt < 5; attempt += 1) {
+            try {
+                statusText.textContent = attempt === 0 ? 'Activating course access…' : 'Still activating — checking again…';
+                const response = await fetch(endpoint, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ session_id: sessionId })
+                });
+                const data = await response.json();
+                if (response.ok && data.status === 'enrolled') {
+                    showReady(data.offer);
+                    return;
+                }
+                if (response.ok && data.status === 'pending') {
+                    lastError = 'Stripe is still finalising the payment. Please wait a moment, then refresh this page.';
+                } else {
+                    lastError = data.error || lastError;
+                }
+            } catch (error) {
+                lastError = error.message || lastError;
+            }
+            await wait(1600 + attempt * 900);
+        }
+        showError(lastError + ' If this continues, contact learn@kaizenacademy.com.au with your Stripe receipt.');
+    }
+
+    verify();
+})();
+</script>
+</body>
+</html>

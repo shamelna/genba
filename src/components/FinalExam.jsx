@@ -725,7 +725,7 @@ export default function FinalExam({ currentUser: propCurrentUser }) {
                     <div style={{ fontSize: '11px', fontWeight: 700, color: '#F59E0B', minWidth: '18px' }}>
                       {String.fromCharCode(65 + i)}
                     </div>
-                    <div style={{ fontSize: '13px', color: '#CBD5E1', lineHeight: 1.55 }}>
+                    <div style={{ fontSize: '13px', color: '#E2E8F0', lineHeight: 1.55 }}>
                       {q.options[optIdx]}
                     </div>
                   </div>

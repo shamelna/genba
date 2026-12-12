@@ -1,0 +1,4576 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:05.680 --> 00:00:07.590 align:start position:0%
+ 
+Welcome<00:00:06.000><c> back</c><00:00:06.240><c> to</c><00:00:06.400><c> the</c><00:00:06.560><c> deep</c><00:00:06.799><c> dive.</c><00:00:07.205><c> [music]</c>
+
+00:00:07.590 --> 00:00:07.600 align:start position:0%
+Welcome back to the deep dive. [music]
+ 
+
+00:00:07.600 --> 00:00:09.190 align:start position:0%
+Welcome back to the deep dive. [music]
+We<00:00:07.839><c> are</c><00:00:08.000><c> continuing</c><00:00:08.400><c> our</c><00:00:08.720><c> extensive</c>
+
+00:00:09.190 --> 00:00:09.200 align:start position:0%
+We are continuing our extensive
+ 
+
+00:00:09.200 --> 00:00:11.509 align:start position:0%
+We are continuing our extensive
+breakdown<00:00:09.519><c> of</c><00:00:09.760><c> Kaizen</c><00:00:10.240><c> Made</c><00:00:10.480><c> Easy</c><00:00:11.120><c> and</c>
+
+00:00:11.509 --> 00:00:11.519 align:start position:0%
+breakdown of Kaizen Made Easy and
+ 
+
+00:00:11.519 --> 00:00:13.350 align:start position:0%
+breakdown of Kaizen Made Easy and
+specifically<00:00:12.400><c> we're</c><00:00:12.639><c> diving</c><00:00:12.960><c> into</c><00:00:13.200><c> the</c>
+
+00:00:13.350 --> 00:00:13.360 align:start position:0%
+specifically we're diving into the
+ 
+
+00:00:13.360 --> 00:00:15.829 align:start position:0%
+specifically we're diving into the
+insights<00:00:13.759><c> from</c><00:00:14.000><c> Mark</c><00:00:14.240><c> Forkan's</c><00:00:14.799><c> Gamba</c>
+
+00:00:15.829 --> 00:00:15.839 align:start position:0%
+insights from Mark Forkan's Gamba
+ 
+
+00:00:15.839 --> 00:00:16.710 align:start position:0%
+insights from Mark Forkan's Gamba
+leading<00:00:16.080><c> to</c><00:00:16.240><c> serve.</c>
+
+00:00:16.710 --> 00:00:16.720 align:start position:0%
+leading to serve.
+ 
+
+00:00:16.720 --> 00:00:17.590 align:start position:0%
+leading to serve.
+&gt;&gt; That's<00:00:16.800><c> right.</c><00:00:17.039><c> We're</c><00:00:17.119><c> in</c><00:00:17.279><c> the</c><00:00:17.440><c> second</c>
+
+00:00:17.590 --> 00:00:17.600 align:start position:0%
+&gt;&gt; That's right. We're in the second
+ 
+
+00:00:17.600 --> 00:00:18.230 align:start position:0%
+&gt;&gt; That's right. We're in the second
+edition
+
+00:00:18.230 --> 00:00:18.240 align:start position:0%
+edition
+ 
+
+00:00:18.240 --> 00:00:19.830 align:start position:0%
+edition
+&gt;&gt; and<00:00:18.400><c> if</c><00:00:18.640><c> you've</c><00:00:18.800><c> been</c><00:00:18.960><c> following</c><00:00:19.199><c> along</c><00:00:19.680><c> you</c>
+
+00:00:19.830 --> 00:00:19.840 align:start position:0%
+&gt;&gt; and if you've been following along you
+ 
+
+00:00:19.840 --> 00:00:21.349 align:start position:0%
+&gt;&gt; and if you've been following along you
+know<00:00:19.920><c> we've</c><00:00:20.240><c> just</c><00:00:20.400><c> wrapped</c><00:00:20.640><c> up</c><00:00:20.880><c> a</c><00:00:21.119><c> pretty</c>
+
+00:00:21.349 --> 00:00:21.359 align:start position:0%
+know we've just wrapped up a pretty
+ 
+
+00:00:21.359 --> 00:00:23.509 align:start position:0%
+know we've just wrapped up a pretty
+intense<00:00:21.760><c> section</c><00:00:22.000><c> on</c><00:00:22.720><c> well</c><00:00:23.039><c> on</c><00:00:23.199><c> self</c>
+
+00:00:23.509 --> 00:00:23.519 align:start position:0%
+intense section on well on self
+ 
+
+00:00:23.519 --> 00:00:24.070 align:start position:0%
+intense section on well on self
+leadership.
+
+00:00:24.070 --> 00:00:24.080 align:start position:0%
+leadership.
+ 
+
+00:00:24.080 --> 00:00:25.830 align:start position:0%
+leadership.
+&gt;&gt; It's<00:00:24.320><c> good</c><00:00:24.400><c> to</c><00:00:24.560><c> be</c><00:00:24.720><c> back</c><00:00:24.960><c> and</c><00:00:25.199><c> yeah</c><00:00:25.439><c> we</c><00:00:25.680><c> are</c>
+
+00:00:25.830 --> 00:00:25.840 align:start position:0%
+&gt;&gt; It's good to be back and yeah we are
+ 
+
+00:00:25.840 --> 00:00:28.070 align:start position:0%
+&gt;&gt; It's good to be back and yeah we are
+shifting<00:00:26.160><c> gears</c><00:00:26.800><c> significantly</c><00:00:27.519><c> today.</c>
+
+00:00:28.070 --> 00:00:28.080 align:start position:0%
+shifting gears significantly today.
+ 
+
+00:00:28.080 --> 00:00:29.669 align:start position:0%
+shifting gears significantly today.
+&gt;&gt; We<00:00:28.240><c> really</c><00:00:28.480><c> are.</c><00:00:28.720><c> We</c><00:00:28.960><c> spent</c><00:00:29.119><c> the</c><00:00:29.279><c> last</c><00:00:29.519><c> few</c>
+
+00:00:29.669 --> 00:00:29.679 align:start position:0%
+&gt;&gt; We really are. We spent the last few
+ 
+
+00:00:29.679 --> 00:00:31.750 align:start position:0%
+&gt;&gt; We really are. We spent the last few
+sessions<00:00:30.080><c> on</c><00:00:30.400><c> habits</c><00:00:30.880><c> one</c><00:00:31.039><c> through</c><00:00:31.279><c> four.</c>
+
+00:00:31.750 --> 00:00:31.760 align:start position:0%
+sessions on habits one through four.
+ 
+
+00:00:31.760 --> 00:00:32.310 align:start position:0%
+sessions on habits one through four.
+&gt;&gt; Yeah.
+
+00:00:32.310 --> 00:00:32.320 align:start position:0%
+&gt;&gt; Yeah.
+ 
+
+00:00:32.320 --> 00:00:33.590 align:start position:0%
+&gt;&gt; Yeah.
+&gt;&gt; You<00:00:32.480><c> know,</c><00:00:32.640><c> getting</c><00:00:32.880><c> your</c><00:00:33.040><c> own</c><00:00:33.200><c> house</c><00:00:33.360><c> in</c>
+
+00:00:33.590 --> 00:00:33.600 align:start position:0%
+&gt;&gt; You know, getting your own house in
+ 
+
+00:00:33.600 --> 00:00:36.150 align:start position:0%
+&gt;&gt; You know, getting your own house in
+order,<00:00:33.840><c> integrity,</c><00:00:34.480><c> visualization.</c><00:00:35.760><c> Then</c><00:00:35.920><c> we</c>
+
+00:00:36.150 --> 00:00:36.160 align:start position:0%
+order, integrity, visualization. Then we
+ 
+
+00:00:36.160 --> 00:00:38.229 align:start position:0%
+order, integrity, visualization. Then we
+started<00:00:36.399><c> talking</c><00:00:36.800><c> about</c><00:00:37.200><c> building</c><00:00:37.440><c> the</c><00:00:37.680><c> team,</c>
+
+00:00:38.229 --> 00:00:38.239 align:start position:0%
+started talking about building the team,
+ 
+
+00:00:38.239 --> 00:00:38.790 align:start position:0%
+started talking about building the team,
+&gt;&gt; right?
+
+00:00:38.790 --> 00:00:38.800 align:start position:0%
+&gt;&gt; right?
+ 
+
+00:00:38.800 --> 00:00:41.590 align:start position:0%
+&gt;&gt; right?
+&gt;&gt; But<00:00:39.120><c> today,</c><00:00:40.320><c> looking</c><00:00:40.559><c> at</c><00:00:40.719><c> the</c><00:00:40.960><c> outline</c><00:00:41.360><c> for</c>
+
+00:00:41.590 --> 00:00:41.600 align:start position:0%
+&gt;&gt; But today, looking at the outline for
+ 
+
+00:00:41.600 --> 00:00:44.069 align:start position:0%
+&gt;&gt; But today, looking at the outline for
+habit<00:00:42.000><c> 7,</c><00:00:42.879><c> it</c><00:00:43.120><c> feels</c><00:00:43.360><c> like</c><00:00:43.440><c> we're</c><00:00:43.680><c> moving</c><00:00:43.920><c> from</c>
+
+00:00:44.069 --> 00:00:44.079 align:start position:0%
+habit 7, it feels like we're moving from
+ 
+
+00:00:44.079 --> 00:00:46.549 align:start position:0%
+habit 7, it feels like we're moving from
+that<00:00:44.399><c> internal</c><00:00:44.960><c> work</c><00:00:45.360><c> to</c><00:00:45.680><c> the</c><00:00:45.920><c> external</c>
+
+00:00:46.549 --> 00:00:46.559 align:start position:0%
+that internal work to the external
+ 
+
+00:00:46.559 --> 00:00:48.069 align:start position:0%
+that internal work to the external
+obligation.
+
+00:00:48.069 --> 00:00:48.079 align:start position:0%
+obligation.
+ 
+
+00:00:48.079 --> 00:00:50.229 align:start position:0%
+obligation.
+This<00:00:48.320><c> is</c><00:00:48.800><c> uh</c><00:00:48.960><c> where</c><00:00:49.200><c> the</c><00:00:49.360><c> rubber</c><00:00:49.680><c> really</c><00:00:49.920><c> meets</c>
+
+00:00:50.229 --> 00:00:50.239 align:start position:0%
+This is uh where the rubber really meets
+ 
+
+00:00:50.239 --> 00:00:51.750 align:start position:0%
+This is uh where the rubber really meets
+the<00:00:50.399><c> road</c><00:00:50.719><c> for</c><00:00:50.960><c> leadership.</c>
+
+00:00:51.750 --> 00:00:51.760 align:start position:0%
+the road for leadership.
+ 
+
+00:00:51.760 --> 00:00:53.430 align:start position:0%
+the road for leadership.
+&gt;&gt; Absolutely.<00:00:52.399><c> This</c><00:00:52.559><c> is</c><00:00:52.640><c> the</c><00:00:52.800><c> pivot</c><00:00:53.120><c> point.</c>
+
+00:00:53.430 --> 00:00:53.440 align:start position:0%
+&gt;&gt; Absolutely. This is the pivot point.
+ 
+
+00:00:53.440 --> 00:00:55.029 align:start position:0%
+&gt;&gt; Absolutely. This is the pivot point.
+We're<00:00:53.680><c> now</c><00:00:53.840><c> entering</c><00:00:54.160><c> the</c><00:00:54.320><c> section</c><00:00:54.719><c> called</c>
+
+00:00:55.029 --> 00:00:55.039 align:start position:0%
+We're now entering the section called
+ 
+
+00:00:55.039 --> 00:00:57.110 align:start position:0%
+We're now entering the section called
+leading<00:00:55.360><c> the</c><00:00:55.520><c> tribe.</c><00:00:56.079><c> And</c><00:00:56.320><c> habit</c><00:00:56.640><c> seven</c><00:00:56.960><c> is</c>
+
+00:00:57.110 --> 00:00:57.120 align:start position:0%
+leading the tribe. And habit seven is
+ 
+
+00:00:57.120 --> 00:00:59.189 align:start position:0%
+leading the tribe. And habit seven is
+the<00:00:57.280><c> foundation</c><00:00:57.600><c> of</c><00:00:57.760><c> that</c><00:00:58.079><c> entire</c><00:00:58.480><c> section.</c>
+
+00:00:59.189 --> 00:00:59.199 align:start position:0%
+the foundation of that entire section.
+ 
+
+00:00:59.199 --> 00:01:01.270 align:start position:0%
+the foundation of that entire section.
+&gt;&gt; So<00:00:59.520><c> the</c><00:00:59.680><c> habit</c><00:01:00.000><c> is</c><00:01:00.160><c> called</c><00:01:00.320><c> menumi.</c>
+
+00:01:01.270 --> 00:01:01.280 align:start position:0%
+&gt;&gt; So the habit is called menumi.
+ 
+
+00:01:01.280 --> 00:01:02.229 align:start position:0%
+&gt;&gt; So the habit is called menumi.
+&gt;&gt; Mandumi.
+
+00:01:02.229 --> 00:01:02.239 align:start position:0%
+&gt;&gt; Mandumi.
+ 
+
+00:01:02.239 --> 00:01:04.950 align:start position:0%
+&gt;&gt; Mandumi.
+&gt;&gt; And<00:01:02.559><c> my</c><00:01:02.879><c> first</c><00:01:03.039><c> reaction</c><00:01:04.239><c> honestly</c><00:01:04.640><c> when</c><00:01:04.799><c> I</c>
+
+00:01:04.950 --> 00:01:04.960 align:start position:0%
+&gt;&gt; And my first reaction honestly when I
+ 
+
+00:01:04.960 --> 00:01:07.670 align:start position:0%
+&gt;&gt; And my first reaction honestly when I
+saw<00:01:05.119><c> that</c><00:01:05.280><c> word</c><00:01:05.519><c> was</c><00:01:05.680><c> that</c><00:01:06.000><c> it</c><00:01:06.479><c> sounds</c><00:01:06.880><c> gentle.</c>
+
+00:01:07.670 --> 00:01:07.680 align:start position:0%
+saw that word was that it sounds gentle.
+ 
+
+00:01:07.680 --> 00:01:08.469 align:start position:0%
+saw that word was that it sounds gentle.
+You<00:01:07.840><c> know</c>
+
+00:01:08.469 --> 00:01:08.479 align:start position:0%
+You know
+ 
+
+00:01:08.479 --> 00:01:09.429 align:start position:0%
+You know
+&gt;&gt; soft<00:01:09.040><c> even.</c>
+
+00:01:09.429 --> 00:01:09.439 align:start position:0%
+&gt;&gt; soft even.
+ 
+
+00:01:09.439 --> 00:01:11.429 align:start position:0%
+&gt;&gt; soft even.
+&gt;&gt; It<00:01:09.600><c> does.</c><00:01:09.760><c> It</c><00:01:09.920><c> has</c><00:01:10.000><c> a</c><00:01:10.240><c> soft</c><00:01:10.560><c> sound</c><00:01:10.799><c> to</c><00:01:10.960><c> it.</c>
+
+00:01:11.429 --> 00:01:11.439 align:start position:0%
+&gt;&gt; It does. It has a soft sound to it.
+ 
+
+00:01:11.439 --> 00:01:13.590 align:start position:0%
+&gt;&gt; It does. It has a soft sound to it.
+&gt;&gt; Like<00:01:11.600><c> something</c><00:01:11.840><c> you</c><00:01:12.000><c> do</c><00:01:12.080><c> in</c><00:01:12.240><c> a</c><00:01:12.400><c> garden.</c><00:01:13.360><c> But</c>
+
+00:01:13.590 --> 00:01:13.600 align:start position:0%
+&gt;&gt; Like something you do in a garden. But
+ 
+
+00:01:13.600 --> 00:01:16.070 align:start position:0%
+&gt;&gt; Like something you do in a garden. But
+digging<00:01:13.920><c> into</c><00:01:14.240><c> forc</c><00:01:15.439><c> that</c><00:01:15.680><c> is.</c>
+
+00:01:16.070 --> 00:01:16.080 align:start position:0%
+digging into forc that is.
+ 
+
+00:01:16.080 --> 00:01:16.710 align:start position:0%
+digging into forc that is.
+&gt;&gt; Yeah.
+
+00:01:16.710 --> 00:01:16.720 align:start position:0%
+&gt;&gt; Yeah.
+ 
+
+00:01:16.720 --> 00:01:18.390 align:start position:0%
+&gt;&gt; Yeah.
+&gt;&gt; Well<00:01:17.200><c> that's</c><00:01:17.439><c> not</c><00:01:17.600><c> exactly</c><00:01:17.920><c> what's</c><00:01:18.240><c> happening</c>
+
+00:01:18.390 --> 00:01:18.400 align:start position:0%
+&gt;&gt; Well that's not exactly what's happening
+ 
+
+00:01:18.400 --> 00:01:18.710 align:start position:0%
+&gt;&gt; Well that's not exactly what's happening
+here.
+
+00:01:18.710 --> 00:01:18.720 align:start position:0%
+here.
+ 
+
+00:01:18.720 --> 00:01:20.469 align:start position:0%
+here.
+&gt;&gt; No.<00:01:18.960><c> And</c><00:01:19.119><c> that's</c><00:01:19.280><c> a</c><00:01:19.439><c> common</c><00:01:19.680><c> misconception.</c>
+
+00:01:20.469 --> 00:01:20.479 align:start position:0%
+&gt;&gt; No. And that's a common misconception.
+ 
+
+00:01:20.479 --> 00:01:23.590 align:start position:0%
+&gt;&gt; No. And that's a common misconception.
+Mandumi<00:01:21.119><c> translates</c><00:01:21.680><c> to</c><00:01:22.000><c> member</c><00:01:22.400><c> care.</c><00:01:23.439><c> But</c>
+
+00:01:23.590 --> 00:01:23.600 align:start position:0%
+Mandumi translates to member care. But
+ 
+
+00:01:23.600 --> 00:01:26.469 align:start position:0%
+Mandumi translates to member care. But
+in<00:01:23.840><c> the</c><00:01:24.000><c> West,</c><00:01:24.960><c> when</c><00:01:25.200><c> we</c><00:01:25.439><c> say</c><00:01:25.680><c> care</c><00:01:26.080><c> in</c><00:01:26.320><c> a</c>
+
+00:01:26.469 --> 00:01:26.479 align:start position:0%
+in the West, when we say care in a
+ 
+
+00:01:26.479 --> 00:01:28.789 align:start position:0%
+in the West, when we say care in a
+corporate<00:01:26.880><c> setting,</c><00:01:27.920><c> what</c><00:01:28.080><c> do</c><00:01:28.240><c> we</c><00:01:28.400><c> usually</c>
+
+00:01:28.789 --> 00:01:28.799 align:start position:0%
+corporate setting, what do we usually
+ 
+
+00:01:28.799 --> 00:01:29.270 align:start position:0%
+corporate setting, what do we usually
+mean?
+
+00:01:29.270 --> 00:01:29.280 align:start position:0%
+mean?
+ 
+
+00:01:29.280 --> 00:01:29.910 align:start position:0%
+mean?
+&gt;&gt; Perks.
+
+00:01:29.910 --> 00:01:29.920 align:start position:0%
+&gt;&gt; Perks.
+ 
+
+00:01:29.920 --> 00:01:32.789 align:start position:0%
+&gt;&gt; Perks.
+&gt;&gt; Perks.<00:01:30.479><c> Exactly.</c><00:01:31.360><c> Free</c><00:01:31.680><c> coffee,</c><00:01:32.240><c> casual</c>
+
+00:01:32.789 --> 00:01:32.799 align:start position:0%
+&gt;&gt; Perks. Exactly. Free coffee, casual
+ 
+
+00:01:32.799 --> 00:01:35.190 align:start position:0%
+&gt;&gt; Perks. Exactly. Free coffee, casual
+Fridays,<00:01:33.759><c> maybe</c><00:01:34.000><c> a</c><00:01:34.240><c> wellness</c><00:01:34.640><c> app.</c><00:01:35.040><c> It's</c>
+
+00:01:35.190 --> 00:01:35.200 align:start position:0%
+Fridays, maybe a wellness app. It's
+ 
+
+00:01:35.200 --> 00:01:37.429 align:start position:0%
+Fridays, maybe a wellness app. It's
+treated<00:01:35.600><c> as</c><00:01:35.759><c> a</c><00:01:36.320><c> nice</c><00:01:36.640><c> to</c><00:01:36.880><c> have,</c>
+
+00:01:37.429 --> 00:01:37.439 align:start position:0%
+treated as a nice to have,
+ 
+
+00:01:37.439 --> 00:01:38.550 align:start position:0%
+treated as a nice to have,
+&gt;&gt; right?<00:01:37.600><c> It's</c><00:01:37.759><c> the</c><00:01:37.920><c> stuff</c><00:01:38.000><c> you</c><00:01:38.159><c> put</c><00:01:38.320><c> on</c><00:01:38.400><c> the</c>
+
+00:01:38.550 --> 00:01:38.560 align:start position:0%
+&gt;&gt; right? It's the stuff you put on the
+ 
+
+00:01:38.560 --> 00:01:40.550 align:start position:0%
+&gt;&gt; right? It's the stuff you put on the
+recruitment<00:01:38.960><c> brochure.</c><00:01:39.759><c> We</c><00:01:40.000><c> care</c><00:01:40.159><c> about</c><00:01:40.320><c> our</c>
+
+00:01:40.550 --> 00:01:40.560 align:start position:0%
+recruitment brochure. We care about our
+ 
+
+00:01:40.560 --> 00:01:40.950 align:start position:0%
+recruitment brochure. We care about our
+people.
+
+00:01:40.950 --> 00:01:40.960 align:start position:0%
+people.
+ 
+
+00:01:40.960 --> 00:01:43.749 align:start position:0%
+people.
+&gt;&gt; Yes.<00:01:41.360><c> But</c><00:01:41.600><c> forc</c><00:01:42.240><c> is</c><00:01:42.479><c> presenting</c><00:01:42.960><c> Mandumi</c><00:01:43.600><c> not</c>
+
+00:01:43.749 --> 00:01:43.759 align:start position:0%
+&gt;&gt; Yes. But forc is presenting Mandumi not
+ 
+
+00:01:43.759 --> 00:01:46.069 align:start position:0%
+&gt;&gt; Yes. But forc is presenting Mandumi not
+as<00:01:43.920><c> a</c><00:01:44.079><c> perk,</c><00:01:44.640><c> but</c><00:01:44.880><c> as</c><00:01:45.040><c> an</c><00:01:45.360><c> operational</c>
+
+00:01:46.069 --> 00:01:46.079 align:start position:0%
+as a perk, but as an operational
+ 
+
+00:01:46.079 --> 00:01:48.950 align:start position:0%
+as a perk, but as an operational
+necessity.<00:01:46.960><c> He</c><00:01:47.200><c> defines</c><00:01:47.600><c> it</c><00:01:47.759><c> as</c><00:01:48.000><c> the</c><00:01:48.320><c> leader's</c>
+
+00:01:48.950 --> 00:01:48.960 align:start position:0%
+necessity. He defines it as the leader's
+ 
+
+00:01:48.960 --> 00:01:51.830 align:start position:0%
+necessity. He defines it as the leader's
+absolute<00:01:49.680><c> obligation</c><00:01:50.640><c> to</c><00:01:51.040><c> increase</c><00:01:51.280><c> a</c><00:01:51.600><c> team</c>
+
+00:01:51.830 --> 00:01:51.840 align:start position:0%
+absolute obligation to increase a team
+ 
+
+00:01:51.840 --> 00:01:53.510 align:start position:0%
+absolute obligation to increase a team
+member's<00:01:52.240><c> self-worth</c><00:01:52.799><c> by</c><00:01:53.040><c> actively</c>
+
+00:01:53.510 --> 00:01:53.520 align:start position:0%
+member's self-worth by actively
+ 
+
+00:01:53.520 --> 00:01:54.149 align:start position:0%
+member's self-worth by actively
+supporting<00:01:53.840><c> them</c>
+
+00:01:54.149 --> 00:01:54.159 align:start position:0%
+supporting them
+ 
+
+00:01:54.159 --> 00:01:55.030 align:start position:0%
+supporting them
+&gt;&gt; actively.
+
+00:01:55.030 --> 00:01:55.040 align:start position:0%
+&gt;&gt; actively.
+ 
+
+00:01:55.040 --> 00:01:56.630 align:start position:0%
+&gt;&gt; actively.
+&gt;&gt; It's<00:01:55.280><c> about</c><00:01:55.520><c> serving</c><00:01:55.840><c> the</c><00:01:56.000><c> front</c><00:01:56.240><c> line</c><00:01:56.399><c> so</c>
+
+00:01:56.630 --> 00:01:56.640 align:start position:0%
+&gt;&gt; It's about serving the front line so
+ 
+
+00:01:56.640 --> 00:01:58.230 align:start position:0%
+&gt;&gt; It's about serving the front line so
+they<00:01:56.799><c> can</c><00:01:56.960><c> actually</c><00:01:57.200><c> perform.</c><00:01:57.759><c> It's</c><00:01:58.000><c> much</c>
+
+00:01:58.230 --> 00:01:58.240 align:start position:0%
+they can actually perform. It's much
+ 
+
+00:01:58.240 --> 00:01:59.670 align:start position:0%
+they can actually perform. It's much
+closer<00:01:58.479><c> to</c><00:01:58.640><c> the</c><00:01:58.799><c> military</c><00:01:59.119><c> concept</c><00:01:59.439><c> of</c>
+
+00:01:59.670 --> 00:01:59.680 align:start position:0%
+closer to the military concept of
+ 
+
+00:01:59.680 --> 00:02:01.590 align:start position:0%
+closer to the military concept of
+officers<00:02:00.079><c> eat</c><00:02:00.320><c> last</c><00:02:00.640><c> than</c><00:02:00.799><c> it</c><00:02:00.960><c> is</c><00:02:01.119><c> to,</c><00:02:01.439><c> you</c>
+
+00:02:01.590 --> 00:02:01.600 align:start position:0%
+officers eat last than it is to, you
+ 
+
+00:02:01.600 --> 00:02:03.109 align:start position:0%
+officers eat last than it is to, you
+know,<00:02:01.840><c> corporate</c><00:02:02.159><c> wellness.</c>
+
+00:02:03.109 --> 00:02:03.119 align:start position:0%
+know, corporate wellness.
+ 
+
+00:02:03.119 --> 00:02:05.190 align:start position:0%
+know, corporate wellness.
+&gt;&gt; That<00:02:03.360><c> distinction,</c><00:02:04.079><c> active</c><00:02:04.479><c> support</c><00:02:04.799><c> versus</c>
+
+00:02:05.190 --> 00:02:05.200 align:start position:0%
+&gt;&gt; That distinction, active support versus
+ 
+
+00:02:05.200 --> 00:02:06.950 align:start position:0%
+&gt;&gt; That distinction, active support versus
+passive<00:02:05.600><c> niceness,</c><00:02:06.240><c> that's</c><00:02:06.399><c> where</c><00:02:06.560><c> I</c><00:02:06.719><c> want</c><00:02:06.799><c> to</c>
+
+00:02:06.950 --> 00:02:06.960 align:start position:0%
+passive niceness, that's where I want to
+ 
+
+00:02:06.960 --> 00:02:08.389 align:start position:0%
+passive niceness, that's where I want to
+start.<00:02:07.200><c> The</c><00:02:07.360><c> book</c><00:02:07.600><c> draws</c><00:02:07.840><c> a</c><00:02:08.000><c> really</c><00:02:08.160><c> sharp</c>
+
+00:02:08.389 --> 00:02:08.399 align:start position:0%
+start. The book draws a really sharp
+ 
+
+00:02:08.399 --> 00:02:10.389 align:start position:0%
+start. The book draws a really sharp
+line<00:02:08.640><c> between</c><00:02:08.879><c> empathy</c><00:02:09.280><c> and</c><00:02:09.520><c> care.</c><00:02:10.080><c> And</c><00:02:10.239><c> I</c>
+
+00:02:10.389 --> 00:02:10.399 align:start position:0%
+line between empathy and care. And I
+ 
+
+00:02:10.399 --> 00:02:12.390 align:start position:0%
+line between empathy and care. And I
+think<00:02:10.479><c> a</c><00:02:10.640><c> lot</c><00:02:10.720><c> of</c><00:02:10.800><c> leaders</c><00:02:11.200><c> confuse</c><00:02:11.520><c> the</c><00:02:11.760><c> two.</c>
+
+00:02:12.390 --> 00:02:12.400 align:start position:0%
+think a lot of leaders confuse the two.
+ 
+
+00:02:12.400 --> 00:02:14.229 align:start position:0%
+think a lot of leaders confuse the two.
+I<00:02:12.720><c> can</c><00:02:12.879><c> feel</c><00:02:13.040><c> bad</c><00:02:13.280><c> for</c><00:02:13.520><c> my</c><00:02:13.760><c> team</c><00:02:14.000><c> being</c>
+
+00:02:14.229 --> 00:02:14.239 align:start position:0%
+I can feel bad for my team being
+ 
+
+00:02:14.239 --> 00:02:16.790 align:start position:0%
+I can feel bad for my team being
+overworked<00:02:14.800><c> and</c><00:02:15.040><c> I</c><00:02:15.200><c> can</c><00:02:15.280><c> tell</c><00:02:15.520><c> myself</c><00:02:16.319><c> I'm</c><00:02:16.640><c> a</c>
+
+00:02:16.790 --> 00:02:16.800 align:start position:0%
+overworked and I can tell myself I'm a
+ 
+
+00:02:16.800 --> 00:02:19.910 align:start position:0%
+overworked and I can tell myself I'm a
+good<00:02:16.959><c> leader</c><00:02:17.280><c> because</c><00:02:17.520><c> I</c><00:02:17.760><c> empathize.</c>
+
+00:02:19.910 --> 00:02:19.920 align:start position:0%
+good leader because I empathize.
+ 
+
+00:02:19.920 --> 00:02:21.990 align:start position:0%
+good leader because I empathize.
+But<00:02:20.160><c> for</c><00:02:20.720><c> says</c><00:02:20.879><c> that's</c><00:02:21.200><c> not</c><00:02:21.360><c> enough.</c>
+
+00:02:21.990 --> 00:02:22.000 align:start position:0%
+But for says that's not enough.
+ 
+
+00:02:22.000 --> 00:02:24.630 align:start position:0%
+But for says that's not enough.
+&gt;&gt; It's<00:02:22.239><c> not</c><00:02:22.480><c> only</c><00:02:22.720><c> not</c><00:02:23.040><c> enough.</c><00:02:23.520><c> It's</c><00:02:24.080><c> uh</c><00:02:24.239><c> it's</c>
+
+00:02:24.630 --> 00:02:24.640 align:start position:0%
+&gt;&gt; It's not only not enough. It's uh it's
+ 
+
+00:02:24.640 --> 00:02:27.110 align:start position:0%
+&gt;&gt; It's not only not enough. It's uh it's
+useless<00:02:25.120><c> on</c><00:02:25.360><c> its</c><00:02:25.599><c> own.</c><00:02:26.239><c> Empathy</c><00:02:26.720><c> is</c><00:02:26.879><c> a</c>
+
+00:02:27.110 --> 00:02:27.120 align:start position:0%
+useless on its own. Empathy is a
+ 
+
+00:02:27.120 --> 00:02:28.949 align:start position:0%
+useless on its own. Empathy is a
+feeling.<00:02:27.440><c> It's</c><00:02:27.680><c> internal</c><00:02:28.080><c> to</c><00:02:28.319><c> you.</c>
+
+00:02:28.949 --> 00:02:28.959 align:start position:0%
+feeling. It's internal to you.
+ 
+
+00:02:28.959 --> 00:02:31.030 align:start position:0%
+feeling. It's internal to you.
+&gt;&gt; If<00:02:29.120><c> I</c><00:02:29.360><c> see</c><00:02:29.520><c> you</c><00:02:29.760><c> struggling</c><00:02:30.160><c> to</c><00:02:30.319><c> lift</c><00:02:30.560><c> a</c><00:02:30.800><c> heavy</c>
+
+00:02:31.030 --> 00:02:31.040 align:start position:0%
+&gt;&gt; If I see you struggling to lift a heavy
+ 
+
+00:02:31.040 --> 00:02:32.550 align:start position:0%
+&gt;&gt; If I see you struggling to lift a heavy
+box<00:02:31.280><c> on</c><00:02:31.520><c> the</c><00:02:31.599><c> assembly</c><00:02:32.000><c> line</c><00:02:32.239><c> and</c><00:02:32.400><c> I</c><00:02:32.480><c> think,</c>
+
+00:02:32.550 --> 00:02:32.560 align:start position:0%
+box on the assembly line and I think,
+ 
+
+00:02:32.560 --> 00:02:34.790 align:start position:0%
+box on the assembly line and I think,
+"Oh,<00:02:32.800><c> that</c><00:02:32.959><c> looks</c><00:02:33.120><c> heavy.</c><00:02:33.440><c> Poor</c><00:02:33.680><c> guy."</c><00:02:34.400><c> I</c><00:02:34.640><c> am</c>
+
+00:02:34.790 --> 00:02:34.800 align:start position:0%
+"Oh, that looks heavy. Poor guy." I am
+ 
+
+00:02:34.800 --> 00:02:37.430 align:start position:0%
+"Oh, that looks heavy. Poor guy." I am
+experiencing<00:02:35.440><c> empathy.</c><00:02:36.800><c> But</c><00:02:36.879><c> I</c><00:02:37.200><c> haven't</c>
+
+00:02:37.430 --> 00:02:37.440 align:start position:0%
+experiencing empathy. But I haven't
+ 
+
+00:02:37.440 --> 00:02:39.430 align:start position:0%
+experiencing empathy. But I haven't
+changed<00:02:37.840><c> your</c><00:02:38.080><c> reality</c><00:02:38.640><c> one</c><00:02:38.959><c> bit.</c>
+
+00:02:39.430 --> 00:02:39.440 align:start position:0%
+changed your reality one bit.
+ 
+
+00:02:39.440 --> 00:02:41.030 align:start position:0%
+changed your reality one bit.
+&gt;&gt; You're<00:02:39.599><c> just</c><00:02:39.760><c> a</c><00:02:39.920><c> sympathetic</c><00:02:40.400><c> spectator.</c>
+
+00:02:41.030 --> 00:02:41.040 align:start position:0%
+&gt;&gt; You're just a sympathetic spectator.
+ 
+
+00:02:41.040 --> 00:02:43.670 align:start position:0%
+&gt;&gt; You're just a sympathetic spectator.
+&gt;&gt; Precisely.<00:02:41.760><c> Menumi</c><00:02:42.400><c> is</c><00:02:42.560><c> empathy</c><00:02:43.040><c> in</c><00:02:43.280><c> motion.</c>
+
+00:02:43.670 --> 00:02:43.680 align:start position:0%
+&gt;&gt; Precisely. Menumi is empathy in motion.
+ 
+
+00:02:43.680 --> 00:02:45.270 align:start position:0%
+&gt;&gt; Precisely. Menumi is empathy in motion.
+It's<00:02:43.920><c> kinetic.</c><00:02:44.400><c> It's</c><00:02:44.640><c> walking</c><00:02:44.879><c> over</c><00:02:45.040><c> and</c>
+
+00:02:45.270 --> 00:02:45.280 align:start position:0%
+It's kinetic. It's walking over and
+ 
+
+00:02:45.280 --> 00:02:46.390 align:start position:0%
+It's kinetic. It's walking over and
+helping<00:02:45.440><c> you</c><00:02:45.599><c> lift</c><00:02:45.840><c> the</c><00:02:46.000><c> box.</c>
+
+00:02:46.390 --> 00:02:46.400 align:start position:0%
+helping you lift the box.
+ 
+
+00:02:46.400 --> 00:02:46.790 align:start position:0%
+helping you lift the box.
+&gt;&gt; Okay?
+
+00:02:46.790 --> 00:02:46.800 align:start position:0%
+&gt;&gt; Okay?
+ 
+
+00:02:46.800 --> 00:02:49.430 align:start position:0%
+&gt;&gt; Okay?
+&gt;&gt; Or<00:02:47.120><c> even</c><00:02:47.360><c> better,</c><00:02:47.680><c> it's</c><00:02:47.920><c> asking</c><00:02:48.879><c> why</c><00:02:49.120><c> is</c><00:02:49.280><c> the</c>
+
+00:02:49.430 --> 00:02:49.440 align:start position:0%
+&gt;&gt; Or even better, it's asking why is the
+ 
+
+00:02:49.440 --> 00:02:50.790 align:start position:0%
+&gt;&gt; Or even better, it's asking why is the
+process<00:02:49.760><c> designed</c><00:02:50.080><c> so</c><00:02:50.239><c> that</c><00:02:50.400><c> you</c><00:02:50.560><c> have</c><00:02:50.640><c> to</c>
+
+00:02:50.790 --> 00:02:50.800 align:start position:0%
+process designed so that you have to
+ 
+
+00:02:50.800 --> 00:02:53.270 align:start position:0%
+process designed so that you have to
+lift<00:02:51.120><c> 50</c><00:02:51.360><c> pounds</c><00:02:51.680><c> every</c><00:02:52.000><c> 3</c><00:02:52.239><c> minutes</c><00:02:52.879><c> and</c><00:02:53.040><c> then</c>
+
+00:02:53.270 --> 00:02:53.280 align:start position:0%
+lift 50 pounds every 3 minutes and then
+ 
+
+00:02:53.280 --> 00:02:54.710 align:start position:0%
+lift 50 pounds every 3 minutes and then
+changing<00:02:53.599><c> the</c><00:02:53.760><c> process</c><00:02:54.080><c> to</c><00:02:54.319><c> protect</c><00:02:54.560><c> your</c>
+
+00:02:54.710 --> 00:02:54.720 align:start position:0%
+changing the process to protect your
+ 
+
+00:02:54.720 --> 00:02:55.190 align:start position:0%
+changing the process to protect your
+back.
+
+00:02:55.190 --> 00:02:55.200 align:start position:0%
+back.
+ 
+
+00:02:55.200 --> 00:02:57.910 align:start position:0%
+back.
+&gt;&gt; So<00:02:55.440><c> empathy</c><00:02:55.920><c> feels</c><00:02:56.720><c> menumi</c><00:02:57.280><c> acts.</c>
+
+00:02:57.910 --> 00:02:57.920 align:start position:0%
+&gt;&gt; So empathy feels menumi acts.
+ 
+
+00:02:57.920 --> 00:02:59.750 align:start position:0%
+&gt;&gt; So empathy feels menumi acts.
+&gt;&gt; That's<00:02:58.160><c> the</c><00:02:58.319><c> core</c><00:02:58.640><c> difference.</c><00:02:59.280><c> And</c><00:02:59.519><c> to</c>
+
+00:02:59.750 --> 00:02:59.760 align:start position:0%
+&gt;&gt; That's the core difference. And to
+ 
+
+00:02:59.760 --> 00:03:02.309 align:start position:0%
+&gt;&gt; That's the core difference. And to
+visualize<00:03:00.319><c> this,</c><00:03:00.800><c> for</c><00:03:01.280><c> uses</c><00:03:01.599><c> the</c><00:03:01.840><c> concept</c><00:03:02.159><c> of</c>
+
+00:03:02.309 --> 00:03:02.319 align:start position:0%
+visualize this, for uses the concept of
+ 
+
+00:03:02.319 --> 00:03:03.670 align:start position:0%
+visualize this, for uses the concept of
+the<00:03:02.480><c> inverted</c><00:03:03.040><c> pyramid.</c>
+
+00:03:03.670 --> 00:03:03.680 align:start position:0%
+the inverted pyramid.
+ 
+
+00:03:03.680 --> 00:03:05.750 align:start position:0%
+the inverted pyramid.
+&gt;&gt; Yes,<00:03:04.400><c> I</c><00:03:04.640><c> wanted</c><00:03:04.800><c> to</c><00:03:04.959><c> drill</c><00:03:05.200><c> down</c><00:03:05.360><c> on</c><00:03:05.519><c> this</c>
+
+00:03:05.750 --> 00:03:05.760 align:start position:0%
+&gt;&gt; Yes, I wanted to drill down on this
+ 
+
+00:03:05.760 --> 00:03:07.830 align:start position:0%
+&gt;&gt; Yes, I wanted to drill down on this
+because<00:03:06.080><c> servant</c><00:03:06.560><c> leadership</c><00:03:07.040><c> is</c><00:03:07.200><c> a</c><00:03:07.360><c> buzzword</c>
+
+00:03:07.830 --> 00:03:07.840 align:start position:0%
+because servant leadership is a buzzword
+ 
+
+00:03:07.840 --> 00:03:10.229 align:start position:0%
+because servant leadership is a buzzword
+we<00:03:08.080><c> hear</c><00:03:08.400><c> constantly.</c><00:03:09.360><c> But</c><00:03:09.519><c> the</c><00:03:09.680><c> mechanics</c><00:03:10.080><c> of</c>
+
+00:03:10.229 --> 00:03:10.239 align:start position:0%
+we hear constantly. But the mechanics of
+ 
+
+00:03:10.239 --> 00:03:11.990 align:start position:0%
+we hear constantly. But the mechanics of
+the<00:03:10.400><c> inverted</c><00:03:10.800><c> pyramid</c><00:03:11.280><c> actually</c><00:03:11.599><c> explain</c>
+
+00:03:11.990 --> 00:03:12.000 align:start position:0%
+the inverted pyramid actually explain
+ 
+
+00:03:12.000 --> 00:03:13.270 align:start position:0%
+the inverted pyramid actually explain
+how<00:03:12.239><c> it</c><00:03:12.400><c> works</c><00:03:12.640><c> structurally.</c>
+
+00:03:13.270 --> 00:03:13.280 align:start position:0%
+how it works structurally.
+ 
+
+00:03:13.280 --> 00:03:14.710 align:start position:0%
+how it works structurally.
+&gt;&gt; Well,<00:03:13.519><c> think</c><00:03:13.599><c> about</c><00:03:13.760><c> the</c><00:03:14.000><c> traditional</c><00:03:14.319><c> org</c>
+
+00:03:14.710 --> 00:03:14.720 align:start position:0%
+&gt;&gt; Well, think about the traditional org
+ 
+
+00:03:14.720 --> 00:03:15.110 align:start position:0%
+&gt;&gt; Well, think about the traditional org
+chart,
+
+00:03:15.110 --> 00:03:15.120 align:start position:0%
+chart,
+ 
+
+00:03:15.120 --> 00:03:16.149 align:start position:0%
+chart,
+&gt;&gt; the<00:03:15.360><c> classic</c><00:03:15.680><c> triangle.</c>
+
+00:03:16.149 --> 00:03:16.159 align:start position:0%
+&gt;&gt; the classic triangle.
+ 
+
+00:03:16.159 --> 00:03:18.550 align:start position:0%
+&gt;&gt; the classic triangle.
+&gt;&gt; The<00:03:16.319><c> classic</c><00:03:16.640><c> triangle,</c><00:03:17.440><c> CEO</c><00:03:17.920><c> at</c><00:03:18.080><c> the</c><00:03:18.239><c> top,</c>
+
+00:03:18.550 --> 00:03:18.560 align:start position:0%
+&gt;&gt; The classic triangle, CEO at the top,
+ 
+
+00:03:18.560 --> 00:03:21.750 align:start position:0%
+&gt;&gt; The classic triangle, CEO at the top,
+VPs,<00:03:19.440><c> managers,</c><00:03:20.319><c> and</c><00:03:20.480><c> then</c><00:03:20.720><c> the</c><00:03:21.040><c> massive</c><00:03:21.440><c> base</c>
+
+00:03:21.750 --> 00:03:21.760 align:start position:0%
+VPs, managers, and then the massive base
+ 
+
+00:03:21.760 --> 00:03:23.270 align:start position:0%
+VPs, managers, and then the massive base
+of<00:03:21.920><c> workers</c><00:03:22.239><c> at</c><00:03:22.400><c> the</c><00:03:22.480><c> bottom.</c><00:03:22.879><c> Right?</c>
+
+00:03:23.270 --> 00:03:23.280 align:start position:0%
+of workers at the bottom. Right?
+ 
+
+00:03:23.280 --> 00:03:25.990 align:start position:0%
+of workers at the bottom. Right?
+&gt;&gt; In<00:03:23.519><c> that</c><00:03:23.840><c> structure,</c><00:03:24.879><c> gravity</c><00:03:25.440><c> works</c><00:03:25.680><c> against</c>
+
+00:03:25.990 --> 00:03:26.000 align:start position:0%
+&gt;&gt; In that structure, gravity works against
+ 
+
+00:03:26.000 --> 00:03:29.670 align:start position:0%
+&gt;&gt; In that structure, gravity works against
+the<00:03:26.159><c> worker,</c><00:03:27.200><c> orders,</c><00:03:28.080><c> pressure,</c><00:03:28.560><c> and</c><00:03:28.800><c> blame.</c>
+
+00:03:29.670 --> 00:03:29.680 align:start position:0%
+the worker, orders, pressure, and blame.
+ 
+
+00:03:29.680 --> 00:03:31.670 align:start position:0%
+the worker, orders, pressure, and blame.
+They<00:03:29.840><c> all</c><00:03:30.000><c> flow</c><00:03:30.319><c> downhill.</c><00:03:31.120><c> Everyone</c><00:03:31.440><c> looks</c>
+
+00:03:31.670 --> 00:03:31.680 align:start position:0%
+They all flow downhill. Everyone looks
+ 
+
+00:03:31.680 --> 00:03:32.390 align:start position:0%
+They all flow downhill. Everyone looks
+up<00:03:31.760><c> to</c><00:03:31.920><c> the</c><00:03:32.080><c> boss,</c>
+
+00:03:32.390 --> 00:03:32.400 align:start position:0%
+up to the boss,
+ 
+
+00:03:32.400 --> 00:03:34.630 align:start position:0%
+up to the boss,
+&gt;&gt; and<00:03:32.640><c> the</c><00:03:32.799><c> boss</c><00:03:32.959><c> is</c><00:03:33.200><c> sitting</c><00:03:33.440><c> on</c><00:03:33.599><c> top</c><00:03:34.319><c> pretty</c>
+
+00:03:34.630 --> 00:03:34.640 align:start position:0%
+&gt;&gt; and the boss is sitting on top pretty
+ 
+
+00:03:34.640 --> 00:03:36.789 align:start position:0%
+&gt;&gt; and the boss is sitting on top pretty
+much<00:03:35.120><c> crushing</c><00:03:35.519><c> the</c><00:03:35.760><c> structure.</c><00:03:36.159><c> In</c><00:03:36.400><c> genda</c>
+
+00:03:36.789 --> 00:03:36.799 align:start position:0%
+much crushing the structure. In genda
+ 
+
+00:03:36.799 --> 00:03:39.589 align:start position:0%
+much crushing the structure. In genda
+eeky<00:03:37.200><c> guy,</c><00:03:37.519><c> you</c><00:03:37.760><c> flip</c><00:03:38.000><c> that</c><00:03:38.239><c> triangle</c><00:03:39.280><c> 180</c>
+
+00:03:39.589 --> 00:03:39.599 align:start position:0%
+eeky guy, you flip that triangle 180
+ 
+
+00:03:39.599 --> 00:03:42.070 align:start position:0%
+eeky guy, you flip that triangle 180
+degrees.<00:03:40.720><c> The</c><00:03:40.959><c> leader</c><00:03:41.280><c> is</c><00:03:41.440><c> at</c><00:03:41.680><c> the</c><00:03:41.840><c> bottom</c>
+
+00:03:42.070 --> 00:03:42.080 align:start position:0%
+degrees. The leader is at the bottom
+ 
+
+00:03:42.080 --> 00:03:43.670 align:start position:0%
+degrees. The leader is at the bottom
+tip.<00:03:42.560><c> They</c><00:03:42.799><c> are</c><00:03:42.879><c> the</c><00:03:43.040><c> fulcrum.</c>
+
+00:03:43.670 --> 00:03:43.680 align:start position:0%
+tip. They are the fulcrum.
+ 
+
+00:03:43.680 --> 00:03:44.070 align:start position:0%
+tip. They are the fulcrum.
+&gt;&gt; Okay.
+
+00:03:44.070 --> 00:03:44.080 align:start position:0%
+&gt;&gt; Okay.
+ 
+
+00:03:44.080 --> 00:03:45.830 align:start position:0%
+&gt;&gt; Okay.
+&gt;&gt; The<00:03:44.239><c> massive</c><00:03:44.560><c> weight</c><00:03:44.799><c> of</c><00:03:44.879><c> the</c><00:03:45.040><c> organization,</c>
+
+00:03:45.830 --> 00:03:45.840 align:start position:0%
+&gt;&gt; The massive weight of the organization,
+ 
+
+00:03:45.840 --> 00:03:48.149 align:start position:0%
+&gt;&gt; The massive weight of the organization,
+the<00:03:46.080><c> value</c><00:03:46.560><c> creators,</c><00:03:47.200><c> the</c><00:03:47.440><c> people</c><00:03:47.760><c> actually</c>
+
+00:03:48.149 --> 00:03:48.159 align:start position:0%
+the value creators, the people actually
+ 
+
+00:03:48.159 --> 00:03:50.390 align:start position:0%
+the value creators, the people actually
+touching<00:03:48.560><c> the</c><00:03:48.799><c> product</c><00:03:49.360><c> sits</c><00:03:49.680><c> on</c><00:03:49.920><c> top</c><00:03:50.080><c> of</c><00:03:50.239><c> the</c>
+
+00:03:50.390 --> 00:03:50.400 align:start position:0%
+touching the product sits on top of the
+ 
+
+00:03:50.400 --> 00:03:50.869 align:start position:0%
+touching the product sits on top of the
+leader.
+
+00:03:50.869 --> 00:03:50.879 align:start position:0%
+leader.
+ 
+
+00:03:50.879 --> 00:03:52.550 align:start position:0%
+leader.
+&gt;&gt; That<00:03:51.120><c> changes</c><00:03:51.440><c> the</c><00:03:51.599><c> physics</c><00:03:51.920><c> of</c><00:03:52.080><c> the</c><00:03:52.239><c> role</c>
+
+00:03:52.550 --> 00:03:52.560 align:start position:0%
+&gt;&gt; That changes the physics of the role
+ 
+
+00:03:52.560 --> 00:03:53.430 align:start position:0%
+&gt;&gt; That changes the physics of the role
+completely.
+
+00:03:53.430 --> 00:03:53.440 align:start position:0%
+completely.
+ 
+
+00:03:53.440 --> 00:03:55.110 align:start position:0%
+completely.
+&gt;&gt; If<00:03:53.680><c> you're</c><00:03:53.760><c> at</c><00:03:53.920><c> the</c><00:03:54.080><c> bottom,</c><00:03:54.400><c> your</c><00:03:54.640><c> job</c><00:03:54.799><c> isn't</c>
+
+00:03:55.110 --> 00:03:55.120 align:start position:0%
+&gt;&gt; If you're at the bottom, your job isn't
+ 
+
+00:03:55.120 --> 00:03:57.350 align:start position:0%
+&gt;&gt; If you're at the bottom, your job isn't
+to<00:03:55.360><c> dictate.</c><00:03:56.159><c> It's</c><00:03:56.319><c> to</c><00:03:56.480><c> stabilize.</c>
+
+00:03:57.350 --> 00:03:57.360 align:start position:0%
+to dictate. It's to stabilize.
+ 
+
+00:03:57.360 --> 00:03:59.509 align:start position:0%
+to dictate. It's to stabilize.
+&gt;&gt; Exactly.<00:03:58.159><c> You</c><00:03:58.400><c> are</c><00:03:58.560><c> bearing</c><00:03:58.879><c> the</c><00:03:59.120><c> weight</c><00:03:59.360><c> so</c>
+
+00:03:59.509 --> 00:03:59.519 align:start position:0%
+&gt;&gt; Exactly. You are bearing the weight so
+ 
+
+00:03:59.519 --> 00:04:01.670 align:start position:0%
+&gt;&gt; Exactly. You are bearing the weight so
+they<00:03:59.760><c> don't</c><00:03:59.920><c> have</c><00:04:00.080><c> to.</c><00:04:00.799><c> You</c><00:04:01.040><c> are</c><00:04:01.200><c> removing</c>
+
+00:04:01.670 --> 00:04:01.680 align:start position:0%
+they don't have to. You are removing
+ 
+
+00:04:01.680 --> 00:04:03.830 align:start position:0%
+they don't have to. You are removing
+obstacles,<00:04:02.480><c> providing</c><00:04:02.959><c> resources,</c><00:04:03.599><c> and</c>
+
+00:04:03.830 --> 00:04:03.840 align:start position:0%
+obstacles, providing resources, and
+ 
+
+00:04:03.840 --> 00:04:05.830 align:start position:0%
+obstacles, providing resources, and
+keeping<00:04:04.080><c> the</c><00:04:04.319><c> structure</c><00:04:04.720><c> level.</c><00:04:05.519><c> If</c><00:04:05.680><c> the</c>
+
+00:04:05.830 --> 00:04:05.840 align:start position:0%
+keeping the structure level. If the
+ 
+
+00:04:05.840 --> 00:04:07.750 align:start position:0%
+keeping the structure level. If the
+leader<00:04:06.159><c> wobbles</c><00:04:06.720><c> or</c><00:04:06.879><c> if</c><00:04:07.040><c> the</c><00:04:07.200><c> leader</c><00:04:07.519><c> steps</c>
+
+00:04:07.750 --> 00:04:07.760 align:start position:0%
+leader wobbles or if the leader steps
+ 
+
+00:04:07.760 --> 00:04:09.910 align:start position:0%
+leader wobbles or if the leader steps
+away<00:04:08.000><c> to</c><00:04:08.239><c> focus</c><00:04:08.480><c> on</c><00:04:08.720><c> strategy</c><00:04:09.280><c> and</c><00:04:09.599><c> ignores</c>
+
+00:04:09.910 --> 00:04:09.920 align:start position:0%
+away to focus on strategy and ignores
+ 
+
+00:04:09.920 --> 00:04:11.030 align:start position:0%
+away to focus on strategy and ignores
+the<00:04:10.159><c> daily</c><00:04:10.480><c> grind,</c>
+
+00:04:11.030 --> 00:04:11.040 align:start position:0%
+the daily grind,
+ 
+
+00:04:11.040 --> 00:04:12.390 align:start position:0%
+the daily grind,
+&gt;&gt; the<00:04:11.280><c> whole</c><00:04:11.360><c> thing</c><00:04:11.599><c> tips</c><00:04:11.920><c> over.</c>
+
+00:04:12.390 --> 00:04:12.400 align:start position:0%
+&gt;&gt; the whole thing tips over.
+ 
+
+00:04:12.400 --> 00:04:13.509 align:start position:0%
+&gt;&gt; the whole thing tips over.
+&gt;&gt; It<00:04:12.560><c> just</c><00:04:12.799><c> tips</c><00:04:13.120><c> over.</c>
+
+00:04:13.509 --> 00:04:13.519 align:start position:0%
+&gt;&gt; It just tips over.
+ 
+
+00:04:13.519 --> 00:04:15.350 align:start position:0%
+&gt;&gt; It just tips over.
+&gt;&gt; That's<00:04:13.760><c> a</c><00:04:13.920><c> powerful</c><00:04:14.319><c> image.</c><00:04:14.959><c> But</c><00:04:15.040><c> I</c><00:04:15.200><c> want</c><00:04:15.280><c> to</c>
+
+00:04:15.350 --> 00:04:15.360 align:start position:0%
+&gt;&gt; That's a powerful image. But I want to
+ 
+
+00:04:15.360 --> 00:04:16.870 align:start position:0%
+&gt;&gt; That's a powerful image. But I want to
+play<00:04:15.519><c> devil's</c><00:04:15.920><c> advocate</c><00:04:16.239><c> here</c><00:04:16.320><c> for</c><00:04:16.479><c> a</c><00:04:16.639><c> second.</c>
+
+00:04:16.870 --> 00:04:16.880 align:start position:0%
+play devil's advocate here for a second.
+ 
+
+00:04:16.880 --> 00:04:17.349 align:start position:0%
+play devil's advocate here for a second.
+You<00:04:17.040><c> do.</c>
+
+00:04:17.349 --> 00:04:17.359 align:start position:0%
+You do.
+ 
+
+00:04:17.359 --> 00:04:19.670 align:start position:0%
+You do.
+&gt;&gt; The<00:04:17.600><c> text</c><00:04:17.919><c> connects</c><00:04:18.320><c> this</c><00:04:18.639><c> support</c><00:04:18.959><c> role</c><00:04:19.519><c> to</c>
+
+00:04:19.670 --> 00:04:19.680 align:start position:0%
+&gt;&gt; The text connects this support role to
+ 
+
+00:04:19.680 --> 00:04:21.830 align:start position:0%
+&gt;&gt; The text connects this support role to
+the<00:04:19.840><c> Toyota</c><00:04:20.400><c> family</c><00:04:20.799><c> concept.</c>
+
+00:04:21.830 --> 00:04:21.840 align:start position:0%
+the Toyota family concept.
+ 
+
+00:04:21.840 --> 00:04:23.749 align:start position:0%
+the Toyota family concept.
+&gt;&gt; And<00:04:22.160><c> honestly,</c><00:04:22.800><c> whenever</c><00:04:23.120><c> I</c><00:04:23.280><c> hear</c><00:04:23.360><c> a</c><00:04:23.520><c> company</c>
+
+00:04:23.749 --> 00:04:23.759 align:start position:0%
+&gt;&gt; And honestly, whenever I hear a company
+ 
+
+00:04:23.759 --> 00:04:25.590 align:start position:0%
+&gt;&gt; And honestly, whenever I hear a company
+say<00:04:23.919><c> we're</c><00:04:24.160><c> a</c><00:04:24.320><c> family,</c><00:04:24.800><c> I</c><00:04:25.040><c> check</c><00:04:25.199><c> for</c><00:04:25.440><c> my</c>
+
+00:04:25.590 --> 00:04:25.600 align:start position:0%
+say we're a family, I check for my
+ 
+
+00:04:25.600 --> 00:04:26.150 align:start position:0%
+say we're a family, I check for my
+wallet.
+
+00:04:26.150 --> 00:04:26.160 align:start position:0%
+wallet.
+ 
+
+00:04:26.160 --> 00:04:27.909 align:start position:0%
+wallet.
+&gt;&gt; It's<00:04:26.320><c> become</c><00:04:26.560><c> a</c><00:04:26.800><c> massive</c><00:04:27.120><c> red</c><00:04:27.360><c> flag</c><00:04:27.520><c> in</c><00:04:27.759><c> the</c>
+
+00:04:27.909 --> 00:04:27.919 align:start position:0%
+&gt;&gt; It's become a massive red flag in the
+ 
+
+00:04:27.919 --> 00:04:29.270 align:start position:0%
+&gt;&gt; It's become a massive red flag in the
+modern<00:04:28.160><c> job</c><00:04:28.479><c> market,</c><00:04:28.800><c> hasn't</c><00:04:29.040><c> it?</c>
+
+00:04:29.270 --> 00:04:29.280 align:start position:0%
+modern job market, hasn't it?
+ 
+
+00:04:29.280 --> 00:04:31.749 align:start position:0%
+modern job market, hasn't it?
+&gt;&gt; A<00:04:29.520><c> huge</c><00:04:29.759><c> red</c><00:04:30.000><c> flag.</c><00:04:30.639><c> It</c><00:04:30.880><c> usually</c><00:04:31.199><c> means</c><00:04:31.520><c> we</c>
+
+00:04:31.749 --> 00:04:31.759 align:start position:0%
+&gt;&gt; A huge red flag. It usually means we
+ 
+
+00:04:31.759 --> 00:04:33.670 align:start position:0%
+&gt;&gt; A huge red flag. It usually means we
+have<00:04:31.919><c> no</c><00:04:32.160><c> boundaries</c><00:04:32.639><c> and</c><00:04:32.880><c> we</c><00:04:33.120><c> expect</c><00:04:33.360><c> you</c><00:04:33.520><c> to</c>
+
+00:04:33.670 --> 00:04:33.680 align:start position:0%
+have no boundaries and we expect you to
+ 
+
+00:04:33.680 --> 00:04:35.270 align:start position:0%
+have no boundaries and we expect you to
+work<00:04:33.919><c> unpaid</c><00:04:34.560><c> overtime,</c>
+
+00:04:35.270 --> 00:04:35.280 align:start position:0%
+work unpaid overtime,
+ 
+
+00:04:35.280 --> 00:04:37.110 align:start position:0%
+work unpaid overtime,
+&gt;&gt; right?<00:04:35.680><c> We</c><00:04:35.919><c> work</c><00:04:36.080><c> hard</c><00:04:36.240><c> and</c><00:04:36.479><c> play</c><00:04:36.639><c> hard.</c><00:04:36.960><c> We're</c>
+
+00:04:37.110 --> 00:04:37.120 align:start position:0%
+&gt;&gt; right? We work hard and play hard. We're
+ 
+
+00:04:37.120 --> 00:04:39.430 align:start position:0%
+&gt;&gt; right? We work hard and play hard. We're
+a<00:04:37.360><c> family.</c><00:04:38.080><c> It</c><00:04:38.240><c> usually</c><00:04:38.560><c> implies</c><00:04:39.040><c> lack</c><00:04:39.280><c> of</c>
+
+00:04:39.430 --> 00:04:39.440 align:start position:0%
+a family. It usually implies lack of
+ 
+
+00:04:39.440 --> 00:04:40.950 align:start position:0%
+a family. It usually implies lack of
+professionalism.
+
+00:04:40.950 --> 00:04:40.960 align:start position:0%
+professionalism.
+ 
+
+00:04:40.960 --> 00:04:43.189 align:start position:0%
+professionalism.
+But<00:04:41.440><c> Fortun</c><00:04:42.000><c> is</c><00:04:42.160><c> referencing</c><00:04:42.560><c> the</c><00:04:42.800><c> original</c>
+
+00:04:43.189 --> 00:04:43.199 align:start position:0%
+But Fortun is referencing the original
+ 
+
+00:04:43.199 --> 00:04:45.189 align:start position:0%
+But Fortun is referencing the original
+Toyota<00:04:43.759><c> philosophy,</c><00:04:44.320><c> which</c><00:04:44.560><c> is</c><00:04:44.800><c> very</c>
+
+00:04:45.189 --> 00:04:45.199 align:start position:0%
+Toyota philosophy, which is very
+ 
+
+00:04:45.199 --> 00:04:47.510 align:start position:0%
+Toyota philosophy, which is very
+specific<00:04:45.759><c> and</c><00:04:46.400><c> quite</c><00:04:46.880><c> different.</c>
+
+00:04:47.510 --> 00:04:47.520 align:start position:0%
+specific and quite different.
+ 
+
+00:04:47.520 --> 00:04:48.550 align:start position:0%
+specific and quite different.
+&gt;&gt; Oh,<00:04:47.759><c> so</c>
+
+00:04:48.550 --> 00:04:48.560 align:start position:0%
+&gt;&gt; Oh, so
+ 
+
+00:04:48.560 --> 00:04:50.629 align:start position:0%
+&gt;&gt; Oh, so
+&gt;&gt; in<00:04:48.880><c> this</c><00:04:49.040><c> context,</c><00:04:49.680><c> family</c><00:04:50.080><c> doesn't</c><00:04:50.400><c> mean</c>
+
+00:04:50.629 --> 00:04:50.639 align:start position:0%
+&gt;&gt; in this context, family doesn't mean
+ 
+
+00:04:50.639 --> 00:04:52.150 align:start position:0%
+&gt;&gt; in this context, family doesn't mean
+permissiveness.
+
+00:04:52.150 --> 00:04:52.160 align:start position:0%
+permissiveness.
+ 
+
+00:04:52.160 --> 00:04:54.469 align:start position:0%
+permissiveness.
+It<00:04:52.320><c> implies</c><00:04:52.800><c> a</c><00:04:53.040><c> long-term</c><00:04:53.680><c> commitment</c><00:04:54.160><c> paired</c>
+
+00:04:54.469 --> 00:04:54.479 align:start position:0%
+It implies a long-term commitment paired
+ 
+
+00:04:54.479 --> 00:04:55.990 align:start position:0%
+It implies a long-term commitment paired
+with<00:04:54.639><c> very</c><00:04:54.960><c> high</c><00:04:55.280><c> standards.</c>
+
+00:04:55.990 --> 00:04:56.000 align:start position:0%
+with very high standards.
+ 
+
+00:04:56.000 --> 00:04:56.469 align:start position:0%
+with very high standards.
+&gt;&gt; Okay?
+
+00:04:56.469 --> 00:04:56.479 align:start position:0%
+&gt;&gt; Okay?
+ 
+
+00:04:56.479 --> 00:04:58.310 align:start position:0%
+&gt;&gt; Okay?
+&gt;&gt; Think<00:04:56.720><c> about</c><00:04:56.880><c> your</c><00:04:57.120><c> actual</c><00:04:57.520><c> family.</c><00:04:58.080><c> You</c>
+
+00:04:58.310 --> 00:04:58.320 align:start position:0%
+&gt;&gt; Think about your actual family. You
+ 
+
+00:04:58.320 --> 00:05:00.390 align:start position:0%
+&gt;&gt; Think about your actual family. You
+don't<00:04:58.720><c> fire</c><00:04:59.199><c> your</c><00:04:59.520><c> brother</c><00:04:59.759><c> because</c><00:05:00.000><c> he</c><00:05:00.240><c> made</c>
+
+00:05:00.390 --> 00:05:00.400 align:start position:0%
+don't fire your brother because he made
+ 
+
+00:05:00.400 --> 00:05:01.990 align:start position:0%
+don't fire your brother because he made
+a<00:05:00.560><c> mistake.</c><00:05:01.199><c> You're</c><00:05:01.360><c> kind</c><00:05:01.520><c> of</c><00:05:01.600><c> stuck</c><00:05:01.840><c> with</c>
+
+00:05:01.990 --> 00:05:02.000 align:start position:0%
+a mistake. You're kind of stuck with
+ 
+
+00:05:02.000 --> 00:05:04.150 align:start position:0%
+a mistake. You're kind of stuck with
+him.<00:05:02.479><c> You</c><00:05:02.720><c> are</c><00:05:02.880><c> invested</c><00:05:03.280><c> in</c><00:05:03.440><c> his</c><00:05:03.680><c> long-term</c>
+
+00:05:04.150 --> 00:05:04.160 align:start position:0%
+him. You are invested in his long-term
+ 
+
+00:05:04.160 --> 00:05:04.629 align:start position:0%
+him. You are invested in his long-term
+success,
+
+00:05:04.629 --> 00:05:04.639 align:start position:0%
+success,
+ 
+
+00:05:04.639 --> 00:05:05.909 align:start position:0%
+success,
+&gt;&gt; right?<00:05:04.880><c> You</c><00:05:04.960><c> don't</c><00:05:05.120><c> cut</c><00:05:05.280><c> him</c><00:05:05.440><c> loose.</c>
+
+00:05:05.909 --> 00:05:05.919 align:start position:0%
+&gt;&gt; right? You don't cut him loose.
+ 
+
+00:05:05.919 --> 00:05:07.830 align:start position:0%
+&gt;&gt; right? You don't cut him loose.
+&gt;&gt; But<00:05:06.080><c> because</c><00:05:06.240><c> you</c><00:05:06.479><c> care</c><00:05:06.800><c> about</c><00:05:07.039><c> him,</c><00:05:07.520><c> do</c><00:05:07.680><c> you</c>
+
+00:05:07.830 --> 00:05:07.840 align:start position:0%
+&gt;&gt; But because you care about him, do you
+ 
+
+00:05:07.840 --> 00:05:09.590 align:start position:0%
+&gt;&gt; But because you care about him, do you
+let<00:05:08.000><c> him</c><00:05:08.240><c> engage</c><00:05:08.639><c> in</c><00:05:08.800><c> self-destructive</c>
+
+00:05:09.590 --> 00:05:09.600 align:start position:0%
+let him engage in self-destructive
+ 
+
+00:05:09.600 --> 00:05:11.670 align:start position:0%
+let him engage in self-destructive
+behavior?<00:05:10.479><c> If</c><00:05:10.639><c> he's</c><00:05:10.880><c> about</c><00:05:11.039><c> to</c><00:05:11.199><c> drive</c><00:05:11.440><c> drunk</c>
+
+00:05:11.670 --> 00:05:11.680 align:start position:0%
+behavior? If he's about to drive drunk
+ 
+
+00:05:11.680 --> 00:05:13.270 align:start position:0%
+behavior? If he's about to drive drunk
+or<00:05:11.840><c> if</c><00:05:12.000><c> he's</c><00:05:12.160><c> ruining</c><00:05:12.400><c> his</c><00:05:12.639><c> life,</c><00:05:12.880><c> do</c><00:05:12.960><c> you</c><00:05:13.120><c> just</c>
+
+00:05:13.270 --> 00:05:13.280 align:start position:0%
+or if he's ruining his life, do you just
+ 
+
+00:05:13.280 --> 00:05:14.710 align:start position:0%
+or if he's ruining his life, do you just
+say,<00:05:13.360><c> "Well,</c><00:05:13.680><c> I</c><00:05:13.840><c> love</c><00:05:14.000><c> him,</c><00:05:14.240><c> so</c><00:05:14.320><c> I'll</c><00:05:14.479><c> let</c><00:05:14.560><c> him</c>
+
+00:05:14.710 --> 00:05:14.720 align:start position:0%
+say, "Well, I love him, so I'll let him
+ 
+
+00:05:14.720 --> 00:05:15.110 align:start position:0%
+say, "Well, I love him, so I'll let him
+do<00:05:14.800><c> it."</c>
+
+00:05:15.110 --> 00:05:15.120 align:start position:0%
+do it."
+ 
+
+00:05:15.120 --> 00:05:17.990 align:start position:0%
+do it."
+&gt;&gt; No,<00:05:15.440><c> of</c><00:05:15.600><c> course</c><00:05:15.840><c> not.</c><00:05:16.639><c> You</c><00:05:16.960><c> stop</c><00:05:17.280><c> him.</c><00:05:17.759><c> You</c>
+
+00:05:17.990 --> 00:05:18.000 align:start position:0%
+&gt;&gt; No, of course not. You stop him. You
+ 
+
+00:05:18.000 --> 00:05:18.790 align:start position:0%
+&gt;&gt; No, of course not. You stop him. You
+intervene.
+
+00:05:18.790 --> 00:05:18.800 align:start position:0%
+intervene.
+ 
+
+00:05:18.800 --> 00:05:20.629 align:start position:0%
+intervene.
+&gt;&gt; That<00:05:18.960><c> is</c><00:05:19.039><c> the</c><00:05:19.280><c> Toyota</c><00:05:19.680><c> concept.</c><00:05:20.080><c> It's</c><00:05:20.320><c> tough</c>
+
+00:05:20.629 --> 00:05:20.639 align:start position:0%
+&gt;&gt; That is the Toyota concept. It's tough
+ 
+
+00:05:20.639 --> 00:05:23.029 align:start position:0%
+&gt;&gt; That is the Toyota concept. It's tough
+love.<00:05:21.280><c> And</c><00:05:21.440><c> the</c><00:05:21.600><c> text</c><00:05:21.840><c> brings</c><00:05:22.080><c> up</c><00:05:22.240><c> the</c><00:05:22.400><c> acronym</c>
+
+00:05:23.029 --> 00:05:23.039 align:start position:0%
+love. And the text brings up the acronym
+ 
+
+00:05:23.039 --> 00:05:24.629 align:start position:0%
+love. And the text brings up the acronym
+SPQDC.
+
+00:05:24.629 --> 00:05:24.639 align:start position:0%
+SPQDC.
+ 
+
+00:05:24.639 --> 00:05:26.150 align:start position:0%
+SPQDC.
+&gt;&gt; SPQDC.
+
+00:05:26.150 --> 00:05:26.160 align:start position:0%
+&gt;&gt; SPQDC.
+ 
+
+00:05:26.160 --> 00:05:27.510 align:start position:0%
+&gt;&gt; SPQDC.
+Let's<00:05:26.400><c> unpack</c><00:05:26.720><c> that</c><00:05:26.960><c> because</c><00:05:27.120><c> that</c><00:05:27.360><c> sounds</c>
+
+00:05:27.510 --> 00:05:27.520 align:start position:0%
+Let's unpack that because that sounds
+ 
+
+00:05:27.520 --> 00:05:29.749 align:start position:0%
+Let's unpack that because that sounds
+like<00:05:28.080><c> typical</c><00:05:28.479><c> corporate</c><00:05:28.880><c> alphabet</c><00:05:29.440><c> soup</c>
+
+00:05:29.749 --> 00:05:29.759 align:start position:0%
+like typical corporate alphabet soup
+ 
+
+00:05:29.759 --> 00:05:30.870 align:start position:0%
+like typical corporate alphabet soup
+unless<00:05:30.080><c> we</c><00:05:30.240><c> define</c><00:05:30.560><c> it.</c>
+
+00:05:30.870 --> 00:05:30.880 align:start position:0%
+unless we define it.
+ 
+
+00:05:30.880 --> 00:05:32.629 align:start position:0%
+unless we define it.
+&gt;&gt; It's<00:05:31.039><c> the</c><00:05:31.199><c> hierarchy</c><00:05:31.680><c> of</c><00:05:31.840><c> priorities</c><00:05:32.320><c> in</c><00:05:32.479><c> a</c>
+
+00:05:32.629 --> 00:05:32.639 align:start position:0%
+&gt;&gt; It's the hierarchy of priorities in a
+ 
+
+00:05:32.639 --> 00:05:35.029 align:start position:0%
+&gt;&gt; It's the hierarchy of priorities in a
+lean<00:05:32.960><c> environment.</c><00:05:33.840><c> Safety,</c><00:05:34.479><c> people,</c>
+
+00:05:35.029 --> 00:05:35.039 align:start position:0%
+lean environment. Safety, people,
+ 
+
+00:05:35.039 --> 00:05:37.510 align:start position:0%
+lean environment. Safety, people,
+quality,<00:05:35.680><c> delivery,</c><00:05:36.320><c> cost.</c><00:05:36.960><c> And</c><00:05:37.120><c> it's</c><00:05:37.280><c> in</c>
+
+00:05:37.510 --> 00:05:37.520 align:start position:0%
+quality, delivery, cost. And it's in
+ 
+
+00:05:37.520 --> 00:05:38.390 align:start position:0%
+quality, delivery, cost. And it's in
+that<00:05:37.680><c> strict</c><00:05:38.000><c> order.</c>
+
+00:05:38.390 --> 00:05:38.400 align:start position:0%
+that strict order.
+ 
+
+00:05:38.400 --> 00:05:39.670 align:start position:0%
+that strict order.
+&gt;&gt; So<00:05:38.639><c> safety</c><00:05:38.880><c> is</c><00:05:39.120><c> number</c><00:05:39.280><c> one</c>
+
+00:05:39.670 --> 00:05:39.680 align:start position:0%
+&gt;&gt; So safety is number one
+ 
+
+00:05:39.680 --> 00:05:40.310 align:start position:0%
+&gt;&gt; So safety is number one
+&gt;&gt; always.
+
+00:05:40.310 --> 00:05:40.320 align:start position:0%
+&gt;&gt; always.
+ 
+
+00:05:40.320 --> 00:05:40.870 align:start position:0%
+&gt;&gt; always.
+&gt;&gt; Yeah.
+
+00:05:40.870 --> 00:05:40.880 align:start position:0%
+&gt;&gt; Yeah.
+ 
+
+00:05:40.880 --> 00:05:44.070 align:start position:0%
+&gt;&gt; Yeah.
+&gt;&gt; So<00:05:41.120><c> applying</c><00:05:41.520><c> menumi,</c><00:05:42.720><c> if</c><00:05:42.960><c> a</c><00:05:43.120><c> leader</c><00:05:43.440><c> sees</c><00:05:43.759><c> a</c>
+
+00:05:44.070 --> 00:05:44.080 align:start position:0%
+&gt;&gt; So applying menumi, if a leader sees a
+ 
+
+00:05:44.080 --> 00:05:46.390 align:start position:0%
+&gt;&gt; So applying menumi, if a leader sees a
+family<00:05:44.400><c> member,</c><00:05:44.880><c> a</c><00:05:45.120><c> worker</c><00:05:45.600><c> bypassing</c><00:05:46.160><c> a</c>
+
+00:05:46.390 --> 00:05:46.400 align:start position:0%
+family member, a worker bypassing a
+ 
+
+00:05:46.400 --> 00:05:49.110 align:start position:0%
+family member, a worker bypassing a
+safety<00:05:46.720><c> guard</c><00:05:46.960><c> to</c><00:05:47.120><c> get</c><00:05:47.280><c> a</c><00:05:47.440><c> job</c><00:05:47.680><c> done</c><00:05:48.000><c> faster,</c>
+
+00:05:49.110 --> 00:05:49.120 align:start position:0%
+safety guard to get a job done faster,
+ 
+
+00:05:49.120 --> 00:05:50.950 align:start position:0%
+safety guard to get a job done faster,
+&gt;&gt; the<00:05:49.360><c> nice</c><00:05:49.680><c> boss</c><00:05:50.000><c> might</c><00:05:50.240><c> look</c><00:05:50.400><c> the</c><00:05:50.639><c> other</c><00:05:50.800><c> way</c>
+
+00:05:50.950 --> 00:05:50.960 align:start position:0%
+&gt;&gt; the nice boss might look the other way
+ 
+
+00:05:50.960 --> 00:05:52.230 align:start position:0%
+&gt;&gt; the nice boss might look the other way
+because<00:05:51.199><c> they</c><00:05:51.440><c> know</c><00:05:51.520><c> the</c><00:05:51.680><c> worker</c><00:05:51.919><c> is</c><00:05:52.080><c> just</c>
+
+00:05:52.230 --> 00:05:52.240 align:start position:0%
+because they know the worker is just
+ 
+
+00:05:52.240 --> 00:05:54.230 align:start position:0%
+because they know the worker is just
+trying<00:05:52.320><c> to</c><00:05:52.479><c> help</c><00:05:52.720><c> hit</c><00:05:52.880><c> the</c><00:05:53.120><c> numbers.</c><00:05:53.919><c> But</c><00:05:54.080><c> the</c>
+
+00:05:54.230 --> 00:05:54.240 align:start position:0%
+trying to help hit the numbers. But the
+ 
+
+00:05:54.240 --> 00:05:56.310 align:start position:0%
+trying to help hit the numbers. But the
+Mandumi<00:05:54.960><c> leader</c><00:05:55.360><c> stops</c><00:05:55.680><c> the</c><00:05:55.919><c> line</c>
+
+00:05:56.310 --> 00:05:56.320 align:start position:0%
+Mandumi leader stops the line
+ 
+
+00:05:56.320 --> 00:05:57.029 align:start position:0%
+Mandumi leader stops the line
+immediately
+
+00:05:57.029 --> 00:05:57.039 align:start position:0%
+immediately
+ 
+
+00:05:57.039 --> 00:05:58.710 align:start position:0%
+immediately
+&gt;&gt; because<00:05:57.360><c> allowing</c><00:05:57.600><c> them</c><00:05:57.759><c> to</c><00:05:57.919><c> be</c><00:05:58.000><c> unsafe</c><00:05:58.479><c> is</c>
+
+00:05:58.710 --> 00:05:58.720 align:start position:0%
+&gt;&gt; because allowing them to be unsafe is
+ 
+
+00:05:58.720 --> 00:05:59.990 align:start position:0%
+&gt;&gt; because allowing them to be unsafe is
+actually<00:05:59.120><c> negligence.</c>
+
+00:05:59.990 --> 00:06:00.000 align:start position:0%
+actually negligence.
+ 
+
+00:06:00.000 --> 00:06:02.469 align:start position:0%
+actually negligence.
+&gt;&gt; Exactly.<00:06:00.479><c> It's</c><00:06:00.720><c> negligence</c><00:06:01.360><c> masquerading</c><00:06:02.080><c> as</c>
+
+00:06:02.469 --> 00:06:02.479 align:start position:0%
+&gt;&gt; Exactly. It's negligence masquerading as
+ 
+
+00:06:02.479 --> 00:06:04.870 align:start position:0%
+&gt;&gt; Exactly. It's negligence masquerading as
+kindness.<00:06:03.280><c> If</c><00:06:03.440><c> you</c><00:06:03.600><c> care,</c><00:06:04.000><c> you</c><00:06:04.240><c> enforce</c><00:06:04.639><c> the</c>
+
+00:06:04.870 --> 00:06:04.880 align:start position:0%
+kindness. If you care, you enforce the
+ 
+
+00:06:04.880 --> 00:06:06.629 align:start position:0%
+kindness. If you care, you enforce the
+standard<00:06:05.360><c> because</c><00:06:05.600><c> the</c><00:06:05.840><c> standard</c><00:06:06.160><c> keeps</c><00:06:06.400><c> them</c>
+
+00:06:06.629 --> 00:06:06.639 align:start position:0%
+standard because the standard keeps them
+ 
+
+00:06:06.639 --> 00:06:08.390 align:start position:0%
+standard because the standard keeps them
+alive.<00:06:07.280><c> You</c><00:06:07.440><c> correct</c><00:06:07.759><c> them</c><00:06:08.000><c> because</c><00:06:08.160><c> you</c>
+
+00:06:08.390 --> 00:06:08.400 align:start position:0%
+alive. You correct them because you
+ 
+
+00:06:08.400 --> 00:06:09.909 align:start position:0%
+alive. You correct them because you
+value<00:06:08.720><c> them.</c><00:06:08.960><c> You</c><00:06:09.120><c> don't</c><00:06:09.199><c> let</c><00:06:09.440><c> family</c><00:06:09.680><c> get</c>
+
+00:06:09.909 --> 00:06:09.919 align:start position:0%
+value them. You don't let family get
+ 
+
+00:06:09.919 --> 00:06:10.390 align:start position:0%
+value them. You don't let family get
+hurt.
+
+00:06:10.390 --> 00:06:10.400 align:start position:0%
+hurt.
+ 
+
+00:06:10.400 --> 00:06:12.870 align:start position:0%
+hurt.
+&gt;&gt; That<00:06:10.639><c> reframes</c><00:06:11.280><c> discipline</c><00:06:11.840><c> entirely.</c><00:06:12.720><c> We</c>
+
+00:06:12.870 --> 00:06:12.880 align:start position:0%
+&gt;&gt; That reframes discipline entirely. We
+ 
+
+00:06:12.880 --> 00:06:14.150 align:start position:0%
+&gt;&gt; That reframes discipline entirely. We
+usually<00:06:13.120><c> think</c><00:06:13.280><c> of</c><00:06:13.440><c> discipline</c><00:06:13.840><c> as</c><00:06:14.000><c> the</c>
+
+00:06:14.150 --> 00:06:14.160 align:start position:0%
+usually think of discipline as the
+ 
+
+00:06:14.160 --> 00:06:15.350 align:start position:0%
+usually think of discipline as the
+opposite<00:06:14.400><c> of</c><00:06:14.560><c> care,</c><00:06:14.960><c> you</c><00:06:15.039><c> know,</c><00:06:15.199><c> and</c>
+
+00:06:15.350 --> 00:06:15.360 align:start position:0%
+opposite of care, you know, and
+ 
+
+00:06:15.360 --> 00:06:17.189 align:start position:0%
+opposite of care, you know, and
+punishment.<00:06:16.160><c> But</c><00:06:16.240><c> here,</c><00:06:16.560><c> discipline</c><00:06:16.880><c> is</c><00:06:17.039><c> a</c>
+
+00:06:17.189 --> 00:06:17.199 align:start position:0%
+punishment. But here, discipline is a
+ 
+
+00:06:17.199 --> 00:06:17.909 align:start position:0%
+punishment. But here, discipline is a
+form<00:06:17.360><c> of</c><00:06:17.520><c> care.</c>
+
+00:06:17.909 --> 00:06:17.919 align:start position:0%
+form of care.
+ 
+
+00:06:17.919 --> 00:06:20.070 align:start position:0%
+form of care.
+&gt;&gt; It<00:06:18.080><c> is</c><00:06:18.240><c> the</c><00:06:18.400><c> highest</c><00:06:18.720><c> form</c><00:06:18.960><c> of</c><00:06:19.120><c> care.</c><00:06:19.840><c> There's</c>
+
+00:06:20.070 --> 00:06:20.080 align:start position:0%
+&gt;&gt; It is the highest form of care. There's
+ 
+
+00:06:20.080 --> 00:06:21.590 align:start position:0%
+&gt;&gt; It is the highest form of care. There's
+a<00:06:20.240><c> case</c><00:06:20.400><c> study</c><00:06:20.639><c> in</c><00:06:20.800><c> the</c><00:06:20.960><c> chapter</c><00:06:21.280><c> that</c>
+
+00:06:21.590 --> 00:06:21.600 align:start position:0%
+a case study in the chapter that
+ 
+
+00:06:21.600 --> 00:06:23.909 align:start position:0%
+a case study in the chapter that
+illustrates<00:06:22.000><c> this</c><00:06:22.240><c> perfectly.</c><00:06:23.199><c> The</c><00:06:23.360><c> boss</c><00:06:23.680><c> and</c>
+
+00:06:23.909 --> 00:06:23.919 align:start position:0%
+illustrates this perfectly. The boss and
+ 
+
+00:06:23.919 --> 00:06:24.790 align:start position:0%
+illustrates this perfectly. The boss and
+the<00:06:24.080><c> washer.</c>
+
+00:06:24.790 --> 00:06:24.800 align:start position:0%
+the washer.
+ 
+
+00:06:24.800 --> 00:06:26.950 align:start position:0%
+the washer.
+&gt;&gt; The<00:06:25.039><c> washer</c><00:06:25.360><c> on</c><00:06:25.520><c> the</c><00:06:25.680><c> floor.</c><00:06:26.240><c> This</c><00:06:26.479><c> felt</c><00:06:26.800><c> like</c>
+
+00:06:26.950 --> 00:06:26.960 align:start position:0%
+&gt;&gt; The washer on the floor. This felt like
+ 
+
+00:06:26.960 --> 00:06:29.029 align:start position:0%
+&gt;&gt; The washer on the floor. This felt like
+such<00:06:27.199><c> a</c><00:06:27.360><c> small</c><00:06:27.680><c> detail,</c><00:06:28.160><c> but</c><00:06:28.400><c> the</c><00:06:28.560><c> book</c><00:06:28.720><c> spends</c>
+
+00:06:29.029 --> 00:06:29.039 align:start position:0%
+such a small detail, but the book spends
+ 
+
+00:06:29.039 --> 00:06:30.309 align:start position:0%
+such a small detail, but the book spends
+a<00:06:29.199><c> good</c><00:06:29.360><c> amount</c><00:06:29.520><c> of</c><00:06:29.680><c> time</c><00:06:29.840><c> on</c><00:06:30.000><c> it.</c>
+
+00:06:30.309 --> 00:06:30.319 align:start position:0%
+a good amount of time on it.
+ 
+
+00:06:30.319 --> 00:06:33.029 align:start position:0%
+a good amount of time on it.
+&gt;&gt; It's<00:06:30.560><c> small,</c><00:06:30.800><c> but</c><00:06:31.039><c> it's</c><00:06:31.280><c> symbolic.</c><00:06:32.479><c> Imagine</c><00:06:32.800><c> a</c>
+
+00:06:33.029 --> 00:06:33.039 align:start position:0%
+&gt;&gt; It's small, but it's symbolic. Imagine a
+ 
+
+00:06:33.039 --> 00:06:34.629 align:start position:0%
+&gt;&gt; It's small, but it's symbolic. Imagine a
+manager<00:06:33.520><c> walking</c><00:06:33.919><c> through</c><00:06:34.080><c> the</c><00:06:34.240><c> factory</c>
+
+00:06:34.629 --> 00:06:34.639 align:start position:0%
+manager walking through the factory
+ 
+
+00:06:34.639 --> 00:06:37.670 align:start position:0%
+manager walking through the factory
+floor.<00:06:35.039><c> The</c><00:06:35.199><c> gamba.</c><00:06:36.080><c> He</c><00:06:36.319><c> sees</c><00:06:36.720><c> a</c><00:06:36.960><c> screw</c><00:06:37.280><c> or</c><00:06:37.520><c> a</c>
+
+00:06:37.670 --> 00:06:37.680 align:start position:0%
+floor. The gamba. He sees a screw or a
+ 
+
+00:06:37.680 --> 00:06:39.110 align:start position:0%
+floor. The gamba. He sees a screw or a
+washer<00:06:38.080><c> lying</c><00:06:38.319><c> on</c><00:06:38.479><c> the</c><00:06:38.639><c> ground.</c>
+
+00:06:39.110 --> 00:06:39.120 align:start position:0%
+washer lying on the ground.
+ 
+
+00:06:39.120 --> 00:06:39.749 align:start position:0%
+washer lying on the ground.
+&gt;&gt; Okay.
+
+00:06:39.749 --> 00:06:39.759 align:start position:0%
+&gt;&gt; Okay.
+ 
+
+00:06:39.759 --> 00:06:42.390 align:start position:0%
+&gt;&gt; Okay.
+&gt;&gt; Now,<00:06:40.080><c> under</c><00:06:40.319><c> FA's</c><00:06:40.880><c> principal</c><00:06:41.280><c> sort,</c><00:06:41.919><c> set</c><00:06:42.160><c> in</c>
+
+00:06:42.390 --> 00:06:42.400 align:start position:0%
+&gt;&gt; Now, under FA's principal sort, set in
+ 
+
+00:06:42.400 --> 00:06:44.870 align:start position:0%
+&gt;&gt; Now, under FA's principal sort, set in
+order,<00:06:42.800><c> shine,</c><00:06:43.440><c> standardize,</c><00:06:44.160><c> sustain</c><00:06:44.639><c> that</c>
+
+00:06:44.870 --> 00:06:44.880 align:start position:0%
+order, shine, standardize, sustain that
+ 
+
+00:06:44.880 --> 00:06:47.350 align:start position:0%
+order, shine, standardize, sustain that
+washer<00:06:45.280><c> is</c><00:06:45.759><c> debris.</c><00:06:46.720><c> It's</c><00:06:46.880><c> a</c><00:06:47.039><c> tripping</c>
+
+00:06:47.350 --> 00:06:47.360 align:start position:0%
+washer is debris. It's a tripping
+ 
+
+00:06:47.360 --> 00:06:49.270 align:start position:0%
+washer is debris. It's a tripping
+hazard.<00:06:47.919><c> It's</c><00:06:48.080><c> matter</c><00:06:48.479><c> out</c><00:06:48.639><c> of</c><00:06:48.800><c> place.</c>
+
+00:06:49.270 --> 00:06:49.280 align:start position:0%
+hazard. It's matter out of place.
+ 
+
+00:06:49.280 --> 00:06:51.350 align:start position:0%
+hazard. It's matter out of place.
+&gt;&gt; But<00:06:49.440><c> the</c><00:06:49.520><c> boss</c><00:06:49.759><c> is</c><00:06:50.000><c> busy.</c><00:06:50.400><c> He's</c><00:06:50.720><c> got</c><00:06:50.880><c> meetings.</c>
+
+00:06:51.350 --> 00:06:51.360 align:start position:0%
+&gt;&gt; But the boss is busy. He's got meetings.
+ 
+
+00:06:51.360 --> 00:06:53.270 align:start position:0%
+&gt;&gt; But the boss is busy. He's got meetings.
+He's<00:06:51.680><c> looking</c><00:06:51.919><c> at</c><00:06:52.080><c> the</c><00:06:52.240><c> big</c><00:06:52.400><c> picture,</c><00:06:52.800><c> right?</c>
+
+00:06:53.270 --> 00:06:53.280 align:start position:0%
+He's looking at the big picture, right?
+ 
+
+00:06:53.280 --> 00:06:55.590 align:start position:0%
+He's looking at the big picture, right?
+&gt;&gt; And<00:06:53.440><c> if</c><00:06:53.600><c> he</c><00:06:53.919><c> walks</c><00:06:54.319><c> past</c><00:06:54.639><c> that</c><00:06:54.960><c> washer,</c><00:06:55.440><c> what</c>
+
+00:06:55.590 --> 00:06:55.600 align:start position:0%
+&gt;&gt; And if he walks past that washer, what
+ 
+
+00:06:55.600 --> 00:06:58.070 align:start position:0%
+&gt;&gt; And if he walks past that washer, what
+has<00:06:55.759><c> he</c><00:06:55.919><c> just</c><00:06:56.080><c> done?</c><00:06:56.639><c> He</c><00:06:56.880><c> has</c><00:06:57.199><c> implicitly</c>
+
+00:06:58.070 --> 00:06:58.080 align:start position:0%
+has he just done? He has implicitly
+ 
+
+00:06:58.080 --> 00:07:00.469 align:start position:0%
+has he just done? He has implicitly
+authorized<00:06:58.639><c> a</c><00:06:58.880><c> lower</c><00:06:59.199><c> standard.</c><00:06:59.759><c> He</c><00:07:00.000><c> has</c><00:07:00.160><c> told</c>
+
+00:07:00.469 --> 00:07:00.479 align:start position:0%
+authorized a lower standard. He has told
+ 
+
+00:07:00.479 --> 00:07:02.469 align:start position:0%
+authorized a lower standard. He has told
+every<00:07:00.880><c> single</c><00:07:01.120><c> worker</c><00:07:01.440><c> who</c><00:07:01.680><c> saw</c><00:07:01.840><c> him</c><00:07:02.080><c> do</c><00:07:02.160><c> it,</c>
+
+00:07:02.469 --> 00:07:02.479 align:start position:0%
+every single worker who saw him do it,
+ 
+
+00:07:02.479 --> 00:07:05.029 align:start position:0%
+every single worker who saw him do it,
+"It<00:07:02.800><c> is</c><00:07:03.039><c> okay</c><00:07:03.360><c> to</c><00:07:03.599><c> leave</c><00:07:03.840><c> trash</c><00:07:04.160><c> on</c><00:07:04.319><c> the</c><00:07:04.479><c> floor.</c>
+
+00:07:05.029 --> 00:07:05.039 align:start position:0%
+"It is okay to leave trash on the floor.
+ 
+
+00:07:05.039 --> 00:07:06.710 align:start position:0%
+"It is okay to leave trash on the floor.
+Safety<00:07:05.520><c> is</c><00:07:05.759><c> negotiable."</c>
+
+00:07:06.710 --> 00:07:06.720 align:start position:0%
+Safety is negotiable."
+ 
+
+00:07:06.720 --> 00:07:08.390 align:start position:0%
+Safety is negotiable."
+&gt;&gt; So,<00:07:06.880><c> by</c><00:07:07.199><c> ignoring</c><00:07:07.520><c> the</c><00:07:07.759><c> small</c><00:07:08.000><c> thing,</c><00:07:08.240><c> he</c>
+
+00:07:08.390 --> 00:07:08.400 align:start position:0%
+&gt;&gt; So, by ignoring the small thing, he
+ 
+
+00:07:08.400 --> 00:07:09.830 align:start position:0%
+&gt;&gt; So, by ignoring the small thing, he
+breaks<00:07:08.639><c> the</c><00:07:08.880><c> safety</c><00:07:09.280><c> culture.</c>
+
+00:07:09.830 --> 00:07:09.840 align:start position:0%
+breaks the safety culture.
+ 
+
+00:07:09.840 --> 00:07:12.629 align:start position:0%
+breaks the safety culture.
+&gt;&gt; Yes,<00:07:10.560><c> Mandumi</c><00:07:11.280><c> requires</c><00:07:11.759><c> the</c><00:07:11.919><c> leader</c><00:07:12.240><c> to</c><00:07:12.400><c> stop</c>
+
+00:07:12.629 --> 00:07:12.639 align:start position:0%
+&gt;&gt; Yes, Mandumi requires the leader to stop
+ 
+
+00:07:12.639 --> 00:07:14.309 align:start position:0%
+&gt;&gt; Yes, Mandumi requires the leader to stop
+and<00:07:12.800><c> pick</c><00:07:12.960><c> it</c><00:07:13.120><c> up.</c><00:07:13.520><c> Not</c><00:07:13.759><c> because</c><00:07:13.919><c> he's</c><00:07:14.160><c> the</c>
+
+00:07:14.309 --> 00:07:14.319 align:start position:0%
+and pick it up. Not because he's the
+ 
+
+00:07:14.319 --> 00:07:16.629 align:start position:0%
+and pick it up. Not because he's the
+janitor,<00:07:14.800><c> and</c><00:07:14.960><c> this</c><00:07:15.120><c> is</c><00:07:15.280><c> key.</c><00:07:15.840><c> He</c><00:07:16.080><c> isn't</c><00:07:16.400><c> doing</c>
+
+00:07:16.629 --> 00:07:16.639 align:start position:0%
+janitor, and this is key. He isn't doing
+ 
+
+00:07:16.639 --> 00:07:18.150 align:start position:0%
+janitor, and this is key. He isn't doing
+it<00:07:16.800><c> to</c><00:07:17.039><c> clean</c><00:07:17.280><c> up</c><00:07:17.440><c> after</c><00:07:17.759><c> people.</c>
+
+00:07:18.150 --> 00:07:18.160 align:start position:0%
+it to clean up after people.
+ 
+
+00:07:18.160 --> 00:07:20.070 align:start position:0%
+it to clean up after people.
+&gt;&gt; He's<00:07:18.479><c> modeling</c><00:07:18.800><c> the</c><00:07:18.960><c> behavior.</c><00:07:19.520><c> He</c><00:07:19.759><c> is</c><00:07:19.919><c> doing</c>
+
+00:07:20.070 --> 00:07:20.080 align:start position:0%
+&gt;&gt; He's modeling the behavior. He is doing
+ 
+
+00:07:20.080 --> 00:07:22.230 align:start position:0%
+&gt;&gt; He's modeling the behavior. He is doing
+it<00:07:20.240><c> to</c><00:07:20.479><c> model</c><00:07:20.880><c> humility</c><00:07:21.360><c> and</c><00:07:21.599><c> adherence</c><00:07:22.080><c> to</c>
+
+00:07:22.230 --> 00:07:22.240 align:start position:0%
+it to model humility and adherence to
+ 
+
+00:07:22.240 --> 00:07:23.909 align:start position:0%
+it to model humility and adherence to
+the<00:07:22.479><c> standard.</c><00:07:23.120><c> It's</c><00:07:23.360><c> showing</c><00:07:23.599><c> that</c><00:07:23.759><c> the</c>
+
+00:07:23.909 --> 00:07:23.919 align:start position:0%
+the standard. It's showing that the
+ 
+
+00:07:23.919 --> 00:07:25.909 align:start position:0%
+the standard. It's showing that the
+rules<00:07:24.240><c> apply</c><00:07:24.560><c> to</c><00:07:24.720><c> everyone,</c><00:07:25.280><c> even</c><00:07:25.520><c> the</c><00:07:25.680><c> guy</c><00:07:25.759><c> in</c>
+
+00:07:25.909 --> 00:07:25.919 align:start position:0%
+rules apply to everyone, even the guy in
+ 
+
+00:07:25.919 --> 00:07:26.390 align:start position:0%
+rules apply to everyone, even the guy in
+the<00:07:26.080><c> tie.</c>
+
+00:07:26.390 --> 00:07:26.400 align:start position:0%
+the tie.
+ 
+
+00:07:26.400 --> 00:07:28.150 align:start position:0%
+the tie.
+&gt;&gt; And<00:07:26.560><c> that</c><00:07:26.800><c> creates</c><00:07:27.039><c> psychological</c><00:07:27.680><c> safety.</c>
+
+00:07:28.150 --> 00:07:28.160 align:start position:0%
+&gt;&gt; And that creates psychological safety.
+ 
+
+00:07:28.160 --> 00:07:28.710 align:start position:0%
+&gt;&gt; And that creates psychological safety.
+&gt;&gt; I<00:07:28.400><c> see.</c>
+
+00:07:28.710 --> 00:07:28.720 align:start position:0%
+&gt;&gt; I see.
+ 
+
+00:07:28.720 --> 00:07:30.629 align:start position:0%
+&gt;&gt; I see.
+&gt;&gt; When<00:07:28.960><c> standards</c><00:07:29.360><c> are</c><00:07:29.520><c> consistent,</c><00:07:30.240><c> stress</c>
+
+00:07:30.629 --> 00:07:30.639 align:start position:0%
+&gt;&gt; When standards are consistent, stress
+ 
+
+00:07:30.639 --> 00:07:31.430 align:start position:0%
+&gt;&gt; When standards are consistent, stress
+goes<00:07:30.880><c> down.</c>
+
+00:07:31.430 --> 00:07:31.440 align:start position:0%
+goes down.
+ 
+
+00:07:31.440 --> 00:07:34.070 align:start position:0%
+goes down.
+&gt;&gt; Of<00:07:31.599><c> course,</c><00:07:32.400><c> chaos</c><00:07:32.960><c> is</c><00:07:33.199><c> stressful.</c>
+
+00:07:34.070 --> 00:07:34.080 align:start position:0%
+&gt;&gt; Of course, chaos is stressful.
+ 
+
+00:07:34.080 --> 00:07:36.150 align:start position:0%
+&gt;&gt; Of course, chaos is stressful.
+Unpredictability<00:07:35.039><c> is</c><00:07:35.280><c> stressful.</c>
+
+00:07:36.150 --> 00:07:36.160 align:start position:0%
+Unpredictability is stressful.
+ 
+
+00:07:36.160 --> 00:07:37.990 align:start position:0%
+Unpredictability is stressful.
+Discipline,<00:07:36.720><c> knowing</c><00:07:37.120><c> exactly</c><00:07:37.520><c> what</c><00:07:37.759><c> is</c>
+
+00:07:37.990 --> 00:07:38.000 align:start position:0%
+Discipline, knowing exactly what is
+ 
+
+00:07:38.000 --> 00:07:40.710 align:start position:0%
+Discipline, knowing exactly what is
+expected<00:07:38.400><c> and</c><00:07:38.720><c> seeing</c><00:07:38.960><c> it</c><00:07:39.199><c> enforced</c><00:07:39.840><c> fairly</c>
+
+00:07:40.710 --> 00:07:40.720 align:start position:0%
+expected and seeing it enforced fairly
+ 
+
+00:07:40.720 --> 00:07:42.870 align:start position:0%
+expected and seeing it enforced fairly
+actually<00:07:41.039><c> reduces</c><00:07:41.520><c> the</c><00:07:41.759><c> cognitive</c><00:07:42.319><c> load</c><00:07:42.639><c> on</c>
+
+00:07:42.870 --> 00:07:42.880 align:start position:0%
+actually reduces the cognitive load on
+ 
+
+00:07:42.880 --> 00:07:46.070 align:start position:0%
+actually reduces the cognitive load on
+the<00:07:43.039><c> team.</c><00:07:44.240><c> That</c><00:07:44.479><c> is</c><00:07:44.720><c> care.</c>
+
+00:07:46.070 --> 00:07:46.080 align:start position:0%
+the team. That is care.
+ 
+
+00:07:46.080 --> 00:07:48.309 align:start position:0%
+the team. That is care.
+&gt;&gt; Discipline<00:07:46.800><c> reduces</c><00:07:47.360><c> stress.</c><00:07:47.919><c> Mhm.</c>
+
+00:07:48.309 --> 00:07:48.319 align:start position:0%
+&gt;&gt; Discipline reduces stress. Mhm.
+ 
+
+00:07:48.319 --> 00:07:50.309 align:start position:0%
+&gt;&gt; Discipline reduces stress. Mhm.
+&gt;&gt; That<00:07:48.560><c> is</c><00:07:48.639><c> a</c><00:07:48.800><c> counterintuitive</c><00:07:49.520><c> take,</c><00:07:49.840><c> but</c><00:07:50.080><c> it</c>
+
+00:07:50.309 --> 00:07:50.319 align:start position:0%
+&gt;&gt; That is a counterintuitive take, but it
+ 
+
+00:07:50.319 --> 00:07:52.390 align:start position:0%
+&gt;&gt; That is a counterintuitive take, but it
+makes<00:07:50.479><c> total</c><00:07:50.880><c> sense.</c><00:07:51.440><c> If</c><00:07:51.599><c> I</c><00:07:51.759><c> know</c><00:07:51.919><c> the</c><00:07:52.080><c> rules</c>
+
+00:07:52.390 --> 00:07:52.400 align:start position:0%
+makes total sense. If I know the rules
+ 
+
+00:07:52.400 --> 00:07:54.869 align:start position:0%
+makes total sense. If I know the rules
+are<00:07:52.560><c> real,</c><00:07:53.360><c> I</c><00:07:53.759><c> don't</c><00:07:54.000><c> have</c><00:07:54.160><c> to</c><00:07:54.319><c> guess.</c>
+
+00:07:54.869 --> 00:07:54.879 align:start position:0%
+are real, I don't have to guess.
+ 
+
+00:07:54.879 --> 00:07:55.510 align:start position:0%
+are real, I don't have to guess.
+&gt;&gt; Exactly.
+
+00:07:55.510 --> 00:07:55.520 align:start position:0%
+&gt;&gt; Exactly.
+ 
+
+00:07:55.520 --> 00:07:56.790 align:start position:0%
+&gt;&gt; Exactly.
+&gt;&gt; I<00:07:55.680><c> want</c><00:07:55.759><c> to</c><00:07:55.919><c> move</c><00:07:56.000><c> to</c><00:07:56.160><c> the</c><00:07:56.400><c> practical</c>
+
+00:07:56.790 --> 00:07:56.800 align:start position:0%
+&gt;&gt; I want to move to the practical
+ 
+
+00:07:56.800 --> 00:07:59.029 align:start position:0%
+&gt;&gt; I want to move to the practical
+application<00:07:57.199><c> of</c><00:07:57.360><c> this.</c><00:07:58.080><c> The</c><00:07:58.319><c> book</c><00:07:58.560><c> talks</c><00:07:58.800><c> a</c>
+
+00:07:59.029 --> 00:07:59.039 align:start position:0%
+application of this. The book talks a
+ 
+
+00:07:59.039 --> 00:08:01.029 align:start position:0%
+application of this. The book talks a
+lot<00:07:59.120><c> about</c><00:07:59.280><c> the</c><00:07:59.680><c> quality</c><00:08:00.080><c> touch</c><00:08:00.400><c> point</c><00:08:00.720><c> or</c>
+
+00:08:01.029 --> 00:08:01.039 align:start position:0%
+lot about the quality touch point or
+ 
+
+00:08:01.039 --> 00:08:02.070 align:start position:0%
+lot about the quality touch point or
+QTP.
+
+00:08:02.070 --> 00:08:02.080 align:start position:0%
+QTP.
+ 
+
+00:08:02.080 --> 00:08:03.909 align:start position:0%
+QTP.
+&gt;&gt; And<00:08:02.240><c> it</c><00:08:02.479><c> specifically</c><00:08:03.120><c> zooms</c><00:08:03.440><c> in</c><00:08:03.599><c> on</c><00:08:03.759><c> the</c>
+
+00:08:03.909 --> 00:08:03.919 align:start position:0%
+&gt;&gt; And it specifically zooms in on the
+ 
+
+00:08:03.919 --> 00:08:04.869 align:start position:0%
+&gt;&gt; And it specifically zooms in on the
+pre-shift<00:08:04.479><c> meeting,</c>
+
+00:08:04.869 --> 00:08:04.879 align:start position:0%
+pre-shift meeting,
+ 
+
+00:08:04.879 --> 00:08:05.589 align:start position:0%
+pre-shift meeting,
+&gt;&gt; the<00:08:05.120><c> standup</c>
+
+00:08:05.589 --> 00:08:05.599 align:start position:0%
+&gt;&gt; the standup
+ 
+
+00:08:05.599 --> 00:08:07.830 align:start position:0%
+&gt;&gt; the standup
+&gt;&gt; right<00:08:06.000><c> now.</c><00:08:06.400><c> In</c><00:08:06.639><c> my</c><00:08:06.879><c> experience,</c><00:08:07.360><c> the</c><00:08:07.520><c> standup</c>
+
+00:08:07.830 --> 00:08:07.840 align:start position:0%
+&gt;&gt; right now. In my experience, the standup
+ 
+
+00:08:07.840 --> 00:08:09.430 align:start position:0%
+&gt;&gt; right now. In my experience, the standup
+is<00:08:08.000><c> usually</c><00:08:08.240><c> a</c><00:08:08.400><c> data</c><00:08:08.639><c> dump.</c><00:08:09.039><c> Here</c><00:08:09.199><c> are</c><00:08:09.280><c> the</c>
+
+00:08:09.430 --> 00:08:09.440 align:start position:0%
+is usually a data dump. Here are the
+ 
+
+00:08:09.440 --> 00:08:10.950 align:start position:0%
+is usually a data dump. Here are the
+numbers<00:08:09.680><c> from</c><00:08:09.840><c> yesterday.</c><00:08:10.400><c> Here's</c><00:08:10.639><c> the</c><00:08:10.720><c> goal</c>
+
+00:08:10.950 --> 00:08:10.960 align:start position:0%
+numbers from yesterday. Here's the goal
+ 
+
+00:08:10.960 --> 00:08:12.469 align:start position:0%
+numbers from yesterday. Here's the goal
+for<00:08:11.199><c> today.</c><00:08:11.520><c> Let's</c><00:08:11.759><c> go.</c>
+
+00:08:12.469 --> 00:08:12.479 align:start position:0%
+for today. Let's go.
+ 
+
+00:08:12.479 --> 00:08:14.070 align:start position:0%
+for today. Let's go.
+&gt;&gt; It's<00:08:12.720><c> purely</c><00:08:13.039><c> transactional.</c>
+
+00:08:14.070 --> 00:08:14.080 align:start position:0%
+&gt;&gt; It's purely transactional.
+ 
+
+00:08:14.080 --> 00:08:16.070 align:start position:0%
+&gt;&gt; It's purely transactional.
+&gt;&gt; Forkin<00:08:14.560><c> argues</c><00:08:14.879><c> it</c><00:08:15.120><c> needs</c><00:08:15.199><c> to</c><00:08:15.360><c> be</c><00:08:15.440><c> diagnostic.</c>
+
+00:08:16.070 --> 00:08:16.080 align:start position:0%
+&gt;&gt; Forkin argues it needs to be diagnostic.
+ 
+
+00:08:16.080 --> 00:08:17.990 align:start position:0%
+&gt;&gt; Forkin argues it needs to be diagnostic.
+He<00:08:16.240><c> uses</c><00:08:16.479><c> the</c><00:08:16.720><c> analogy</c><00:08:17.120><c> of</c><00:08:17.360><c> autonomous</c>
+
+00:08:17.990 --> 00:08:18.000 align:start position:0%
+He uses the analogy of autonomous
+ 
+
+00:08:18.000 --> 00:08:19.670 align:start position:0%
+He uses the analogy of autonomous
+maintenance<00:08:18.400><c> in</c><00:08:18.639><c> manufacturing.</c><00:08:19.280><c> Before</c><00:08:19.520><c> you</c>
+
+00:08:19.670 --> 00:08:19.680 align:start position:0%
+maintenance in manufacturing. Before you
+ 
+
+00:08:19.680 --> 00:08:20.950 align:start position:0%
+maintenance in manufacturing. Before you
+run<00:08:19.759><c> a</c><00:08:19.840><c> high-speed</c><00:08:20.319><c> press,</c><00:08:20.560><c> you</c><00:08:20.720><c> check</c><00:08:20.800><c> the</c>
+
+00:08:20.950 --> 00:08:20.960 align:start position:0%
+run a high-speed press, you check the
+ 
+
+00:08:20.960 --> 00:08:22.390 align:start position:0%
+run a high-speed press, you check the
+oil<00:08:21.199><c> levels,</c><00:08:21.520><c> you</c><00:08:21.680><c> check</c><00:08:21.759><c> the</c><00:08:21.919><c> bolts,</c><00:08:22.240><c> you</c>
+
+00:08:22.390 --> 00:08:22.400 align:start position:0%
+oil levels, you check the bolts, you
+ 
+
+00:08:22.400 --> 00:08:24.150 align:start position:0%
+oil levels, you check the bolts, you
+check<00:08:22.560><c> the</c><00:08:22.720><c> pressure,</c><00:08:23.360><c> you</c><00:08:23.520><c> verify</c><00:08:24.000><c> the</c>
+
+00:08:24.150 --> 00:08:24.160 align:start position:0%
+check the pressure, you verify the
+ 
+
+00:08:24.160 --> 00:08:25.589 align:start position:0%
+check the pressure, you verify the
+machine<00:08:24.400><c> is</c><00:08:24.639><c> ready</c><00:08:24.800><c> to</c><00:08:25.039><c> perform.</c>
+
+00:08:25.589 --> 00:08:25.599 align:start position:0%
+machine is ready to perform.
+ 
+
+00:08:25.599 --> 00:08:27.029 align:start position:0%
+machine is ready to perform.
+&gt;&gt; But<00:08:25.680><c> we</c><00:08:25.919><c> usually</c><00:08:26.160><c> just</c><00:08:26.319><c> throw</c><00:08:26.560><c> people</c><00:08:26.800><c> onto</c>
+
+00:08:27.029 --> 00:08:27.039 align:start position:0%
+&gt;&gt; But we usually just throw people onto
+ 
+
+00:08:27.039 --> 00:08:28.230 align:start position:0%
+&gt;&gt; But we usually just throw people onto
+the<00:08:27.199><c> line</c><00:08:27.360><c> and</c><00:08:27.520><c> hope</c><00:08:27.680><c> for</c><00:08:27.840><c> the</c><00:08:27.919><c> best.</c>
+
+00:08:28.230 --> 00:08:28.240 align:start position:0%
+the line and hope for the best.
+ 
+
+00:08:28.240 --> 00:08:29.749 align:start position:0%
+the line and hope for the best.
+&gt;&gt; Which<00:08:28.400><c> is</c><00:08:28.560><c> madness</c><00:08:28.960><c> if</c><00:08:29.199><c> you</c><00:08:29.360><c> think</c><00:08:29.440><c> about</c><00:08:29.520><c> it.</c>
+
+00:08:29.749 --> 00:08:29.759 align:start position:0%
+&gt;&gt; Which is madness if you think about it.
+ 
+
+00:08:29.759 --> 00:08:31.430 align:start position:0%
+&gt;&gt; Which is madness if you think about it.
+The<00:08:29.919><c> pre-shift</c><00:08:30.319><c> meeting</c><00:08:30.639><c> is</c><00:08:30.800><c> the</c><00:08:31.039><c> moment</c><00:08:31.199><c> to</c>
+
+00:08:31.430 --> 00:08:31.440 align:start position:0%
+The pre-shift meeting is the moment to
+ 
+
+00:08:31.440 --> 00:08:33.829 align:start position:0%
+The pre-shift meeting is the moment to
+check<00:08:31.680><c> the</c><00:08:31.919><c> machine</c><00:08:32.399><c> of</c><00:08:32.640><c> the</c><00:08:32.800><c> team.</c><00:08:33.519><c> We</c><00:08:33.680><c> are</c>
+
+00:08:33.829 --> 00:08:33.839 align:start position:0%
+check the machine of the team. We are
+ 
+
+00:08:33.839 --> 00:08:36.389 align:start position:0%
+check the machine of the team. We are
+checking<00:08:34.320><c> head,</c><00:08:34.800><c> heart,</c><00:08:35.279><c> and</c><00:08:35.519><c> hands.</c>
+
+00:08:36.389 --> 00:08:36.399 align:start position:0%
+checking head, heart, and hands.
+ 
+
+00:08:36.399 --> 00:08:39.110 align:start position:0%
+checking head, heart, and hands.
+&gt;&gt; Head,<00:08:36.959><c> heart,</c><00:08:37.279><c> and</c><00:08:37.519><c> hands.</c><00:08:38.479><c> Break</c><00:08:38.719><c> that</c><00:08:38.880><c> down</c>
+
+00:08:39.110 --> 00:08:39.120 align:start position:0%
+&gt;&gt; Head, heart, and hands. Break that down
+ 
+
+00:08:39.120 --> 00:08:39.750 align:start position:0%
+&gt;&gt; Head, heart, and hands. Break that down
+for<00:08:39.279><c> us.</c>
+
+00:08:39.750 --> 00:08:39.760 align:start position:0%
+for us.
+ 
+
+00:08:39.760 --> 00:08:41.990 align:start position:0%
+for us.
+&gt;&gt; The<00:08:39.919><c> leader</c><00:08:40.240><c> needs</c><00:08:40.479><c> to</c><00:08:40.640><c> scan</c><00:08:40.880><c> the</c><00:08:41.039><c> group.</c><00:08:41.760><c> Who</c>
+
+00:08:41.990 --> 00:08:42.000 align:start position:0%
+&gt;&gt; The leader needs to scan the group. Who
+ 
+
+00:08:42.000 --> 00:08:43.750 align:start position:0%
+&gt;&gt; The leader needs to scan the group. Who
+is<00:08:42.159><c> physically</c><00:08:42.640><c> present?</c><00:08:43.120><c> That's</c><00:08:43.360><c> the</c><00:08:43.519><c> easy</c>
+
+00:08:43.750 --> 00:08:43.760 align:start position:0%
+is physically present? That's the easy
+ 
+
+00:08:43.760 --> 00:08:46.550 align:start position:0%
+is physically present? That's the easy
+part.<00:08:44.399><c> but</c><00:08:44.640><c> who</c><00:08:44.880><c> is</c><00:08:45.120><c> mentally</c><00:08:45.600><c> present,</c><00:08:46.320><c> who</c>
+
+00:08:46.550 --> 00:08:46.560 align:start position:0%
+part. but who is mentally present, who
+ 
+
+00:08:46.560 --> 00:08:49.430 align:start position:0%
+part. but who is mentally present, who
+looks<00:08:46.959><c> exhausted,</c><00:08:47.760><c> who</c><00:08:48.000><c> is</c><00:08:48.160><c> agitated,</c><00:08:49.200><c> who's</c>
+
+00:08:49.430 --> 00:08:49.440 align:start position:0%
+looks exhausted, who is agitated, who's
+ 
+
+00:08:49.440 --> 00:08:50.790 align:start position:0%
+looks exhausted, who is agitated, who's
+just<00:08:49.680><c> staring</c><00:08:49.920><c> at</c><00:08:50.080><c> the</c><00:08:50.320><c> floor.</c>
+
+00:08:50.790 --> 00:08:50.800 align:start position:0%
+just staring at the floor.
+ 
+
+00:08:50.800 --> 00:08:52.870 align:start position:0%
+just staring at the floor.
+&gt;&gt; And<00:08:50.959><c> the</c><00:08:51.120><c> text</c><00:08:51.519><c> mentions</c><00:08:51.920><c> a</c><00:08:52.080><c> neuroscience</c>
+
+00:08:52.870 --> 00:08:52.880 align:start position:0%
+&gt;&gt; And the text mentions a neuroscience
+ 
+
+00:08:52.880 --> 00:08:53.670 align:start position:0%
+&gt;&gt; And the text mentions a neuroscience
+connection<00:08:53.200><c> here,</c>
+
+00:08:53.670 --> 00:08:53.680 align:start position:0%
+connection here,
+ 
+
+00:08:53.680 --> 00:08:56.389 align:start position:0%
+connection here,
+&gt;&gt; right?<00:08:54.240><c> It</c><00:08:54.560><c> does.</c><00:08:55.279><c> We</c><00:08:55.519><c> know</c><00:08:55.600><c> that</c><00:08:55.839><c> when</c><00:08:56.160><c> a</c>
+
+00:08:56.389 --> 00:08:56.399 align:start position:0%
+&gt;&gt; right? It does. We know that when a
+ 
+
+00:08:56.399 --> 00:08:59.190 align:start position:0%
+&gt;&gt; right? It does. We know that when a
+human<00:08:56.720><c> being</c><00:08:57.120><c> is</c><00:08:57.440><c> stressed,</c><00:08:58.399><c> fatigued,</c><00:08:58.959><c> or</c>
+
+00:08:59.190 --> 00:08:59.200 align:start position:0%
+human being is stressed, fatigued, or
+ 
+
+00:08:59.200 --> 00:09:01.910 align:start position:0%
+human being is stressed, fatigued, or
+feeling<00:08:59.600><c> undervalued,</c><00:09:00.959><c> their</c><00:09:01.200><c> prefrontal</c>
+
+00:09:01.910 --> 00:09:01.920 align:start position:0%
+feeling undervalued, their prefrontal
+ 
+
+00:09:01.920 --> 00:09:03.509 align:start position:0%
+feeling undervalued, their prefrontal
+cortex,<00:09:02.640><c> the</c><00:09:02.800><c> part</c><00:09:02.959><c> of</c><00:09:03.040><c> the</c><00:09:03.200><c> brain</c>
+
+00:09:03.509 --> 00:09:03.519 align:start position:0%
+cortex, the part of the brain
+ 
+
+00:09:03.519 --> 00:09:05.990 align:start position:0%
+cortex, the part of the brain
+responsible<00:09:04.080><c> for</c><00:09:04.480><c> complex</c><00:09:05.040><c> decision-m</c><00:09:05.760><c> and</c>
+
+00:09:05.990 --> 00:09:06.000 align:start position:0%
+responsible for complex decision-m and
+ 
+
+00:09:06.000 --> 00:09:08.710 align:start position:0%
+responsible for complex decision-m and
+focus,<00:09:06.959><c> it</c><00:09:07.200><c> actually</c><00:09:07.839><c> inhibits.</c>
+
+00:09:08.710 --> 00:09:08.720 align:start position:0%
+focus, it actually inhibits.
+ 
+
+00:09:08.720 --> 00:09:09.670 align:start position:0%
+focus, it actually inhibits.
+&gt;&gt; It<00:09:08.959><c> slows</c><00:09:09.360><c> down.</c>
+
+00:09:09.670 --> 00:09:09.680 align:start position:0%
+&gt;&gt; It slows down.
+ 
+
+00:09:09.680 --> 00:09:11.269 align:start position:0%
+&gt;&gt; It slows down.
+&gt;&gt; It<00:09:09.920><c> slows</c><00:09:10.240><c> down.</c><00:09:10.480><c> Their</c><00:09:10.720><c> field</c><00:09:10.959><c> of</c><00:09:11.120><c> view</c>
+
+00:09:11.269 --> 00:09:11.279 align:start position:0%
+&gt;&gt; It slows down. Their field of view
+ 
+
+00:09:11.279 --> 00:09:13.750 align:start position:0%
+&gt;&gt; It slows down. Their field of view
+narrows.<00:09:11.839><c> They</c><00:09:12.080><c> literally</c><00:09:12.560><c> see</c><00:09:12.800><c> less.</c><00:09:13.440><c> So</c><00:09:13.600><c> if</c>
+
+00:09:13.750 --> 00:09:13.760 align:start position:0%
+narrows. They literally see less. So if
+ 
+
+00:09:13.760 --> 00:09:15.829 align:start position:0%
+narrows. They literally see less. So if
+a<00:09:13.920><c> worker</c><00:09:14.160><c> is</c><00:09:14.399><c> stressed</c><00:09:14.800><c> out</c><00:09:15.040><c> about</c><00:09:15.279><c> a</c><00:09:15.519><c> sick</c>
+
+00:09:15.829 --> 00:09:15.839 align:start position:0%
+a worker is stressed out about a sick
+ 
+
+00:09:15.839 --> 00:09:18.230 align:start position:0%
+a worker is stressed out about a sick
+kid<00:09:16.080><c> or</c><00:09:16.320><c> a</c><00:09:16.480><c> fight</c><00:09:16.640><c> with</c><00:09:16.800><c> his</c><00:09:17.040><c> spouse</c><00:09:17.760><c> and</c><00:09:18.000><c> you</c>
+
+00:09:18.230 --> 00:09:18.240 align:start position:0%
+kid or a fight with his spouse and you
+ 
+
+00:09:18.240 --> 00:09:19.590 align:start position:0%
+kid or a fight with his spouse and you
+put<00:09:18.320><c> them</c><00:09:18.480><c> on</c><00:09:18.640><c> a</c><00:09:18.800><c> dangerous</c><00:09:19.200><c> machine,</c>
+
+00:09:19.590 --> 00:09:19.600 align:start position:0%
+put them on a dangerous machine,
+ 
+
+00:09:19.600 --> 00:09:21.190 align:start position:0%
+put them on a dangerous machine,
+&gt;&gt; you<00:09:19.839><c> are</c><00:09:19.920><c> inviting</c><00:09:20.240><c> a</c><00:09:20.399><c> defect</c><00:09:20.720><c> or</c><00:09:20.959><c> an</c>
+
+00:09:21.190 --> 00:09:21.200 align:start position:0%
+&gt;&gt; you are inviting a defect or an
+ 
+
+00:09:21.200 --> 00:09:23.269 align:start position:0%
+&gt;&gt; you are inviting a defect or an
+accident.<00:09:21.600><c> So</c><00:09:21.680><c> the</c><00:09:21.920><c> menumi</c><00:09:22.399><c> leader</c><00:09:22.720><c> uses</c><00:09:23.040><c> that</c>
+
+00:09:23.269 --> 00:09:23.279 align:start position:0%
+accident. So the menumi leader uses that
+ 
+
+00:09:23.279 --> 00:09:24.790 align:start position:0%
+accident. So the menumi leader uses that
+morning<00:09:23.600><c> meeting</c><00:09:23.920><c> not</c><00:09:24.160><c> just</c><00:09:24.240><c> to</c><00:09:24.399><c> talk</c><00:09:24.640><c> about</c>
+
+00:09:24.790 --> 00:09:24.800 align:start position:0%
+morning meeting not just to talk about
+ 
+
+00:09:24.800 --> 00:09:26.710 align:start position:0%
+morning meeting not just to talk about
+targets<00:09:25.279><c> but</c><00:09:25.519><c> to</c><00:09:25.680><c> energize</c><00:09:26.160><c> the</c><00:09:26.320><c> head</c><00:09:26.480><c> and</c>
+
+00:09:26.710 --> 00:09:26.720 align:start position:0%
+targets but to energize the head and
+ 
+
+00:09:26.720 --> 00:09:28.949 align:start position:0%
+targets but to energize the head and
+heart.<00:09:27.120><c> If</c><00:09:27.360><c> the</c><00:09:27.600><c> mindset</c><00:09:28.000><c> isn't</c><00:09:28.399><c> right,</c><00:09:28.720><c> the</c>
+
+00:09:28.949 --> 00:09:28.959 align:start position:0%
+heart. If the mindset isn't right, the
+ 
+
+00:09:28.959 --> 00:09:30.230 align:start position:0%
+heart. If the mindset isn't right, the
+hands<00:09:29.279><c> can't</c><00:09:29.519><c> do</c><00:09:29.680><c> the</c><00:09:29.839><c> work.</c>
+
+00:09:30.230 --> 00:09:30.240 align:start position:0%
+hands can't do the work.
+ 
+
+00:09:30.240 --> 00:09:32.230 align:start position:0%
+hands can't do the work.
+&gt;&gt; It's<00:09:30.399><c> a</c><00:09:30.560><c> calibration</c><00:09:31.120><c> check.</c><00:09:31.600><c> Are</c><00:09:31.760><c> we</c><00:09:31.920><c> okay</c><00:09:32.080><c> to</c>
+
+00:09:32.230 --> 00:09:32.240 align:start position:0%
+&gt;&gt; It's a calibration check. Are we okay to
+ 
+
+00:09:32.240 --> 00:09:33.350 align:start position:0%
+&gt;&gt; It's a calibration check. Are we okay to
+run<00:09:32.399><c> at</c><00:09:32.640><c> full</c><00:09:32.800><c> speed</c><00:09:33.040><c> today?</c>
+
+00:09:33.350 --> 00:09:33.360 align:start position:0%
+run at full speed today?
+ 
+
+00:09:33.360 --> 00:09:35.829 align:start position:0%
+run at full speed today?
+&gt;&gt; And<00:09:33.519><c> if</c><00:09:33.680><c> the</c><00:09:33.839><c> answer</c><00:09:34.000><c> for</c><00:09:34.240><c> someone</c><00:09:34.399><c> is</c><00:09:34.720><c> no,</c><00:09:35.600><c> you</c>
+
+00:09:35.829 --> 00:09:35.839 align:start position:0%
+&gt;&gt; And if the answer for someone is no, you
+ 
+
+00:09:35.839 --> 00:09:37.750 align:start position:0%
+&gt;&gt; And if the answer for someone is no, you
+address<00:09:36.160><c> it.</c><00:09:36.640><c> You</c><00:09:36.880><c> support</c><00:09:37.120><c> them.</c><00:09:37.440><c> You</c><00:09:37.600><c> don't</c>
+
+00:09:37.750 --> 00:09:37.760 align:start position:0%
+address it. You support them. You don't
+ 
+
+00:09:37.760 --> 00:09:39.350 align:start position:0%
+address it. You support them. You don't
+just<00:09:38.000><c> ignore</c><00:09:38.160><c> it</c><00:09:38.320><c> and</c><00:09:38.480><c> blame</c><00:09:38.720><c> them</c><00:09:38.959><c> later</c><00:09:39.120><c> when</c>
+
+00:09:39.350 --> 00:09:39.360 align:start position:0%
+just ignore it and blame them later when
+ 
+
+00:09:39.360 --> 00:09:40.550 align:start position:0%
+just ignore it and blame them later when
+the<00:09:39.519><c> quality</c><00:09:39.839><c> drops.</c>
+
+00:09:40.550 --> 00:09:40.560 align:start position:0%
+the quality drops.
+ 
+
+00:09:40.560 --> 00:09:42.870 align:start position:0%
+the quality drops.
+&gt;&gt; This<00:09:40.800><c> connects</c><00:09:41.120><c> directly</c><00:09:41.519><c> to</c><00:09:41.680><c> habit</c><00:09:42.240><c> 15.</c>
+
+00:09:42.870 --> 00:09:42.880 align:start position:0%
+&gt;&gt; This connects directly to habit 15.
+ 
+
+00:09:42.880 --> 00:09:45.030 align:start position:0%
+&gt;&gt; This connects directly to habit 15.
+which<00:09:43.120><c> is</c><00:09:43.279><c> andon.</c><00:09:44.080><c> We</c><00:09:44.320><c> haven't</c><00:09:44.480><c> fully</c><00:09:44.800><c> covered</c>
+
+00:09:45.030 --> 00:09:45.040 align:start position:0%
+which is andon. We haven't fully covered
+ 
+
+00:09:45.040 --> 00:09:47.430 align:start position:0%
+which is andon. We haven't fully covered
+andon<00:09:45.519><c> yet,</c><00:09:46.080><c> but</c><00:09:46.320><c> that's</c><00:09:46.560><c> the</c><00:09:46.800><c> system</c><00:09:47.040><c> where</c><00:09:47.279><c> a</c>
+
+00:09:47.430 --> 00:09:47.440 align:start position:0%
+andon yet, but that's the system where a
+ 
+
+00:09:47.440 --> 00:09:50.070 align:start position:0%
+andon yet, but that's the system where a
+worker<00:09:47.839><c> pulls</c><00:09:48.160><c> a</c><00:09:48.399><c> cord</c><00:09:48.800><c> to</c><00:09:49.120><c> stop</c><00:09:49.360><c> the</c><00:09:49.600><c> line</c><00:09:49.839><c> if</c>
+
+00:09:50.070 --> 00:09:50.080 align:start position:0%
+worker pulls a cord to stop the line if
+ 
+
+00:09:50.080 --> 00:09:51.110 align:start position:0%
+worker pulls a cord to stop the line if
+they<00:09:50.240><c> see</c><00:09:50.399><c> a</c><00:09:50.640><c> problem.</c>
+
+00:09:51.110 --> 00:09:51.120 align:start position:0%
+they see a problem.
+ 
+
+00:09:51.120 --> 00:09:54.150 align:start position:0%
+they see a problem.
+&gt;&gt; Yes.<00:09:52.240><c> And</c><00:09:52.560><c> think</c><00:09:52.800><c> about</c><00:09:53.040><c> the</c><00:09:53.279><c> psychology</c>
+
+00:09:54.150 --> 00:09:54.160 align:start position:0%
+&gt;&gt; Yes. And think about the psychology
+ 
+
+00:09:54.160 --> 00:09:56.070 align:start position:0%
+&gt;&gt; Yes. And think about the psychology
+required<00:09:54.640><c> to</c><00:09:54.800><c> pull</c><00:09:54.959><c> that</c><00:09:55.200><c> cord.</c>
+
+00:09:56.070 --> 00:09:56.080 align:start position:0%
+required to pull that cord.
+ 
+
+00:09:56.080 --> 00:09:57.110 align:start position:0%
+required to pull that cord.
+&gt;&gt; You<00:09:56.240><c> must</c><00:09:56.399><c> be</c><00:09:56.560><c> terrifying.</c>
+
+00:09:57.110 --> 00:09:57.120 align:start position:0%
+&gt;&gt; You must be terrifying.
+ 
+
+00:09:57.120 --> 00:09:59.509 align:start position:0%
+&gt;&gt; You must be terrifying.
+&gt;&gt; It<00:09:57.279><c> is.</c><00:09:57.600><c> You</c><00:09:57.839><c> are</c><00:09:58.080><c> stopping</c><00:09:58.480><c> a</c><00:09:58.800><c> multi-million</c>
+
+00:09:59.509 --> 00:09:59.519 align:start position:0%
+&gt;&gt; It is. You are stopping a multi-million
+ 
+
+00:09:59.519 --> 00:10:01.350 align:start position:0%
+&gt;&gt; It is. You are stopping a multi-million
+dollar<00:09:59.839><c> process.</c><00:10:00.480><c> You</c><00:10:00.720><c> are</c><00:10:00.880><c> creating</c><00:10:01.120><c> a</c>
+
+00:10:01.350 --> 00:10:01.360 align:start position:0%
+dollar process. You are creating a
+ 
+
+00:10:01.360 --> 00:10:04.150 align:start position:0%
+dollar process. You are creating a
+scene.<00:10:01.920><c> Everyone</c><00:10:02.320><c> looks</c><00:10:02.480><c> at</c><00:10:02.640><c> you.</c><00:10:03.680><c> A</c><00:10:03.839><c> worker</c>
+
+00:10:04.150 --> 00:10:04.160 align:start position:0%
+scene. Everyone looks at you. A worker
+ 
+
+00:10:04.160 --> 00:10:06.070 align:start position:0%
+scene. Everyone looks at you. A worker
+will<00:10:04.399><c> only</c><00:10:04.640><c> pull</c><00:10:04.880><c> that</c><00:10:05.120><c> cord</c><00:10:05.440><c> if</c><00:10:05.680><c> they</c><00:10:05.839><c> feel</c>
+
+00:10:06.070 --> 00:10:06.080 align:start position:0%
+will only pull that cord if they feel
+ 
+
+00:10:06.080 --> 00:10:06.710 align:start position:0%
+will only pull that cord if they feel
+safe.
+
+00:10:06.710 --> 00:10:06.720 align:start position:0%
+safe.
+ 
+
+00:10:06.720 --> 00:10:08.150 align:start position:0%
+safe.
+&gt;&gt; If<00:10:06.880><c> they</c><00:10:07.040><c> think</c><00:10:07.120><c> the</c><00:10:07.360><c> boss</c><00:10:07.600><c> is</c><00:10:07.760><c> going</c><00:10:07.839><c> to</c><00:10:07.920><c> yell</c>
+
+00:10:08.150 --> 00:10:08.160 align:start position:0%
+&gt;&gt; If they think the boss is going to yell
+ 
+
+00:10:08.160 --> 00:10:09.829 align:start position:0%
+&gt;&gt; If they think the boss is going to yell
+at<00:10:08.320><c> them</c><00:10:08.480><c> for</c><00:10:08.720><c> stopping</c><00:10:09.200><c> production,</c>
+
+00:10:09.829 --> 00:10:09.839 align:start position:0%
+at them for stopping production,
+ 
+
+00:10:09.839 --> 00:10:11.910 align:start position:0%
+at them for stopping production,
+&gt;&gt; they'll<00:10:10.160><c> hide</c><00:10:10.399><c> the</c><00:10:10.640><c> defect.</c><00:10:11.279><c> They</c><00:10:11.519><c> will</c><00:10:11.680><c> let</c>
+
+00:10:11.910 --> 00:10:11.920 align:start position:0%
+&gt;&gt; they'll hide the defect. They will let
+ 
+
+00:10:11.920 --> 00:10:13.430 align:start position:0%
+&gt;&gt; they'll hide the defect. They will let
+the<00:10:12.080><c> bad</c><00:10:12.399><c> part</c><00:10:12.640><c> go</c><00:10:12.800><c> down</c><00:10:12.959><c> the</c><00:10:13.120><c> line.</c>
+
+00:10:13.430 --> 00:10:13.440 align:start position:0%
+the bad part go down the line.
+ 
+
+00:10:13.440 --> 00:10:15.829 align:start position:0%
+the bad part go down the line.
+&gt;&gt; So<00:10:13.680><c> Mandumi</c><00:10:14.320><c> that</c><00:10:14.560><c> care</c><00:10:14.800><c> and</c><00:10:15.040><c> safety</c><00:10:15.519><c> is</c>
+
+00:10:15.829 --> 00:10:15.839 align:start position:0%
+&gt;&gt; So Mandumi that care and safety is
+ 
+
+00:10:15.839 --> 00:10:17.590 align:start position:0%
+&gt;&gt; So Mandumi that care and safety is
+actually<00:10:16.079><c> the</c><00:10:16.320><c> prerequisite</c><00:10:16.959><c> for</c><00:10:17.200><c> quality</c>
+
+00:10:17.590 --> 00:10:17.600 align:start position:0%
+actually the prerequisite for quality
+ 
+
+00:10:17.600 --> 00:10:18.310 align:start position:0%
+actually the prerequisite for quality
+control.
+
+00:10:18.310 --> 00:10:18.320 align:start position:0%
+control.
+ 
+
+00:10:18.320 --> 00:10:20.150 align:start position:0%
+control.
+&gt;&gt; You<00:10:18.560><c> cannot</c><00:10:18.880><c> have</c><00:10:19.040><c> a</c><00:10:19.279><c> functioning</c><00:10:19.680><c> andon</c>
+
+00:10:20.150 --> 00:10:20.160 align:start position:0%
+&gt;&gt; You cannot have a functioning andon
+ 
+
+00:10:20.160 --> 00:10:22.230 align:start position:0%
+&gt;&gt; You cannot have a functioning andon
+system<00:10:20.399><c> without</c><00:10:20.720><c> menumi.</c><00:10:21.600><c> If</c><00:10:21.839><c> you</c><00:10:21.920><c> don't</c><00:10:22.079><c> care</c>
+
+00:10:22.230 --> 00:10:22.240 align:start position:0%
+system without menumi. If you don't care
+ 
+
+00:10:22.240 --> 00:10:24.230 align:start position:0%
+system without menumi. If you don't care
+for<00:10:22.399><c> the</c><00:10:22.640><c> people,</c><00:10:23.279><c> they</c><00:10:23.519><c> won't</c><00:10:23.760><c> care</c><00:10:24.000><c> enough</c>
+
+00:10:24.230 --> 00:10:24.240 align:start position:0%
+for the people, they won't care enough
+ 
+
+00:10:24.240 --> 00:10:26.150 align:start position:0%
+for the people, they won't care enough
+to<00:10:24.480><c> stop</c><00:10:24.720><c> the</c><00:10:24.880><c> line.</c><00:10:25.440><c> They</c><00:10:25.680><c> will</c><00:10:25.839><c> protect</c>
+
+00:10:26.150 --> 00:10:26.160 align:start position:0%
+to stop the line. They will protect
+ 
+
+00:10:26.160 --> 00:10:27.990 align:start position:0%
+to stop the line. They will protect
+themselves<00:10:26.880><c> instead</c><00:10:27.279><c> of</c><00:10:27.440><c> protecting</c><00:10:27.760><c> the</c>
+
+00:10:27.990 --> 00:10:28.000 align:start position:0%
+themselves instead of protecting the
+ 
+
+00:10:28.000 --> 00:10:28.550 align:start position:0%
+themselves instead of protecting the
+customer.
+
+00:10:28.550 --> 00:10:28.560 align:start position:0%
+customer.
+ 
+
+00:10:28.560 --> 00:10:30.389 align:start position:0%
+customer.
+&gt;&gt; That<00:10:28.800><c> is</c><00:10:28.880><c> a</c><00:10:29.040><c> massive</c><00:10:29.360><c> insight.</c><00:10:29.839><c> Care</c><00:10:30.160><c> isn't</c>
+
+00:10:30.389 --> 00:10:30.399 align:start position:0%
+&gt;&gt; That is a massive insight. Care isn't
+ 
+
+00:10:30.399 --> 00:10:32.389 align:start position:0%
+&gt;&gt; That is a massive insight. Care isn't
+just<00:10:30.640><c> HR</c><00:10:31.040><c> fluff.</c><00:10:31.440><c> It's</c><00:10:31.680><c> your</c><00:10:32.000><c> quality</c>
+
+00:10:32.389 --> 00:10:32.399 align:start position:0%
+just HR fluff. It's your quality
+ 
+
+00:10:32.399 --> 00:10:33.509 align:start position:0%
+just HR fluff. It's your quality
+assurance<00:10:32.880><c> policy.</c>
+
+00:10:33.509 --> 00:10:33.519 align:start position:0%
+assurance policy.
+ 
+
+00:10:33.519 --> 00:10:34.230 align:start position:0%
+assurance policy.
+&gt;&gt; 100%.
+
+00:10:34.230 --> 00:10:34.240 align:start position:0%
+&gt;&gt; 100%.
+ 
+
+00:10:34.240 --> 00:10:35.670 align:start position:0%
+&gt;&gt; 100%.
+&gt;&gt; I<00:10:34.480><c> want</c><00:10:34.560><c> to</c><00:10:34.640><c> look</c><00:10:34.720><c> at</c><00:10:34.800><c> the</c><00:10:34.959><c> case</c><00:10:35.200><c> studies</c>
+
+00:10:35.670 --> 00:10:35.680 align:start position:0%
+&gt;&gt; I want to look at the case studies
+ 
+
+00:10:35.680 --> 00:10:37.670 align:start position:0%
+&gt;&gt; I want to look at the case studies
+because<00:10:36.000><c> the</c><00:10:36.240><c> book</c><00:10:36.480><c> gives</c><00:10:36.720><c> us</c><00:10:36.959><c> two</c><00:10:37.360><c> very</c>
+
+00:10:37.670 --> 00:10:37.680 align:start position:0%
+because the book gives us two very
+ 
+
+00:10:37.680 --> 00:10:39.350 align:start position:0%
+because the book gives us two very
+different<00:10:38.000><c> pictures</c><00:10:38.240><c> of</c><00:10:38.480><c> leadership.</c><00:10:39.040><c> One</c>
+
+00:10:39.350 --> 00:10:39.360 align:start position:0%
+different pictures of leadership. One
+ 
+
+00:10:39.360 --> 00:10:40.710 align:start position:0%
+different pictures of leadership. One
+positive<00:10:39.839><c> one.</c>
+
+00:10:40.710 --> 00:10:40.720 align:start position:0%
+positive one.
+ 
+
+00:10:40.720 --> 00:10:41.670 align:start position:0%
+positive one.
+&gt;&gt; Pretty<00:10:41.040><c> disastrous,</c>
+
+00:10:41.670 --> 00:10:41.680 align:start position:0%
+&gt;&gt; Pretty disastrous,
+ 
+
+00:10:41.680 --> 00:10:41.990 align:start position:0%
+&gt;&gt; Pretty disastrous,
+&gt;&gt; right?
+
+00:10:41.990 --> 00:10:42.000 align:start position:0%
+&gt;&gt; right?
+ 
+
+00:10:42.000 --> 00:10:43.350 align:start position:0%
+&gt;&gt; right?
+&gt;&gt; Let's<00:10:42.240><c> start</c><00:10:42.320><c> with</c><00:10:42.399><c> the</c><00:10:42.560><c> master</c><00:10:42.800><c> printer.</c>
+
+00:10:43.350 --> 00:10:43.360 align:start position:0%
+&gt;&gt; Let's start with the master printer.
+ 
+
+00:10:43.360 --> 00:10:44.870 align:start position:0%
+&gt;&gt; Let's start with the master printer.
+&gt;&gt; This<00:10:43.519><c> is</c><00:10:43.600><c> a</c><00:10:43.760><c> great</c><00:10:43.920><c> visual</c><00:10:44.240><c> example.</c><00:10:44.640><c> You</c><00:10:44.800><c> have</c>
+
+00:10:44.870 --> 00:10:44.880 align:start position:0%
+&gt;&gt; This is a great visual example. You have
+ 
+
+00:10:44.880 --> 00:10:47.430 align:start position:0%
+&gt;&gt; This is a great visual example. You have
+a<00:10:45.040><c> highle</c><00:10:45.519><c> manager</c><00:10:45.920><c> in</c><00:10:46.079><c> a</c><00:10:46.240><c> printing</c><00:10:46.560><c> facility.</c>
+
+00:10:47.430 --> 00:10:47.440 align:start position:0%
+a highle manager in a printing facility.
+ 
+
+00:10:47.440 --> 00:10:49.430 align:start position:0%
+a highle manager in a printing facility.
+Usually<00:10:48.000><c> managers</c><00:10:48.560><c> wear</c><00:10:48.800><c> suits</c><00:10:49.200><c> or</c>
+
+00:10:49.430 --> 00:10:49.440 align:start position:0%
+Usually managers wear suits or
+ 
+
+00:10:49.440 --> 00:10:52.230 align:start position:0%
+Usually managers wear suits or
+button-downs.<00:10:50.399><c> It's</c><00:10:50.640><c> a</c><00:10:50.800><c> status</c><00:10:51.200><c> symbol.</c><00:10:51.839><c> I</c><00:10:52.079><c> am</c>
+
+00:10:52.230 --> 00:10:52.240 align:start position:0%
+button-downs. It's a status symbol. I am
+ 
+
+00:10:52.240 --> 00:10:54.150 align:start position:0%
+button-downs. It's a status symbol. I am
+management.<00:10:52.800><c> I</c><00:10:53.120><c> don't</c><00:10:53.360><c> get</c><00:10:53.600><c> dirty.</c>
+
+00:10:54.150 --> 00:10:54.160 align:start position:0%
+management. I don't get dirty.
+ 
+
+00:10:54.160 --> 00:10:56.150 align:start position:0%
+management. I don't get dirty.
+&gt;&gt; But<00:10:54.320><c> this</c><00:10:54.560><c> guy</c><00:10:54.880><c> wore</c><00:10:55.279><c> the</c><00:10:55.519><c> work</c><00:10:55.760><c> wear.</c>
+
+00:10:56.150 --> 00:10:56.160 align:start position:0%
+&gt;&gt; But this guy wore the work wear.
+ 
+
+00:10:56.160 --> 00:10:58.470 align:start position:0%
+&gt;&gt; But this guy wore the work wear.
+&gt;&gt; He<00:10:56.399><c> wore</c><00:10:56.640><c> the</c><00:10:56.880><c> exact</c><00:10:57.279><c> same</c><00:10:57.519><c> uniform</c><00:10:58.079><c> as</c><00:10:58.240><c> the</c>
+
+00:10:58.470 --> 00:10:58.480 align:start position:0%
+&gt;&gt; He wore the exact same uniform as the
+ 
+
+00:10:58.480 --> 00:11:00.230 align:start position:0%
+&gt;&gt; He wore the exact same uniform as the
+operators<00:10:58.880><c> on</c><00:10:59.040><c> the</c><00:10:59.200><c> floor.</c><00:10:59.680><c> Now,</c><00:10:59.920><c> you</c><00:11:00.079><c> might</c>
+
+00:11:00.230 --> 00:11:00.240 align:start position:0%
+operators on the floor. Now, you might
+ 
+
+00:11:00.240 --> 00:11:02.790 align:start position:0%
+operators on the floor. Now, you might
+think,<00:11:00.399><c> "So</c><00:11:00.720><c> what?</c><00:11:01.040><c> It's</c><00:11:01.360><c> just</c><00:11:01.680><c> clothes."</c><00:11:02.640><c> But</c>
+
+00:11:02.790 --> 00:11:02.800 align:start position:0%
+think, "So what? It's just clothes." But
+ 
+
+00:11:02.800 --> 00:11:04.790 align:start position:0%
+think, "So what? It's just clothes." But
+in<00:11:02.959><c> a</c><00:11:03.200><c> factory,</c><00:11:03.839><c> clothes</c><00:11:04.160><c> are</c><00:11:04.399><c> tribal</c>
+
+00:11:04.790 --> 00:11:04.800 align:start position:0%
+in a factory, clothes are tribal
+ 
+
+00:11:04.800 --> 00:11:05.269 align:start position:0%
+in a factory, clothes are tribal
+markers.
+
+00:11:05.269 --> 00:11:05.279 align:start position:0%
+markers.
+ 
+
+00:11:05.279 --> 00:11:07.430 align:start position:0%
+markers.
+&gt;&gt; They<00:11:05.519><c> really</c><00:11:05.760><c> are.</c><00:11:06.240><c> By</c><00:11:06.560><c> wearing</c><00:11:06.720><c> the</c><00:11:06.880><c> uniform,</c>
+
+00:11:07.430 --> 00:11:07.440 align:start position:0%
+&gt;&gt; They really are. By wearing the uniform,
+ 
+
+00:11:07.440 --> 00:11:10.230 align:start position:0%
+&gt;&gt; They really are. By wearing the uniform,
+he<00:11:07.600><c> was</c><00:11:07.839><c> physically</c><00:11:08.320><c> dismantling</c><00:11:09.200><c> the</c><00:11:09.839><c> us</c>
+
+00:11:10.230 --> 00:11:10.240 align:start position:0%
+he was physically dismantling the us
+ 
+
+00:11:10.240 --> 00:11:11.430 align:start position:0%
+he was physically dismantling the us
+versus<00:11:10.560><c> them</c><00:11:10.880><c> barrier.</c>
+
+00:11:11.430 --> 00:11:11.440 align:start position:0%
+versus them barrier.
+ 
+
+00:11:11.440 --> 00:11:13.509 align:start position:0%
+versus them barrier.
+&gt;&gt; It<00:11:11.600><c> signals</c><00:11:12.079><c> I</c><00:11:12.480><c> identify</c><00:11:12.800><c> with</c><00:11:12.959><c> the</c><00:11:13.200><c> value</c>
+
+00:11:13.509 --> 00:11:13.519 align:start position:0%
+&gt;&gt; It signals I identify with the value
+ 
+
+00:11:13.519 --> 00:11:15.350 align:start position:0%
+&gt;&gt; It signals I identify with the value
+creators,<00:11:14.320><c> not</c><00:11:14.480><c> just</c><00:11:14.640><c> the</c><00:11:14.800><c> boardroom.</c>
+
+00:11:15.350 --> 00:11:15.360 align:start position:0%
+creators, not just the boardroom.
+ 
+
+00:11:15.360 --> 00:11:17.430 align:start position:0%
+creators, not just the boardroom.
+&gt;&gt; And<00:11:15.600><c> it</c><00:11:15.760><c> fostered</c><00:11:16.160><c> immense</c><00:11:16.640><c> respect.</c><00:11:17.120><c> When</c><00:11:17.279><c> he</c>
+
+00:11:17.430 --> 00:11:17.440 align:start position:0%
+&gt;&gt; And it fostered immense respect. When he
+ 
+
+00:11:17.440 --> 00:11:19.269 align:start position:0%
+&gt;&gt; And it fostered immense respect. When he
+walked<00:11:17.680><c> the</c><00:11:17.839><c> floor,</c><00:11:18.160><c> he</c><00:11:18.399><c> wasn't</c><00:11:18.640><c> a</c><00:11:18.800><c> tourist.</c>
+
+00:11:19.269 --> 00:11:19.279 align:start position:0%
+walked the floor, he wasn't a tourist.
+ 
+
+00:11:19.279 --> 00:11:21.590 align:start position:0%
+walked the floor, he wasn't a tourist.
+He<00:11:19.440><c> was</c><00:11:19.600><c> part</c><00:11:19.839><c> of</c><00:11:20.000><c> the</c><00:11:20.240><c> tribe.</c><00:11:20.880><c> He</c><00:11:21.120><c> showed</c><00:11:21.360><c> he</c>
+
+00:11:21.590 --> 00:11:21.600 align:start position:0%
+He was part of the tribe. He showed he
+ 
+
+00:11:21.600 --> 00:11:23.350 align:start position:0%
+He was part of the tribe. He showed he
+was<00:11:21.680><c> there</c><00:11:21.839><c> to</c><00:11:22.079><c> serve</c><00:11:22.320><c> the</c><00:11:22.480><c> print</c><00:11:22.720><c> run,</c><00:11:23.200><c> not</c>
+
+00:11:23.350 --> 00:11:23.360 align:start position:0%
+was there to serve the print run, not
+ 
+
+00:11:23.360 --> 00:11:24.389 align:start position:0%
+was there to serve the print run, not
+just<00:11:23.519><c> inspect</c><00:11:23.920><c> it.</c>
+
+00:11:24.389 --> 00:11:24.399 align:start position:0%
+just inspect it.
+ 
+
+00:11:24.399 --> 00:11:25.990 align:start position:0%
+just inspect it.
+&gt;&gt; Okay,<00:11:24.640><c> now</c><00:11:24.880><c> contrast</c><00:11:25.279><c> that</c><00:11:25.440><c> with</c><00:11:25.600><c> the</c><00:11:25.760><c> other</c>
+
+00:11:25.990 --> 00:11:26.000 align:start position:0%
+&gt;&gt; Okay, now contrast that with the other
+ 
+
+00:11:26.000 --> 00:11:29.110 align:start position:0%
+&gt;&gt; Okay, now contrast that with the other
+story,<00:11:26.560><c> the</c><00:11:26.880><c> CEO</c><00:11:27.519><c> and</c><00:11:27.760><c> the</c><00:11:28.000><c> suppliers.</c>
+
+00:11:29.110 --> 00:11:29.120 align:start position:0%
+story, the CEO and the suppliers.
+ 
+
+00:11:29.120 --> 00:11:30.150 align:start position:0%
+story, the CEO and the suppliers.
+&gt;&gt; This<00:11:29.360><c> one,</c>
+
+00:11:30.150 --> 00:11:30.160 align:start position:0%
+&gt;&gt; This one,
+ 
+
+00:11:30.160 --> 00:11:31.750 align:start position:0%
+&gt;&gt; This one,
+&gt;&gt; honestly,<00:11:30.560><c> it</c><00:11:30.720><c> made</c><00:11:30.880><c> me</c><00:11:31.040><c> angry</c><00:11:31.279><c> reading</c><00:11:31.519><c> it.</c>
+
+00:11:31.750 --> 00:11:31.760 align:start position:0%
+&gt;&gt; honestly, it made me angry reading it.
+ 
+
+00:11:31.760 --> 00:11:33.509 align:start position:0%
+&gt;&gt; honestly, it made me angry reading it.
+&gt;&gt; It's<00:11:31.920><c> a</c><00:11:32.079><c> visceral</c><00:11:32.480><c> example</c><00:11:32.880><c> of</c><00:11:33.040><c> what</c><00:11:33.279><c> happens</c>
+
+00:11:33.509 --> 00:11:33.519 align:start position:0%
+&gt;&gt; It's a visceral example of what happens
+ 
+
+00:11:33.519 --> 00:11:35.670 align:start position:0%
+&gt;&gt; It's a visceral example of what happens
+when<00:11:33.760><c> you</c><00:11:33.920><c> get</c><00:11:34.000><c> this</c><00:11:34.240><c> wrong.</c><00:11:34.720><c> This</c><00:11:34.959><c> was</c><00:11:35.120><c> a</c><00:11:35.279><c> CEO</c>
+
+00:11:35.670 --> 00:11:35.680 align:start position:0%
+when you get this wrong. This was a CEO
+ 
+
+00:11:35.680 --> 00:11:37.590 align:start position:0%
+when you get this wrong. This was a CEO
+who<00:11:35.920><c> prided</c><00:11:36.399><c> himself</c><00:11:36.720><c> on</c><00:11:36.959><c> his</c><00:11:37.200><c> business</c>
+
+00:11:37.590 --> 00:11:37.600 align:start position:0%
+who prided himself on his business
+ 
+
+00:11:37.600 --> 00:11:40.389 align:start position:0%
+who prided himself on his business
+credit<00:11:38.000><c> rating.</c><00:11:38.720><c> He</c><00:11:38.959><c> paid</c><00:11:39.360><c> every</c><00:11:39.839><c> external</c>
+
+00:11:40.389 --> 00:11:40.399 align:start position:0%
+credit rating. He paid every external
+ 
+
+00:11:40.399 --> 00:11:42.790 align:start position:0%
+credit rating. He paid every external
+supplier<00:11:40.880><c> on</c><00:11:41.200><c> time.</c><00:11:42.000><c> Perfect</c><00:11:42.399><c> payment</c>
+
+00:11:42.790 --> 00:11:42.800 align:start position:0%
+supplier on time. Perfect payment
+ 
+
+00:11:42.800 --> 00:11:44.790 align:start position:0%
+supplier on time. Perfect payment
+history<00:11:43.200><c> for</c><00:11:43.440><c> materials,</c><00:11:44.160><c> electricity,</c>
+
+00:11:44.790 --> 00:11:44.800 align:start position:0%
+history for materials, electricity,
+ 
+
+00:11:44.800 --> 00:11:45.509 align:start position:0%
+history for materials, electricity,
+logistics.
+
+00:11:45.509 --> 00:11:45.519 align:start position:0%
+logistics.
+ 
+
+00:11:45.519 --> 00:11:47.670 align:start position:0%
+logistics.
+&gt;&gt; But<00:11:45.680><c> he</c><00:11:45.839><c> paid</c><00:11:46.000><c> his</c><00:11:46.240><c> own</c><00:11:46.399><c> employees</c><00:11:46.880><c> late.</c><00:11:47.440><c> That</c>
+
+00:11:47.670 --> 00:11:47.680 align:start position:0%
+&gt;&gt; But he paid his own employees late. That
+ 
+
+00:11:47.680 --> 00:11:50.389 align:start position:0%
+&gt;&gt; But he paid his own employees late. That
+sends<00:11:47.920><c> a</c><00:11:48.160><c> message</c><00:11:48.399><c> that</c><00:11:48.640><c> you</c><00:11:48.800><c> just</c><00:11:50.000><c> you</c><00:11:50.240><c> can't</c>
+
+00:11:50.389 --> 00:11:50.399 align:start position:0%
+sends a message that you just you can't
+ 
+
+00:11:50.399 --> 00:11:51.269 align:start position:0%
+sends a message that you just you can't
+really<00:11:50.560><c> take</c><00:11:50.720><c> it</c><00:11:50.880><c> back.</c>
+
+00:11:51.269 --> 00:11:51.279 align:start position:0%
+really take it back.
+ 
+
+00:11:51.279 --> 00:11:53.509 align:start position:0%
+really take it back.
+&gt;&gt; It<00:11:51.519><c> screams</c><00:11:52.160><c> loudly</c><00:11:52.560><c> and</c><00:11:52.800><c> clearly.</c><00:11:53.360><c> Things</c>
+
+00:11:53.509 --> 00:11:53.519 align:start position:0%
+&gt;&gt; It screams loudly and clearly. Things
+ 
+
+00:11:53.519 --> 00:11:55.910 align:start position:0%
+&gt;&gt; It screams loudly and clearly. Things
+are<00:11:53.760><c> more</c><00:11:53.920><c> important</c><00:11:54.320><c> than</c><00:11:54.640><c> people.</c><00:11:55.680><c> My</c>
+
+00:11:55.910 --> 00:11:55.920 align:start position:0%
+are more important than people. My
+ 
+
+00:11:55.920 --> 00:11:57.269 align:start position:0%
+are more important than people. My
+reputation<00:11:56.320><c> with</c><00:11:56.560><c> the</c><00:11:56.720><c> bank</c><00:11:56.880><c> is</c><00:11:57.120><c> more</c>
+
+00:11:57.269 --> 00:11:57.279 align:start position:0%
+reputation with the bank is more
+ 
+
+00:11:57.279 --> 00:11:58.870 align:start position:0%
+reputation with the bank is more
+important<00:11:57.600><c> than</c><00:11:57.760><c> your</c><00:11:58.000><c> ability</c><00:11:58.320><c> to</c><00:11:58.480><c> buy</c>
+
+00:11:58.870 --> 00:11:58.880 align:start position:0%
+important than your ability to buy
+ 
+
+00:11:58.880 --> 00:11:59.509 align:start position:0%
+important than your ability to buy
+groceries.
+
+00:11:59.509 --> 00:11:59.519 align:start position:0%
+groceries.
+ 
+
+00:11:59.519 --> 00:12:01.590 align:start position:0%
+groceries.
+&gt;&gt; And<00:11:59.680><c> once</c><00:11:59.920><c> you</c><00:12:00.079><c> send</c><00:12:00.240><c> that</c><00:12:00.560><c> signal,</c><00:12:01.279><c> you've</c>
+
+00:12:01.590 --> 00:12:01.600 align:start position:0%
+&gt;&gt; And once you send that signal, you've
+ 
+
+00:12:01.600 --> 00:12:04.150 align:start position:0%
+&gt;&gt; And once you send that signal, you've
+destroyed<00:12:02.160><c> trust</c><00:12:03.120><c> completely.</c><00:12:03.760><c> You've</c>
+
+00:12:04.150 --> 00:12:04.160 align:start position:0%
+destroyed trust completely. You've
+ 
+
+00:12:04.160 --> 00:12:06.069 align:start position:0%
+destroyed trust completely. You've
+bankrupted<00:12:04.640><c> the</c><00:12:04.880><c> emotional</c><00:12:05.360><c> bank</c><00:12:05.600><c> account</c>
+
+00:12:06.069 --> 00:12:06.079 align:start position:0%
+bankrupted the emotional bank account
+ 
+
+00:12:06.079 --> 00:12:08.710 align:start position:0%
+bankrupted the emotional bank account
+and<00:12:06.320><c> once</c><00:12:06.560><c> that</c><00:12:06.800><c> trust</c><00:12:07.120><c> is</c><00:12:07.279><c> gone,</c><00:12:07.839><c> menumi</c><00:12:08.560><c> is</c>
+
+00:12:08.710 --> 00:12:08.720 align:start position:0%
+and once that trust is gone, menumi is
+ 
+
+00:12:08.720 --> 00:12:11.110 align:start position:0%
+and once that trust is gone, menumi is
+impossible.<00:12:09.600><c> You</c><00:12:09.920><c> can't</c><00:12:10.160><c> care</c><00:12:10.639><c> for</c><00:12:10.959><c> people</c>
+
+00:12:11.110 --> 00:12:11.120 align:start position:0%
+impossible. You can't care for people
+ 
+
+00:12:11.120 --> 00:12:13.030 align:start position:0%
+impossible. You can't care for people
+who<00:12:11.440><c> know</c><00:12:11.600><c> you</c><00:12:11.760><c> view</c><00:12:12.000><c> them</c><00:12:12.160><c> as</c><00:12:12.399><c> secondary</c><00:12:12.880><c> to</c>
+
+00:12:13.030 --> 00:12:13.040 align:start position:0%
+who know you view them as secondary to
+ 
+
+00:12:13.040 --> 00:12:13.990 align:start position:0%
+who know you view them as secondary to
+raw<00:12:13.360><c> materials.</c>
+
+00:12:13.990 --> 00:12:14.000 align:start position:0%
+raw materials.
+ 
+
+00:12:14.000 --> 00:12:15.590 align:start position:0%
+raw materials.
+&gt;&gt; It<00:12:14.240><c> reminds</c><00:12:14.480><c> me</c><00:12:14.639><c> of</c><00:12:14.720><c> the</c><00:12:14.880><c> integration</c><00:12:15.360><c> with</c>
+
+00:12:15.590 --> 00:12:15.600 align:start position:0%
+&gt;&gt; It reminds me of the integration with
+ 
+
+00:12:15.600 --> 00:12:18.470 align:start position:0%
+&gt;&gt; It reminds me of the integration with
+habit<00:12:16.000><c> one</c><00:12:16.240><c> honor</c><00:12:16.880><c> or</c><00:12:17.120><c> self-reflection</c>
+
+00:12:18.470 --> 00:12:18.480 align:start position:0%
+habit one honor or self-reflection
+ 
+
+00:12:18.480 --> 00:12:21.590 align:start position:0%
+habit one honor or self-reflection
+because<00:12:18.720><c> I</c><00:12:18.959><c> bet</c><00:12:19.360><c> that</c><00:12:19.760><c> CEO</c><00:12:20.560><c> blamed</c><00:12:21.279><c> the</c>
+
+00:12:21.590 --> 00:12:21.600 align:start position:0%
+because I bet that CEO blamed the
+ 
+
+00:12:21.600 --> 00:12:23.829 align:start position:0%
+because I bet that CEO blamed the
+economy<00:12:22.000><c> or</c><00:12:22.320><c> he</c><00:12:22.560><c> blamed</c><00:12:22.959><c> his</c><00:12:23.279><c> cash</c><00:12:23.519><c> flow</c>
+
+00:12:23.829 --> 00:12:23.839 align:start position:0%
+economy or he blamed his cash flow
+ 
+
+00:12:23.839 --> 00:12:24.310 align:start position:0%
+economy or he blamed his cash flow
+manager.
+
+00:12:24.310 --> 00:12:24.320 align:start position:0%
+manager.
+ 
+
+00:12:24.320 --> 00:12:26.150 align:start position:0%
+manager.
+&gt;&gt; Oh,<00:12:24.560><c> of</c><00:12:24.720><c> course.</c><00:12:25.040><c> The</c><00:12:25.279><c> bad</c><00:12:25.519><c> leader</c><00:12:25.760><c> looks</c><00:12:26.000><c> out</c>
+
+00:12:26.150 --> 00:12:26.160 align:start position:0%
+&gt;&gt; Oh, of course. The bad leader looks out
+ 
+
+00:12:26.160 --> 00:12:27.910 align:start position:0%
+&gt;&gt; Oh, of course. The bad leader looks out
+the<00:12:26.320><c> window</c><00:12:26.480><c> to</c><00:12:26.720><c> assign</c><00:12:27.040><c> blame.</c><00:12:27.440><c> The</c><00:12:27.680><c> workers</c>
+
+00:12:27.910 --> 00:12:27.920 align:start position:0%
+the window to assign blame. The workers
+ 
+
+00:12:27.920 --> 00:12:30.550 align:start position:0%
+the window to assign blame. The workers
+are<00:12:28.079><c> lazy.</c><00:12:28.560><c> The</c><00:12:28.800><c> market</c><00:12:28.959><c> is</c><00:12:29.200><c> tough.</c><00:12:29.760><c> The</c><00:12:29.920><c> mandi</c>
+
+00:12:30.550 --> 00:12:30.560 align:start position:0%
+are lazy. The market is tough. The mandi
+ 
+
+00:12:30.560 --> 00:12:32.069 align:start position:0%
+are lazy. The market is tough. The mandi
+leader<00:12:30.800><c> looks</c><00:12:31.040><c> in</c><00:12:31.200><c> the</c><00:12:31.279><c> mirror.</c><00:12:31.680><c> That's</c><00:12:31.920><c> a</c>
+
+00:12:32.069 --> 00:12:32.079 align:start position:0%
+leader looks in the mirror. That's a
+ 
+
+00:12:32.079 --> 00:12:33.509 align:start position:0%
+leader looks in the mirror. That's a
+tough<00:12:32.320><c> pivot</c><00:12:32.639><c> for</c><00:12:32.800><c> a</c><00:12:32.959><c> lot</c><00:12:33.040><c> of</c><00:12:33.120><c> people</c><00:12:33.279><c> in</c>
+
+00:12:33.509 --> 00:12:33.519 align:start position:0%
+tough pivot for a lot of people in
+ 
+
+00:12:33.519 --> 00:12:33.910 align:start position:0%
+tough pivot for a lot of people in
+charge.
+
+00:12:33.910 --> 00:12:33.920 align:start position:0%
+charge.
+ 
+
+00:12:33.920 --> 00:12:36.150 align:start position:0%
+charge.
+&gt;&gt; It<00:12:34.079><c> is.</c><00:12:34.560><c> If</c><00:12:34.720><c> a</c><00:12:34.959><c> team</c><00:12:35.120><c> member</c><00:12:35.360><c> is</c><00:12:35.600><c> failing,</c>
+
+00:12:36.150 --> 00:12:36.160 align:start position:0%
+&gt;&gt; It is. If a team member is failing,
+ 
+
+00:12:36.160 --> 00:12:39.030 align:start position:0%
+&gt;&gt; It is. If a team member is failing,
+habit<00:12:36.639><c> 7</c><00:12:36.959><c> demands</c><00:12:37.360><c> you</c><00:12:37.680><c> ask</c><00:12:37.920><c> yourself</c><00:12:38.320><c> first,</c>
+
+00:12:39.030 --> 00:12:39.040 align:start position:0%
+habit 7 demands you ask yourself first,
+ 
+
+00:12:39.040 --> 00:12:41.030 align:start position:0%
+habit 7 demands you ask yourself first,
+what<00:12:39.279><c> did</c><00:12:39.440><c> I</c><00:12:39.680><c> fail</c><00:12:39.920><c> to</c><00:12:40.079><c> provide?</c><00:12:40.560><c> Did</c><00:12:40.720><c> I</c><00:12:40.800><c> fail</c>
+
+00:12:41.030 --> 00:12:41.040 align:start position:0%
+what did I fail to provide? Did I fail
+ 
+
+00:12:41.040 --> 00:12:42.949 align:start position:0%
+what did I fail to provide? Did I fail
+to<00:12:41.200><c> train</c><00:12:41.440><c> them?</c><00:12:41.760><c> Did</c><00:12:41.920><c> I</c><00:12:42.079><c> fail</c><00:12:42.240><c> to</c><00:12:42.399><c> notice</c><00:12:42.720><c> they</c>
+
+00:12:42.949 --> 00:12:42.959 align:start position:0%
+to train them? Did I fail to notice they
+ 
+
+00:12:42.959 --> 00:12:44.710 align:start position:0%
+to train them? Did I fail to notice they
+were<00:12:43.040><c> overwhelmed?</c><00:12:43.839><c> Did</c><00:12:44.000><c> I</c><00:12:44.160><c> fail</c><00:12:44.399><c> to</c><00:12:44.560><c> give</c>
+
+00:12:44.710 --> 00:12:44.720 align:start position:0%
+were overwhelmed? Did I fail to give
+ 
+
+00:12:44.720 --> 00:12:45.829 align:start position:0%
+were overwhelmed? Did I fail to give
+them<00:12:44.880><c> the</c><00:12:45.120><c> right</c><00:12:45.279><c> tools?</c>
+
+00:12:45.829 --> 00:12:45.839 align:start position:0%
+them the right tools?
+ 
+
+00:12:45.839 --> 00:12:48.310 align:start position:0%
+them the right tools?
+&gt;&gt; It<00:12:46.000><c> puts</c><00:12:46.240><c> the</c><00:12:46.399><c> burden</c><00:12:46.720><c> of</c><00:12:46.880><c> the</c><00:12:47.040><c> team's</c><00:12:47.440><c> success</c>
+
+00:12:48.310 --> 00:12:48.320 align:start position:0%
+&gt;&gt; It puts the burden of the team's success
+ 
+
+00:12:48.320 --> 00:12:49.590 align:start position:0%
+&gt;&gt; It puts the burden of the team's success
+squarely<00:12:48.800><c> on</c><00:12:49.040><c> the</c><00:12:49.200><c> leader,</c>
+
+00:12:49.590 --> 00:12:49.600 align:start position:0%
+squarely on the leader,
+ 
+
+00:12:49.600 --> 00:12:51.190 align:start position:0%
+squarely on the leader,
+&gt;&gt; which<00:12:49.839><c> is</c><00:12:49.920><c> exactly</c><00:12:50.240><c> where</c><00:12:50.399><c> it</c><00:12:50.560><c> belongs</c><00:12:50.880><c> in</c><00:12:51.040><c> a</c>
+
+00:12:51.190 --> 00:12:51.200 align:start position:0%
+&gt;&gt; which is exactly where it belongs in a
+ 
+
+00:12:51.200 --> 00:12:52.550 align:start position:0%
+&gt;&gt; which is exactly where it belongs in a
+servant<00:12:51.519><c> leadership</c><00:12:52.000><c> model.</c>
+
+00:12:52.550 --> 00:12:52.560 align:start position:0%
+servant leadership model.
+ 
+
+00:12:52.560 --> 00:12:54.310 align:start position:0%
+servant leadership model.
+&gt;&gt; So,<00:12:52.800><c> let's</c><00:12:52.959><c> get</c><00:12:53.120><c> practical.</c><00:12:53.680><c> We've</c><00:12:54.000><c> got</c><00:12:54.079><c> the</c>
+
+00:12:54.310 --> 00:12:54.320 align:start position:0%
+&gt;&gt; So, let's get practical. We've got the
+ 
+
+00:12:54.320 --> 00:12:56.710 align:start position:0%
+&gt;&gt; So, let's get practical. We've got the
+philosophy,<00:12:55.040><c> care</c><00:12:55.279><c> is</c><00:12:55.519><c> action,</c><00:12:56.240><c> discipline</c>
+
+00:12:56.710 --> 00:12:56.720 align:start position:0%
+philosophy, care is action, discipline
+ 
+
+00:12:56.720 --> 00:12:59.190 align:start position:0%
+philosophy, care is action, discipline
+is<00:12:56.959><c> care,</c><00:12:57.519><c> check</c><00:12:57.680><c> the</c><00:12:57.920><c> head</c><00:12:58.079><c> and</c><00:12:58.240><c> heart.</c><00:12:58.959><c> If</c>
+
+00:12:59.190 --> 00:12:59.200 align:start position:0%
+is care, check the head and heart. If
+ 
+
+00:12:59.200 --> 00:13:00.870 align:start position:0%
+is care, check the head and heart. If
+I'm<00:12:59.360><c> a</c><00:12:59.519><c> manager</c><00:12:59.920><c> listening</c><00:13:00.160><c> to</c><00:13:00.320><c> this</c><00:13:00.480><c> and</c><00:13:00.720><c> I</c>
+
+00:13:00.870 --> 00:13:00.880 align:start position:0%
+I'm a manager listening to this and I
+ 
+
+00:13:00.880 --> 00:13:02.310 align:start position:0%
+I'm a manager listening to this and I
+want<00:13:00.959><c> to</c><00:13:01.120><c> start</c><00:13:01.279><c> practicing</c><00:13:01.680><c> menumi</c>
+
+00:13:02.310 --> 00:13:02.320 align:start position:0%
+want to start practicing menumi
+ 
+
+00:13:02.320 --> 00:13:04.790 align:start position:0%
+want to start practicing menumi
+tomorrow,<00:13:03.040><c> what</c><00:13:03.200><c> do</c><00:13:03.360><c> I</c><00:13:03.519><c> actually</c><00:13:03.839><c> do?</c><00:13:04.560><c> The</c>
+
+00:13:04.790 --> 00:13:04.800 align:start position:0%
+tomorrow, what do I actually do? The
+ 
+
+00:13:04.800 --> 00:13:06.710 align:start position:0%
+tomorrow, what do I actually do? The
+text<00:13:05.120><c> lists</c><00:13:05.360><c> a</c><00:13:05.519><c> few</c><00:13:05.680><c> takeaways.</c><00:13:06.240><c> One</c><00:13:06.399><c> was</c>
+
+00:13:06.710 --> 00:13:06.720 align:start position:0%
+text lists a few takeaways. One was
+ 
+
+00:13:06.720 --> 00:13:07.750 align:start position:0%
+text lists a few takeaways. One was
+human<00:13:06.959><c> judoka.</c>
+
+00:13:07.750 --> 00:13:07.760 align:start position:0%
+human judoka.
+ 
+
+00:13:07.760 --> 00:13:10.870 align:start position:0%
+human judoka.
+&gt;&gt; Human<00:13:08.000><c> judoka,</c><00:13:09.200><c> right?</c><00:13:09.600><c> So</c><00:13:09.839><c> judoka</c><00:13:10.480><c> is</c><00:13:10.639><c> a</c>
+
+00:13:10.870 --> 00:13:10.880 align:start position:0%
+&gt;&gt; Human judoka, right? So judoka is a
+ 
+
+00:13:10.880 --> 00:13:13.030 align:start position:0%
+&gt;&gt; Human judoka, right? So judoka is a
+pillar<00:13:11.120><c> of</c><00:13:11.279><c> the</c><00:13:11.440><c> Toyota</c><00:13:11.920><c> production</c><00:13:12.320><c> system.</c>
+
+00:13:13.030 --> 00:13:13.040 align:start position:0%
+pillar of the Toyota production system.
+ 
+
+00:13:13.040 --> 00:13:15.110 align:start position:0%
+pillar of the Toyota production system.
+It<00:13:13.279><c> usually</c><00:13:13.600><c> means</c><00:13:13.920><c> automation</c><00:13:14.399><c> with</c><00:13:14.560><c> a</c><00:13:14.800><c> human</c>
+
+00:13:15.110 --> 00:13:15.120 align:start position:0%
+It usually means automation with a human
+ 
+
+00:13:15.120 --> 00:13:17.030 align:start position:0%
+It usually means automation with a human
+touch<00:13:15.360><c> machines</c><00:13:15.839><c> that</c><00:13:16.079><c> are</c><00:13:16.240><c> smart</c><00:13:16.560><c> enough</c><00:13:16.800><c> to</c>
+
+00:13:17.030 --> 00:13:17.040 align:start position:0%
+touch machines that are smart enough to
+ 
+
+00:13:17.040 --> 00:13:19.430 align:start position:0%
+touch machines that are smart enough to
+stop<00:13:17.360><c> when</c><00:13:17.600><c> they</c><00:13:17.839><c> detect</c><00:13:18.240><c> an</c><00:13:18.560><c> error.</c>
+
+00:13:19.430 --> 00:13:19.440 align:start position:0%
+stop when they detect an error.
+ 
+
+00:13:19.440 --> 00:13:21.430 align:start position:0%
+stop when they detect an error.
+&gt;&gt; So<00:13:19.600><c> how</c><00:13:19.760><c> do</c><00:13:19.920><c> you</c><00:13:20.000><c> apply</c><00:13:20.240><c> that</c><00:13:20.480><c> to</c><00:13:20.639><c> a</c><00:13:20.800><c> person?</c>
+
+00:13:21.430 --> 00:13:21.440 align:start position:0%
+&gt;&gt; So how do you apply that to a person?
+ 
+
+00:13:21.440 --> 00:13:23.910 align:start position:0%
+&gt;&gt; So how do you apply that to a person?
+&gt;&gt; It<00:13:21.680><c> means</c><00:13:21.920><c> building</c><00:13:22.240><c> a</c><00:13:22.560><c> quality</c><00:13:23.040><c> check</c><00:13:23.360><c> into</c>
+
+00:13:23.910 --> 00:13:23.920 align:start position:0%
+&gt;&gt; It means building a quality check into
+ 
+
+00:13:23.920 --> 00:13:26.069 align:start position:0%
+&gt;&gt; It means building a quality check into
+every<00:13:24.320><c> human</c><00:13:24.800><c> interaction.</c><00:13:25.600><c> When</c><00:13:25.839><c> you</c><00:13:25.920><c> talk</c>
+
+00:13:26.069 --> 00:13:26.079 align:start position:0%
+every human interaction. When you talk
+ 
+
+00:13:26.079 --> 00:13:27.509 align:start position:0%
+every human interaction. When you talk
+to<00:13:26.160><c> your</c><00:13:26.320><c> team,</c><00:13:26.639><c> don't</c><00:13:26.880><c> just</c><00:13:27.040><c> transact</c>
+
+00:13:27.509 --> 00:13:27.519 align:start position:0%
+to your team, don't just transact
+ 
+
+00:13:27.519 --> 00:13:29.670 align:start position:0%
+to your team, don't just transact
+information.<00:13:28.160><c> run</c><00:13:28.320><c> a</c><00:13:28.480><c> background</c><00:13:28.959><c> scan.</c><00:13:29.519><c> Is</c>
+
+00:13:29.670 --> 00:13:29.680 align:start position:0%
+information. run a background scan. Is
+ 
+
+00:13:29.680 --> 00:13:31.509 align:start position:0%
+information. run a background scan. Is
+this<00:13:29.920><c> person</c><00:13:30.160><c> okay?</c><00:13:30.720><c> Do</c><00:13:30.880><c> they</c><00:13:31.040><c> have</c><00:13:31.200><c> what</c><00:13:31.360><c> they</c>
+
+00:13:31.509 --> 00:13:31.519 align:start position:0%
+this person okay? Do they have what they
+ 
+
+00:13:31.519 --> 00:13:32.230 align:start position:0%
+this person okay? Do they have what they
+need?
+
+00:13:32.230 --> 00:13:32.240 align:start position:0%
+need?
+ 
+
+00:13:32.240 --> 00:13:33.430 align:start position:0%
+need?
+&gt;&gt; But<00:13:32.399><c> we</c><00:13:32.560><c> have</c><00:13:32.720><c> to</c><00:13:32.800><c> be</c><00:13:32.959><c> careful</c><00:13:33.200><c> with</c>
+
+00:13:33.430 --> 00:13:33.440 align:start position:0%
+&gt;&gt; But we have to be careful with
+ 
+
+00:13:33.440 --> 00:13:35.430 align:start position:0%
+&gt;&gt; But we have to be careful with
+boundaries<00:13:33.839><c> here.</c><00:13:34.240><c> The</c><00:13:34.480><c> book</c><00:13:34.720><c> explicitly</c>
+
+00:13:35.430 --> 00:13:35.440 align:start position:0%
+boundaries here. The book explicitly
+ 
+
+00:13:35.440 --> 00:13:37.750 align:start position:0%
+boundaries here. The book explicitly
+says<00:13:36.160><c> you</c><00:13:36.320><c> are</c><00:13:36.480><c> not</c><00:13:36.639><c> a</c><00:13:36.880><c> psychologist.</c>
+
+00:13:37.750 --> 00:13:37.760 align:start position:0%
+says you are not a psychologist.
+ 
+
+00:13:37.760 --> 00:13:39.509 align:start position:0%
+says you are not a psychologist.
+&gt;&gt; That<00:13:37.920><c> is</c><00:13:38.079><c> a</c><00:13:38.240><c> critical</c><00:13:38.560><c> distinction.</c><00:13:39.200><c> You</c><00:13:39.440><c> are</c>
+
+00:13:39.509 --> 00:13:39.519 align:start position:0%
+&gt;&gt; That is a critical distinction. You are
+ 
+
+00:13:39.519 --> 00:13:41.829 align:start position:0%
+&gt;&gt; That is a critical distinction. You are
+a<00:13:39.760><c> leader.</c><00:13:40.480><c> You</c><00:13:40.720><c> are</c><00:13:40.800><c> there</c><00:13:41.040><c> to</c><00:13:41.279><c> support</c><00:13:41.600><c> them</c>
+
+00:13:41.829 --> 00:13:41.839 align:start position:0%
+a leader. You are there to support them
+ 
+
+00:13:41.839 --> 00:13:44.069 align:start position:0%
+a leader. You are there to support them
+in<00:13:42.079><c> the</c><00:13:42.240><c> context</c><00:13:42.639><c> of</c><00:13:42.800><c> their</c><00:13:43.120><c> work.</c><00:13:43.680><c> You</c><00:13:43.920><c> don't</c>
+
+00:13:44.069 --> 00:13:44.079 align:start position:0%
+in the context of their work. You don't
+ 
+
+00:13:44.079 --> 00:13:45.990 align:start position:0%
+in the context of their work. You don't
+try<00:13:44.240><c> to</c><00:13:44.399><c> solve</c><00:13:44.720><c> their</c><00:13:44.959><c> marriage</c><00:13:45.360><c> problems</c><00:13:45.680><c> or</c>
+
+00:13:45.990 --> 00:13:46.000 align:start position:0%
+try to solve their marriage problems or
+ 
+
+00:13:46.000 --> 00:13:47.430 align:start position:0%
+try to solve their marriage problems or
+diagnose<00:13:46.480><c> their</c><00:13:46.720><c> depression.</c><00:13:47.200><c> That's</c>
+
+00:13:47.430 --> 00:13:47.440 align:start position:0%
+diagnose their depression. That's
+ 
+
+00:13:47.440 --> 00:13:48.069 align:start position:0%
+diagnose their depression. That's
+overstepping.
+
+00:13:48.069 --> 00:13:48.079 align:start position:0%
+overstepping.
+ 
+
+00:13:48.079 --> 00:13:49.110 align:start position:0%
+overstepping.
+&gt;&gt; So<00:13:48.240><c> what's</c><00:13:48.480><c> the</c><00:13:48.639><c> line?</c>
+
+00:13:49.110 --> 00:13:49.120 align:start position:0%
+&gt;&gt; So what's the line?
+ 
+
+00:13:49.120 --> 00:13:51.670 align:start position:0%
+&gt;&gt; So what's the line?
+&gt;&gt; The<00:13:49.360><c> line</c><00:13:49.600><c> is</c><00:13:49.839><c> functioning</c><00:13:50.399><c> and</c><00:13:50.720><c> safety.</c><00:13:51.440><c> If</c>
+
+00:13:51.670 --> 00:13:51.680 align:start position:0%
+&gt;&gt; The line is functioning and safety. If
+ 
+
+00:13:51.680 --> 00:13:53.509 align:start position:0%
+&gt;&gt; The line is functioning and safety. If
+you<00:13:51.839><c> see</c><00:13:52.000><c> their</c><00:13:52.240><c> personal</c><00:13:52.560><c> stress</c><00:13:52.959><c> impacting</c>
+
+00:13:53.509 --> 00:13:53.519 align:start position:0%
+you see their personal stress impacting
+ 
+
+00:13:53.519 --> 00:13:55.190 align:start position:0%
+you see their personal stress impacting
+their<00:13:53.760><c> work</c><00:13:54.000><c> or</c><00:13:54.160><c> their</c><00:13:54.399><c> safety,</c><00:13:54.959><c> you</c>
+
+00:13:55.190 --> 00:13:55.200 align:start position:0%
+their work or their safety, you
+ 
+
+00:13:55.200 --> 00:13:57.350 align:start position:0%
+their work or their safety, you
+intervene.<00:13:55.920><c> You</c><00:13:56.160><c> might</c><00:13:56.320><c> say,</c><00:13:56.560><c> "You</c><00:13:56.880><c> seem</c><00:13:57.199><c> off</c>
+
+00:13:57.350 --> 00:13:57.360 align:start position:0%
+intervene. You might say, "You seem off
+ 
+
+00:13:57.360 --> 00:13:59.430 align:start position:0%
+intervene. You might say, "You seem off
+today.<00:13:57.839><c> Let's</c><00:13:58.079><c> move</c><00:13:58.240><c> you</c><00:13:58.399><c> to</c><00:13:58.560><c> a</c><00:13:58.720><c> lower</c><00:13:59.040><c> risk</c>
+
+00:13:59.430 --> 00:13:59.440 align:start position:0%
+today. Let's move you to a lower risk
+ 
+
+00:13:59.440 --> 00:14:00.949 align:start position:0%
+today. Let's move you to a lower risk
+task.<00:13:59.920><c> Or</c><00:14:00.079><c> do</c><00:14:00.240><c> you</c><00:14:00.320><c> need</c><00:14:00.399><c> to</c><00:14:00.560><c> take</c><00:14:00.720><c> the</c>
+
+00:14:00.949 --> 00:14:00.959 align:start position:0%
+task. Or do you need to take the
+ 
+
+00:14:00.959 --> 00:14:03.189 align:start position:0%
+task. Or do you need to take the
+afternoon?"<00:14:01.920><c> You</c><00:14:02.160><c> offer</c><00:14:02.480><c> support,</c><00:14:02.800><c> but</c><00:14:03.040><c> you</c>
+
+00:14:03.189 --> 00:14:03.199 align:start position:0%
+afternoon?" You offer support, but you
+ 
+
+00:14:03.199 --> 00:14:04.550 align:start position:0%
+afternoon?" You offer support, but you
+don't<00:14:03.360><c> try</c><00:14:03.519><c> to</c><00:14:03.680><c> be</c><00:14:03.839><c> their</c><00:14:04.079><c> doctor.</c>
+
+00:14:04.550 --> 00:14:04.560 align:start position:0%
+don't try to be their doctor.
+ 
+
+00:14:04.560 --> 00:14:07.110 align:start position:0%
+don't try to be their doctor.
+&gt;&gt; Got<00:14:04.720><c> it.</c><00:14:04.959><c> And</c><00:14:05.120><c> to</c><00:14:05.360><c> do</c><00:14:05.519><c> that,</c><00:14:05.839><c> well,</c><00:14:06.320><c> you</c><00:14:06.560><c> need</c>
+
+00:14:07.110 --> 00:14:07.120 align:start position:0%
+&gt;&gt; Got it. And to do that, well, you need
+ 
+
+00:14:07.120 --> 00:14:09.590 align:start position:0%
+&gt;&gt; Got it. And to do that, well, you need
+what<00:14:07.440><c> Forcan</c><00:14:08.000><c> calls</c><00:14:08.240><c> the</c><00:14:08.560><c> educated</c><00:14:09.040><c> eye.</c>
+
+00:14:09.590 --> 00:14:09.600 align:start position:0%
+what Forcan calls the educated eye.
+ 
+
+00:14:09.600 --> 00:14:11.670 align:start position:0%
+what Forcan calls the educated eye.
+&gt;&gt; Yes.<00:14:09.920><c> You</c><00:14:10.160><c> have</c><00:14:10.320><c> to</c><00:14:10.480><c> train</c><00:14:10.800><c> yourself</c><00:14:11.199><c> to</c><00:14:11.440><c> see</c>
+
+00:14:11.670 --> 00:14:11.680 align:start position:0%
+&gt;&gt; Yes. You have to train yourself to see
+ 
+
+00:14:11.680 --> 00:14:13.269 align:start position:0%
+&gt;&gt; Yes. You have to train yourself to see
+when<00:14:11.920><c> you</c><00:14:12.000><c> go</c><00:14:12.160><c> to</c><00:14:12.240><c> the</c><00:14:12.399><c> GMA,</c><00:14:12.880><c> don't</c><00:14:13.040><c> just</c><00:14:13.199><c> look</c>
+
+00:14:13.269 --> 00:14:13.279 align:start position:0%
+when you go to the GMA, don't just look
+ 
+
+00:14:13.279 --> 00:14:14.470 align:start position:0%
+when you go to the GMA, don't just look
+at<00:14:13.360><c> the</c><00:14:13.519><c> production</c><00:14:13.760><c> board.</c><00:14:14.079><c> Look</c><00:14:14.160><c> at</c><00:14:14.320><c> the</c>
+
+00:14:14.470 --> 00:14:14.480 align:start position:0%
+at the production board. Look at the
+ 
+
+00:14:14.480 --> 00:14:16.310 align:start position:0%
+at the production board. Look at the
+people.<00:14:15.040><c> Look</c><00:14:15.120><c> at</c><00:14:15.279><c> their</c><00:14:15.519><c> posture.</c><00:14:16.079><c> Look</c><00:14:16.160><c> at</c>
+
+00:14:16.310 --> 00:14:16.320 align:start position:0%
+people. Look at their posture. Look at
+ 
+
+00:14:16.320 --> 00:14:17.829 align:start position:0%
+people. Look at their posture. Look at
+the<00:14:16.560><c> speed</c><00:14:16.800><c> they</c><00:14:16.959><c> are</c><00:14:17.120><c> moving.</c><00:14:17.440><c> Is</c><00:14:17.600><c> there</c>
+
+00:14:17.829 --> 00:14:17.839 align:start position:0%
+the speed they are moving. Is there
+ 
+
+00:14:17.839 --> 00:14:18.949 align:start position:0%
+the speed they are moving. Is there
+tension<00:14:18.160><c> in</c><00:14:18.399><c> the</c><00:14:18.480><c> room?</c>
+
+00:14:18.949 --> 00:14:18.959 align:start position:0%
+tension in the room?
+ 
+
+00:14:18.959 --> 00:14:20.470 align:start position:0%
+tension in the room?
+&gt;&gt; And<00:14:19.120><c> there</c><00:14:19.279><c> is</c><00:14:19.440><c> a</c><00:14:19.600><c> specific</c><00:14:20.000><c> challenge</c>
+
+00:14:20.470 --> 00:14:20.480 align:start position:0%
+&gt;&gt; And there is a specific challenge
+ 
+
+00:14:20.480 --> 00:14:22.629 align:start position:0%
+&gt;&gt; And there is a specific challenge
+attached<00:14:20.880><c> to</c><00:14:21.040><c> this.</c><00:14:21.600><c> The</c><00:14:21.760><c> 3minut</c><00:14:22.240><c> rule.</c>
+
+00:14:22.629 --> 00:14:22.639 align:start position:0%
+attached to this. The 3minut rule.
+ 
+
+00:14:22.639 --> 00:14:24.550 align:start position:0%
+attached to this. The 3minut rule.
+&gt;&gt; The<00:14:22.959><c> 180</c><00:14:23.279><c> second</c><00:14:23.519><c> rule.</c><00:14:23.760><c> I</c><00:14:24.000><c> love</c><00:14:24.160><c> this</c><00:14:24.320><c> because</c>
+
+00:14:24.550 --> 00:14:24.560 align:start position:0%
+&gt;&gt; The 180 second rule. I love this because
+ 
+
+00:14:24.560 --> 00:14:26.629 align:start position:0%
+&gt;&gt; The 180 second rule. I love this because
+it's<00:14:24.800><c> so</c><00:14:25.040><c> simple</c><00:14:25.360><c> but</c><00:14:25.600><c> so</c><00:14:25.839><c> hard</c><00:14:26.000><c> for</c><00:14:26.240><c> busy</c>
+
+00:14:26.629 --> 00:14:26.639 align:start position:0%
+it's so simple but so hard for busy
+ 
+
+00:14:26.639 --> 00:14:29.509 align:start position:0%
+it's so simple but so hard for busy
+people.<00:14:27.760><c> The</c><00:14:28.000><c> challenge</c><00:14:28.320><c> is</c><00:14:28.959><c> when</c><00:14:29.120><c> you</c><00:14:29.279><c> go</c><00:14:29.440><c> to</c>
+
+00:14:29.509 --> 00:14:29.519 align:start position:0%
+people. The challenge is when you go to
+ 
+
+00:14:29.519 --> 00:14:32.470 align:start position:0%
+people. The challenge is when you go to
+the<00:14:29.680><c> place</c><00:14:29.920><c> of</c><00:14:30.079><c> work,</c><00:14:30.880><c> stop.</c><00:14:31.760><c> Do</c><00:14:31.920><c> not</c><00:14:32.079><c> move</c><00:14:32.320><c> for</c>
+
+00:14:32.470 --> 00:14:32.480 align:start position:0%
+the place of work, stop. Do not move for
+ 
+
+00:14:32.480 --> 00:14:33.030 align:start position:0%
+the place of work, stop. Do not move for
+3<00:14:32.720><c> minutes.</c>
+
+00:14:33.030 --> 00:14:33.040 align:start position:0%
+3 minutes.
+ 
+
+00:14:33.040 --> 00:14:34.470 align:start position:0%
+3 minutes.
+&gt;&gt; That<00:14:33.279><c> feels</c><00:14:33.440><c> like</c><00:14:33.519><c> an</c><00:14:33.760><c> eternity</c><00:14:34.160><c> when</c><00:14:34.320><c> you</c>
+
+00:14:34.470 --> 00:14:34.480 align:start position:0%
+&gt;&gt; That feels like an eternity when you
+ 
+
+00:14:34.480 --> 00:14:35.590 align:start position:0%
+&gt;&gt; That feels like an eternity when you
+have<00:14:34.560><c> a</c><00:14:34.720><c> packed</c><00:14:35.040><c> schedule.</c>
+
+00:14:35.590 --> 00:14:35.600 align:start position:0%
+have a packed schedule.
+ 
+
+00:14:35.600 --> 00:14:37.990 align:start position:0%
+have a packed schedule.
+&gt;&gt; It<00:14:35.839><c> does.</c><00:14:36.320><c> We</c><00:14:36.560><c> are</c><00:14:36.639><c> addicted</c><00:14:37.040><c> to</c><00:14:37.199><c> the</c><00:14:37.360><c> flyby.</c>
+
+00:14:37.990 --> 00:14:38.000 align:start position:0%
+&gt;&gt; It does. We are addicted to the flyby.
+ 
+
+00:14:38.000 --> 00:14:40.629 align:start position:0%
+&gt;&gt; It does. We are addicted to the flyby.
+We<00:14:38.240><c> wave.</c><00:14:38.639><c> We</c><00:14:38.800><c> walk</c><00:14:39.040><c> fast.</c><00:14:39.440><c> We</c><00:14:39.600><c> look</c><00:14:39.760><c> busy.</c><00:14:40.480><c> But</c>
+
+00:14:40.629 --> 00:14:40.639 align:start position:0%
+We wave. We walk fast. We look busy. But
+ 
+
+00:14:40.639 --> 00:14:43.110 align:start position:0%
+We wave. We walk fast. We look busy. But
+you<00:14:40.800><c> learn</c><00:14:41.040><c> nothing</c><00:14:41.360><c> from</c><00:14:41.600><c> a</c><00:14:41.760><c> flyby.</c><00:14:42.639><c> If</c><00:14:42.880><c> you</c>
+
+00:14:43.110 --> 00:14:43.120 align:start position:0%
+you learn nothing from a flyby. If you
+ 
+
+00:14:43.120 --> 00:14:45.350 align:start position:0%
+you learn nothing from a flyby. If you
+stand<00:14:43.360><c> still</c><00:14:43.600><c> for</c><00:14:44.240><c> 180</c><00:14:44.560><c> seconds,</c><00:14:44.880><c> you</c><00:14:45.120><c> become</c>
+
+00:14:45.350 --> 00:14:45.360 align:start position:0%
+stand still for 180 seconds, you become
+ 
+
+00:14:45.360 --> 00:14:47.350 align:start position:0%
+stand still for 180 seconds, you become
+part<00:14:45.519><c> of</c><00:14:45.600><c> the</c><00:14:45.760><c> background.</c><00:14:46.720><c> You</c><00:14:46.880><c> start</c><00:14:47.040><c> to</c><00:14:47.279><c> see</c>
+
+00:14:47.350 --> 00:14:47.360 align:start position:0%
+part of the background. You start to see
+ 
+
+00:14:47.360 --> 00:14:49.350 align:start position:0%
+part of the background. You start to see
+the<00:14:47.600><c> reality.</c><00:14:48.079><c> You</c><00:14:48.240><c> see</c><00:14:48.399><c> the</c><00:14:48.560><c> tool</c><00:14:48.880><c> that</c><00:14:49.120><c> keeps</c>
+
+00:14:49.350 --> 00:14:49.360 align:start position:0%
+the reality. You see the tool that keeps
+ 
+
+00:14:49.360 --> 00:14:51.269 align:start position:0%
+the reality. You see the tool that keeps
+jamming.<00:14:50.079><c> You</c><00:14:50.240><c> see</c><00:14:50.320><c> the</c><00:14:50.560><c> frustration</c><00:14:50.959><c> on</c><00:14:51.120><c> the</c>
+
+00:14:51.269 --> 00:14:51.279 align:start position:0%
+jamming. You see the frustration on the
+ 
+
+00:14:51.279 --> 00:14:53.750 align:start position:0%
+jamming. You see the frustration on the
+operator's<00:14:51.839><c> face.</c><00:14:52.480><c> You</c><00:14:52.720><c> gather</c><00:14:53.040><c> the</c><00:14:53.199><c> data</c><00:14:53.519><c> you</c>
+
+00:14:53.750 --> 00:14:53.760 align:start position:0%
+operator's face. You gather the data you
+ 
+
+00:14:53.760 --> 00:14:55.350 align:start position:0%
+operator's face. You gather the data you
+need<00:14:53.839><c> to</c><00:14:54.079><c> actually</c><00:14:54.399><c> care.</c>
+
+00:14:55.350 --> 00:14:55.360 align:start position:0%
+need to actually care.
+ 
+
+00:14:55.360 --> 00:14:57.110 align:start position:0%
+need to actually care.
+&gt;&gt; Exactly.<00:14:55.920><c> You</c><00:14:56.079><c> can't</c><00:14:56.320><c> fix</c><00:14:56.560><c> what</c><00:14:56.720><c> you</c><00:14:56.959><c> don't</c>
+
+00:14:57.110 --> 00:14:57.120 align:start position:0%
+&gt;&gt; Exactly. You can't fix what you don't
+ 
+
+00:14:57.120 --> 00:14:57.590 align:start position:0%
+&gt;&gt; Exactly. You can't fix what you don't
+see.
+
+00:14:57.590 --> 00:14:57.600 align:start position:0%
+see.
+ 
+
+00:14:57.600 --> 00:14:59.990 align:start position:0%
+see.
+&gt;&gt; I<00:14:57.839><c> really</c><00:14:58.000><c> like</c><00:14:58.160><c> that</c><00:14:58.880><c> data</c><00:14:59.199><c> to</c><00:14:59.440><c> care.</c><00:14:59.760><c> It</c>
+
+00:14:59.990 --> 00:15:00.000 align:start position:0%
+&gt;&gt; I really like that data to care. It
+ 
+
+00:15:00.000 --> 00:15:02.150 align:start position:0%
+&gt;&gt; I really like that data to care. It
+circles<00:15:00.320><c> back</c><00:15:00.480><c> to</c><00:15:00.639><c> the</c><00:15:01.120><c> reflection</c><00:15:01.760><c> question</c>
+
+00:15:02.150 --> 00:15:02.160 align:start position:0%
+circles back to the reflection question
+ 
+
+00:15:02.160 --> 00:15:04.550 align:start position:0%
+circles back to the reflection question
+the<00:15:02.399><c> chapter</c><00:15:02.720><c> poses.</c><00:15:03.360><c> Do</c><00:15:03.600><c> I</c><00:15:03.760><c> view</c><00:15:03.920><c> my</c><00:15:04.160><c> team</c><00:15:04.320><c> as</c>
+
+00:15:04.550 --> 00:15:04.560 align:start position:0%
+the chapter poses. Do I view my team as
+ 
+
+00:15:04.560 --> 00:15:07.110 align:start position:0%
+the chapter poses. Do I view my team as
+resources<00:15:05.120><c> to</c><00:15:05.360><c> be</c><00:15:05.519><c> used</c><00:15:06.079><c> or</c><00:15:06.320><c> as</c><00:15:06.639><c> individuals</c>
+
+00:15:07.110 --> 00:15:07.120 align:start position:0%
+resources to be used or as individuals
+ 
+
+00:15:07.120 --> 00:15:09.110 align:start position:0%
+resources to be used or as individuals
+to<00:15:07.279><c> be</c><00:15:07.440><c> supported</c><00:15:07.839><c> so</c><00:15:08.079><c> they</c><00:15:08.240><c> can</c><00:15:08.399><c> find</c><00:15:08.800><c> icky</c>
+
+00:15:09.110 --> 00:15:09.120 align:start position:0%
+to be supported so they can find icky
+ 
+
+00:15:09.120 --> 00:15:10.069 align:start position:0%
+to be supported so they can find icky
+guy<00:15:09.279><c> in</c><00:15:09.440><c> their</c><00:15:09.600><c> work?</c>
+
+00:15:10.069 --> 00:15:10.079 align:start position:0%
+guy in their work?
+ 
+
+00:15:10.079 --> 00:15:12.470 align:start position:0%
+guy in their work?
+&gt;&gt; That's<00:15:10.320><c> the</c><00:15:10.560><c> binary</c><00:15:11.120><c> choice.</c><00:15:12.000><c> The</c><00:15:12.240><c> old</c>
+
+00:15:12.470 --> 00:15:12.480 align:start position:0%
+&gt;&gt; That's the binary choice. The old
+ 
+
+00:15:12.480 --> 00:15:14.069 align:start position:0%
+&gt;&gt; That's the binary choice. The old
+industrial<00:15:13.040><c> model</c><00:15:13.279><c> views</c><00:15:13.680><c> people</c><00:15:13.839><c> as</c>
+
+00:15:14.069 --> 00:15:14.079 align:start position:0%
+industrial model views people as
+ 
+
+00:15:14.079 --> 00:15:16.310 align:start position:0%
+industrial model views people as
+batteries.<00:15:14.639><c> Use</c><00:15:14.800><c> them</c><00:15:14.959><c> up,</c><00:15:15.440><c> replace</c><00:15:15.760><c> them.</c>
+
+00:15:16.310 --> 00:15:16.320 align:start position:0%
+batteries. Use them up, replace them.
+ 
+
+00:15:16.320 --> 00:15:17.990 align:start position:0%
+batteries. Use them up, replace them.
+The<00:15:16.560><c> kaizen</c><00:15:17.040><c> view</c><00:15:17.120><c> is</c><00:15:17.279><c> that</c><00:15:17.519><c> people</c><00:15:17.680><c> are</c><00:15:17.839><c> the</c>
+
+00:15:17.990 --> 00:15:18.000 align:start position:0%
+The kaizen view is that people are the
+ 
+
+00:15:18.000 --> 00:15:20.310 align:start position:0%
+The kaizen view is that people are the
+source<00:15:18.240><c> of</c><00:15:18.480><c> value.</c><00:15:19.360><c> If</c><00:15:19.519><c> you</c><00:15:19.680><c> support</c><00:15:20.000><c> them</c>
+
+00:15:20.310 --> 00:15:20.320 align:start position:0%
+source of value. If you support them
+ 
+
+00:15:20.320 --> 00:15:22.470 align:start position:0%
+source of value. If you support them
+finding<00:15:20.880><c> meaning</c><00:15:21.199><c> eeky</c><00:15:21.600><c> guy</c><00:15:22.000><c> the</c><00:15:22.240><c> business</c>
+
+00:15:22.470 --> 00:15:22.480 align:start position:0%
+finding meaning eeky guy the business
+ 
+
+00:15:22.480 --> 00:15:23.269 align:start position:0%
+finding meaning eeky guy the business
+results<00:15:22.880><c> follow.</c>
+
+00:15:23.269 --> 00:15:23.279 align:start position:0%
+results follow.
+ 
+
+00:15:23.279 --> 00:15:24.949 align:start position:0%
+results follow.
+&gt;&gt; It's<00:15:23.440><c> that</c><00:15:23.600><c> paradox</c><00:15:24.079><c> to</c><00:15:24.240><c> get</c><00:15:24.320><c> the</c><00:15:24.480><c> numbers</c><00:15:24.800><c> you</c>
+
+00:15:24.949 --> 00:15:24.959 align:start position:0%
+&gt;&gt; It's that paradox to get the numbers you
+ 
+
+00:15:24.959 --> 00:15:26.389 align:start position:0%
+&gt;&gt; It's that paradox to get the numbers you
+have<00:15:25.120><c> to</c><00:15:25.199><c> focus</c><00:15:25.440><c> on</c><00:15:25.519><c> the</c><00:15:25.760><c> people</c><00:15:26.079><c> not</c><00:15:26.160><c> the</c>
+
+00:15:26.389 --> 00:15:26.399 align:start position:0%
+have to focus on the people not the
+ 
+
+00:15:26.399 --> 00:15:26.870 align:start position:0%
+have to focus on the people not the
+numbers.
+
+00:15:26.870 --> 00:15:26.880 align:start position:0%
+numbers.
+ 
+
+00:15:26.880 --> 00:15:27.509 align:start position:0%
+numbers.
+&gt;&gt; Correct.
+
+00:15:27.509 --> 00:15:27.519 align:start position:0%
+&gt;&gt; Correct.
+ 
+
+00:15:27.519 --> 00:15:29.509 align:start position:0%
+&gt;&gt; Correct.
+&gt;&gt; So<00:15:27.760><c> as</c><00:15:28.000><c> we</c><00:15:28.160><c> wrap</c><00:15:28.320><c> up</c><00:15:28.560><c> habit</c><00:15:28.959><c> 7</c><00:15:29.279><c> let's</c>
+
+00:15:29.509 --> 00:15:29.519 align:start position:0%
+&gt;&gt; So as we wrap up habit 7 let's
+ 
+
+00:15:29.519 --> 00:15:31.670 align:start position:0%
+&gt;&gt; So as we wrap up habit 7 let's
+summarize.<00:15:30.399><c> We</c><00:15:30.639><c> are</c><00:15:30.800><c> moving</c><00:15:31.040><c> from</c><00:15:31.279><c> passive</c>
+
+00:15:31.670 --> 00:15:31.680 align:start position:0%
+summarize. We are moving from passive
+ 
+
+00:15:31.680 --> 00:15:34.389 align:start position:0%
+summarize. We are moving from passive
+empathy<00:15:32.079><c> to</c><00:15:32.320><c> active</c><00:15:32.720><c> menumi.</c><00:15:33.760><c> We</c><00:15:34.000><c> are</c><00:15:34.160><c> using</c>
+
+00:15:34.389 --> 00:15:34.399 align:start position:0%
+empathy to active menumi. We are using
+ 
+
+00:15:34.399 --> 00:15:35.910 align:start position:0%
+empathy to active menumi. We are using
+the<00:15:34.560><c> inverted</c><00:15:34.959><c> pyramid</c><00:15:35.360><c> to</c><00:15:35.519><c> support</c><00:15:35.760><c> the</c>
+
+00:15:35.910 --> 00:15:35.920 align:start position:0%
+the inverted pyramid to support the
+ 
+
+00:15:35.920 --> 00:15:38.150 align:start position:0%
+the inverted pyramid to support the
+front<00:15:36.160><c> line.</c><00:15:36.880><c> We</c><00:15:37.120><c> are</c><00:15:37.279><c> using</c><00:15:37.519><c> discipline</c><00:15:37.920><c> and</c>
+
+00:15:38.150 --> 00:15:38.160 align:start position:0%
+front line. We are using discipline and
+ 
+
+00:15:38.160 --> 00:15:40.069 align:start position:0%
+front line. We are using discipline and
+standards<00:15:38.480><c> as</c><00:15:38.720><c> a</c><00:15:38.880><c> form</c><00:15:39.040><c> of</c><00:15:39.199><c> care</c><00:15:39.519><c> to</c><00:15:39.760><c> reduce</c>
+
+00:15:40.069 --> 00:15:40.079 align:start position:0%
+standards as a form of care to reduce
+ 
+
+00:15:40.079 --> 00:15:42.470 align:start position:0%
+standards as a form of care to reduce
+stress.<00:15:41.040><c> And</c><00:15:41.199><c> we</c><00:15:41.360><c> are</c><00:15:41.519><c> committing</c><00:15:41.760><c> to</c><00:15:41.920><c> that</c>
+
+00:15:42.470 --> 00:15:42.480 align:start position:0%
+stress. And we are committing to that
+ 
+
+00:15:42.480 --> 00:15:43.990 align:start position:0%
+stress. And we are committing to that
+180<00:15:42.800><c> seconds</c><00:15:43.120><c> of</c><00:15:43.279><c> observation.</c>
+
+00:15:43.990 --> 00:15:44.000 align:start position:0%
+180 seconds of observation.
+ 
+
+00:15:44.000 --> 00:15:45.430 align:start position:0%
+180 seconds of observation.
+&gt;&gt; That<00:15:44.240><c> covers</c><00:15:44.480><c> the</c><00:15:44.720><c> essentials.</c><00:15:45.120><c> Yeah.</c>
+
+00:15:45.430 --> 00:15:45.440 align:start position:0%
+&gt;&gt; That covers the essentials. Yeah.
+ 
+
+00:15:45.440 --> 00:15:46.710 align:start position:0%
+&gt;&gt; That covers the essentials. Yeah.
+&gt;&gt; I<00:15:45.600><c> want</c><00:15:45.680><c> to</c><00:15:45.760><c> leave</c><00:15:45.920><c> the</c><00:15:46.079><c> listeners</c><00:15:46.399><c> with</c><00:15:46.560><c> a</c>
+
+00:15:46.710 --> 00:15:46.720 align:start position:0%
+&gt;&gt; I want to leave the listeners with a
+ 
+
+00:15:46.720 --> 00:15:48.710 align:start position:0%
+&gt;&gt; I want to leave the listeners with a
+final<00:15:46.959><c> thought</c><00:15:47.199><c> from</c><00:15:47.360><c> the</c><00:15:47.600><c> book.</c><00:15:48.160><c> Fortun</c>
+
+00:15:48.710 --> 00:15:48.720 align:start position:0%
+final thought from the book. Fortun
+ 
+
+00:15:48.720 --> 00:15:50.150 align:start position:0%
+final thought from the book. Fortun
+writes<00:15:48.959><c> something</c><00:15:49.120><c> that</c><00:15:49.360><c> sounds</c><00:15:49.519><c> a</c><00:15:49.759><c> bit</c><00:15:49.839><c> cold</c>
+
+00:15:50.150 --> 00:15:50.160 align:start position:0%
+writes something that sounds a bit cold
+ 
+
+00:15:50.160 --> 00:15:52.870 align:start position:0%
+writes something that sounds a bit cold
+at<00:15:50.399><c> first.</c><00:15:51.120><c> Machines</c><00:15:51.600><c> can</c><00:15:51.839><c> wait</c><00:15:52.320><c> and</c><00:15:52.560><c> people</c>
+
+00:15:52.870 --> 00:15:52.880 align:start position:0%
+at first. Machines can wait and people
+ 
+
+00:15:52.880 --> 00:15:54.790 align:start position:0%
+at first. Machines can wait and people
+can<00:15:53.040><c> wait</c><00:15:53.279><c> a</c><00:15:53.440><c> little,</c><00:15:53.759><c> but</c><00:15:54.079><c> material</c><00:15:54.560><c> must</c>
+
+00:15:54.790 --> 00:15:54.800 align:start position:0%
+can wait a little, but material must
+ 
+
+00:15:54.800 --> 00:15:55.670 align:start position:0%
+can wait a little, but material must
+keep<00:15:54.959><c> flowing.</c>
+
+00:15:55.670 --> 00:15:55.680 align:start position:0%
+keep flowing.
+ 
+
+00:15:55.680 --> 00:15:57.749 align:start position:0%
+keep flowing.
+&gt;&gt; It<00:15:55.920><c> does</c><00:15:56.079><c> sound</c><00:15:56.320><c> like</c><00:15:56.560><c> product</c><00:15:56.880><c> over</c><00:15:57.199><c> people</c>
+
+00:15:57.749 --> 00:15:57.759 align:start position:0%
+&gt;&gt; It does sound like product over people
+ 
+
+00:15:57.759 --> 00:15:58.470 align:start position:0%
+&gt;&gt; It does sound like product over people
+initially.
+
+00:15:58.470 --> 00:15:58.480 align:start position:0%
+initially.
+ 
+
+00:15:58.480 --> 00:15:59.990 align:start position:0%
+initially.
+&gt;&gt; But<00:15:58.639><c> there's</c><00:15:58.800><c> a</c><00:15:58.959><c> deeper</c><00:15:59.199><c> meaning,</c><00:15:59.600><c> right?</c>
+
+00:15:59.990 --> 00:16:00.000 align:start position:0%
+&gt;&gt; But there's a deeper meaning, right?
+ 
+
+00:16:00.000 --> 00:16:02.629 align:start position:0%
+&gt;&gt; But there's a deeper meaning, right?
+&gt;&gt; There<00:16:00.320><c> is.</c><00:16:00.880><c> If</c><00:16:01.279><c> you</c><00:16:01.600><c> don't</c><00:16:01.920><c> care</c><00:16:02.240><c> for</c><00:16:02.399><c> the</c>
+
+00:16:02.629 --> 00:16:02.639 align:start position:0%
+&gt;&gt; There is. If you don't care for the
+ 
+
+00:16:02.639 --> 00:16:04.310 align:start position:0%
+&gt;&gt; There is. If you don't care for the
+people<00:16:02.880><c> moving</c><00:16:03.120><c> the</c><00:16:03.360><c> material,</c><00:16:03.839><c> the</c><00:16:04.079><c> flow</c>
+
+00:16:04.310 --> 00:16:04.320 align:start position:0%
+people moving the material, the flow
+ 
+
+00:16:04.320 --> 00:16:06.150 align:start position:0%
+people moving the material, the flow
+will<00:16:04.560><c> stop.</c><00:16:05.120><c> The</c><00:16:05.360><c> machine</c><00:16:05.680><c> doesn't</c><00:16:06.000><c> have</c>
+
+00:16:06.150 --> 00:16:06.160 align:start position:0%
+will stop. The machine doesn't have
+ 
+
+00:16:06.160 --> 00:16:08.629 align:start position:0%
+will stop. The machine doesn't have
+feelings,<00:16:06.639><c> it</c><00:16:06.880><c> can</c><00:16:06.959><c> wait.</c><00:16:07.839><c> But</c><00:16:08.000><c> a</c><00:16:08.240><c> person</c><00:16:08.399><c> who</c>
+
+00:16:08.629 --> 00:16:08.639 align:start position:0%
+feelings, it can wait. But a person who
+ 
+
+00:16:08.639 --> 00:16:10.949 align:start position:0%
+feelings, it can wait. But a person who
+feels<00:16:08.959><c> neglected</c><00:16:09.680><c> will</c><00:16:10.000><c> disengage.</c>
+
+00:16:10.949 --> 00:16:10.959 align:start position:0%
+feels neglected will disengage.
+ 
+
+00:16:10.959 --> 00:16:12.310 align:start position:0%
+feels neglected will disengage.
+&gt;&gt; And<00:16:11.120><c> when</c><00:16:11.360><c> they</c><00:16:11.519><c> disengage,</c>
+
+00:16:12.310 --> 00:16:12.320 align:start position:0%
+&gt;&gt; And when they disengage,
+ 
+
+00:16:12.320 --> 00:16:14.389 align:start position:0%
+&gt;&gt; And when they disengage,
+&gt;&gt; the<00:16:12.480><c> flow</c><00:16:12.880><c> stops.</c><00:16:13.360><c> So,</c><00:16:13.600><c> the</c><00:16:13.839><c> only</c><00:16:14.000><c> way</c><00:16:14.079><c> to</c><00:16:14.240><c> keep</c>
+
+00:16:14.389 --> 00:16:14.399 align:start position:0%
+&gt;&gt; the flow stops. So, the only way to keep
+ 
+
+00:16:14.399 --> 00:16:16.710 align:start position:0%
+&gt;&gt; the flow stops. So, the only way to keep
+the<00:16:14.560><c> material</c><00:16:14.959><c> flowing</c><00:16:15.519><c> is</c><00:16:15.759><c> to</c><00:16:16.000><c> prioritize</c>
+
+00:16:16.710 --> 00:16:16.720 align:start position:0%
+the material flowing is to prioritize
+ 
+
+00:16:16.720 --> 00:16:18.150 align:start position:0%
+the material flowing is to prioritize
+the<00:16:16.959><c> human</c><00:16:17.360><c> element.</c>
+
+00:16:18.150 --> 00:16:18.160 align:start position:0%
+the human element.
+ 
+
+00:16:18.160 --> 00:16:20.150 align:start position:0%
+the human element.
+&gt;&gt; And<00:16:18.320><c> here</c><00:16:18.639><c> is</c><00:16:18.800><c> the</c><00:16:19.040><c> provocative</c><00:16:19.680><c> question</c><00:16:19.920><c> I</c>
+
+00:16:20.150 --> 00:16:20.160 align:start position:0%
+&gt;&gt; And here is the provocative question I
+ 
+
+00:16:20.160 --> 00:16:21.829 align:start position:0%
+&gt;&gt; And here is the provocative question I
+want<00:16:20.240><c> you</c><00:16:20.399><c> to</c><00:16:20.480><c> mle</c><00:16:20.800><c> over</c><00:16:21.040><c> this</c><00:16:21.199><c> week,</c><00:16:21.440><c> courtesy</c>
+
+00:16:21.829 --> 00:16:21.839 align:start position:0%
+want you to mle over this week, courtesy
+ 
+
+00:16:21.839 --> 00:16:23.350 align:start position:0%
+want you to mle over this week, courtesy
+of<00:16:22.000><c> our</c><00:16:22.240><c> expert</c><00:16:22.639><c> here.</c><00:16:22.959><c> Yeah.</c>
+
+00:16:23.350 --> 00:16:23.360 align:start position:0%
+of our expert here. Yeah.
+ 
+
+00:16:23.360 --> 00:16:24.949 align:start position:0%
+of our expert here. Yeah.
+&gt;&gt; Are<00:16:23.519><c> you</c><00:16:23.759><c> feeding</c><00:16:24.079><c> the</c><00:16:24.240><c> monkeys?</c>
+
+00:16:24.949 --> 00:16:24.959 align:start position:0%
+&gt;&gt; Are you feeding the monkeys?
+ 
+
+00:16:24.959 --> 00:16:27.030 align:start position:0%
+&gt;&gt; Are you feeding the monkeys?
+&gt;&gt; It's<00:16:25.120><c> a</c><00:16:25.279><c> metaphor</c><00:16:25.600><c> I</c><00:16:25.839><c> use</c><00:16:26.000><c> often.</c><00:16:26.639><c> When</c><00:16:26.800><c> your</c>
+
+00:16:27.030 --> 00:16:27.040 align:start position:0%
+&gt;&gt; It's a metaphor I use often. When your
+ 
+
+00:16:27.040 --> 00:16:29.509 align:start position:0%
+&gt;&gt; It's a metaphor I use often. When your
+team<00:16:27.279><c> has</c><00:16:27.519><c> a</c><00:16:27.759><c> problem,</c><00:16:28.399><c> do</c><00:16:28.639><c> you</c><00:16:28.800><c> swoop</c><00:16:29.120><c> in</c><00:16:29.279><c> and</c>
+
+00:16:29.509 --> 00:16:29.519 align:start position:0%
+team has a problem, do you swoop in and
+ 
+
+00:16:29.519 --> 00:16:31.910 align:start position:0%
+team has a problem, do you swoop in and
+solve<00:16:29.759><c> it?</c><00:16:30.399><c> Do</c><00:16:30.560><c> you</c><00:16:30.720><c> play</c><00:16:31.040><c> the</c><00:16:31.279><c> hero?</c>
+
+00:16:31.910 --> 00:16:31.920 align:start position:0%
+solve it? Do you play the hero?
+ 
+
+00:16:31.920 --> 00:16:33.269 align:start position:0%
+solve it? Do you play the hero?
+&gt;&gt; Which<00:16:32.160><c> feels</c><00:16:32.399><c> like</c><00:16:32.639><c> helping?</c>
+
+00:16:33.269 --> 00:16:33.279 align:start position:0%
+&gt;&gt; Which feels like helping?
+ 
+
+00:16:33.279 --> 00:16:35.350 align:start position:0%
+&gt;&gt; Which feels like helping?
+&gt;&gt; That's<00:16:33.600><c> feeding</c><00:16:33.920><c> the</c><00:16:34.160><c> monkeys.</c><00:16:35.040><c> You</c><00:16:35.279><c> are</c>
+
+00:16:35.350 --> 00:16:35.360 align:start position:0%
+&gt;&gt; That's feeding the monkeys. You are
+ 
+
+00:16:35.360 --> 00:16:37.269 align:start position:0%
+&gt;&gt; That's feeding the monkeys. You are
+making<00:16:35.519><c> them</c><00:16:35.759><c> dependent</c><00:16:36.160><c> on</c><00:16:36.320><c> you.</c><00:16:36.560><c> Menumi</c><00:16:37.120><c> is</c>
+
+00:16:37.269 --> 00:16:37.279 align:start position:0%
+making them dependent on you. Menumi is
+ 
+
+00:16:37.279 --> 00:16:39.269 align:start position:0%
+making them dependent on you. Menumi is
+teaching<00:16:37.519><c> them</c><00:16:37.680><c> to</c><00:16:37.920><c> fish.</c><00:16:38.560><c> It's</c><00:16:38.880><c> caring</c>
+
+00:16:39.269 --> 00:16:39.279 align:start position:0%
+teaching them to fish. It's caring
+ 
+
+00:16:39.279 --> 00:16:40.790 align:start position:0%
+teaching them to fish. It's caring
+enough<00:16:39.440><c> to</c><00:16:39.680><c> struggle</c><00:16:39.920><c> with</c><00:16:40.079><c> them,</c><00:16:40.320><c> to</c><00:16:40.480><c> coach</c>
+
+00:16:40.790 --> 00:16:40.800 align:start position:0%
+enough to struggle with them, to coach
+ 
+
+00:16:40.800 --> 00:16:42.790 align:start position:0%
+enough to struggle with them, to coach
+them,<00:16:41.120><c> so</c><00:16:41.360><c> they</c><00:16:41.600><c> develop</c><00:16:41.839><c> the</c><00:16:42.079><c> capability</c><00:16:42.560><c> to</c>
+
+00:16:42.790 --> 00:16:42.800 align:start position:0%
+them, so they develop the capability to
+ 
+
+00:16:42.800 --> 00:16:43.990 align:start position:0%
+them, so they develop the capability to
+solve<00:16:43.040><c> it</c><00:16:43.199><c> themselves.</c>
+
+00:16:43.990 --> 00:16:44.000 align:start position:0%
+solve it themselves.
+ 
+
+00:16:44.000 --> 00:16:46.949 align:start position:0%
+solve it themselves.
+&gt;&gt; Care<00:16:44.240><c> isn't</c><00:16:44.560><c> coddling,</c><00:16:45.600><c> care</c><00:16:45.920><c> is</c><00:16:46.160><c> empowering.</c>
+
+00:16:46.949 --> 00:16:46.959 align:start position:0%
+&gt;&gt; Care isn't coddling, care is empowering.
+ 
+
+00:16:46.959 --> 00:16:47.670 align:start position:0%
+&gt;&gt; Care isn't coddling, care is empowering.
+&gt;&gt; Exactly.
+
+00:16:47.670 --> 00:16:47.680 align:start position:0%
+&gt;&gt; Exactly.
+ 
+
+00:16:47.680 --> 00:16:50.870 align:start position:0%
+&gt;&gt; Exactly.
+&gt;&gt; That<00:16:47.920><c> is</c><00:16:48.079><c> plenty</c><00:16:48.399><c> to</c><00:16:48.639><c> chew</c><00:16:48.880><c> on.</c><00:16:50.320><c> Next</c><00:16:50.560><c> time</c><00:16:50.720><c> on</c>
+
+00:16:50.870 --> 00:16:50.880 align:start position:0%
+&gt;&gt; That is plenty to chew on. Next time on
+ 
+
+00:16:50.880 --> 00:16:53.110 align:start position:0%
+&gt;&gt; That is plenty to chew on. Next time on
+the<00:16:51.040><c> deep</c><00:16:51.279><c> dive,</c><00:16:51.839><c> we</c><00:16:52.079><c> are</c><00:16:52.240><c> moving</c><00:16:52.480><c> to</c><00:16:52.720><c> habit</c>
+
+00:16:53.110 --> 00:16:53.120 align:start position:0%
+the deep dive, we are moving to habit
+ 
+
+00:16:53.120 --> 00:16:55.269 align:start position:0%
+the deep dive, we are moving to habit
+eight.<00:16:53.920><c> And</c><00:16:54.079><c> this</c><00:16:54.240><c> one</c><00:16:54.480><c> sounds</c><00:16:54.720><c> like</c><00:16:54.800><c> a</c><00:16:54.959><c> party.</c>
+
+00:16:55.269 --> 00:16:55.279 align:start position:0%
+eight. And this one sounds like a party.
+ 
+
+00:16:55.279 --> 00:16:57.110 align:start position:0%
+eight. And this one sounds like a party.
+It's<00:16:55.440><c> the</c><00:16:55.600><c> habit</c><00:16:55.839><c> of</c><00:16:56.079><c> celebrating.</c>
+
+00:16:57.110 --> 00:16:57.120 align:start position:0%
+It's the habit of celebrating.
+ 
+
+00:16:57.120 --> 00:16:58.870 align:start position:0%
+It's the habit of celebrating.
+&gt;&gt; And<00:16:57.360><c> it's</c><00:16:57.759><c> more</c><00:16:58.000><c> critical</c><00:16:58.399><c> than</c><00:16:58.560><c> you</c><00:16:58.720><c> might</c>
+
+00:16:58.870 --> 00:16:58.880 align:start position:0%
+&gt;&gt; And it's more critical than you might
+ 
+
+00:16:58.880 --> 00:17:00.870 align:start position:0%
+&gt;&gt; And it's more critical than you might
+think.<00:16:59.360><c> Once</c><00:16:59.600><c> you've</c><00:16:59.920><c> done</c><00:17:00.079><c> the</c><00:17:00.240><c> hard</c><00:17:00.399><c> work</c><00:17:00.560><c> of</c>
+
+00:17:00.870 --> 00:17:00.880 align:start position:0%
+think. Once you've done the hard work of
+ 
+
+00:17:00.880 --> 00:17:03.670 align:start position:0%
+think. Once you've done the hard work of
+caring<00:17:01.279><c> and</c><00:17:01.600><c> correcting,</c><00:17:03.040><c> how</c><00:17:03.199><c> do</c><00:17:03.279><c> you</c><00:17:03.440><c> lock</c>
+
+00:17:03.670 --> 00:17:03.680 align:start position:0%
+caring and correcting, how do you lock
+ 
+
+00:17:03.680 --> 00:17:05.669 align:start position:0%
+caring and correcting, how do you lock
+in<00:17:03.839><c> the</c><00:17:04.079><c> success?</c><00:17:04.559><c> How</c><00:17:04.720><c> do</c><00:17:04.799><c> you</c><00:17:05.039><c> recognize</c><00:17:05.439><c> the</c>
+
+00:17:05.669 --> 00:17:05.679 align:start position:0%
+in the success? How do you recognize the
+ 
+
+00:17:05.679 --> 00:17:06.150 align:start position:0%
+in the success? How do you recognize the
+win?
+
+00:17:06.150 --> 00:17:06.160 align:start position:0%
+win?
+ 
+
+00:17:06.160 --> 00:17:07.909 align:start position:0%
+win?
+&gt;&gt; I<00:17:06.319><c> can't</c><00:17:06.480><c> wait</c><00:17:06.640><c> for</c><00:17:06.799><c> that.</c><00:17:07.280><c> If</c><00:17:07.520><c> you</c><00:17:07.679><c> want</c><00:17:07.760><c> to</c>
+
+00:17:07.909 --> 00:17:07.919 align:start position:0%
+&gt;&gt; I can't wait for that. If you want to
+ 
+
+00:17:07.919 --> 00:17:09.829 align:start position:0%
+&gt;&gt; I can't wait for that. If you want to
+dive<00:17:08.240><c> deeper</c><00:17:08.640><c> into</c><00:17:08.880><c> the</c><00:17:09.039><c> master</c><00:17:09.439><c> printer</c>
+
+00:17:09.829 --> 00:17:09.839 align:start position:0%
+dive deeper into the master printer
+ 
+
+00:17:09.839 --> 00:17:12.230 align:start position:0%
+dive deeper into the master printer
+story<00:17:10.240><c> and</c><00:17:10.480><c> the</c><00:17:10.640><c> details</c><00:17:10.959><c> of</c><00:17:11.120><c> the</c><00:17:11.280><c> SPQDC</c>
+
+00:17:12.230 --> 00:17:12.240 align:start position:0%
+story and the details of the SPQDC
+ 
+
+00:17:12.240 --> 00:17:13.909 align:start position:0%
+story and the details of the SPQDC
+framework,<00:17:12.720><c> go</c><00:17:12.880><c> pick</c><00:17:12.946><c> [music]</c><00:17:13.039><c> up</c><00:17:13.199><c> Genba</c>
+
+00:17:13.909 --> 00:17:13.919 align:start position:0%
+framework, go pick [music] up Genba
+ 
+
+00:17:13.919 --> 00:17:16.230 align:start position:0%
+framework, go pick [music] up Genba
+guide<00:17:14.400><c> leading</c><00:17:14.640><c> to</c><00:17:14.799><c> serve</c><00:17:15.120><c> by</c><00:17:15.199><c> Mark</c><00:17:15.520><c> Forcun</c><00:17:16.079><c> on</c>
+
+00:17:16.230 --> 00:17:16.240 align:start position:0%
+guide leading to serve by Mark Forcun on
+ 
+
+00:17:16.240 --> 00:17:18.470 align:start position:0%
+guide leading to serve by Mark Forcun on
+Amazon.<00:17:17.039><c> It</c><00:17:17.199><c> is</c><00:17:17.360><c> a</c><00:17:17.520><c> dense</c><00:17:17.839><c> text,</c><00:17:18.240><c> but</c>
+
+00:17:18.470 --> 00:17:18.480 align:start position:0%
+Amazon. It is a dense text, but
+ 
+
+00:17:18.480 --> 00:17:19.669 align:start position:0%
+Amazon. It is a dense text, but
+absolutely<00:17:18.959><c> worth</c><00:17:19.199><c> the</c><00:17:19.360><c> read.</c><00:17:19.496><c> [music]</c>
+
+00:17:19.669 --> 00:17:19.679 align:start position:0%
+absolutely worth the read. [music]
+ 
+
+00:17:19.679 --> 00:17:20.549 align:start position:0%
+absolutely worth the read. [music]
+&gt;&gt; Highly<00:17:20.000><c> recommended.</c>
+
+00:17:20.549 --> 00:17:20.559 align:start position:0%
+&gt;&gt; Highly recommended.
+ 
+
+00:17:20.559 --> 00:17:22.069 align:start position:0%
+&gt;&gt; Highly recommended.
+&gt;&gt; And<00:17:20.720><c> for</c><00:17:20.880><c> the</c><00:17:21.039><c> visual</c><00:17:21.360><c> learners</c><00:17:21.679><c> out</c><00:17:21.839><c> there,</c>
+
+00:17:22.069 --> 00:17:22.079 align:start position:0%
+&gt;&gt; And for the visual learners out there,
+ 
+
+00:17:22.079 --> 00:17:23.669 align:start position:0%
+&gt;&gt; And for the visual learners out there,
+don't<00:17:22.240><c> forget</c><00:17:22.480><c> to</c><00:17:22.640><c> subscribe</c><00:17:22.959><c> to</c><00:17:23.039><c> the</c><00:17:23.199><c> Kaizen</c>
+
+00:17:23.669 --> 00:17:23.679 align:start position:0%
+don't forget to subscribe to the Kaizen
+ 
+
+00:17:23.679 --> 00:17:25.669 align:start position:0%
+don't forget to subscribe to the Kaizen
+Made<00:17:23.919><c> Easy</c><00:17:24.240><c> YouTube</c><00:17:24.640><c> channel.</c><00:17:25.280><c> Thanks</c><00:17:25.520><c> for</c>
+
+00:17:25.669 --> 00:17:25.679 align:start position:0%
+Made Easy YouTube channel. Thanks for
+ 
+
+00:17:25.679 --> 00:17:27.990 align:start position:0%
+Made Easy YouTube channel. Thanks for
+listening.<00:17:26.240><c> Go</c><00:17:26.480><c> practice</c><00:17:26.799><c> your</c><00:17:27.280><c> 180</c><00:17:27.600><c> seconds</c>
+
+00:17:27.990 --> 00:17:28.000 align:start position:0%
+listening. Go practice your 180 seconds
+ 
+
+00:17:28.000 --> 00:17:29.669 align:start position:0%
+listening. Go practice your 180 seconds
+today.<00:17:28.720><c> We'll</c><00:17:28.880><c> see</c><00:17:29.039><c> you</c><00:17:29.120><c> in</c><00:17:29.200><c> the</c><00:17:29.360><c> next</c><00:17:29.440><c> deep</c>
+
+00:17:29.669 --> 00:17:29.679 align:start position:0%
+today. We'll see you in the next deep
+ 
+
+00:17:29.679 --> 00:17:31.840 align:start position:0%
+today. We'll see you in the next deep
+dive.
+

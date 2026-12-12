@@ -242,7 +242,7 @@ export default function CheckIn() {
             {/* Inline save error — recoverable, so inline not a modal/alert */}
             {saveError && (
               <p className="text-sm mb-3 px-4 py-3 rounded-lg" role="alert"
-                style={{ background: 'rgba(192,57,43,0.12)', border: '1px solid rgba(192,57,43,0.4)', color: '#F87171' }}>
+                style={{ background: 'rgba(239,68,68,0.12)', border: '1px solid rgba(239,68,68,0.4)', color: '#F87171' }}>
                 {saveError}
               </p>
             )}

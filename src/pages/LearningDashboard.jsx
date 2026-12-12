@@ -18,7 +18,7 @@ import { Radar, RadarChart, PolarGrid, PolarAngleAxis, PolarRadiusAxis, Responsi
 import { Glyph } from '../components/Glyph';
 
 // ── Compact sparkline (overall score over time) ──────────────────────────────
-function Sparkline({ values, max = 5, width = 150, height = 44, color = '#FFD559' }) {
+function Sparkline({ values, max = 5, width = 150, height = 44, color = '#F59E0B' }) {
   if (!values || values.length === 0) return null;
   const pad = 5;
   const n = values.length;
@@ -31,7 +31,7 @@ function Sparkline({ values, max = 5, width = 150, height = 44, color = '#FFD559
         <polyline points={pts} fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
       )}
       {values.map((v, i) => (
-        <circle key={i} cx={xAt(i)} cy={yAt(v)} r={i === n - 1 ? 3 : 2} fill={i === n - 1 ? color : '#4A6478'} />
+        <circle key={i} cx={xAt(i)} cy={yAt(v)} r={i === n - 1 ? 3 : 2} fill={i === n - 1 ? color : '#64748B'} />
       ))}
     </svg>
   );
@@ -81,13 +81,13 @@ function HabitInsightsSection({ habitInsights, onViewAll }) {
       <div className="space-y-3">
         {habitInsights.slice(0, 4).map((insight, i) => {
           const firstAnswer = insight.promptAnswers?.find(a => a.answer)?.answer;
-          const color = habitColors[insight.habitId] || '#4AB3A0';
+          const color = habitColors[insight.habitId] || '#10B981';
           return (
             <div
               key={i}
               className="p-3 rounded-gi"
               style={{
-                background: 'rgba(37,53,69,0.6)',
+                background: 'rgba(30,41,59,0.6)',
                 borderLeft: `3px solid ${color}`,
               }}
             >
@@ -156,7 +156,7 @@ function ProgressTab({ latestAssessment, assessmentHistory, habitInsights, onVie
       {/* Overall score banner */}
       <div
         className="rounded-lg p-4 flex items-center justify-between"
-        style={{ background: 'linear-gradient(135deg, #065F46 0%, #0D2418 100%)', border: '1px solid #10B981' }}
+        style={{ background: '#0D2418', border: '1px solid #10B981' }}
       >
         <div>
           <p className="text-green-300 text-xs uppercase tracking-widest">Overall Score</p>
@@ -180,10 +180,10 @@ function ProgressTab({ latestAssessment, assessmentHistory, habitInsights, onVie
         <h3 className="text-base font-light text-gi-white mb-3">Genba Ikigai Radar</h3>
         <ResponsiveContainer width="100%" height={260}>
           <RadarChart data={radarData}>
-            <PolarGrid gridType="polygon" stroke="#4A6478" radialLines />
-            <PolarAngleAxis dataKey="pillar" tick={{ fill: '#7A9BB0', fontSize: 10 }} />
-            <PolarRadiusAxis angle={90} domain={[0, 5]} tick={{ fill: '#4A6478', fontSize: 9 }} />
-            <Radar name="Score" dataKey="score" stroke="#FFD559" fill="rgba(255,213,89,0.15)" strokeWidth={2} />
+            <PolarGrid gridType="polygon" stroke="#64748B" radialLines />
+            <PolarAngleAxis dataKey="pillar" tick={{ fill: '#94A3B8', fontSize: 10 }} />
+            <PolarRadiusAxis angle={90} domain={[0, 5]} tick={{ fill: '#64748B', fontSize: 9 }} />
+            <Radar name="Score" dataKey="score" stroke="#F59E0B" fill="rgba(245,158,11,0.15)" strokeWidth={2} />
           </RadarChart>
         </ResponsiveContainer>
 
@@ -246,7 +246,7 @@ function ProgressTab({ latestAssessment, assessmentHistory, habitInsights, onVie
                 <p className="text-gi-horizon text-xs">{formatDate(a.createdAt)}</p>
                 <span
                   className="text-xs font-semibold px-2 py-0.5 rounded-full"
-                  style={{ background: 'rgba(255,213,89,0.15)', color: '#FFD559' }}
+                  style={{ background: 'rgba(245,158,11,0.15)', color: '#F59E0B' }}
                 >
                   {a.overall}/5
                 </span>
@@ -300,13 +300,13 @@ function JournalTab({ entries, activeFilter, setActiveFilter, canAccessCompass }
 
   const getEntryAccent = (type) => {
     switch (type) {
-      case 'genba-moment': return '#FFD559';
-      case 'stop-and-think': return '#4AB3A0';
-      case 'baseline': return '#A78BFA';
+      case 'genba-moment': return '#F59E0B';
+      case 'stop-and-think': return '#10B981';
+      case 'baseline': return '#8B5CF6';
       case 'case-study-reflection': return '#60A5FA';
-      case 'leadership-challenge': return '#FFD559';
-      case 'habit-insight': return '#4AB3A0';
-      case 'daily-practice': return '#8BA0B2';
+      case 'leadership-challenge': return '#F59E0B';
+      case 'habit-insight': return '#10B981';
+      case 'daily-practice': return '#94A3B8';
       default: return null;
     }
   };
@@ -360,15 +360,15 @@ function JournalTab({ entries, activeFilter, setActiveFilter, canAccessCompass }
       <div
         className="rounded-gi p-4 mb-3"
         style={{
-          background: '#253545',
-          border: `1px solid ${accent ? `${accent}22` : 'rgba(46,65,86,0.6)'}`,
+          background: '#1E293B',
+          border: `1px solid ${accent ? `${accent}22` : 'rgba(30,41,59,0.6)'}`,
           borderLeft: accent ? `3px solid ${accent}` : undefined,
         }}
       >
         <div className="flex items-start gap-3">
           <span
             className="text-base flex-shrink-0 mt-0.5"
-            style={{ color: accent || '#8BA0B2' }}
+            style={{ color: accent || '#94A3B8' }}
           >
             {getEntryIcon(entry.type)}
           </span>
@@ -410,11 +410,11 @@ function JournalTab({ entries, activeFilter, setActiveFilter, canAccessCompass }
             onClick={() => setActiveFilter(f.key)}
             className="flex-shrink-0 text-xs px-3 py-1.5 rounded-full transition-all font-medium"
             style={{
-              background: activeFilter === f.key ? '#FFD559' : 'rgba(37,53,69,0.8)',
-              color: activeFilter === f.key ? '#0e1c28' : '#8BA0B2',
+              background: activeFilter === f.key ? '#F59E0B' : 'rgba(30,41,59,0.8)',
+              color: activeFilter === f.key ? '#0F172A' : '#94A3B8',
               border: activeFilter === f.key
                 ? '1px solid transparent'
-                : '1px solid rgba(74,100,120,0.4)',
+                : '1px solid rgba(100,116,139,0.4)',
             }}
           >
             {f.label}
@@ -455,7 +455,7 @@ function MyCommitmentsCard({ entries }) {
         <button
           onClick={() => navigate(`/module/${latest.moduleId || 'leading-self'}`)}
           className="text-xs font-medium transition-opacity hover:opacity-80"
-          style={{ color: '#FFD559' }}
+          style={{ color: '#F59E0B' }}
         >
           Review →
         </button>
@@ -468,9 +468,9 @@ function MyCommitmentsCard({ entries }) {
           <div
             key={c.quadrantId}
             className="rounded-lg p-3"
-            style={{ background: 'rgba(37,53,69,0.5)', borderLeft: '3px solid #FFD559' }}
+            style={{ background: 'rgba(30,41,59,0.5)', borderLeft: '3px solid #F59E0B' }}
           >
-            <p className="text-xs font-semibold uppercase tracking-widest mb-1" style={{ color: '#4AB3A0' }}>
+            <p className="text-xs font-semibold uppercase tracking-widest mb-1" style={{ color: '#10B981' }}>
               {c.pdca} · {c.habit}
             </p>
             {c.items.map(item => (
@@ -496,7 +496,7 @@ function InsightsTab({ latestAssessment, entries, progress, assessmentHistory })
         insights.push({
           type: 'strength',
           icon: 'trending-up',
-          color: '#4AB3A0',
+          color: '#10B981',
           title: 'Leadership Strengths',
           message: `Strong performance in ${strong.length} pillar${strong.length > 1 ? 's' : ''}`,
           habits: strong.map(p => p.name),
@@ -535,7 +535,7 @@ function InsightsTab({ latestAssessment, entries, progress, assessmentHistory })
       insights.push({
         type: 'progress',
         icon: 'award',
-        color: '#FFD559',
+        color: '#F59E0B',
         title: 'Learning Journey',
         message: `${completedModules} module${completedModules > 1 ? 's' : ''} completed`,
         completed: completedModules
@@ -584,7 +584,7 @@ function InsightsTab({ latestAssessment, entries, progress, assessmentHistory })
           <div className="space-y-4">
             {insights.map((insight, i) => (
               <div key={i} className="flex items-start gap-4 p-4 bg-gi-slate/30 rounded-lg">
-                <span className="mt-0.5" style={{ color: insight.color || '#FFD559' }}>
+                <span className="mt-0.5" style={{ color: insight.color || '#F59E0B' }}>
                   <Glyph name={insight.icon} size={22} />
                 </span>
                 <div className="flex-1">
@@ -692,10 +692,10 @@ export default function LearningDashboard() {
               onClick={() => setActiveTab(tab.id)}
               className="flex-1 py-3 text-sm font-medium transition-all relative flex-shrink-0 flex flex-col items-center gap-1"
               style={{
-                color: activeTab === tab.id ? '#FFD559' : '#8BA0B2',
+                color: activeTab === tab.id ? '#F59E0B' : '#94A3B8',
                 borderBottom: activeTab === tab.id
-                  ? '2px solid #FFD559'
-                  : '2px solid rgba(74,100,120,0.3)',
+                  ? '2px solid #F59E0B'
+                  : '2px solid rgba(100,116,139,0.3)',
                 minWidth: '70px',
               }}
             >
@@ -730,8 +730,8 @@ export default function LearningDashboard() {
                   <div
                     onClick={e => e.stopPropagation()}
                     style={{
-                      background: '#1C2B3A',
-                      border: '1px solid rgba(255,213,89,0.15)',
+                      background: '#0F172A',
+                      border: '1px solid rgba(245,158,11,0.15)',
                       borderRadius: 12,
                       width: '100%',
                       maxWidth: 640,

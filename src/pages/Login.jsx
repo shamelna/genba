@@ -65,6 +65,26 @@ export default function Login() {
             Admin Access
           </a>
         </div>
+
+        <a
+          href="https://kaizensolves.com"
+          target="_blank"
+          rel="noopener"
+          className="block text-center mt-8"
+        >
+          <span className="block text-xs mb-2" style={{ color: '#94A3B8' }}>
+            Brought to you by
+          </span>
+          <img
+            src="/ks-lockup-light.svg"
+            alt="Kaizen Solves"
+            className="mx-auto"
+            style={{ height: '24px', width: 'auto' }}
+          />
+          <span className="block text-xs mt-2" style={{ color: '#94A3B8' }}>
+            kaizensolves.com
+          </span>
+        </a>
       </div>
     </div>
   );

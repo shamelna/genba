@@ -1,0 +1,4 @@
+gap 8.00-9.14 (1.14s) after ' right'
+gap 12.22-13.08 (0.86s) after ' thing'
+gap 22.42-22.96 (0.54s) after ' believe'
+gap 27.60-28.66 (1.06s) after ' about'

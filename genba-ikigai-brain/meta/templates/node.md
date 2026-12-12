@@ -13,5 +13,7 @@ One paragraph: what this is and why it matters.
 
 Facts, steps or rules go here (tables and short lists are fine).
 
+Read in full: [[SOURCE-ID-s04-section-slug#^p0412]] (delete this line if the brain has no full text)
+
 ## Connects to
 - This **verb** [[target-node]]

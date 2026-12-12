@@ -1,0 +1,349 @@
+# Source: OneDrive Foundation\Case Study 2.0\Biotech\Genba Ikigai - Biotech Case Study 3  Leading through Problem-Solving.docx
+# Extracted text digest (original stays in OneDrive)
+
+GENBA IKIGAI – LEADING TO SERVE
+CASE STUDY: ME, MY GENBA IKIGAI PDCA, AND MY REFLECTIVE INNER VOICE
+Global Biotech Manufacturing Series – Case Study 3
+Leading through Problem-Solving: Improving Flow, Problem-Solving Coach, Knowing the Numbers, Facts and Foxes
+Based on Genba Ikigai – Leading to Serve and the Kaizen Academy 16 Habits learning programme
+INTRODUCTION
+Ten weeks have passed since the Genba walk at Site Beta described in Case Study 2.
+The Launch Recovery Team is becoming a tribe. The morning stand-up is shorter and livelier. Members from both sites stand together. The team writes its own board by hand. Two Site Beta team leaders have reached grade 5 on the critical transfer-line connection and are now teaching others. People are thanked by name. The near miss on the night shift led to a new hose-handling standard written by the operators themselves.
+But the NVX-214 launch is not yet secure. Two more PPQ batches are needed, and the next phase of the recovery has exposed a different kind of problem. PPQ batch 5 has a lower than expected purification yield. The time from the end of manufacture to batch release is far longer than planned. The deviation backlog has stopped falling. The recovery plan has grown to 27 actions. Everyone is busy, and the leaders have started to solve problems themselves—quickly, energetically and, often, on the basis of opinion.
+You have completed Sections One, Two and Three of the Genba Ikigai – Leading to Serve 16 Habits programme. In Case Study 1 you examined how you lead yourself. In Case Study 2 you examined how you lead your tribe. In this case study, you examine how you lead through problem-solving. You will use four habits as a PDCA cycle:
+Habit 9: Improving Flow
+Habit 10: Being a Problem-Solving Coach
+Habit 11: Knowing the Numbers
+Habit 12: Focusing on Facts and Foxes
+The technical details of chromatography, testing and batch release are not the focus. Technical experts will solve those problems—if leaders create the conditions for them to do so. The focus is on you: how your behaviour creates or removes waste, whether you coach or fix, whether you know the numbers, and whether you decide on facts or on opinions.
+HOW TO USE THIS CASE STUDY
+As in Case Studies 1 and 2, you may take the role of any one of the following stakeholders:
+Head of Global Biotech Manufacturing, Global Healthcare Operations
+Site Director, Sending Site (Site Alpha – experienced drug-substance site)
+Site Director, Receiving Site (Site Beta – newly expanded biotech site)
+Franchise Operations Director (commercial franchise responsible for the launch and supply to markets)
+Site Quality Director, Receiving Site
+You may keep the same role you used in the earlier case studies, to follow your own development, or choose a different role to see problem-solving from another seat.
+The case study can be used individually, in pairs or as a cross-functional group. General questions apply to every role. Where you see "Role lens", answer the questions for your chosen role—and read the others.
+Before you begin, look back at your Personal PDCA Action Plans from Case Studies 1 and 2. Which commitments have become habits? Which have faded? The Genba Sensei will ask.
+LEADING THROUGH PROBLEM-SOLVING: THE CHALLENGES THAT TEST EACH HABIT
+The table below shows how the four Leading through Problem-Solving habits are tested in this case study. Read it before you begin, and return to it at the end.
+THE BUSINESS SITUATION TEN WEEKS LATER
+What has improved
+No single-use bag leaks have occurred for nine weeks since the new connection method was introduced.
+Two Site Beta team leaders are now grade 5 on the connection step and teach it on every shift.
+Sick leave has started to fall. Overtime is down by a third.
+The stand-up now takes fifteen minutes and begins with safety and people.
+What is not working
+PPQ batch 5 met specifications, but the purification yield was 18% below the Site Alpha average. If this continues, Site Beta cannot supply the planned launch volumes.
+The planned time from end of manufacture to batch release is 30 days. The actual time for the last three batches was 52, 58 and 61 days.
+The deviation backlog, which had been falling, has stopped falling. New deviations are being opened almost as fast as old ones are closed.
+QA batch record reviewers are working evenings and weekends. Two QC analysts are on sick leave.
+The recovery plan has grown from 9 to 27 actions. Eleven are overdue.
+What leaders are doing
+Under pressure to recover, each senior stakeholder has started to act:
+The Head of Global Biotech Manufacturing has formed a global "tiger team" of four purification experts from other sites to "fix the yield problem in two weeks". The tiger team reports directly to the Head of Global. The Launch Recovery Team was informed by email.
+The Site Alpha Director has sent her most experienced purification scientist to Site Beta. He has rerun the chromatography step himself, adjusted several parameters and told the Site Beta team: "Leave it with me."
+The Site Beta Director is personally chasing overdue actions every evening by phone and email.
+The Franchise Operations Director has changed the demand forecast three times in six weeks, following requests from country teams, and has asked whether batch 5 could be "accelerated through release".
+The Site Quality Director has asked for a weekly report on every open deviation, which takes one QA specialist a full day to prepare.
+Everyone is working hard. Nobody is working on the same problem.
+THE PROBLEM-SOLVING REVIEW
+A special problem-solving review is held in the Obeya room at Site Beta, with some participants joining by video. All five senior stakeholders attend, along with the Launch Recovery Team leaders and the tiger team.
+The review opens with the yield problem. Three explanations are offered.
+The tiger team lead says: "In our experience, this is a resin issue. The new chromatography resin lot is behaving differently. We have seen this at other sites."
+The Site Alpha purification scientist says: "It is the operating parameters. I have adjusted the flow rate and the load. The next run will be better. Trust me—I have run this step for six years."
+A Site Beta shift team leader says, hesitantly: "We think it may be the buffer preparation. On two batches, the buffer was prepared early and held overnight because the preparation room was booked. We wrote it on the A3 on the board, but nobody came to look."
+The Head of Global Biotech Manufacturing asks: "Which one is it?" Nobody can answer with data. The discussion becomes an argument between experienced people. The shift team leader stops speaking.
+The review then turns to batch release. The Franchise Operations Director asks why batch release takes almost two months. The Site Quality Director says: "My reviewers are overwhelmed." The Site Beta Director says: "Production sends the records on time." The QA reviewers say, privately, that batch records arrive incomplete, with an average of more than 40 corrections needed per record. Nobody in the room knows the actual number, or how long each record waits before review begins.
+The Franchise Operations Director then asks whether batch 5 could be released to the first-wave markets while one investigation remains open, "based on the experience of the team that the product is fine". Several people nod. The Site Quality Director is silent for a long moment.
+At the end of the review, four new actions are added to the recovery plan. It now has 31 actions.
+WHAT THE NUMBERS SAY
+After the review, the production manager at Site Beta and a QA specialist spend two hours at the board with a marker pen, collecting what they can find about the last three batches. They put the data together by hand.
+They also sort the 64 deviations opened in the last ten weeks by cause, in a simple Pareto.
+Nearly six out of ten deviations are documentation errors in two process steps. Both are the same steps the shift team leader raised. Both feed the corrections in the batch records. The batch record corrections create most of the waiting time before release. The hold-time deviations are linked to buffer preparation timing.
+The numbers point to one fox. Nobody had seen it, because nobody had the numbers in one place.
+A NOTE ON THE A3
+The same evening, the production manager finds a handwritten note on the A3 board by the buffer preparation room. It was written by an operator on the night shift nine days earlier.
+"Buffer prep record has 14 pages and three places where we write the same weight. The template was copied from Site Alpha but our balances print differently. We make mistakes when we copy the numbers across. We also prepare buffers early when the room is booked for the next day and then they wait. Maybe this is why QA sends so many records back? Happy to show anyone."
+Nobody from the tiger team, the Site Alpha scientist or the senior stakeholders had read the A3 board.
+YOUR ROLE
+You are one of the stakeholders in the problem-solving review. Choose your role now:
+My chosen role: _________________________________________________
+Which commitments from Case Studies 1 and 2 have become habits for you, and which have faded?
+Before continuing, pause and write a short description of what you believe happened.
+What did you see as the main problem in how the problems were being solved?
+What did the numbers and the note on the A3 tell you that the review did not?
+What did you do, or ask for, that may have added to the waste?
+Now return to your Genba Sensei: your reflective inner voice.
+THE GENBA SENSEI
+In Case Study 1 the Genba Sensei asked how you lead yourself. In Case Study 2 it asked how you lead your tribe. Now it asks how you lead through problem-solving.
+The Genba Sensei knows that the first cause to investigate when something goes wrong is not what others did, but what you did, said or failed to do. It knows that most problems should be solved by the people closest to the work, and that a leader who solves every problem becomes the weak link in the chain. It knows that the two wheels—business progress and people progress—are fixed together by one axle, and that leaders are responsible for keeping both turning. It does not accept opinions where facts are available.
+In this case, the Genba Sensei will guide you through a PDCA loop for leading through problem-solving:
+Habit 9: Improving Flow – Plan: See the Mura, Muri and Muda in the value stream and in your own behaviour.
+Habit 10: Being a Problem-Solving Coach – Do: Develop others into independent problem solvers.
+Habit 11: Knowing the Numbers – Check: Know what really happened, in human time, at the Genba.
+Habit 12: Focusing on Facts and Foxes – Act: Decide on facts and policy, and chase one fox at a time.
+PART ONE: IMPROVING FLOW – PLAN
+"From process order to delivery, from employee onboarding to outplacement."
+Improving flow means a continuous drive to eliminate the ineffective use of all resources and behaviours. Most leaders know the seven wastes of the process—Muda. Fewer recognise that much process waste can be traced back to behaviour, and that two other forms of waste are largely created by management: Mura, unevenness, and Muri, overburden. The waste of people's underused skills and ideas is also a leadership responsibility.
+In PDCA, improving flow belongs to Plan. Before deciding what to fix, you must see where the flow is broken—at the scene of the crime—and what part your own behaviour plays in breaking it.
+You leave the Obeya room. Your Genba Sensei speaks.
+GENBA SENSEI: Batches take almost two months from the end of manufacture to release. Where does the batch spend most of that time: being worked on, or waiting?
+YOU: Mostly waiting. Waiting to be reviewed, waiting for corrections, waiting for results.
+GENBA SENSEI: Good. Now look at the leaders. The forecast has changed three times. A weekly deviation report takes a full day. A tiger team has been added. Actions are chased every evening. Which of these creates Mura—unevenness—for the people doing the work?
+YOU: 
+GENBA SENSEI: The QA reviewers work evenings and weekends. Two QC analysts are on sick leave. Is this Muri? Who created it?
+YOU: 
+GENBA SENSEI: A night-shift operator saw the problem nine days ago and wrote it on the A3. What kind of waste is it when a member's idea waits nine days for a leader to read it?
+YOU: 
+Role lens: Improving flow
+Head of Global Biotech Manufacturing
+GENBA SENSEI: Your tiger team, your reports to the leadership team and your requests for updates—how much unevenness do they create for the tribe? Am I irregular and erratic in my requests? What could you level?
+YOU: 
+Site Director, Site Alpha (sending site)
+GENBA SENSEI: The batch record template was copied from your site without adapting it to Site Beta's equipment. What waste did the transfer package create that your site never saw?
+YOU: 
+Site Director, Site Beta (receiving site)
+GENBA SENSEI: You chase overdue actions every evening. Does that improve flow, or add another interruption to people who are already overburdened? What would you see if you walked the batch record from the production floor to release?
+YOU: 
+Franchise Operations Director
+GENBA SENSEI: Three forecast changes in six weeks. What does each change do to planning, preparation, the buffer room booking and the people on the shift? What Mura does the franchise create, and what could it smooth?
+YOU: 
+Site Quality Director, Site Beta
+GENBA SENSEI: Your weekly deviation report takes a QA specialist a full day. Does it help close deviations, or take capacity away from closing them? Where in the review process does work wait?
+YOU: 
+Reflective questions: Improving flow
+1. If I followed one batch, one order or one piece of work in my area from start to finish, where would it wait, and for how long?
+2. What Mura—unevenness—do I create through last-minute requests, changing priorities, report deadlines or my own moods and behaviour?
+3. Who in my team is overburdened (Muri) right now? What have I done to add to it or reduce it?
+4. Whose skills and ideas are going unused in my area? How long do ideas wait before a leader responds?
+5. Where have I seen waste in others' work but not in my own?
+Improving flow commitment
+The one source of Mura or Muri I will remove from my own behaviour is:
+PART TWO: BEING A PROBLEM-SOLVING COACH – DO
+"Treat problems as opportunities to coach and develop others into becoming independent problem solvers."
+A leader's role is not to solve every problem, but to create an environment in which others become more self-reliant and engaged in solving problems themselves. When a leader takes the monkey off the shoulder of the person facing the problem, the problem may be solved—but the team learns only that next time, the boss will solve it. Feed them for a day, and tomorrow they will be hungry; teach them to fish, and they will never go hungry again.
+In PDCA, coaching belongs to Do. Remember the Two-Wheel Concept: the business progress wheel and the people progress wheel are fixed to the same axle. Every problem solved should turn both wheels—improving results and developing people. This happens through the leader's Daily Management Process and the Minimum Job Role of line leaders: going to the Genba, asking questions, supporting structured problem-solving and escalating through the right levels of QRQC.
+The Genba Sensei continues.
+GENBA SENSEI: A purification expert has rerun the step himself and said, "Leave it with me." Suppose he is right and the yield improves. What will the Site Beta team have learned?
+YOU: That the experts from Site Alpha will solve their problems for them.
+GENBA SENSEI: And when he goes home?
+YOU: 
+GENBA SENSEI: A tiger team has been formed outside the tribe. What does that tell the Launch Recovery Team about whether their leaders trust them to solve problems?
+YOU: 
+GENBA SENSEI: The shift team leader offered a hypothesis about buffer preparation and then stopped speaking. What did the review teach her about raising problems in front of senior people?
+YOU: 
+Role lens: Problem-solving coach
+Head of Global Biotech Manufacturing
+GENBA SENSEI: You formed the tiger team to show the leadership team you were taking action. Was it for the problem, or for your credibility? How could the experts coach the tribe instead of replacing it?
+YOU: 
+Site Director, Site Alpha (sending site)
+GENBA SENSEI: Your scientist is highly skilled. What would it look like for him to become a problem-solving coach—asking questions, working alongside the Site Beta team on the A3, and leaving behind people who can solve the next problem?
+YOU: 
+Site Director, Site Beta (receiving site)
+GENBA SENSEI: Chasing actions is not coaching. What questions could you ask your team leaders at the board that would help them own and solve their problems—without taking the monkey onto your own shoulder?
+YOU: 
+Franchise Operations Director
+GENBA SENSEI: Your supply planner sees the forecast changes first. How could you coach your own team, and the country teams, to solve demand problems at the source rather than passing them to manufacturing?
+YOU: 
+Site Quality Director, Site Beta
+GENBA SENSEI: Your reviewers find more than 40 corrections per batch record and send them back. Is Quality finding problems, or helping production solve them? What would it mean for Quality to coach at the source?
+YOU: 
+Reflective questions: Problem-solving coach
+1. Think of the last problem brought to me. Did I act as a fixer or a coach? What did the person learn?
+2. Which problems should be solved at the first level (QRQC1), which escalated to QRQC2 or QRQC3, and which belong to senior leadership? Where are problems escalating because people have not been developed to solve them?
+3. Write three coaching questions I will ask the next time someone brings me a problem, instead of giving the answer.
+Question 1: ______________________________________________________
+Question 2: ______________________________________________________
+Question 3: ______________________________________________________
+4. How am I turning the people progress wheel alongside the business progress wheel? Where have I disengaged the clutch?
+5. How will I make sure members can fall "softly" when they try and make small mistakes while learning to solve problems?
+Problem-solving coach commitment
+The next problem I will coach rather than fix, and the person I will coach, is:
+PART THREE: KNOWING THE NUMBERS – CHECK
+"Transparency through numbers."
+Knowing the numbers means that you know, in human time, what happened in your area yesterday, last week and this month—and what should happen today. The numbers are recorded at the Genba, by the people who do the work, with a marker pen on a board. When people create their own numbers, they understand them, discuss them and act on them. When numbers live only in computer systems and reports, leaders answer questions with "I think it was about…" or "I will ask someone to print it."
+In PDCA, knowing the numbers belongs to Check. You cannot check whether your plan and your actions are working unless you know the numbers.
+The Genba Sensei asks you to check what you know.
+GENBA SENSEI: Before the production manager spent two hours at the board, did anyone in the review know how long a batch record waits before QA review begins?
+YOU: 
+GENBA SENSEI: The Pareto shows that nearly six out of ten deviations are documentation errors in two steps. How long has this information existed in the quality system, unseen?
+YOU: 
+GENBA SENSEI: When you last asked for numbers, did you ask for a report prepared for you, or for the numbers the members use every day to manage their work?
+YOU: 
+Role lens: Knowing the numbers
+Head of Global Biotech Manufacturing
+GENBA SENSEI: What numbers do you track for this launch? Do they measure activity—actions completed, meetings held—or flow: days to release, right-first-time records, yield? Could you answer the Genba questions yourself?
+YOU: 
+Site Director, Site Alpha (sending site)
+GENBA SENSEI: What is your own site's batch release time and corrections per record? If you do not know, what does that say about the standard you have transferred?
+YOU: 
+Site Director, Site Beta (receiving site)
+GENBA SENSEI: How could your teams record, every day at the board, the numbers that matter for flow—records submitted, corrections, waiting days, yield—so that they own them rather than report them?
+YOU: 
+Franchise Operations Director
+GENBA SENSEI: How accurate was the demand forecast over the last six weeks? Do you know the number—and what the changes cost the site?
+YOU: 
+Site Quality Director, Site Beta
+GENBA SENSEI: Your weekly report lists every open deviation. Does it show the Pareto, the trend and the waiting time? Could Quality's numbers be written on the same board as production's?
+YOU: 
+Reflective questions: Knowing the numbers
+1. Without looking at a computer, what were the key numbers in my area yesterday, last week and last month? Which can I answer, and which can I not?
+2. Which numbers do I measure that describe activity, and which describe flow, quality and results?
+3. Who creates the numbers I use—the people doing the work, or someone preparing a report for me?
+4. What five to eight daily metrics would give me, and my team, a clear picture of flow in my area within three minutes at the board?
+5. When I read a number I do not like, do I go to the Genba to understand it, or do I ask for another report?
+Knowing the numbers commitment
+The daily numbers I will ask my team to record at the board, and review with me, are:
+______________________________________________________________
+______________________________________________________________
+______________________________________________________________
+PART FOUR: FOCUSING ON FACTS AND FOXES – ACT
+"Leaders cannot have opinions."
+As a leader, you are not entitled to make business decisions based on opinions. Decisions should follow organisational policy first; where no policy exists, they should be based on facts. Opinions have value in understanding people and situations, but not as a basis for decisions. When opinions compete in management meetings—each director advocating for their own function—the Macbeth syndrome takes over: leaders listen to persuasive voices and are led to ruin.
+Focusing on the fox means using facts and Pareto to find the root cause with the greatest influence, working on it with the team until it is resolved, and only then moving to the next. There will always be rabbits. Treat too many rabbits as foxes and you will be exhausted and catch nothing.
+In PDCA, facts and foxes belong to Act. Once you have checked the numbers, you decide what to standardise, what to stop and what to pursue next—on the basis of facts.
+The Genba Sensei asks the final difficult questions.
+GENBA SENSEI: Three experienced people offered three explanations for the yield problem. Which of them offered facts?
+YOU: 
+GENBA SENSEI: The franchise asked whether batch 5 could be released while an investigation is open, based on "the experience of the team". What does your organisation's policy say? What would it teach everyone if policy were set aside because experienced people felt confident?
+YOU: 
+GENBA SENSEI: The recovery plan now has 31 actions. The Pareto points to one fox. What will you do with the other 30 rabbits?
+YOU: 
+GENBA SENSEI: What did it cost the tribe that the facts took ten weeks and a marker pen to appear, while the opinions arrived in minutes?
+YOU: 
+Role lens: Facts and foxes
+Head of Global Biotech Manufacturing
+GENBA SENSEI: You asked, "Which one is it?" and nobody could answer with data. Next time, what will you ask for before the discussion begins? How will you decide what the tribe stops doing, so that it can focus on the fox?
+YOU: 
+Site Director, Site Alpha (sending site)
+GENBA SENSEI: Your scientist said, "Trust me." What would it take for your site to bring data rather than experience to the problem—and to welcome the possibility that Site Beta's operators are right?
+YOU: 
+Site Director, Site Beta (receiving site)
+GENBA SENSEI: The fox is in your buffer preparation and chromatography records. How will you and your team work on it together, with facts, until it is solved—and resist the rabbits?
+YOU: 
+Franchise Operations Director
+GENBA SENSEI: Your market allocation decisions depend on supply. Are they based on facts about release times and yield, or on hope? What would a fact-based conversation with country teams look like?
+YOU: 
+Site Quality Director, Site Beta
+GENBA SENSEI: You were silent when the room nodded. Policy and patient safety are your responsibility. How will you speak with facts and respect, so that the right decision is made and trust is kept?
+YOU: 
+Reflective questions: Facts and foxes
+1. Where have I recently made, or supported, a decision based on opinion or experience when facts or policy were available?
+2. What is the fox in my area right now? What does the Pareto show?
+3. Which rabbits am I chasing that should wait? Which actions will I pause or stop, so that my team can focus?
+4. How do I behave when a meeting becomes a contest of opinions between senior people? What will I do differently to bring the discussion back to facts?
+5. Once the fox is caught, how will we standardise the solution so that the problem does not return?
+Facts and foxes commitment
+The fox my team and I will chase until it is solved is:
+The rabbits I will consciously leave for later are:
+RE-DESIGNING THE PROBLEM-SOLVING REVIEW
+The purpose of the next review is not to hear more opinions from more experienced people. It is to see the flow, bring the facts, coach the people who will solve the problem and focus on one fox.
+Use the four habits to redesign the review.
+1. Plan with Improving Flow
+Start at the Genba. Walk one batch record from the production floor to release, with the people who handle it. Mark where it waits. List the Mura, Muri and Muda the group sees—including requests and behaviours from leaders.
+2. Do with Being a Problem-Solving Coach
+Give ownership of the fox to the Launch Recovery Team, supported by one A3 kept up to date at the board. Invite the tiger team experts and the Site Alpha scientist to work within the tribe as coaches. Senior stakeholders ask questions; they do not give answers. Agree which problems are solved at QRQC1, which at QRQC2 and which at QRQC3.
+3. Check with Knowing the Numbers
+Begin every review with the numbers recorded by the team at the board: days to release, waiting days, corrections per record, deviations by category, yield. No one presents an opinion until the group has read the numbers.
+4. Act with Facts and Foxes
+Agree the fox: documentation errors in buffer preparation and chromatography records, and buffer preparation timing. Agree which of the 31 actions will be paused. Follow policy on batch release without exception. Agree how the solution will be standardised across both sites once it is proven.
+PRACTICAL NEXT-REVIEW AGENDA
+Use or adapt the following 90-minute agenda.
+1. Reconfirm the shared purpose: reliable release of safe, compliant NVX-214 batches, in time for patients, through a process the tribe can run and improve.
+2. Genba walk (30 minutes): follow the batch record from buffer preparation to QA review, led by the operator who wrote the A3 note and a QA reviewer.
+3. Read the numbers at the board (10 minutes): release time, waiting time, corrections, deviation Pareto, yield trend.
+4. Name the fox (10 minutes): which root cause has the greatest effect? Agree it on the basis of the Pareto.
+5. Coach the A3 (20 minutes): the team presents its current understanding. Leaders ask only questions. The experts contribute as coaches.
+6. Clear the rabbits (10 minutes): agree which recovery actions are paused, stopped or combined.
+7. Level the demand on the tribe (5 minutes): agree how reports, requests and forecast changes will be reduced and timed.
+8. Confirm owners, dates, the evidence of success and the date of the next review. Record them on the board, not in a laptop.
+9. End with a two-minute leadership check: Did I coach or fix today? Did I bring facts or opinions?
+LEADERSHIP WASTE SELF-CHECK
+Use this table to check the waste your own behaviour may be creating. Answer honestly, and ask one member of your team to answer it about you.
+FIXER OR COACH?
+FOX AND RABBITS WORKSHEET
+ROLE-TO-ROLE AGREEMENTS
+Complete the table for your chosen role. If you are working in a group, share your answers with the people who took the other roles and agree one commitment with each that will help the tribe solve problems.
+YOUR PERSONAL PDCA ACTION PLAN
+PLAN — IMPROVING FLOW
+Where is the flow broken in my area, and what Mura or Muri does my own behaviour create?
+DO — BEING A PROBLEM-SOLVING COACH
+Which problems will I coach rather than fix, and whom will I develop into an independent problem solver?
+CHECK — KNOWING THE NUMBERS
+Which numbers will my team and I record and review daily, at the Genba, to check whether our actions are working?
+ACT — FOCUSING ON FACTS AND FOXES
+What is our fox, which rabbits will we leave for later, and how will I make sure decisions follow facts and policy?
+FINAL REFLECTION: FOUR KEY LEARNING POINTS
+Write at least four Key Learning Points from this case study. Make them specific to your own practice of leading through problem-solving—not general statements about what other people should do.
+Key Learning Point 1:
+Key Learning Point 2:
+Key Learning Point 3:
+Key Learning Point 4:
+Optional additional learning point:
+NOTES FOR FACILITATORS AND LINE MANAGERS
+When this case study is used as part of an Integrated Employee Development Plan (IEDP), the participant's line manager or facilitator can use the following prompts in a follow-up conversation:
+Which commitments from Case Studies 1 and 2 have become habits, and what helped them stick?
+Walk me through one piece of work in your area from start to finish. Where does it wait?
+Show me your Leadership Waste Self-Check. What did your team member say about you?
+Tell me about the last problem you coached rather than fixed. What did the person learn?
+Without a computer: what were your key numbers yesterday and last week?
+What is your fox, and which rabbits have you left for later?
+Which one commitment from your Personal PDCA Action Plan will we review together in four weeks, and what evidence will show that it has happened?
+CLOSING THOUGHT
+The NVX-214 recovery will not be won by the most experienced person in the room, the most senior leader or the largest action plan. It will be won by a tribe that sees the flow, knows the numbers, focuses on the fox and learns to solve its own problems—with leaders who coach rather than fix.
+Improving flow helps you see the waste in the value stream and in your own behaviour. Being a problem-solving coach turns both wheels—business progress and people progress—at the same time. Knowing the numbers lets you check, in human time, what is really happening. Focusing on facts and foxes protects decisions from opinion and keeps the tribe's energy on the problem that matters most.
+To solve problems in the company, we must provide our members with the tools. However, for them to use these tools effectively, we must first create an environment in which they want to use them.
+Run this loop again with the next problem that arrives on your desk:
+Improve Flow → Coach → Know the Numbers → Facts and Foxes → Improve Flow
+This is not a one-time exercise. It is your Genba Ikigai PDCA reflective inner voice in practice—now serving the problem-solvers you are developing.
+In the final case study in this series, the same stakeholders move from leading through problem-solving to leading culture change.
+Habit and PDCA stage | What the habit asks of a leader | Challenges in this case that test it
+Habit 9: Improving Flow – Plan | See the Mura, Muri and Muda in the value stream—including the waste your own behaviour creates—before deciding what to improve | Last-minute report requests and forecast changes from senior leaders (Mura); QA reviewers and analysts overburdened (Muri); batches waiting for review and release (Muda); underused ideas of members; leaders seeing waste in others but not in themselves
+Habit 10: Being a Problem-Solving Coach – Do | Treat problems as opportunities to coach and develop others into independent problem solvers; keep the monkey on the right shoulder | Experts flown in to fix the yield problem while the site team watches; a global "tiger team" that bypasses the tribe; leaders who solve problems to show value; A3s kept in laptops; QRQC escalations rising because nobody at the first level feels able to solve problems
+Habit 11: Knowing the Numbers – Check | Know, in human time, what happened yesterday, last week and this month, where it happened—recorded by the people who do the work | Nobody can say how long batch record review takes; data held in systems, not at the Genba; "I think it was about…" answers; reports prepared for leaders instead of numbers owned by members; metrics that measure activity, not flow
+Habit 12: Focusing on Facts and Foxes – Act | Decide on facts and policy, not opinions; use Pareto to find the fox and chase one fox at a time | Three competing opinions about the yield problem (the Macbeth meeting); pressure to release a borderline batch on "experience"; 27 recovery actions chased at once; new rabbits added every week; decisions on market allocation made on hope
+Measure | Batch 3 | Batch 4 | Batch 5
+Days from end of manufacture to batch record submitted to QA | 6 | 9 | 8
+Days batch record waited before QA review started | 14 | 19 | 22
+Corrections needed per batch record | 38 | 44 | 47
+Days in QA review and correction loops | 21 | 20 | 22
+Days waiting for QC test results | 11 | 10 | 9
+Total days, end of manufacture to release | 52 | 58 | 61
+Deviation category | Number | Share of total
+Documentation errors in buffer preparation records | 22 | 34%
+Documentation errors in chromatography records | 15 | 23%
+Hold time exceeded | 9 | 14%
+Equipment and utilities | 8 | 13%
+Environmental monitoring | 6 | 9%
+Other | 4 | 6%
+Type of waste | Behavioural examples | Do I do this? Examples from my work
+Mura (unevenness) | Last-minute requests; changing priorities; erratic moods; report deadlines that disrupt planned work; forecast or plan changes | 
+Muri (overburden) | Too much work for too long; no time for development or problem-solving; ignoring signs that people are not coping | 
+Muda (process waste) | Reports nobody reads; meetings without decisions; waiting for my approval; rework caused by unclear requests | 
+Underused people | Ideas left unanswered; solving problems for others; experts replacing rather than coaching; not reading the A3 | 
+When a problem arrives, the fixer... | The problem-solving coach...
+Takes the monkey onto their own shoulder | Leaves the monkey with the person who owns the problem, and supports them
+Gives the answer | Asks questions that help the person find the root cause
+Goes to the meeting room | Goes to the Genba with the person
+Relies on experience and opinion | Asks for the facts and the numbers
+Solves the problem quickly, once | Develops a person who can solve the next problem
+Turns only the business progress wheel | Turns both wheels: business progress and people progress
+Becomes the weak link in the chain | Builds a tribe of independent problem solvers
+Item | My notes
+The problem we face | 
+What the Pareto shows (top causes and share) | 
+The fox (the cause with the greatest influence) | 
+Who owns the fox, and who coaches them | 
+The rabbits we will consciously leave for later | 
+How we will know the fox is caught (the number that will change) | 
+How we will standardise the solution | 
+Stakeholder | What the problem-solving effort needs from them | What I will offer them
+Head of Global Biotech Manufacturing |  | 
+Site Director, Site Alpha |  | 
+Site Director, Site Beta |  | 
+Franchise Operations Director |  | 
+Site Quality Director, Site Beta |  | 
+Tiger team and Site Alpha experts |  | 
+Operators, team leaders and QA reviewers at Site Beta |  | 

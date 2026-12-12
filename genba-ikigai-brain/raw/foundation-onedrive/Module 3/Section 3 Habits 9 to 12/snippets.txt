@@ -1,0 +1,23 @@
+# Source: OneDrive Foundation\Module 3\Section 3 Habits 9 to 12\snippets.txt
+# Extracted text digest (original stays in OneDrive)
+
+file 'h9_01_opening.mp4'
+file 'h9_02_spqdc.mp4'
+file 'h9_03_timwood_1.mp4'
+file 'h9_04_timwood_2.mp4'
+file 'h10_01_opening.mp4'
+file 'h10_02_coach_opportunity.mp4'
+file 'h10_03_two_wheels.mp4'
+file 'h10_04_toyota_ceo_quote.mp4'
+file 'h10_05_teach_to_fish.mp4'
+file 'h11_01_opening.mp4'
+file 'h11_02_whiteboard.mp4'
+file 'h11_03_sensei_quote.mp4'
+file 'h11_04_facts_not_opinion.mp4'
+file 'h11_05_investment_people.mp4'
+file 'h11_06_share_numbers.mp4'
+file 'h12_01_opening.mp4'
+file 'h12_02_macbeth.mp4'
+file 'h12_03_pareto.mp4'
+file 'h12_04_fox_rabbits.mp4'
+file 'h12_05_overload.mp4'

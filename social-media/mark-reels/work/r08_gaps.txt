@@ -1,0 +1,6 @@
+gap 2.08-2.42 (0.34s) after ' clear,'
+gap 2.90-3.36 (0.46s) after ' visual,'
+gap 14.40-16.34 (1.94s) after ' manager.'
+gap 21.98-22.46 (0.48s) after ' principle,'
+gap 25.68-26.16 (0.48s) after ' principle,'
+gap 43.26-43.62 (0.36s) after ' tomorrow,'

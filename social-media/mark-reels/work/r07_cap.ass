@@ -1,0 +1,37 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,TertiaryColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Cap,Trebuchet MS,64,&H00F8FAFC,&H000B9EF5,&H00F8FAFC,&H9612170F,-1,0,0,0,100,100,0,0,1,3,0,2,30,30,60,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:01.80,Cap,,0,0,0,,{\k66}we {\k72}celebrate {\k22}it {\k20}every
+Dialogue: 0,0:00:01.80,0:00:02.94,Cap,,0,0,0,,{\k36}day {\k44}because {\k20}every {\k14}day
+Dialogue: 0,0:00:02.94,0:00:03.90,Cap,,0,0,0,,{\k12}is {\k24}a {\k32}celebration {\k28}of
+Dialogue: 0,0:00:03.90,0:00:04.80,Cap,,0,0,0,,{\k24}work, {\k4}of {\k20}being {\k42}together,
+Dialogue: 0,0:00:04.92,0:00:05.92,Cap,,0,0,0,,{\k6}of {\k22}coming {\k48}together, {\k24}working
+Dialogue: 0,0:00:05.92,0:00:07.20,Cap,,0,0,0,,{\k72}together, {\k8}of {\k26}working {\k22}through
+Dialogue: 0,0:00:07.20,0:00:07.66,Cap,,0,0,0,,{\k46}problems.
+Dialogue: 0,0:00:08.04,0:00:08.64,Cap,,0,0,0,,{\k6}So {\k14}the {\k18}habit {\k22}of
+Dialogue: 0,0:00:08.64,0:00:10.24,Cap,,0,0,0,,{\k40}celebrating {\k28}is {\k50}extremely {\k42}important
+Dialogue: 0,0:00:10.24,0:00:11.78,Cap,,0,0,0,,{\k46}and {\k64}celebration {\k22}can {\k22}be
+Dialogue: 0,0:00:11.78,0:00:12.40,Cap,,0,0,0,,{\k20}a {\k10}pat {\k12}on {\k20}the
+Dialogue: 0,0:00:12.40,0:00:12.94,Cap,,0,0,0,,{\k24}back, {\k4}it {\k12}can {\k14}be
+Dialogue: 0,0:00:12.94,0:00:13.94,Cap,,0,0,0,,{\k32}a {\k56}handshake, {\k4}it {\k8}can
+Dialogue: 0,0:00:13.94,0:00:14.70,Cap,,0,0,0,,{\k12}be {\k14}a {\k30}coffee {\k20}or
+Dialogue: 0,0:00:14.70,0:00:15.50,Cap,,0,0,0,,{\k20}a {\k8}cake {\k18}or {\k34}a
+Dialogue: 0,0:00:15.50,0:00:16.34,Cap,,0,0,0,,{\k6}pizza {\k48}and {\k14}I {\k16}go
+Dialogue: 0,0:00:16.34,0:00:16.90,Cap,,0,0,0,,{\k20}into {\k14}a {\k8}lot {\k14}of
+Dialogue: 0,0:00:16.90,0:00:19.06,Cap,,0,0,0,,{\k22}detail {\k58}about {\k110}learning {\k26}to
+Dialogue: 0,0:00:19.06,0:00:20.76,Cap,,0,0,0,,{\k48}demonstrate {\k48}gratitude {\k32}in {\k42}practice.
+Dialogue: 0,0:00:21.22,0:00:23.42,Cap,,0,0,0,,{\k1}So {\k166}that's, {\k44}I {\k10}think
+Dialogue: 0,0:00:23.42,0:00:24.04,Cap,,0,0,0,,{\k8}that's {\k12}the {\k16}key {\k26}message
+Dialogue: 0,0:00:24.04,0:00:24.74,Cap,,0,0,0,,{\k24}that {\k22}I'd {\k12}like {\k12}to
+Dialogue: 0,0:00:24.74,0:00:26.06,Cap,,0,0,0,,{\k32}say {\k72}that {\k16}I'd {\k12}like
+Dialogue: 0,0:00:26.06,0:00:27.38,Cap,,0,0,0,,{\k24}to {\k26}take {\k38}away {\k44}from
+Dialogue: 0,0:00:27.38,0:00:29.55,Cap,,0,0,0,,{\k126}this {\k78}particular {\k13}habit.

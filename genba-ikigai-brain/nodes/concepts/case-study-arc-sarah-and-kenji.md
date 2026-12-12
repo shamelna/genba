@@ -3,7 +3,7 @@ type: concept
 title: Case study arc: Sarah and Kenji
 source: FOUNDATION_SPECIFICATIONS_v2.md Sarah and Kenji section; GENERIC_MODULE_TEMPLATE_v2.md Step 5
 status: current
-updated: 2026-10-03
+updated: 2026-11-03
 aliases: [Sarah, Kenji, case study, The Diagnosis, The Mirror]
 ---
 
@@ -27,5 +27,6 @@ App implementation: rendered by `CaseStudyModal` inside `ModulePage` (the live, 
 
 ## Connects to
 - This **is hosted in** [[companion-app]], [[teachable]]
+- This **is scripted in** [[sarah-kenji-scripts-doc]]
 - This **is restricted by** [[rule-no-sarah-kenji-in-presentations]]
 - This **is taught in** [[introduction-module]], [[module-1-leading-self]], [[module-2-leading-the-tribe]], [[module-3-leading-through-problem-solving]], [[module-4-leading-culture-change]]

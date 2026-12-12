@@ -1,0 +1,5 @@
+gap 9.52-10.02 (0.50s) after ' fail.'
+gap 12.50-13.02 (0.52s) after ' like.'
+gap 14.02-14.40 (0.38s) after ' that?'
+gap 36.44-37.12 (0.68s) after ' yourself.'
+gap 41.74-42.28 (0.54s) after ' program.'

@@ -24,7 +24,7 @@ function ModalShell({ onClose, children }) {
         style={{
           maxWidth: '680px',
           maxHeight: '92vh',
-          background: '#1C2B3A',
+          background: '#0F172A',
           borderRadius: '20px 20px 0 0',
           boxShadow: '0 -8px 40px rgba(0,0,0,0.6)',
           overflowY: 'auto',
@@ -40,7 +40,7 @@ function ModalHeader({ title, subtitle, onBack, onClose }) {
   return (
     <div
       className="flex items-center gap-3 px-5 py-4 flex-shrink-0"
-      style={{ borderBottom: '1px solid rgba(46,65,86,0.8)' }}
+      style={{ borderBottom: '1px solid rgba(30,41,59,0.8)' }}
     >
       {onBack && (
         <button
@@ -98,28 +98,28 @@ const ENTRY_TYPES = [
   {
     id: 'genba-moment',
     icon: '⬤',
-    iconColor: '#FFD559',
+    iconColor: '#F59E0B',
     label: 'Genba Ikigai Moment',
     description: 'Capture a real moment of leadership that connects to your Ikigai.',
   },
   {
     id: 'habit-insight',
     icon: '💡',
-    iconColor: '#4AB3A0',
+    iconColor: '#10B981',
     label: 'Habit Insight',
     description: 'Reflect deeply on one of the four Leading Self habits with guided prompts.',
   },
   {
     id: 'stop-and-think',
     icon: '◈',
-    iconColor: '#8BA0B2',
+    iconColor: '#94A3B8',
     label: 'Reflection — Stop and Think',
     description: 'Work through your weekly module prompts from the student workbook.',
   },
   {
     id: 'baseline',
     icon: '◎',
-    iconColor: '#A78BFA',
+    iconColor: '#8B5CF6',
     label: 'Baseline',
     description: 'Rate yourself now and track how far you\'ve come.',
   },
@@ -136,8 +136,8 @@ function TypePicker({ onSelect, onClose }) {
             onClick={() => onSelect(t.id)}
             className="text-left rounded-gi p-4 transition-all hover:opacity-90"
             style={{
-              background: '#253545',
-              border: '1px solid rgba(74,100,120,0.5)',
+              background: '#1E293B',
+              border: '1px solid rgba(100,116,139,0.5)',
             }}
           >
             <div className="flex items-center gap-3 mb-1">
@@ -263,8 +263,8 @@ function GenbaMomentForm({ onClose, onSaved }) {
                 className="flex items-center gap-3 px-4 py-2.5 rounded-gi text-left text-sm transition-all"
                 style={{
                   background: circles.includes(c.id) ? `${c.color}18` : 'transparent',
-                  border: `1px solid ${circles.includes(c.id) ? c.color : 'rgba(74,100,120,0.4)'}`,
-                  color: circles.includes(c.id) ? c.color : '#8BA0B2',
+                  border: `1px solid ${circles.includes(c.id) ? c.color : 'rgba(100,116,139,0.4)'}`,
+                  color: circles.includes(c.id) ? c.color : '#94A3B8',
                 }}
               >
                 <span
@@ -272,7 +272,7 @@ function GenbaMomentForm({ onClose, onSaved }) {
                   style={{
                     background: circles.includes(c.id) ? c.color : 'transparent',
                     border: `2px solid ${c.color}`,
-                    color: circles.includes(c.id) ? '#1C2B3A' : c.color,
+                    color: circles.includes(c.id) ? '#0F172A' : c.color,
                   }}
                 >
                   {circles.includes(c.id) ? '✓' : ''}
@@ -400,14 +400,14 @@ function StopAndThinkForm({ onClose, onSaved, initialModule }) {
                     onClick={() => setActivePart(part)}
                     className="flex items-center justify-between px-4 py-3 rounded-gi text-left text-sm transition-all"
                     style={{
-                      background: isSelected ? 'rgba(74,179,160,0.12)' : 'rgba(37,53,69,0.6)',
-                      border: `1px solid ${isSelected ? 'rgba(74,179,160,0.5)' : 'rgba(74,100,120,0.4)'}`,
-                      color: isSelected ? '#4AB3A0' : '#8BA0B2',
+                      background: isSelected ? 'rgba(16,185,129,0.12)' : 'rgba(30,41,59,0.6)',
+                      border: `1px solid ${isSelected ? 'rgba(16,185,129,0.5)' : 'rgba(100,116,139,0.4)'}`,
+                      color: isSelected ? '#10B981' : '#94A3B8',
                     }}
                   >
                     <span>{part}</span>
                     {partAnswered && (
-                      <span className="text-xs ml-2" style={{ color: '#4AB3A0' }}>✓</span>
+                      <span className="text-xs ml-2" style={{ color: '#10B981' }}>✓</span>
                     )}
                   </button>
                 );
@@ -421,9 +421,9 @@ function StopAndThinkForm({ onClose, onSaved, initialModule }) {
           <div className="flex flex-col gap-5">
             <div
               className="px-4 py-3 rounded-gi"
-              style={{ background: 'rgba(74,179,160,0.08)', border: '1px solid rgba(74,179,160,0.2)' }}
+              style={{ background: 'rgba(16,185,129,0.08)', border: '1px solid rgba(16,185,129,0.2)' }}
             >
-              <p className="text-xs" style={{ color: '#4AB3A0' }}>
+              <p className="text-xs" style={{ color: '#10B981' }}>
                 Answer one or more prompts below. You can skip any that don't resonate.
               </p>
             </div>
@@ -486,10 +486,10 @@ function StopAndThinkForm({ onClose, onSaved, initialModule }) {
 // ── Habit Insight Form ────────────────────────────────────────────────────────
 
 const HABIT_OPTIONS = [
-  { id: 'hansei',    label: 'Hansei (Self-Reflection)',            color: '#4AB3A0' },
-  { id: 'humility',  label: 'Humility & Gratitude (Stepping Back)', color: '#FFD559' },
+  { id: 'hansei',    label: 'Hansei (Self-Reflection)',            color: '#10B981' },
+  { id: 'humility',  label: 'Humility & Gratitude (Stepping Back)', color: '#F59E0B' },
   { id: 'integrity', label: 'Integrity (Keeping Commitments)',       color: '#60A5FA' },
-  { id: 'respect',   label: 'Respect & Mutual Trust (Seeing People)', color: '#F97316' },
+  { id: 'respect',   label: 'Respect & Mutual Trust (Seeing People)', color: '#F59E0B' },
 ];
 
 function HabitInsightForm({ onClose, onSaved, initialHabit }) {
@@ -558,9 +558,9 @@ function HabitInsightForm({ onClose, onSaved, initialHabit }) {
                 onClick={() => { setHabitId(h.id); setAnswers({}); setOptionalAnswer(''); }}
                 className="flex items-center gap-3 px-4 py-3 rounded-gi text-left text-sm transition-all"
                 style={{
-                  background: habitId === h.id ? `${h.color}15` : 'rgba(37,53,69,0.6)',
-                  border: `1px solid ${habitId === h.id ? h.color : 'rgba(74,100,120,0.4)'}`,
-                  color: habitId === h.id ? h.color : '#8BA0B2',
+                  background: habitId === h.id ? `${h.color}15` : 'rgba(30,41,59,0.6)',
+                  border: `1px solid ${habitId === h.id ? h.color : 'rgba(100,116,139,0.4)'}`,
+                  color: habitId === h.id ? h.color : '#94A3B8',
                 }}
               >
                 <span
@@ -568,7 +568,7 @@ function HabitInsightForm({ onClose, onSaved, initialHabit }) {
                   style={{
                     borderColor: h.color,
                     background: habitId === h.id ? h.color : 'transparent',
-                    color: habitId === h.id ? '#1C2B3A' : 'transparent',
+                    color: habitId === h.id ? '#0F172A' : 'transparent',
                   }}
                 >
                   {habitId === h.id ? '✓' : ''}
@@ -584,9 +584,9 @@ function HabitInsightForm({ onClose, onSaved, initialHabit }) {
             {/* Hint */}
             <div
               className="px-4 py-3 rounded-gi"
-              style={{ background: 'rgba(74,179,160,0.08)', border: '1px solid rgba(74,179,160,0.2)' }}
+              style={{ background: 'rgba(16,185,129,0.08)', border: '1px solid rgba(16,185,129,0.2)' }}
             >
-              <p className="text-xs" style={{ color: '#4AB3A0' }}>
+              <p className="text-xs" style={{ color: '#10B981' }}>
                 Answer one or more prompts. You can return to add more reflections anytime.
               </p>
             </div>
@@ -681,19 +681,19 @@ function BaselineSlider({ slider, value, onChange }) {
         </div>
         <span
           className="text-2xl font-light flex-shrink-0 ml-4 mt-1 w-8 text-right"
-          style={{ color: '#FFD559' }}
+          style={{ color: '#F59E0B' }}
         >
           {value}
         </span>
       </div>
       <div className="relative mt-3">
         {/* Track */}
-        <div className="relative h-1.5 rounded-full" style={{ background: 'rgba(74,100,120,0.4)' }}>
+        <div className="relative h-1.5 rounded-full" style={{ background: 'rgba(100,116,139,0.4)' }}>
           <div
             className="absolute left-0 top-0 h-full rounded-full transition-all duration-150"
             style={{
               width: `${pct}%`,
-              background: 'linear-gradient(90deg, #4A6478, #FFD559)',
+              background: '#F59E0B',
             }}
           />
         </div>
@@ -711,9 +711,9 @@ function BaselineSlider({ slider, value, onChange }) {
           className="absolute top-1/2 -translate-y-1/2 w-4 h-4 rounded-full border-2 pointer-events-none"
           style={{
             left: `calc(${pct}% - 8px)`,
-            background: '#FFD559',
-            borderColor: '#1C2B3A',
-            boxShadow: '0 1px 6px rgba(255,213,89,0.5)',
+            background: '#F59E0B',
+            borderColor: '#0F172A',
+            boxShadow: '0 1px 6px rgba(245,158,11,0.5)',
             marginTop: '-3px',
           }}
         />
@@ -765,9 +765,9 @@ function BaselineForm({ onClose, onSaved }) {
       <div className="flex flex-col gap-2 p-5 pb-8">
         <div
           className="px-4 py-3 rounded-gi mb-3"
-          style={{ background: 'rgba(167,139,250,0.08)', border: '1px solid rgba(167,139,250,0.2)' }}
+          style={{ background: 'rgba(139,92,246,0.08)', border: '1px solid rgba(139,92,246,0.2)' }}
         >
-          <p className="text-xs leading-relaxed" style={{ color: '#A78BFA' }}>
+          <p className="text-xs leading-relaxed" style={{ color: '#8B5CF6' }}>
             Rate yourself honestly — there are no right answers. This snapshot helps you see how much you grow.
           </p>
         </div>

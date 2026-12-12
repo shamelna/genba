@@ -1,7 +1,10 @@
 """Shared helpers for the second-brain scripts (stdlib only)."""
 import os, re
 
-SKIP_TOP = {"raw", "graph", ".git", ".obsidian", "node_modules"}   # not treated as nodes
+SKIP_TOP = {"raw", "text", "graph", "tools", ".git", ".obsidian", "node_modules"}   # not treated as nodes
+TEXT_DIR = "text"                     # full-text layer: text/<source-id>/<source-id>-sNN-<slug>.md
+ANCHOR = re.compile(r"[ \t]\^(p\d+)[ \t]*$", re.M)     # Obsidian block id at the end of a paragraph
+WIKI_FULL = re.compile(r"\[\[([^\]\|#]+)(?:#([^\]\|]*))?(?:\|[^\]]*)?\]\]")   # (target, anchor-or-heading)
 SKIP_FILES = {"README.md", "AGENT_INSTRUCTIONS.md", "00_MAP.md"}
 TYPE_DIRS = {
     "person": "nodes/people", "org": "nodes/orgs", "concept": "nodes/concepts",
@@ -18,15 +21,30 @@ def slugify(s):
     return re.sub(r"[\s_]+", "-", s)
 
 def parse_frontmatter(text):
-    m = re.match(r"^---\n(.*?)\n---\n", text, re.S)
-    fm = {}
+    """Minimal YAML-ish frontmatter reader (stdlib only). Scalars stay strings; 'key: [a, b]'
+    and block lists ('key:' then '  - a') become lists. Handles a BOM and CRLF files."""
+    text = text.lstrip("\ufeff").replace("\r\n", "\n")
+    m = re.match(r"^---\n(.*?)\n---[ \t]*(?:\n|\Z)", text, re.S)
+    fm, last = {}, None
     if m:
         for line in m.group(1).splitlines():
+            s = line.strip()
+            if last and s.startswith("- ") and line[:1] in (" ", "-"):
+                if not isinstance(fm.get(last), list): fm[last] = []
+                fm[last].append(s[2:].strip().strip("'\""))
+                continue
             if ":" in line and not line.startswith(" "):
                 k, v = line.split(":", 1)
-                fm[k.strip()] = v.split(" #")[0].strip()
+                k, v = k.strip(), v.split(" #")[0].strip()
+                if v.startswith("[") and v.endswith("]"):
+                    v = [x.strip().strip("'\"") for x in v[1:-1].split(",") if x.strip()]
+                fm[k], last = v, k
         text = text[m.end():]
     return fm, text
+
+def as_list(v):
+    if isinstance(v, list): return v
+    return [v] if v else []
 
 def strip_code(text):
     return FENCE.sub("", text)
@@ -53,6 +71,26 @@ def iter_nodes(root):
             if f.endswith(".md") and f not in SKIP_FILES:
                 p = os.path.normpath(os.path.join(rel, f))
                 yield p, os.path.splitext(f)[0]
+
+def iter_text(root):
+    """Yield (relpath, stem) for every markdown file in the full-text layer (text/)."""
+    base = os.path.join(root, TEXT_DIR)
+    if not os.path.isdir(base):
+        return
+    for dp, dns, fns in os.walk(base):
+        dns[:] = sorted(d for d in dns if not d.startswith("."))
+        for f in sorted(fns):
+            if f.endswith(".md"):
+                yield os.path.relpath(os.path.join(dp, f), root), os.path.splitext(f)[0]
+
+def load_manifest(root):
+    """text/MANIFEST.json as a dict {source_id: entry}; empty when the brain has no full text."""
+    import json
+    p = os.path.join(root, TEXT_DIR, "MANIFEST.json")
+    if not os.path.exists(p):
+        return {}
+    data = json.load(open(p, encoding="utf-8"))
+    return {s["id"]: s for s in data.get("sources", [])}
 
 def connects_section(body):
     m = re.search(r"^##\s+Connects to\s*\n(.*?)(?=^##\s|\Z)", body, re.S | re.M)

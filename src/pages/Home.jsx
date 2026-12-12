@@ -82,12 +82,12 @@ export default function Home() {
                 aria-valuemax={100}
                 aria-label={`${MODULE_LABELS[currentModuleId]} progress`}
               >
-                <div 
-                  className="h-full bg-gradient-to-r transition-all duration-300"
+                <div
+                  className="h-full transition-all duration-300"
                   style={{
                     width: `${currentModulePercent}%`,
-                    background: currentModuleStatus.status === 'completed' ? 'linear-gradient(to right, #4AB3A0, #FFD559)' :
-                                 currentModuleStatus.status === 'in-progress' ? 'linear-gradient(to right, #4AB3A0, #4AB3A0)' :
+                    background: currentModuleStatus.status === 'completed' ? '#FCD34D' :
+                                 currentModuleStatus.status === 'in-progress' ? '#F59E0B' :
                                  'transparent'
                   }}
                 />

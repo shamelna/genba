@@ -1,0 +1,723 @@
+# Source: OneDrive Foundation\Certificates\genba_certificate_customizer.html
+# Extracted text digest (original stays in OneDrive)
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Genba Ikigai Certificate Customizer</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Premium Fonts Setup -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <style>
+    .font-cinzel { font-family: 'Cinzel', serif; }
+    .font-cormorant { font-family: 'Cormorant Garamond', serif; }
+    .font-dm-sans { font-family: 'DM Sans', sans-serif; }
+
+    /* Custom scrollbars for pristine desktop preview look */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0f172a;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #334155;
+      border-radius: 3px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #f59e0b;
+    }
+
+    /* Print System Isolation Rules */
+    @media print {
+      body, html {
+        background: #FFFFFF !important;
+        color: #000000 !important;
+        width: 297mm !important;
+        height: 210mm !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        overflow: hidden !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .cert-container {
+        transform: none !important;
+        width: 297mm !important;
+        height: 210mm !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        position: absolute !important;
+        left: 0 !important;
+        top: 0 !important;
+      }
+      .cert {
+        width: 297mm !important;
+        height: 210mm !important;
+        position: absolute !important;
+        left: 0 !important;
+        top: 0 !important;
+        box-shadow: none !important;
+        margin: 0 !important;
+        border: none !important;
+        border-radius: 0 !important;
+        page-break-inside: avoid !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100 flex flex-col md:flex-row font-sans overflow-x-hidden antialiased">
+
+  <!-- SIDEBAR CONTROL PANEL - Hidden during print layout processes -->
+  <div class="w-full md:w-96 bg-slate-900 border-r border-slate-800 p-6 flex flex-col justify-between shrink-0 no-print max-h-screen overflow-y-auto">
+    <div class="space-y-6">
+      
+      <!-- Logo Header -->
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <div class="bg-amber-500 text-slate-950 p-1.5 rounded-lg">
+            <i data-lucide="sparkles" class="w-[18px] h-[18px]"></i>
+          </div>
+          <h1 class="font-semibold text-lg tracking-tight">Genba Certificate</h1>
+        </div>
+        <button 
+          id="btn-reset"
+          class="text-xs text-slate-400 hover:text-amber-500 flex items-center gap-1 transition-colors"
+          title="Reset to defaults"
+        >
+          <i data-lucide="rotate-ccw" class="w-3 h-3"></i> Reset
+        </button>
+      </div>
+
+      <p class="text-xs text-slate-400 leading-relaxed">
+        Customize, preview, and generate publication-quality PDF certificates. Configured natively for exact A4 Print dimensions.
+      </p>
+
+      <div class="border-t border-slate-800 my-4"></div>
+
+      <!-- Configuration Fields -->
+      <div class="space-y-4">
+        
+        <!-- Style Themes Toggle -->
+        <div>
+          <label class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2 block flex items-center gap-1.5">
+            <i data-lucide="layers" class="w-3.5 h-3.5 text-amber-500"></i> Style Theme
+          </label>
+          <div class="grid grid-cols-2 gap-2">
+            <button
+              id="theme-dark"
+              class="flex items-center justify-center gap-2 p-2 rounded-lg text-xs font-medium border transition-all bg-slate-800 border-amber-500 text-amber-500"
+            >
+              <i data-lucide="moon" class="w-3.5 h-3.5"></i> Midnight Slate
+            </button>
+            <button
+              id="theme-light"
+              class="flex items-center justify-center gap-2 p-2 rounded-lg text-xs font-medium border transition-all bg-slate-950/40 border-slate-800 hover:border-slate-700 text-slate-400"
+              title="Best for low ink consumption on desktop printers"
+            >
+              <i data-lucide="sun" class="w-3.5 h-3.5"></i> Ink-Saver Pearl
+            </button>
+          </div>
+        </div>
+
+        <!-- Recipient input -->
+        <div>
+          <label class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1.5 block flex items-center gap-1.5">
+            <i data-lucide="user" class="w-3.5 h-3.5 text-amber-500"></i> Recipient Name
+          </label>
+          <input
+            type="text"
+            id="input-recipient"
+            class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-sm text-slate-200 focus:outline-none focus:border-amber-500 transition-colors"
+            placeholder="Dr. Antonio Kreß"
+          />
+        </div>
+
+        <!-- Program title inputs -->
+        <div>
+          <label class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1.5 block flex items-center gap-1.5">
+            <i data-lucide="type" class="w-3.5 h-3.5 text-amber-500"></i> Program Title
+          </label>
+          <input
+            type="text"
+            id="input-prog-title"
+            class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-sm text-slate-200 focus:outline-none focus:border-amber-500 transition-colors mb-2"
+            placeholder="Genba Ikigai Foundations"
+          />
+          <input
+            type="text"
+            id="input-prog-subtitle"
+            class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-sm text-slate-200 focus:outline-none focus:border-amber-500 transition-colors"
+            placeholder="for Lean Leaders"
+          />
+        </div>
+
+        <!-- Description textarea -->
+        <div>
+          <label class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1.5 block flex items-center gap-1.5">
+            <i data-lucide="file-text" class="w-3.5 h-3.5 text-amber-500"></i> Description Text
+          </label>
+          <textarea
+            id="input-desc"
+            rows="4"
+            class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-xs text-slate-200 focus:outline-none focus:border-amber-500 transition-colors resize-none leading-relaxed"
+            placeholder="Description of modules or criteria..."
+          ></textarea>
+        </div>
+
+        <!-- Date & Reg ID metadata -->
+        <div class="grid grid-cols-2 gap-2">
+          <div>
+            <label class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1.5 block flex items-center gap-1.5">
+              <i data-lucide="calendar" class="w-3.5 h-3.5 text-amber-500"></i> Issue Date
+            </label>
+            <input
+              type="text"
+              id="input-date"
+              class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-xs text-slate-200 focus:outline-none focus:border-amber-500 transition-colors"
+            />
+          </div>
+          <div>
+            <label class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1.5 block flex items-center gap-1.5">
+              <i data-lucide="file-check-2" class="w-3.5 h-3.5 text-amber-500"></i> Certificate ID
+            </label>
+            <input
+              type="text"
+              id="input-cert-no"
+              class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-xs text-slate-200 focus:outline-none focus:border-amber-500 transition-colors"
+            />
+          </div>
+        </div>
+
+        <!-- Signature panel options -->
+        <div class="p-3 bg-slate-950/50 rounded-lg border border-slate-800/80 space-y-3">
+          <span class="text-xs font-semibold text-slate-300 block flex items-center gap-1">
+            <i data-lucide="settings" class="w-3 h-3 text-amber-500"></i> Signatory Customization
+          </span>
+          <div>
+            <label class="text-[10px] uppercase text-slate-500 mb-1 block">Signature Name</label>
+            <input
+              type="text"
+              id="input-signatory"
+              class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-xs text-slate-200 focus:outline-none focus:border-amber-500"
+            />
+          </div>
+          <div class="flex items-center gap-2 pt-1">
+            <input
+              type="checkbox"
+              id="input-watermark"
+              class="rounded border-slate-800 text-amber-500 bg-slate-950 focus:ring-0 cursor-pointer"
+              checked
+            />
+            <label htmlFor="input-watermark" id="label-watermark" class="text-xs text-slate-400 select-none cursor-pointer">
+              Show subtle background geometry
+            </label>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Bottom Trigger for PDF Output -->
+    <div class="mt-8 pt-4 border-t border-slate-800">
+      <button
+        onclick="window.print()"
+        class="w-full bg-amber-500 hover:bg-amber-400 active:bg-amber-600 text-slate-950 font-bold py-3 px-4 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-amber-500/10 hover:shadow-amber-500/20"
+      >
+        <i data-lucide="printer" class="w-[18px] h-[18px]"></i> Print or Save as PDF
+      </button>
+      <span class="text-[10px] text-slate-500 block text-center mt-2">
+        Landscape Orientation &nbsp;·&nbsp; Zero Margins (None)
+      </span>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE PREVIEW PANEL - Auto Scaling Visual Field -->
+  <div 
+    id="canvas-container" 
+    class="flex-1 bg-slate-950 flex items-center justify-center p-4 md:p-8 overflow-hidden relative"
+  >
+    <!-- Background UI alignment mesh -->
+    <div class="absolute inset-0 bg-[linear-gradient(to_right,#0f172a_1px,transparent_1px),linear-gradient(to_bottom,#0f172a_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_50%,#000_70%,transparent_100%)] pointer-events-none no-print opacity-60"></div>
+
+    <!-- Scaled Wrapper (matches print bounding ratios) -->
+    <div 
+      id="cert-wrapper" 
+      class="cert-container select-none origin-center transition-transform duration-100 ease-out"
+      style="width: 1122.52px; height: 793.7px;"
+    >
+      <!-- Base Certificate -->
+      <div 
+        id="cert-canvas" 
+        class="cert relative w-full h-full overflow-hidden flex-shrink-0 transition-colors duration-300 bg-[#0F172A] text-slate-200"
+      >
+        
+        <!-- 1. Background Geometrical Watermark Circle -->
+        <div id="watermark-element" class="absolute inset-0 z-0 flex items-center justify-center pointer-events-none opacity-20">
+          <svg width="45%" height="45%" viewBox="0 0 100 100" fill="none" class="text-[#1E293B]" id="watermark-svg">
+            <circle cx="50" cy="50" r="48" stroke="currentColor" stroke-width="0.1" />
+            <circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="0.15" stroke-dasharray="1 1" />
+            <circle cx="50" cy="50" r="30" stroke="currentColor" stroke-width="0.1" />
+            <path d="M 50 0 L 50 100 M 0 50 L 100 50 M 15 15 L 85 85 M 15 85 L 85 15" stroke="currentColor" stroke-width="0.08" />
+          </svg>
+        </div>
+
+        <!-- 2. Premium Grid Texture Map overlay -->
+        <div 
+          id="dot-grid"
+          class="absolute inset-0 z-0 pointer-events-none opacity-40"
+          style="background-image: radial-gradient(circle, rgba(245, 158, 11, 0.05) 1px, transparent 1px); background-size: 28px 28px;"
+        ></div>
+
+        <!-- 3. Metallic-Look Frame Bars (Top & Bottom) -->
+        <div class="absolute top-0 left-0 right-0 h-[6px] z-10 bg-gradient-to-r from-amber-700 via-amber-400 to-amber-700"></div>
+        <div class="absolute bottom-0 left-0 right-0 h-[6px] z-10 bg-gradient-to-r from-amber-700 via-amber-400 to-amber-700"></div>
+
+        <!-- 4. Metallic outer thin border -->
+        <div 
+          class="absolute top-[14px] left-[14px] right-[14px] bottom-[14px] z-10 pointer-events-none"
+          style="border: 2px solid; border-image: linear-gradient(135deg, #B45309 0%, #FCD34D 30%, #F59E0B 55%, #FCD34D 75%, #92400E 100%) 1;"
+        ></div>
+        
+        <!-- 5. Inner decorative fine line -->
+        <div 
+          id="fine-line-border"
+          class="absolute top-[20px] left-[20px] right-[20px] bottom-[20px] border z-10 pointer-events-none border-amber-500/20"
+        ></div>
+
+        <!-- 6. Heavy Gold Corner Details -->
+        <div class="absolute top-[14px] left-[14px] w-12 h-12 pointer-events-none z-20">
+          <div class="absolute top-0 left-0 w-10 h-[3px] bg-gradient-to-r from-amber-600 to-amber-400"></div>
+          <div class="absolute top-0 left-0 w-[3px] h-10 bg-gradient-to-b from-amber-600 to-amber-400"></div>
+        </div>
+        <div class="absolute top-[14px] right-[14px] w-12 h-12 pointer-events-none z-20">
+          <div class="absolute top-0 right-0 w-10 h-[3px] bg-gradient-to-l from-amber-600 to-amber-400"></div>
+          <div class="absolute top-0 right-0 w-[3px] h-10 bg-gradient-to-b from-amber-600 to-amber-400"></div>
+        </div>
+        <div class="absolute bottom-[14px] left-[14px] w-12 h-12 pointer-events-none z-20">
+          <div class="absolute bottom-0 left-0 w-10 h-[3px] bg-gradient-to-r from-amber-600 to-amber-400"></div>
+          <div class="absolute bottom-0 left-0 w-[3px] h-10 bg-gradient-to-t from-amber-600 to-amber-400"></div>
+        </div>
+        <div class="absolute bottom-[14px] right-[14px] w-12 h-12 pointer-events-none z-20">
+          <div class="absolute bottom-0 right-0 w-10 h-[3px] bg-gradient-to-l from-amber-600 to-amber-400"></div>
+          <div class="absolute bottom-0 right-0 w-[3px] h-10 bg-gradient-to-t from-amber-600 to-amber-400"></div>
+        </div>
+
+        <!-- 7. Solid inner Panel Backing -->
+        <div 
+          id="inner-panel"
+          class="absolute inset-[30px] rounded-[1px] z-0 transition-colors duration-300 bg-slate-900/40 border border-slate-800/50"
+        ></div>
+
+        <!-- ZONE 1 — HEADER (LOGOS) -->
+        <div class="absolute top-[40px] left-[65px] right-[65px] h-[75px] z-10 flex items-center justify-between">
+          
+          <!-- Kaizen Academy Branding Group -->
+          <div class="flex items-center gap-3 min-w-[200px]">
+            <div class="relative">
+              <div class="absolute -inset-0.5 bg-gradient-to-r from-amber-500 to-amber-700 rounded-full blur-xs opacity-50"></div>
+              <img 
+                src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Default%2Flogo_round.png?alt=media&token=5da7babb-b626-4f31-83b6-2075fa0be3bf" 
+                alt="Kaizen Academy Logo" 
+                id="logo-kaizen"
+                class="relative w-12 h-12 rounded-full object-cover border-2 border-amber-500/30"
+              />
+            </div>
+            <div class="flex flex-col">
+              <span id="branding-title" class="font-cinzel text-[11px] font-bold tracking-widest text-slate-100">
+                KAIZEN ACADEMY
+              </span>
+              <span class="text-[7.5px] font-semibold text-amber-600 tracking-widest uppercase">
+                Continuous Learning
+              </span>
+            </div>
+          </div>
+
+          <!-- Lean Leadership Way Logo -->
+          <div class="flex justify-end items-center min-w-[200px]">
+            <img 
+              src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2Flean%20leadership%20insititute%20logo.png?alt=media&token=2509daa5-c2ea-4b4f-910f-3cff95518090" 
+              alt="Lean Leadership Way Institute Logo" 
+              id="logo-lli"
+              class="h-11 object-contain filter brightness-100 contrast-105"
+            />
+          </div>
+
+        </div>
+
+        <!-- ZONE 2 — MAIN PRESENTATION DETAIL AREA -->
+        <!-- Fixed overlapping parameters by raising bottom threshold from bottom-[165px] to bottom-[180px] -->
+        <div class="absolute top-[135px] left-[75px] right-[75px] bottom-[180px] z-10 flex flex-col items-center justify-center text-center">
+          
+          <!-- Centered Title / Certificate of Completion -->
+          <span id="eyebrow-text" class="font-cinzel text-[11px] font-bold tracking-[0.35em] uppercase text-center text-amber-400 mb-2">
+            Certificate of Completion
+          </span>
+
+          <!-- Program Title Block -->
+          <h2 id="text-prog-title" class="font-cinzel text-[32px] font-bold leading-tight tracking-wide text-white mt-1">
+            Genba Ikigai Foundations
+          </h2>
+          
+          <h3 id="text-prog-subtitle" class="font-cormorant text-[20px] italic font-semibold mt-1 text-amber-400">
+            for Lean Leaders
+          </h3>
+
+          <!-- Accent Line separator -->
+          <div class="w-[85%] h-[2px] bg-gradient-to-r from-transparent via-amber-500/40 to-transparent my-4"></div>
+
+          <!-- Context Statement -->
+          <span id="text-qual" class="font-cinzel text-[9px] font-semibold tracking-[0.25em] uppercase mb-3 text-slate-400">
+            This qualification is proudly awarded to
+          </span>
+
+          <!-- Recipient Display Name -->
+          <h1 id="text-recipient" class="font-cormorant text-[46px] italic font-bold tracking-normal py-1 text-[#FCD34D]">
+            Dr. Antonio Kreß
+          </h1>
+
+          <!-- Accent line separator -->
+          <div class="w-[60%] h-[1px] bg-gradient-to-r from-transparent via-slate-500/30 to-transparent my-3.5"></div>
+
+          <!-- Achievement description text block -->
+          <p id="text-desc" class="font-sans text-[11px] leading-relaxed max-w-[85%] tracking-wide text-slate-300">
+            For the successful completion of all four modules and mastery of the 16 Leadership Habits across Leading Self, Leading the Tribe, Leading Through Problem-Solving, and Leading Organisational Culture Change.
+          </p>
+
+        </div>
+
+        <!-- ZONE 3 — FOOTER (SIGNATURES, DATE, & CODE VERIFICATIONS) -->
+        <!-- Increased height to h-[130px] and restructured with flex justify-between to isolate the credentials and border line -->
+        <div class="absolute bottom-[35px] left-[75px] right-[75px] h-[130px] z-10 flex flex-col justify-between">
+          
+          <!-- Clean Two-Column Layout with expanded h-[85px] bounding height so text sits safely above the border line -->
+          <div class="flex justify-between px-16 items-start h-[85px]">
+            
+            <!-- Left block: Signature dynamic visualization -->
+            <div class="flex flex-col items-center">
+              <!-- Equal-height top spacing block above the line to guarantee line alignment -->
+              <div class="h-12 flex items-end justify-center select-none overflow-visible pb-1">
+                <!-- Signature Image with exact path and aspect ratio alignment -->
+                <img 
+                  id="sig-img"
+                  src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2FMark%20Signature%202.png?alt=media&token=db802ce8-fd5b-482a-800c-ff802cec5061" 
+                  alt="Mark Forkun Signature" 
+                  class="h-14 w-auto max-w-[150px] object-contain pointer-events-none select-none transition-all duration-300"
+                />
+              </div>
+              <div class="w-[170px] h-[1px] bg-gradient-to-r from-transparent via-amber-500/50 to-transparent mb-1.5"></div>
+              <span id="text-sig-printed" class="font-cormorant text-[14px] italic font-medium text-white">
+                Mark Forkun
+              </span>
+              <span id="text-sig-role" class="font-sans text-[7.5px] font-bold text-slate-500 tracking-widest uppercase mt-0.5">
+                Genba Sensei & Author
+              </span>
+            </div>
+
+            <!-- Right block: Issue Date displaying cleanly once above signature line -->
+            <div class="flex flex-col items-center">
+              <!-- Equal-height top spacing block above the line containing the date -->
+              <div class="h-12 flex items-end justify-center select-none overflow-visible pb-0.5">
+                <span id="text-date-clean" class="font-cormorant text-[16px] italic text-amber-300/90 font-semibold tracking-wide">
+                  11 July 2026
+                </span>
+              </div>
+              <div class="w-[170px] h-[1px] bg-gradient-to-r from-transparent via-amber-500/50 to-transparent mb-1.5"></div>
+              <span class="font-sans text-[7.5px] font-bold text-slate-500 tracking-widest uppercase mt-0.5">
+                Date of Issue
+              </span>
+            </div>
+
+          </div>
+
+          <!-- Verification base line strip -->
+          <div id="footer-metadata-line" class="border-t pt-[8px] flex items-center justify-between border-slate-800">
+            
+            <!-- Code Identifier -->
+            <div class="flex flex-col gap-0.5">
+              <span class="font-sans text-[7px] font-bold text-slate-500 tracking-wider uppercase">
+                Certificate Code
+              </span>
+              <span id="text-cert-no" class="font-cinzel text-[8.5px] font-bold text-slate-300">
+                GIF-7341-2026
+              </span>
+            </div>
+
+            <!-- Branding footer tagline -->
+            <div class="flex flex-col items-center text-center">
+              <span id="text-footer-tagline" class="font-cormorant text-[10px] font-semibold italic text-slate-400">
+                Genba Ikigai — Leading to Serve &nbsp;·&nbsp; Mark Forkun
+              </span>
+              <span class="font-sans text-[7.5px] font-bold text-amber-600 tracking-widest uppercase mt-0.5">
+                Kaizen Academy™
+              </span>
+            </div>
+
+            <!-- Blank Right Column for balanced symmetry -->
+            <div class="min-w-[80px]"></div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive State Engine -->
+  <script>
+    // Initialize standard state structure
+    const state = {
+      recipient: "Dr. Antonio Kreß",
+      progTitle: "Genba Ikigai Foundations",
+      progSubtitle: "for Lean Leaders",
+      desc: "For the successful completion of all four modules and mastery of the 16 Leadership Habits across Leading Self, Leading the Tribe, Leading Through Problem-Solving, and Leading Organisational Culture Change.",
+      certNo: "GIF-7341-2026",
+      issueDate: "11 July 2026",
+      signatory: "Mark Forkun",
+      signatoryRole: "Genba Sensei & Author",
+      theme: "dark",
+      showWatermark: true,
+      scale: 1
+    };
+
+    // Grab DOM Element References
+    const inputRecipient = document.getElementById('input-recipient');
+    const inputProgTitle = document.getElementById('input-prog-title');
+    const inputProgSubtitle = document.getElementById('input-prog-subtitle');
+    const inputDesc = document.getElementById('input-desc');
+    const inputDate = document.getElementById('input-date');
+    const inputCertNo = document.getElementById('input-cert-no');
+    const inputSignatory = document.getElementById('input-signatory');
+    const inputWatermark = document.getElementById('input-watermark');
+    
+    const themeDarkBtn = document.getElementById('theme-dark');
+    const themeLightBtn = document.getElementById('theme-light');
+    const btnReset = document.getElementById('btn-reset');
+
+    // Canvas Outputs
+    const textRecipient = document.getElementById('text-recipient');
+    const textProgTitle = document.getElementById('text-prog-title');
+    const textProgSubtitle = document.getElementById('text-prog-subtitle');
+    const textDesc = document.getElementById('text-desc');
+    const textDateClean = document.getElementById('text-date-clean');
+    const textCertNo = document.getElementById('text-cert-no');
+    const textSigPrinted = document.getElementById('text-sig-printed');
+    const textSigRole = document.getElementById('text-sig-role');
+    const textFooterTagline = document.getElementById('text-footer-tagline');
+    const watermarkElement = document.getElementById('watermark-element');
+    const sigImg = document.getElementById('sig-img');
+
+    // Dynamic scale configuration container elements
+    const canvasContainer = document.getElementById('canvas-container');
+    const certWrapper = document.getElementById('cert-wrapper');
+
+    // Master render loop
+    function render() {
+      // Inputs value assignments
+      inputRecipient.value = state.recipient;
+      inputProgTitle.value = state.progTitle;
+      inputProgSubtitle.value = state.progSubtitle;
+      inputDesc.value = state.desc;
+      inputDate.value = state.issueDate;
+      inputCertNo.value = state.certNo;
+      inputSignatory.value = state.signatory;
+      inputWatermark.checked = state.showWatermark;
+
+      // Inner Canvas Text updates
+      textRecipient.textContent = state.recipient;
+      textProgTitle.textContent = state.progTitle;
+      textProgSubtitle.textContent = state.progSubtitle;
+      textDesc.textContent = state.desc;
+      textDateClean.textContent = state.issueDate;
+      textCertNo.textContent = state.certNo;
+      textSigPrinted.textContent = state.signatory;
+      textSigRole.textContent = state.signatoryRole;
+      textFooterTagline.innerHTML = `Genba Ikigai — Leading to Serve &nbsp;·&nbsp; ${state.signatory}`;
+
+      // Watermark display
+      if (state.showWatermark) {
+        watermarkElement.classList.remove('hidden');
+      } else {
+        watermarkElement.classList.add('hidden');
+      }
+
+      // Handle Theme Updates and CSS Color Filter overrides for transparent signature file
+      const certCanvas = document.getElementById('cert-canvas');
+      const innerPanel = document.getElementById('inner-panel');
+      const fineLineBorder = document.getElementById('fine-line-border');
+      const brandingTitle = document.getElementById('branding-title');
+      const logoKaizen = document.getElementById('logo-kaizen');
+      const logoLli = document.getElementById('logo-lli');
+      const eyebrowText = document.getElementById('eyebrow-text');
+      const textQual = document.getElementById('text-qual');
+      const watermarkSvg = document.getElementById('watermark-svg');
+      const footerMetadataLine = document.getElementById('footer-metadata-line');
+      const dotGrid = document.getElementById('dot-grid');
+
+      if (state.theme === 'dark') {
+        // Body-level background configurations
+        certCanvas.className = "cert relative w-full h-full overflow-hidden flex-shrink-0 transition-colors duration-300 bg-[#0F172A] text-slate-200";
+        innerPanel.className = "absolute inset-[30px] rounded-[1px] z-0 transition-colors duration-300 bg-slate-900/40 border border-slate-800/50";
+        fineLineBorder.className = "absolute top-[20px] left-[20px] right-[20px] bottom-[20px] border z-10 pointer-events-none border-amber-500/20";
+        brandingTitle.className = "font-cinzel text-[11px] font-bold tracking-widest text-slate-100";
+        eyebrowText.className = "font-cinzel text-[10.5px] font-bold tracking-[0.35em] uppercase text-center text-amber-400 mb-2";
+        textProgTitle.className = "font-cinzel text-[32px] font-bold leading-tight tracking-wide text-white mt-1";
+        textProgSubtitle.className = "font-cormorant text-[20px] italic font-semibold mt-1 text-amber-400";
+        textQual.className = "font-cinzel text-[9px] font-semibold tracking-[0.25em] uppercase mb-3 text-slate-400";
+        textRecipient.className = "font-cormorant text-[46px] italic font-bold tracking-normal py-1 text-[#FCD34D]";
+        textDesc.className = "font-sans text-[11px] leading-relaxed max-w-[85%] tracking-wide text-slate-300";
+        textSigPrinted.className = "font-cormorant text-[14px] italic font-medium text-white";
+        textDateClean.className = "font-cormorant text-[16px] italic text-amber-300/90 font-semibold tracking-wide";
+        textCertNo.className = "font-cinzel text-[8.5px] font-bold text-slate-300";
+        textFooterTagline.className = "font-cormorant text-[10px] font-semibold italic text-slate-400";
+        footerMetadataLine.className = "border-t pt-[8px] flex items-center justify-between border-slate-800";
+        
+        // Dynamic watermarks
+        watermarkSvg.className.baseVal = "text-[#1E293B]";
+        dotGrid.style.backgroundImage = "radial-gradient(circle, rgba(245, 158, 11, 0.05) 1px, transparent 1px)";
+        
+        // Logos filter configurations
+        logoKaizen.className = "relative w-12 h-12 rounded-full object-cover border-2 border-amber-500/30";
+        logoLli.className = "h-11 object-contain filter brightness-100 contrast-105";
+
+        // Signature kept as original image, no color applied
+
+        // Control buttons state
+        themeDarkBtn.className = "flex items-center justify-center gap-2 p-2 rounded-lg text-xs font-medium border transition-all bg-slate-800 border-amber-500 text-amber-500";
+        themeLightBtn.className = "flex items-center justify-center gap-2 p-2 rounded-lg text-xs font-medium border transition-all bg-slate-950/40 border-slate-800 hover:border-slate-700 text-slate-400";
+      } else {
+        // Imperial Pearl / Light Theme config
+        certCanvas.className = "cert relative w-full h-full overflow-hidden flex-shrink-0 transition-colors duration-300 bg-[#FCFAF7] text-slate-800";
+        innerPanel.className = "absolute inset-[30px] rounded-[1px] z-0 transition-colors duration-300 bg-white/80 border border-slate-200/50 shadow-inner";
+        fineLineBorder.className = "absolute top-[20px] left-[20px] right-[20px] bottom-[20px] border z-10 pointer-events-none border-amber-700/15";
+        brandingTitle.className = "font-cinzel text-[11px] font-bold tracking-widest text-slate-900";
+        eyebrowText.className = "font-cinzel text-[10.5px] font-bold tracking-[0.35em] uppercase text-center text-amber-800 mb-2";
+        textProgTitle.className = "font-cinzel text-[32px] font-bold leading-tight tracking-wide text-slate-900 mt-1";
+        textProgSubtitle.className = "font-cormorant text-[20px] italic font-semibold mt-1 text-amber-700";
+        textQual.className = "font-cinzel text-[9px] font-semibold tracking-[0.25em] uppercase mb-3 text-slate-500";
+        textRecipient.className = "font-cormorant text-[46px] italic font-bold tracking-normal py-1 text-amber-800";
+        textDesc.className = "font-sans text-[11px] leading-relaxed max-w-[85%] tracking-wide text-slate-600";
+        textSigPrinted.className = "font-cormorant text-[14px] italic font-medium text-slate-800";
+        textDateClean.className = "font-cormorant text-[16px] italic text-amber-800/90 font-semibold tracking-wide";
+        textCertNo.className = "font-cinzel text-[8.5px] font-bold text-slate-700";
+        textFooterTagline.className = "font-cormorant text-[10px] font-semibold italic text-slate-600";
+        footerMetadataLine.className = "border-t pt-[8px] flex items-center justify-between border-slate-200";
+        
+        // Watermarks
+        watermarkSvg.className.baseVal = "text-[#E6E1D5]";
+        dotGrid.style.backgroundImage = "radial-gradient(circle, rgba(180, 83, 9, 0.04) 1px, transparent 1px)";
+        
+        // Logo styling
+        logoKaizen.className = "relative w-12 h-12 rounded-full object-cover border-2 border-amber-600/40";
+        logoLli.className = "h-11 object-contain filter brightness-95 contrast-120 saturate-125";
+
+        // Signature kept as original image, no color applied
+
+        // Control buttons
+        themeDarkBtn.className = "flex items-center justify-center gap-2 p-2 rounded-lg text-xs font-medium border transition-all bg-slate-950/40 border-slate-800 hover:border-slate-700 text-slate-400";
+        themeLightBtn.className = "flex items-center justify-center gap-2 p-2 rounded-lg text-xs font-medium border transition-all bg-amber-50/10 border-amber-600 text-amber-600";
+      }
+    }
+
+    // Canvas scaling logic
+    function handleScaling() {
+      const parentWidth = canvasContainer.clientWidth;
+      const targetWidth = 1122.52;
+      const calculatedScale = Math.min(1, parentWidth / targetWidth);
+      state.scale = calculatedScale;
+      certWrapper.style.transform = `scale(${calculatedScale})`;
+    }
+
+    // Set up state change bindings
+    inputRecipient.addEventListener('input', (e) => {
+      state.recipient = e.target.value;
+      render();
+    });
+
+    inputProgTitle.addEventListener('input', (e) => {
+      state.progTitle = e.target.value;
+      render();
+    });
+
+    inputProgSubtitle.addEventListener('input', (e) => {
+      state.progSubtitle = e.target.value;
+      render();
+    });
+
+    inputDesc.addEventListener('input', (e) => {
+      state.desc = e.target.value;
+      render();
+    });
+
+    inputDate.addEventListener('input', (e) => {
+      state.issueDate = e.target.value;
+      render();
+    });
+
+    inputCertNo.addEventListener('input', (e) => {
+      state.certNo = e.target.value;
+      render();
+    });
+
+    inputSignatory.addEventListener('input', (e) => {
+      state.signatory = e.target.value;
+      render();
+    });
+
+    inputWatermark.addEventListener('change', (e) => {
+      state.showWatermark = e.target.checked;
+      render();
+    });
+
+    themeDarkBtn.addEventListener('click', () => {
+      state.theme = 'dark';
+      render();
+    });
+
+    themeLightBtn.addEventListener('click', () => {
+      state.theme = 'light';
+      render();
+    });
+
+    btnReset.addEventListener('click', () => {
+      state.recipient = "Dr. Antonio Kreß";
+      state.progTitle = "Genba Ikigai Foundations";
+      state.progSubtitle = "for Lean Leaders";
+      state.desc = "For the successful completion of all four modules and mastery of the 16 Leadership Habits across Leading Self, Leading the Tribe, Leading Through Problem-Solving, and Leading Organisational Culture Change.";
+      state.certNo = "GIF-7341-2026";
+      state.issueDate = "11 July 2026";
+      state.signatory = "Mark Forkun";
+      state.signatoryRole = "Genba Sensei & Author";
+      state.theme = "dark";
+      state.showWatermark = true;
+      render();
+    });
+
+    // Window Listeners
+    window.addEventListener('resize', handleScaling);
+
+    // Initial triggers on load
+    window.onload = () => {
+      lucide.createIcons();
+      handleScaling();
+      render();
+      // Small timeout to ensure perfect initial scale sizing calculation
+      setTimeout(handleScaling, 150);
+    };
+  </script>
+</body>
+</html>

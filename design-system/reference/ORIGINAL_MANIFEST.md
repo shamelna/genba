@@ -1,0 +1,141 @@
+# Genba Ikigai - Design System package
+
+Everything design-system-related in the workspace, packaged as-is.
+Conflicting versions were kept intentionally (e.g. tailwind.config.js vs
+color-system.txt vs progress/src/theme.ts vs brand.json files, and the
+archive/ legacy instructions vs FOUNDATION_SPECIFICATIONS_v2).
+See design-system/meta/known-discrepancies.md for the tracked contradictions.
+
+## Contents
+
+- design-system/rules/hard-rules-checklist.md
+- design-system/rules/mark-voice-guide.md
+- design-system/rules/rule-approval-gates.md
+- design-system/rules/rule-book-purchase-link.md
+- design-system/rules/rule-canonical-habit-names.md
+- design-system/rules/rule-color-system.md
+- design-system/rules/rule-course-design-principles.md
+- design-system/rules/rule-learning-objectives-taxonomy.md
+- design-system/rules/rule-no-ai-or-tool-attribution.md
+- design-system/rules/rule-no-pricing-in-evergreen.md
+- design-system/rules/rule-no-sarah-kenji-in-presentations.md
+- design-system/rules/rule-no-yokoten-publications.md
+- design-system/rules/rule-notion-task-routing.md
+- design-system/rules/rule-pdca-reference-books.md
+- design-system/rules/rule-slide-count-and-narration.md
+- design-system/rules/rule-slide-design.md
+- design-system/rules/rule-teachable-embed.md
+- design-system/rules/rule-testimonial-gatekeeping.md
+- design-system/rules/rule-third-person-mark-forkun.md
+- design-system/rules/rule-typography.md
+- design-system/decisions/decision-book-is-sole-authority.md
+- design-system/decisions/decision-casestudy-modal-over-page.md
+- design-system/decisions/decision-intro-module-choices.md
+- design-system/decisions/decision-marketing-default-style.md
+- design-system/decisions/decision-provenance-labels-removed.md
+- design-system/decisions/decision-retire-four-circle-venn.md
+- design-system/workflows/build-a-module.md
+- design-system/workflows/build-a-slide-deck.md
+- design-system/workflows/build-a-teachable-embed.md
+- design-system/workflows/deploy-genba-apps.md
+- design-system/workflows/handle-testimonials.md
+- design-system/workflows/process-meeting-transcript.md
+- design-system/workflows/request-a-windsurf-prompt.md
+- design-system/workflows/write-image-prompt.md
+- design-system/workflows/write-in-mark-voice.md
+- design-system/workflows/write-learning-objectives.md
+- design-system/workflows/write-marketing-post.md
+- design-system/workflows/write-narration-script.md
+- design-system/workflows/write-quiz-questions.md
+- design-system/meta/changelog.md
+- design-system/meta/known-discrepancies.md
+- design-system/meta/templates/decision.md
+- design-system/meta/templates/node.md
+- design-system/meta/templates/project.md
+- design-system/meta/templates/rule.md
+- design-system/meta/templates/source.md
+- design-system/meta/templates/workflow.md
+- design-system/specs-raw/FOUNDATION_SPECIFICATIONS_v2.md
+- design-system/specs-raw/GENERIC_MODULE_TEMPLATE_v2.md
+- design-system/specs-raw/color-system.txt
+- design-system/specs-raw/image-assets-manifest.txt
+- design-system/specs-raw/mark-voice-guide-v2.txt
+- design-system/specs-raw/GENBA_IKIGAI_FIREBASE_IMAGE_LINKS.md
+- design-system/specs-raw/GENBA_IKIGAI_MARKETING_RESOURCES.md
+- design-system/specs-raw/teachable-embed-system.txt
+- design-system/specs-raw/companion-app-readme.md
+- design-system/specs-raw/progress-dashboard-readme.md
+- design-system/specs-raw/ARCHIVE_INDEX.md
+- design-system/specs-raw/LEARNING_OBJECTIVES_TAXONOMY_STANDARD.md
+- design-system/specs-raw/student-experience-course-companion.md
+- design-system/specs-raw/practice-reflection-guide.md
+- design-system/graph-nodes/assets/book-pull-quotes.md
+- design-system/graph-nodes/assets/brand-and-image-assets.md
+- design-system/graph-nodes/assets/course-completion-certificate.md
+- design-system/graph-nodes/assets/course-landing-pages.md
+- design-system/graph-nodes/assets/raw-book-text.md
+- design-system/graph-nodes/concepts/cairn-brand-symbol.md
+- design-system/graph-nodes/sources/foundation-specifications-v2.md
+- design-system/graph-nodes/products/genba-ikigai-assessment.md
+- design-system/graph-nodes/products/genba-ikigai-foundations-course.md
+- design-system/graph-nodes/products/product-book.md
+- design-system/code-tokens/web/tailwind.config.js
+- design-system/code-tokens/web/postcss.config.js
+- design-system/code-tokens/web/src/index.css
+- design-system/code-tokens/web/src/App.css
+- design-system/code-tokens/assessment-app/tailwind.config.js
+- design-system/code-tokens/assessment-app/postcss.config.js
+- design-system/code-tokens/assessment-app/src/index.css
+- design-system/code-tokens/progress/src/theme.js
+- design-system/code-tokens/progress/src/index.css
+- design-system/code-tokens/16-habits-motion/brand.json
+- design-system/code-tokens/16-habits-motion/src/theme.ts
+- design-system/code-tokens/mark-reels/brand.json
+- design-system/code-tokens/clipforge.json
+- design-system/legacy/legacy-instructions/CSS_ICON_SYSTEM.md
+- design-system/legacy/legacy-instructions/APP_DEVELOPMENT_SUMMARY.md
+- design-system/legacy/legacy-instructions/APP_STRUCTURE_SUMMARY.md
+- design-system/legacy/legacy-instructions/ASSET_MANAGEMENT_GUIDE.md
+- design-system/legacy/legacy-instructions/ASSETS_HYPERLINKS.md
+- design-system/legacy/legacy-instructions/CASE_STUDY_MODAL_ANALYSIS.md
+- design-system/legacy/legacy-instructions/STUDENT_GUIDE.md
+- design-system/legacy/legacy-instructions/TUTORIAL.md
+- design-system/legacy/old-assessment-resources/EXECUTIVE_SUMMARY_QUICK_START_v1.md
+- design-system/legacy/old-assessment-resources/DEPLOYMENT_CHECKLIST_IMAGE_PROMPTS_v1.md
+- design-system/legacy/old-assessment-resources/GENBA_ASSESSMENT_APP_ARCHITECTURE_v1.md
+- design-system/legacy/ARCHIVE_INDEX.md
+- design-system/brand-assets/assets/App Logo.png
+- design-system/brand-assets/assets/fav icon.png
+- design-system/brand-assets/assets/Images/Genba Ikigai.png
+- design-system/brand-assets/assets/Images/PDCA.png
+- design-system/brand-assets/assets/Images/genba-icon-admin.svg
+- design-system/brand-assets/assets/Images/genba-icon-dashboard.svg
+- design-system/brand-assets/assets/Images/genba-icon-home.svg
+- design-system/brand-assets/assets/Images/genba-icon-journal.svg
+- design-system/brand-assets/assets/Images/genba-icon-settings.svg
+- design-system/brand-assets/assets/qr/genba-qr-card.png
+- design-system/brand-assets/assets/qr/genba-qr-landing.png
+- design-system/brand-assets/public/app-logo.png
+- design-system/brand-assets/public/app-logo.svg
+- design-system/brand-assets/public/favicon.png
+- design-system/brand-assets/public/favicon.svg
+- design-system/brand-assets/public/icons.svg
+- design-system/brand-assets/public/ks-lockup-light.svg
+- design-system/brand-assets/public/Genba Ikigai.png
+- design-system/brand-assets/public/PDCA.png
+- design-system/brand-assets/16-habits-motion-brand/logo.png
+- design-system/brand-assets/16-habits-motion-brand/qr.png
+- design-system/brand-assets/remote/logo-all-white-monochrome.png
+- design-system/brand-assets/remote/logo-dark-on-light.png
+- design-system/brand-assets/remote/logo-genba-ikigai-color.png
+- design-system/brand-assets/remote/logo-white-amber-capstone.png
+- design-system/brand-assets/remote/genba-ikigai-icon-mark.png
+- design-system/brand-assets/remote/ikigai-symbol.png
+- design-system/brand-assets/remote/ikigai-cairn-illustration.jpeg
+- design-system/brand-assets/remote/kaizen-academy-logo-round.png
+- design-system/brand-assets/remote/four-pillars-illustration.png
+- design-system/brand-assets/remote/inverted-pyramid.png
+- design-system/brand-assets/remote/book-cover-3x4-portrait.jpg
+- design-system/context/README.md
+- design-system/context/AGENTS.md
+- design-system/context/PROJECT_STRUCTURE_AND_DEPLOYMENT.md

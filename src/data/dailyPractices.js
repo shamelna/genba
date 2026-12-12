@@ -872,20 +872,20 @@ export const getPracticeByIndex = (index) => {
 
 // Habit color mapping
 export const habitColors = {
-  hansei:      '#4AB3A0', // teal
-  humility:    '#FFD559', // gold
+  hansei:      '#10B981', // teal
+  humility:    '#F59E0B', // gold
   integrity:   '#60A5FA', // blue
-  respect:     '#F97316', // orange
-  integration: '#A78BFA', // purple
+  respect:     '#F59E0B', // orange
+  integration: '#8B5CF6', // purple
   // Module 2 habits
   'visual-management': '#3B82F6', // blue
   'building-tribe': '#10B981', // green
   mendoumi: '#F59E0B', // amber
   celebrating: '#FCD34D', // yellow
   // Module 3 habits
-  'improving-flow': '#06B6D4', // cyan
+  'improving-flow': '#3B82F6', // cyan
   'problem-solving-coach': '#8B5CF6', // violet
-  'knowing-numbers': '#EC4899', // pink
+  'knowing-numbers': '#8B5CF6', // pink
   'facts-and-foxes': '#EF4444', // red
   // Module 4 habits
   pdca: '#3B82F6', // blue

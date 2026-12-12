@@ -1,0 +1,330 @@
+# Source: OneDrive Foundation\Module 3\M3_PDCA_Integration.pptx
+# Extracted text digest (original stays in OneDrive)
+
+--- SLIDE 1 ---
+MODULE 3
+PDCA Integration:
+Leading Through
+Problem-Solving
+How Habits 9 – 12 map to
+Plan · Do · Check · Act
+Genba Ikigai Foundations  |  Mark Forkun
+Habit 10
+Being a Problem-Solving Coach
+Define the problem. Diagnose the root cause. Build team capability before acting.
+Habit 9
+Improving Flow
+Execute the countermeasure. Remove the waste. Implement the standard.
+H11 + H12
+Numbers + Facts and Foxes
+Verify results with honest team data. Confirm the Fox is gone — not just the Rabbits.
+All four
+Standardise and Spread
+Lock in the improvement. Update the standard. Spread the learning across the Genba.
+1
+[NOTES] [direct, purposeful]
+
+The PDCA cycle — Plan, Do, Check, Act — is the governing framework of all lean problem-solving. It is not a project management tool. It is a thinking discipline that structures how a leader approaches every problem, every improvement, and every standard on the Genba. [pause]
+
+The four habits of Module 3 do not sit alongside PDCA — they live inside it. Each habit occupies a specific phase of the cycle, and together they make PDCA function as a leadership practice rather than a process diagram. [pause]
+
+Habit 10 — Being a Problem-Solving Coach — lives in Plan. You cannot plan effectively what you have not yet understood. And you cannot understand without coaching the team through the diagnosis. [pause]
+
+Habit 9 — Improving Flow — lives in Do. Execution. Removing the waste. Implementing the standard that the Plan phase identified. [pause]
+
+Habits 11 and 12 — Knowing the Numbers and Focusing on Facts and Foxes — live in Check. Verifying the result against honest, team-created data. Confirming the Fox is gone — not just the Rabbits. [pause]
+
+And Act — Standardise and Spread — requires all four habits working together. The improvement is locked in, the standard updated, and the learning spread across the Genba.
+--- SLIDE 2 ---
+WHAT PDCA ACTUALLY IS
+A Thinking Discipline — Not a Process Diagram
+PDCA is not a project management framework. It is the natural rhythm of disciplined improvement — the way a thoughtful leader approaches every problem and every change on the Genba.
+PLAN
+Understand the problem deeply before proposing a solution. Diagnose the root cause. Build a clear picture of the current state. Define what success looks like. Involve the team.
+Most common mistake: rushing to countermeasures before the problem is understood. A countermeasure without a diagnosis is a guess.
+DO
+Implement the countermeasure — at small scale first where possible. Execute with precision. Remove the identified waste. Apply the standard.
+Most common mistake: implementing at full scale before validating. Do at small scale, observe the result, then expand.
+CHECK
+Verify the result against the expected outcome. Use honest, team-created data. Confirm the root cause has been addressed — not just the symptoms.
+Most common mistake: checking the number without checking the work. A number that improves without the work improving is a managed metric — not a result.
+ACT
+If the result confirms the countermeasure worked: standardise it, update the SOP, spread the learning. If it did not: return to Plan with new understanding.
+Most common mistake: treating Act as the end. PDCA is a cycle. Act feeds the next Plan. Improvement never stops.
+GENBA IKIGAI FOUNDATIONS  |  MODULE 3 — PDCA INTEGRATION
+Mark Forkun
+2
+[NOTES] [direct]
+
+PDCA is often taught as a process diagram — four boxes in a circle with arrows between them. That is a representation. It is not the thing itself. [pause]
+
+The thing itself is a way of thinking about change. A discipline that says: before you act, understand. Before you expand, verify. Before you move on, standardise. [pause]
+
+The Plan phase is the most underinvested in most organisations. Leaders reach for countermeasures before they have genuinely understood the problem. The countermeasure then fails — not because the implementation was poor, but because the diagnosis was incomplete. [pause]
+
+The Check phase is the most dishonestly executed. Numbers improve because the numbers are managed — not because the work improved. Habit 11 and Habit 12 exist specifically to address this: honest, team-created data and genuine root cause verification. [pause]
+
+And the most common mistake at Act: treating it as the end of the cycle. It is not. Act feeds the next Plan. The standard that comes out of a completed PDCA cycle becomes the starting point for the next cycle of improvement. PDCA does not finish. It deepens.
+--- SLIDE 3 ---
+HABITS 9 – 12 ON THE PDCA WHEEL
+Each Habit Has a Home in the Cycle
+The four habits are not independent tools — they are the leadership behaviours that make each phase of the PDCA cycle function. Here is where each one lives:
+PLAN
+Habit 10 — Being a Problem-Solving Coach
+The coach facilitates the diagnosis — the Four Questions build a shared picture of the problem before any countermeasure is proposed.
+DO
+Habit 9 — Improving Flow
+Improving Flow provides the discipline to execute the countermeasure without creating new flow disruption or waste.
+CHECK
+Habits 11 + 12 — Numbers and Facts
+Habit 11 provides honest, team-created data. Habit 12 verifies the Fox is gone — not just the Rabbits.
+ACT
+All four habits — Standardise and Spread
+Coaching standardises (H10), flow protects the new standard (H9), numbers confirm it holds (H11), facts verify no new Fox (H12).
+GENBA IKIGAI FOUNDATIONS  |  MODULE 3 — PDCA INTEGRATION
+Mark Forkun
+3
+[NOTES] [direct, connecting the habits]
+
+The PDCA wheel on the right shows exactly where each habit lives in the cycle. This is not a forced mapping — it is the natural structure that emerges when you look at what each phase actually requires from the leader. [pause]
+
+PLAN requires someone who can facilitate diagnosis without jumping to solutions. That is Habit 10 — the Problem-Solving Coach. Without the coaching discipline in Plan, the problem-solving process skips straight to countermeasures — and countermeasures without diagnosis are guesses. [pause]
+
+DO requires someone who understands flow — who can implement without creating new disruption, and who removes waste rather than adding steps. That is Habit 9. [pause]
+
+CHECK requires honest data and genuine root cause verification. Habit 11 provides the data. Habit 12 ensures the verification goes all the way to the Fox — not just to the most recent Rabbit. [pause]
+
+And ACT requires all four. Standardising an improvement means coaching the team through the standard (Habit 10), ensuring the standard protects flow (Habit 9), confirming it holds in the numbers (Habit 11), and verifying no new root causes have emerged (Habit 12). [pause]
+
+This is the integration point of Module 3.
+--- SLIDE 4 ---
+PLAN
+Habit 10 — Being a Problem-Solving Coach
+Understanding deeply before acting — with the team, not for them.
+What the Plan phase requires from the leader:
+Define the problem — precisely
+Not 'quality is poor.' 'Defect rate at workstation 3 exceeded 4% for three shifts after Tuesday's changeover.' The problem statement must be specific enough to investigate.
+Understand the current state — at the Genba
+Go and see. Observe and measure. Do not accept descriptions. The current state must be fact-based — not assembled from reports and opinions.
+Ask why — with the team, not at them
+The Five Whys chain is a coaching conversation, not an interrogation. The coach facilitates the analysis — the team member does the thinking. Both wheels turn.
+Define the target state — collaboratively
+What will success look like? What number on the board will confirm the improvement? The target is set with the team — not imposed on them.
+Identify the countermeasure — from the team
+'What would you try?' The Problem-Solving Coach does not prescribe the countermeasure. They coach the team member to propose it. Habit 10 in action.
+GENBA IKIGAI FOUNDATIONS  |  MODULE 3 — PDCA INTEGRATION
+Mark Forkun
+4
+[NOTES] [direct]
+
+PLAN is the phase most leaders shortchange — and the one whose quality determines the success of every other phase. [pause]
+
+A vague problem statement produces a vague countermeasure. A countermeasure implemented without a genuine current-state analysis addresses the wrong problem. A target defined without the team's input is not owned by the team — and will not be sustained. [pause]
+
+Every step in the Plan phase on this slide is also a coaching moment. Defining the problem is a Habit 10 conversation. Observing the current state is a Habit 12 behaviour — going to the Genba for facts, not forming opinions in the meeting room. Asking why is the Four Questions framework from Habit 10. [pause]
+
+The point is this: the Plan phase does not happen in a project management tool. It happens on the floor, between a coach and a team member, with a specific problem visible on the board in front of them. [pause]
+
+[direct] Plan is where PDCA either succeeds or fails. And Plan is where the leader's coaching discipline is most tested.
+--- SLIDE 5 ---
+DO
+Habit 9 — Improving Flow
+Execute the countermeasure without creating new disruption.
+What the Do phase requires from the leader:
+Implement at small scale first — test before expanding
+The PDCA discipline requires testing the countermeasure before rolling it out across the full process. This is not timidity — it is precision. A failed small-scale trial is information. A failed full-scale rollout is expensive.
+Protect flow during implementation
+Implementing a countermeasure often disrupts flow temporarily. The leader's job is to ensure that disruption is planned, communicated, and minimised — not allowed to create new waste while the original waste is being removed.
+Apply standard work — not improvisation
+The Do phase is not a creative exercise. The Plan phase defined the countermeasure. The Do phase implements it precisely. Deviating from the plan during Do invalidates the Check phase — because you no longer know what you implemented.
+Observe — and document what actually happens
+What was implemented, when, and under what conditions must be recorded. The Check phase needs this information to verify the result. Habit 11 — Knowing the Numbers — begins here: recording what actually happened at the point of occurrence.
+Resist the urge to adjust mid-implementation
+When problems appear during Do — and they will — the instinct is to adjust the plan on the fly. Resist. Return to Plan with new information. Mid-implementation adjustments contaminate the evidence and invalidate the cycle.
+GENBA IKIGAI FOUNDATIONS  |  MODULE 3 — PDCA INTEGRATION
+Mark Forkun
+5
+[NOTES] [direct, practical]
+
+The Do phase looks like the simplest — just execute the plan. In practice, it is where most PDCA cycles quietly fail. [pause]
+
+The most damaging failure mode: implementing at full scale before validating at small scale. When a full-scale implementation fails, the organisation has spent significant resources and often lost the team's confidence in the improvement process. A small-scale trial that fails provides the same learning at a fraction of the cost. [pause]
+
+The second failure: adjusting the plan mid-implementation. This is understandable — problems appear, conditions change, a better idea emerges. But every adjustment mid-Do invalidates the Check phase. You can no longer say what you implemented — so you cannot verify whether it worked. [pause]
+
+And the connection to Habit 9 — Improving Flow: the Do phase is not just about implementing a countermeasure. It is about implementing it without creating new flow disruption. A leader who understands flow plans the implementation to minimise its impact on everything that is working well while the fix is applied to what is not. [pause]
+
+[direct] Do is disciplined. It is not creative. Creativity belongs in Plan.
+--- SLIDE 6 ---
+CHECK
+Habits 11 + 12 — Knowing the Numbers + Focusing on Facts and Foxes
+Verify the result honestly — all the way to root cause.
+The Check phase has two levels — and most leaders only complete the first:
+LEVEL 1 — Habit 11: Did the numbers improve?
+Does the board show improvement against the target state defined in Plan?
+Is the data honest — created by the team at the point of work, not assembled from system reports?
+Has the improvement sustained over multiple shifts — or is it a single-day fluctuation?
+Do the team members who created the data believe it reflects reality?
+LEVEL 2 — Habit 12: Was the Fox actually eliminated?
+Is the root cause identified in Plan actually gone — or just suppressed?
+Go to the Genba: observe the conditions that produced the problem. Are they still present?
+Could the improvement be explained by a factor other than the countermeasure — a seasonal change, a team change?
+Have the Rabbits stopped appearing — or just changed form?
+GENBA IKIGAI FOUNDATIONS  |  MODULE 3 — PDCA INTEGRATION
+Mark Forkun
+6
+[NOTES] [direct, precise]
+
+The Check phase has two levels. Most leaders only complete the first. [pause]
+
+Level 1: Habit 11. Did the numbers improve? Is the board showing movement toward the target state? This is necessary — but not sufficient. [pause]
+
+A number can improve for many reasons that have nothing to do with the countermeasure. The team learned the metric was being watched. A seasonal factor changed. A different team was working that shift. These are not failures — but they are not confirmations either. [pause]
+
+Level 2: Habit 12. Was the Fox actually eliminated? This requires going back to the Genba — observing the conditions that produced the problem. Is the root cause still present? Could the improvement be explained by something other than the countermeasure? [pause]
+
+This is the discipline most PDCA cycles skip. A check that only looks at the number is a managed metric. A check that goes all the way back to the root cause — and verifies it is gone — is honest verification. [pause]
+
+[direct] Both levels are required. The number tells you a result. The Genba tells you why.
+--- SLIDE 7 ---
+ACT
+Standardise and Spread — All Four Habits Required
+Lock in the improvement. Update the standard. Spread the learning.
+Act is not the end. It is the beginning of the next PDCA cycle — at a higher standard:
+If Check confirms the countermeasure worked → standardise, update the SOP, spread to other relevant areas, train the team on the new standard.
+If Check reveals the countermeasure did not fully work → return to Plan with the new understanding gained in Check. Do not force Act. A premature standard is worse than no standard.
+01
+Standardise — with Habit 10
+The new standard is built with the team — coached, not prescribed. The coach asks: 'Based on what we learned, what should the new standard look like?'
+02
+Update the SOP — protect flow
+The standard operating procedure is updated on the board, at the Genba, where the team works. Not in a file. On the board.
+03
+Confirm in the numbers — Habit 11
+After standardisation, the board is monitored to confirm the new standard holds. The data confirms the improvement is embedded.
+04
+Spread the learning — across the Genba
+Does this learning apply elsewhere? The Fox that was found at workstation 3 may be lurking at workstations 1 and 4. Spread the investigation — and the standard.
+GENBA IKIGAI FOUNDATIONS  |  MODULE 3 — PDCA INTEGRATION
+Mark Forkun
+7
+[NOTES] [direct, warmly]
+
+Act is where most people think PDCA ends. It does not. [pause]
+
+If Check confirms the countermeasure worked, Act means: standardise the improvement, update the SOP at the Genba, train the team on the new standard, and ask whether the same Fox exists elsewhere — at other workstations, in other processes, in other teams. [pause]
+
+If Check reveals the countermeasure did not fully work — and this happens, and it is not a failure, it is information — Act means returning to Plan with the new understanding gained during Check. A premature standard is dangerous. Standardising a countermeasure that has not been fully verified locks in a sub-optimal state and makes the next cycle harder. [pause]
+
+Notice how all four habits are present in Act. The coach facilitates the standardisation conversation (Habit 10). The new standard protects flow (Habit 9). The numbers confirm the standard holds (Habit 11). And the investigation spreads to check for the Fox elsewhere (Habit 12). [pause]
+
+[warmly] Act is not a sign-off. It is the highest expression of what Module 3 is building — a team that improves systematically, permanently, and without depending on the leader to solve the next problem for them.
+--- SLIDE 8 ---
+A COMPLETE PDCA CYCLE — CASE EXAMPLE
+All Four Habits in a Single Problem-Solving Cycle
+Scenario: Defect rate climbs above 4% at workstation 3 following a Tuesday changeover.
+PLAN
+Habit 10
+Leader asks: 'What do you see?' Team member identifies the dip appeared after the changeover. Five Whys reveals the SOP was not updated after the product spec change. Target state defined: defect rate below 2% for five consecutive shifts. Countermeasure proposed by team: update SOP to version 2.3 and run a controlled changeover with the new procedure.
+DO
+Habit 9
+Countermeasure implemented at workstation 3 only — small scale first. New changeover procedure followed precisely. Flow impact monitored: changeover time increases by 4 minutes but defect rate drops immediately. Result recorded by the team on the board at the point of occurrence.
+CHECK
+H11 + H12
+Board shows defect rate at 1.4% for six consecutive shifts — below the 2% target. Leader goes to the Genba: observes the new changeover procedure being followed. Confirms the SOP version 2.3 is on the board. The Fox — the missing change control process — is verified as addressed: a change control review is now part of the changeover checklist.
+ACT
+All four
+New SOP formalised for workstation 3. Coach asks team: 'Which other stations use the same changeover procedure?' Workstations 1 and 4 are identified. Investigation runs at both — same Fox found at workstation 1. Standard updated and spread. Change control process added to the master checklist across all stations.
+GENBA IKIGAI FOUNDATIONS  |  MODULE 3 — PDCA INTEGRATION
+Mark Forkun
+8
+[NOTES] [floor-based, direct]
+
+This is what a complete PDCA cycle looks like when all four habits are working together. Not as a theory — as a specific problem on a specific floor. [pause]
+
+Plan: the coach asks the first question. The Five Whys chain runs. The root cause is identified — a missing change control step. The target state is defined with the team. The countermeasure is proposed by the team member, not prescribed by the leader. That is Habit 10. [pause]
+
+Do: the countermeasure is implemented at small scale. Workstation 3 only. The flow impact is monitored. The result is recorded by the team at the point of occurrence — that is Habit 9 and the beginning of Habit 11. [pause]
+
+Check: the board shows improvement. The leader goes to the Genba — Habit 12 — and observes the new procedure being followed. The change control review is confirmed on the changeover checklist. The Fox is verified as addressed, not just the Rabbits. [pause]
+
+Act: the standard is spread. The coach asks where else the same Fox might exist. Workstation 1 is identified — the same root cause, the same missing step. The cycle runs again, at a higher standard. [pause]
+
+[direct] This is the integrated system. Not four habits. One cycle.
+--- SLIDE 9 ---
+THE MOST COMMON PDCA FAILURE MODES
+Why PDCA Cycles Fail — and Which Habit Fixes Each
+PLAN
+Skipping Plan — jumping straight to countermeasures
+Habit 10 fixes this: The Problem-Solving Coach slows the process down. The Four Questions cannot be answered in a minute. Plan cannot be skipped when the coach is asking the right questions.
+DO
+Implementing at full scale before validating
+Habit 9 fixes this: A leader who understands flow knows that full-scale implementation before validation creates new flow disruption. Do at small scale. Observe. Then expand.
+CHECK
+Checking the number — not the work
+Habit 11 fixes this: Team-created, honest data does not allow the number to be managed separately from the work. If the work has not improved, the board will say so — because the team records what actually happened.
+CHECK
+Stopping at the first Rabbit — not finding the Fox
+Habit 12 fixes this: The Check phase requires going all the way back to root cause. Habit 12 — Five Whys, Genba observation — prevents the cycle from closing on a Rabbit and calling it a Fox.
+ACT
+Treating Act as the end — not standardising
+All four habits fix this: A leader who is coaching (Habit 10), protecting flow (Habit 9), reading honest data (Habit 11), and verifying root cause (Habit 12) naturally standardises — because the evidence demands it.
+ACT→PLAN
+Running PDCA once — not as a continuous cycle
+The PDCA mindset fixes this: Every completed Act feeds the next Plan. The standard becomes the new baseline. The improvement cycle starts again. PDCA is not a project. It is the natural rhythm of a lean Genba.
+GENBA IKIGAI FOUNDATIONS  |  MODULE 3 — PDCA INTEGRATION
+Mark Forkun
+9
+[NOTES] [direct, honest]
+
+Six failure modes. Every one of them is common. And every one of them is addressed by at least one of the four habits in Module 3. [pause]
+
+The most expensive: skipping Plan. The countermeasure is implemented without a diagnosis. It fails. The team loses confidence in the improvement process. The leader concludes that PDCA does not work on their floor. Habit 10 — the coaching discipline — is the antidote. The Four Questions cannot be answered in a minute. [pause]
+
+The most invisible: checking the number without checking the work. A managed metric improves on the board while the underlying problem continues. Habit 11 — honest, team-created data — makes this invisible failure visible. If the work has not improved, the board will say so. [pause]
+
+The most common: treating Act as the end. The improvement is achieved, the countermeasure is celebrated, and the cycle stops. Three months later the same problem returns — because no standard was set. [pause]
+
+[direct] And the deepest failure: running PDCA once. PDCA is not a project. It is the rhythm of a lean Genba. Every completed Act feeds the next Plan. The standard becomes the new baseline. The cycle starts again, at a higher level. This is how continuous improvement actually works.
+--- SLIDE 10 ---
+THE INTEGRATED SYSTEM
+Module 3 — Leading Through Problem-Solving
+PLAN
+H10 — Coach
+Understand deeply.
+Coach the diagnosis.
+Define the target.
+→
+DO
+H9 — Flow
+Execute cleanly.
+Protect flow.
+Record what happens.
+→
+CHECK
+H11 + H12
+Verify with data.
+Confirm the Fox is gone.
+Honest, current, owned.
+→
+ACT
+All four
+Standardise.
+Update the SOP.
+Spread the learning.
+"The numbers will take care of themselves when hands, hearts, and neurons are engaged."  — Mark Forkun
+Kaizen yourself first. Enjoy the journey.
+10
+[NOTES] [warmly, direct at the close]
+
+Four habits. One cycle. One integrated system. [pause]
+
+When all four habits are working together — when the leader coaches through Plan, protects flow in Do, reads honest data in Check, and standardises with the team in Act — the PDCA cycle is not a management tool. It is the way the Genba breathes. [pause]
+
+And what makes Module 3 habits different from a set of lean tools is this: each habit is a leadership behaviour. PDCA is not done to the floor — it is done by the leader, with the team, through the discipline of the four habits. [pause]
+
+Without Habit 10, Plan is a directive. Without Habit 9, Do is improvisation. Without Habits 11 and 12, Check is wishful thinking. And without the discipline to standardise — Act is just the end of a project. [pause]
+
+[direct] The numbers will take care of themselves when hands, hearts, and neurons are engaged. Mark Forkun has seen it happen on more floors than he can count. Not because management demanded it — because the leader built the conditions for it, one habit at a time. [pause]
+
+[warmly] Kaizen yourself first. Enjoy the journey.

@@ -117,7 +117,7 @@ export default function LeaderChallengeSection({ moduleId, caseStudyCompleted })
 
     return (
       <>
-        <p className="text-xs uppercase tracking-widest mt-1" style={{ color: '#B58F3E' }}>
+        <p className="text-xs uppercase tracking-widest mt-1" style={{ color: '#B45309' }}>
           {getSeries(challenge.seriesId)?.label}{challenge.audienceLabel ? ` · ${challenge.audienceLabel}` : ''}
         </p>
         <p className="text-gi-horizon text-sm mt-2">{challenge.title} — {challenge.subtitle}</p>
@@ -173,7 +173,7 @@ export default function LeaderChallengeSection({ moduleId, caseStudyCompleted })
             )}
             {commitments.map((c) => (
               <div key={c.quadrantId}>
-                <p className="text-xs uppercase tracking-widest mb-0.5" style={{ color: '#4AB3A0' }}>
+                <p className="text-xs uppercase tracking-widest mb-0.5" style={{ color: '#10B981' }}>
                   {c.habit} · {c.pdca}
                 </p>
                 {c.items.map((item) => (
@@ -196,9 +196,9 @@ export default function LeaderChallengeSection({ moduleId, caseStudyCompleted })
   };
 
   return (
-    <div className="gi-card p-6 mb-4" style={{ borderLeft: '3px solid rgba(255,213,89,0.45)' }}>
+    <div className="gi-card p-6 mb-4" style={{ borderLeft: '3px solid rgba(245,158,11,0.45)' }}>
       <div className="flex items-center justify-between mb-4">
-        <h3 className="text-xl font-light" style={{ color: '#FFD559' }}>
+        <h3 className="text-xl font-light" style={{ color: '#F59E0B' }}>
           4. Optional Case Study
         </h3>
         {featured && statusPill(states[featured.id]?.status)}
@@ -222,7 +222,7 @@ export default function LeaderChallengeSection({ moduleId, caseStudyCompleted })
                 key={c.id}
                 onClick={() => openChallenge(c, true)}
                 className="w-full text-left rounded-lg p-5 transition-all hover:border-gi-gold/50"
-                style={{ background: '#253545', border: '1px solid rgba(46,65,86,0.8)' }}
+                style={{ background: '#1E293B', border: '1px solid rgba(30,41,59,0.8)' }}
               >
                 <p className="text-gi-gold text-xs uppercase tracking-widest">{series?.label}</p>
                 <p className="text-gi-white text-sm font-medium mt-1">{c.title}</p>
@@ -240,7 +240,7 @@ export default function LeaderChallengeSection({ moduleId, caseStudyCompleted })
       {/* Chosen series has no case for this module yet */}
       {!showPicker && seriesChoice && !featured && (
         <div>
-          <p className="text-xs uppercase tracking-widest mt-1" style={{ color: '#B58F3E' }}>
+          <p className="text-xs uppercase tracking-widest mt-1" style={{ color: '#B45309' }}>
             {getSeries(seriesChoice)?.label}
           </p>
           <p className="text-gi-horizon text-sm mt-2 italic">
@@ -264,7 +264,7 @@ export default function LeaderChallengeSection({ moduleId, caseStudyCompleted })
                 const series = getSeries(c.seriesId);
                 const isDefault = c.seriesId === seriesChoice;
                 return (
-                  <div key={c.id} className="rounded-lg p-4" style={{ background: '#253545', border: '1px solid rgba(46,65,86,0.8)' }}>
+                  <div key={c.id} className="rounded-lg p-4" style={{ background: '#1E293B', border: '1px solid rgba(30,41,59,0.8)' }}>
                     <p className="text-gi-gold text-xs uppercase tracking-widest">{series?.label}</p>
                     <p className="text-gi-white text-sm font-medium mt-1">{c.title}</p>
                     <p className="text-gi-mist text-xs mt-1">{c.subtitle}</p>
@@ -272,7 +272,7 @@ export default function LeaderChallengeSection({ moduleId, caseStudyCompleted })
                       <button
                         onClick={() => openChallenge(c, false)}
                         className="text-xs font-semibold px-3 py-1.5 rounded-lg transition-all hover:opacity-80"
-                        style={{ background: 'rgba(255,213,89,0.12)', color: '#FFD559', border: '1px solid rgba(255,213,89,0.3)' }}
+                        style={{ background: 'rgba(245,158,11,0.12)', color: '#F59E0B', border: '1px solid rgba(245,158,11,0.3)' }}
                       >
                         {states[c.id]?.status === 'complete' ? 'Review' : states[c.id]?.status === 'in_progress' ? 'Continue' : 'Open'}
                       </button>

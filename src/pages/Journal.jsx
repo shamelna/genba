@@ -74,7 +74,7 @@ function CaseStudyReflectionModal({ moduleId, onClose }) {
         {study?.journalPrompt && (
           <div
             className="rounded-gi p-4 mb-6"
-            style={{ background: 'rgba(255,213,89,0.06)', border: '1px solid rgba(255,213,89,0.15)' }}
+            style={{ background: 'rgba(245,158,11,0.06)', border: '1px solid rgba(245,158,11,0.15)' }}
           >
             <p className="text-gi-gold text-xs uppercase tracking-widest mb-2">Prompt</p>
             <p className="text-gi-horizon text-sm leading-relaxed italic">{study.journalPrompt}</p>
@@ -125,12 +125,12 @@ function getEntryIcon(type) {
 
 function getEntryAccent(type) {
   switch (type) {
-    case 'genba-moment':   return '#FFD559';
-    case 'stop-and-think': return '#4AB3A0';
-    case 'baseline':       return '#A78BFA';
+    case 'genba-moment':   return '#F59E0B';
+    case 'stop-and-think': return '#10B981';
+    case 'baseline':       return '#8B5CF6';
     case 'case-study-reflection': return '#60A5FA';
-    case 'leadership-challenge':  return '#FFD559';
-    case 'habit-insight':  return '#4AB3A0';
+    case 'leadership-challenge':  return '#F59E0B';
+    case 'habit-insight':  return '#10B981';
     default:               return null;
   }
 }
@@ -220,7 +220,7 @@ function EntryPreviewText({ entry }) {
             <div className="flex flex-wrap gap-2">
               {BASELINE_PILLARS.map(pillar =>
                 entry.baselineScores[pillar] ? (
-                  <span key={pillar} className="text-xs px-2 py-0.5 rounded" style={{ background: 'rgba(167,139,250,0.12)', color: '#A78BFA' }}>
+                  <span key={pillar} className="text-xs px-2 py-0.5 rounded" style={{ background: 'rgba(139,92,246,0.12)', color: '#8B5CF6' }}>
                     {pillar.replace('Leading ', '')}: <strong>{entry.baselineScores[pillar]}/10</strong>
                   </span>
                 ) : null
@@ -255,7 +255,7 @@ function EntryPreviewText({ entry }) {
           <Link
             to={`/module/${entry.moduleId}`}
             className="inline-block text-xs font-medium"
-            style={{ color: '#FFD559' }}
+            style={{ color: '#F59E0B' }}
           >
             Review challenge →
           </Link>
@@ -275,7 +275,7 @@ function EntryPreviewText({ entry }) {
       : null;
     return (
       <p className="text-gi-horizon text-xs">
-        Average score: <span style={{ color: '#A78BFA' }}>{avg}/10</span>
+        Average score: <span style={{ color: '#8B5CF6' }}>{avg}/10</span>
       </p>
     );
   }
@@ -291,15 +291,15 @@ function EntryCard({ entry }) {
     <div
       className="rounded-gi p-4 mb-3"
       style={{
-        background: '#253545',
-        border: `1px solid ${accent ? `${accent}22` : 'rgba(46,65,86,0.6)'}`,
+        background: '#1E293B',
+        border: `1px solid ${accent ? `${accent}22` : 'rgba(30,41,59,0.6)'}`,
         borderLeft: accent ? `3px solid ${accent}` : undefined,
       }}
     >
       <div className="flex items-start gap-3">
         <span
           className="text-base flex-shrink-0 mt-0.5"
-          style={{ color: accent || '#8BA0B2' }}
+          style={{ color: accent || '#94A3B8' }}
         >
           {getEntryIcon(entry.type)}
         </span>
@@ -315,7 +315,7 @@ function EntryCard({ entry }) {
             {entry.score && (
               <span
                 className="text-xs flex-shrink-0 px-1.5 py-0.5 rounded"
-                style={{ background: 'rgba(255,213,89,0.12)', color: '#FFD559' }}
+                style={{ background: 'rgba(245,158,11,0.12)', color: '#F59E0B' }}
               >
                 {entry.score}/5
               </span>
@@ -336,7 +336,7 @@ function EntryCard({ entry }) {
             {(entry.type === 'daily-practice' || entry.type === 'stop-and-think') && entry.moduleLabel && (
               <>
                 <span className="text-gi-slate text-xs">·</span>
-                <span className="text-xs" style={{ color: '#4AB3A0' }}>{entry.moduleLabel}</span>
+                <span className="text-xs" style={{ color: '#10B981' }}>{entry.moduleLabel}</span>
               </>
             )}
             {entry.type === 'genba-moment' && entry.ikigaiZones?.length > 0 && (
@@ -495,11 +495,11 @@ export default function Journal() {
         {/* ── Page header ────────────────────────────────────────────────────── */}
         <div
           className="px-5 pt-6 pb-5"
-          style={{ borderBottom: '1px solid rgba(46,65,86,0.5)' }}
+          style={{ borderBottom: '1px solid rgba(30,41,59,0.5)' }}
         >
           <div className="flex items-end justify-between mb-5">
             <div className="flex items-center gap-3">
-              <JournalIcon color="#FFD559" size={28} />
+              <JournalIcon color="#F59E0B" size={28} />
               <div>
                 <p className="text-gi-mist text-xs uppercase tracking-widest mb-1">Your</p>
                 <h1 className="text-2xl font-light text-gi-white tracking-wide">Journal</h1>
@@ -512,7 +512,7 @@ export default function Journal() {
                 setShowNewEntryModal(true);
               }}
               className="flex items-center gap-1.5 text-sm font-medium px-4 py-2 rounded-gi transition-all hover:opacity-90"
-              style={{ background: '#FFD559', color: '#0e1c28' }}
+              style={{ background: '#F59E0B', color: '#0F172A' }}
             >
               <span className="text-base leading-none">+</span>
               New Entry
@@ -530,10 +530,10 @@ export default function Journal() {
                 onClick={() => setActiveTab(tab.id)}
                 className="flex-1 py-2.5 text-sm font-medium transition-all relative"
                 style={{
-                  color: activeTab === tab.id ? '#FFD559' : '#8BA0B2',
+                  color: activeTab === tab.id ? '#F59E0B' : '#94A3B8',
                   borderBottom: activeTab === tab.id
-                    ? '2px solid #FFD559'
-                    : '2px solid rgba(74,100,120,0.3)',
+                    ? '2px solid #F59E0B'
+                    : '2px solid rgba(100,116,139,0.3)',
                 }}
               >
                 {tab.label}
@@ -554,11 +554,11 @@ export default function Journal() {
                   onClick={() => setActiveFilter(f.key)}
                   className="flex-shrink-0 text-xs px-3 py-1.5 rounded-full transition-all font-medium"
                   style={{
-                    background: activeFilter === f.key ? '#FFD559' : 'rgba(37,53,69,0.8)',
-                    color: activeFilter === f.key ? '#0e1c28' : '#8BA0B2',
+                    background: activeFilter === f.key ? '#F59E0B' : 'rgba(30,41,59,0.8)',
+                    color: activeFilter === f.key ? '#0F172A' : '#94A3B8',
                     border: activeFilter === f.key
                       ? '1px solid transparent'
-                      : '1px solid rgba(74,100,120,0.4)',
+                      : '1px solid rgba(100,116,139,0.4)',
                   }}
                 >
                   {f.label}
@@ -581,11 +581,11 @@ export default function Journal() {
                 {activeFilter === 'all' && (
                   <div
                     className="rounded-gi p-4 mt-4 grid grid-cols-3 gap-3 text-center"
-                    style={{ background: 'rgba(37,53,69,0.6)', border: '1px solid rgba(46,65,86,0.5)' }}
+                    style={{ background: 'rgba(30,41,59,0.6)', border: '1px solid rgba(30,41,59,0.5)' }}
                   >
                     {[
-                      { label: 'Moments', count: countOf('genba-moment'), color: '#FFD559' },
-                      { label: 'Reflections', count: countOf('stop-and-think') + countOf('case-study-reflection'), color: '#4AB3A0' },
+                      { label: 'Moments', count: countOf('genba-moment'), color: '#F59E0B' },
+                      { label: 'Reflections', count: countOf('stop-and-think') + countOf('case-study-reflection'), color: '#10B981' },
                       { label: 'Check-ins', count: countOf('habit') + countOf('bus'), color: '#60A5FA' },
                     ].map(s => (
                       <div key={s.label}>
@@ -598,7 +598,7 @@ export default function Journal() {
               </>
             ) : (
               <div className="flex flex-col items-center text-center py-12 px-4">
-                <div className="mb-4 text-gi-mist"><JournalIcon color="#4A6478" size={44} /></div>
+                <div className="mb-4 text-gi-mist"><JournalIcon color="#64748B" size={44} /></div>
                 <p className="text-gi-white font-medium mb-2">
                   {activeFilter === 'all' ? 'No entries yet' : `No ${activeFilter} entries`}
                 </p>
@@ -637,8 +637,8 @@ export default function Journal() {
                 }}
                 className="text-xs px-3 py-1.5 rounded-gi transition-colors"
                 style={{
-                  border: '1px solid rgba(167,139,250,0.35)',
-                  color: '#A78BFA',
+                  border: '1px solid rgba(139,92,246,0.35)',
+                  color: '#8B5CF6',
                 }}
               >
                 + Snapshot

@@ -16,3 +16,4 @@ Habits 13-16. Case study Chapter 5, The Long Game. Image set M4-01 to M4-11 comp
 - This **builds on** [[module-3-leading-through-problem-solving]]
 - This **follows** [[standard-module-structure]]
 - This **applies** [[pdca]]
+- This **is documented in** [[foundation-slide-decks]]

@@ -1,0 +1,276 @@
+/* === Genba Ikigai — course sales page (dusk theme) === */
+/* Scoped to html.gi-page .blocks-page-course_sales_page_v2 so it only affects course sales pages. */
+/* Tokens: deep #0F172A, slate #1E293B, light #334155, amber #F59E0B, */
+/*         gold #FCD34D, gray #94A3B8, white #FFFFFF                  */
+
+html.gi-page .blocks-page-course_sales_page_v2 {
+  font-family: "DM Sans", "Trebuchet MS", system-ui, sans-serif;
+  background: #0F172A;
+  color: #94A3B8;
+}
+
+/* --- Block headings: Georgia display in gold (colour set in editor) --- */
+html.gi-page .blocks-page-course_sales_page_v2 .block__curriculum__title,
+html.gi-page .blocks-page-course_sales_page_v2 .block__pricing__heading,
+html.gi-page .blocks-page-course_sales_page_v2 .block__featured-products__heading_text {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+/* --- Curriculum: section headers read as amber-accented labels --- */
+html.gi-page .blocks-page-course_sales_page_v2 .block__curriculum__section__title,
+html.gi-page .blocks-page-course_sales_page_v2 .block__curriculum__section__title * {
+  color: #FFFFFF;
+  font-weight: 600;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block__curriculum__section__title {
+  border-left: 3px solid #F59E0B;
+  padding-left: 14px;
+}
+
+/* --- Curriculum: lecture rows as slate cards with hairline borders --- */
+html.gi-page .blocks-page-course_sales_page_v2 .block__curriculum__section__list__item {
+  border: 1px solid #334155;
+  border-radius: 8px;
+  margin: 6px 0;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block__curriculum__section__list__item__lecture-name,
+html.gi-page .blocks-page-course_sales_page_v2 .block__curriculum__section__list__item__link {
+  color: #FFFFFF;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block__curriculum__section__list__item__lecture-icon,
+html.gi-page .blocks-page-course_sales_page_v2 .block__curriculum__section__list__item__lecture-icon svg {
+  color: #94A3B8;
+  fill: #94A3B8;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block__curriculum__section__days-to-drip,
+html.gi-page .blocks-page-course_sales_page_v2 .block__curriculum__section__days-to-drip * {
+  color: #94A3B8;
+}
+
+/* --- Curriculum: START / PREVIEW buttons in amber --- */
+html.gi-page .blocks-page-course_sales_page_v2 .block__curriculum__section__list__item__button {
+  background: #F59E0B;
+  color: #0F172A;
+  border: none;
+  border-radius: 8px;
+  font-family: "DM Sans", "Trebuchet MS", sans-serif;
+  font-weight: 600;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block__curriculum__section__list__item__button:hover {
+  background: #FCD34D;
+  color: #0F172A;
+}
+
+/* --- Curriculum: "view all lectures" expander filled amber --- */
+html.gi-page .blocks-page-course_sales_page_v2 .block__curriculum__view-all-lectures-btn {
+  background: #F59E0B;
+  color: #0F172A;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block__curriculum__view-all-lectures-btn:hover {
+  background: #FCD34D;
+  color: #0F172A;
+}
+
+/* --- Pricing: plan card on slate, amber price --- */
+html.gi-page .blocks-page-course_sales_page_v2 .block__pricing__plan {
+  background: #1E293B;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 24px;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block__pricing__plan__price,
+html.gi-page .blocks-page-course_sales_page_v2 .block__pricing__plan__price * {
+  color: #F59E0B;
+  font-weight: 700;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block__pricing__plan__name,
+html.gi-page .blocks-page-course_sales_page_v2 .block__pricing__plan__text,
+html.gi-page .blocks-page-course_sales_page_v2 .block__pricing__plan__text * {
+  color: #FFFFFF;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block__pricing__plan__subtitle {
+  color: #94A3B8;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block__pricing__plan__description__container,
+html.gi-page .blocks-page-course_sales_page_v2 .block__pricing__plan__description,
+html.gi-page .blocks-page-course_sales_page_v2 .block__pricing__plan__description p,
+html.gi-page .blocks-page-course_sales_page_v2 .block__pricing__plan__description li {
+  color: #CBD5E1;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block__pricing__plan__description__show-button,
+html.gi-page .blocks-page-course_sales_page_v2 .block__pricing__plan__description__show-button * {
+  color: #F59E0B;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block__pricing__plan__radio__custom-indicator {
+  border-color: #F59E0B;
+}
+html.gi-page .blocks-page-course_sales_page_v2 input[type="radio"],
+html.gi-page .blocks-page-course_sales_page_v2 input[type="checkbox"] {
+  accent-color: #F59E0B;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block__pricing__button {
+  background: #F59E0B;
+  color: #0F172A;
+  border: none;
+  border-radius: 8px;
+  font-family: "DM Sans", "Trebuchet MS", sans-serif;
+  font-weight: 600;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block__pricing__button:hover {
+  background: #FCD34D;
+  color: #0F172A;
+}
+
+/* --- Featured products: slate cards, white titles, amber price --- */
+html.gi-page .blocks-page-course_sales_page_v2 .featured-product-card {
+  background: #1E293B;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  overflow: hidden;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .featured-product-card__content {
+  background: #1E293B;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .featured-product-card__content__title,
+html.gi-page .blocks-page-course_sales_page_v2 .featured-product-card__content__title * {
+  color: #FFFFFF;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .featured-product-card__content__subtitle,
+html.gi-page .blocks-page-course_sales_page_v2 .featured-product-card__meta__item {
+  color: #94A3B8;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .featured-product-card__price {
+  color: #F59E0B;
+  font-weight: 700;
+}
+
+/* --- Hero banner: scrim + legible text + amber CTA --- */
+html.gi-page .blocks-page-course_sales_page_v2 .block.banner .banner__heading-group {
+  background: rgba(15, 23, 42, 0.68);
+  padding: 28px 36px;
+  border-radius: 12px;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block.banner .banner__heading-group .header,
+html.gi-page .blocks-page-course_sales_page_v2 .block.banner .banner__heading-group .header * {
+  color: #FFFFFF !important;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  text-shadow: 0 2px 12px rgba(15, 23, 42, 0.8);
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block.banner .banner__heading-group .subheader,
+html.gi-page .blocks-page-course_sales_page_v2 .block.banner .banner__heading-group .subheader * {
+  color: #E2E8F0 !important;
+  text-shadow: 0 1px 8px rgba(15, 23, 42, 0.8);
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block.banner .banner__button {
+  background: #F59E0B;
+  color: #0F172A !important;
+  border: none;
+  border-radius: 8px;
+  font-family: "DM Sans", "Trebuchet MS", sans-serif;
+  font-weight: 600;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block.banner .banner__button:hover {
+  background: #FCD34D;
+  color: #0F172A !important;
+}
+
+/* --- Text sections on deep navy --- */
+html.gi-page .blocks-page-course_sales_page_v2 .block.text,
+html.gi-page .blocks-page-course_sales_page_v2 .block.text .container.block__text {
+  background: #0F172A;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block__text-wrapper h2 {
+  color: #FCD34D !important;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block__text-wrapper h3 {
+  color: #FFFFFF !important;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block__text-wrapper p,
+html.gi-page .blocks-page-course_sales_page_v2 .block__text-wrapper li {
+  color: #CBD5E1 !important;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block__text-wrapper strong {
+  color: #FFFFFF !important;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block__text-wrapper em {
+  color: #E2E8F0 !important;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block__text-wrapper a {
+  color: #F59E0B !important;
+}
+
+/* --- Text with Image Grid: slate cards on deep navy --- */
+html.gi-page .blocks-page-course_sales_page_v2 .block.text_with_image_grid,
+html.gi-page .blocks-page-course_sales_page_v2 .block__text-with-image-grid {
+  background: #0F172A;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block__text-with-image-grid .block__column {
+  background: #1E293B;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  overflow: hidden;
+  padding-bottom: 20px;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block__text-with-image-grid__column__heading-text,
+html.gi-page .blocks-page-course_sales_page_v2 .block__text-with-image-grid__column__heading-text * {
+  color: #FCD34D !important;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block__text-with-image-grid__column__body,
+html.gi-page .blocks-page-course_sales_page_v2 .block__text-with-image-grid__column__body * {
+  color: #CBD5E1 !important;
+}
+
+/* --- Image with Text (instructor) on deep navy --- */
+html.gi-page .blocks-page-course_sales_page_v2 .block.image_with_text,
+html.gi-page .blocks-page-course_sales_page_v2 .block.image_with_text .container.block__image-with-text {
+  background: #0F172A;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block__image-with-text__image {
+  border-radius: 10px;
+  overflow: hidden;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block__image-with-text__inner__heading,
+html.gi-page .blocks-page-course_sales_page_v2 .block__image-with-text__inner__heading * {
+  color: #FCD34D !important;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block__image-with-text__text-wrapper p,
+html.gi-page .blocks-page-course_sales_page_v2 .block__image-with-text__text-wrapper li {
+  color: #CBD5E1 !important;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block__image-with-text__text-wrapper strong {
+  color: #FFFFFF !important;
+}
+html.gi-page .blocks-page-course_sales_page_v2 .block__image-with-text__text-wrapper h2 {
+  color: #FCD34D !important;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+}
+
+/* --- Page chrome on this page only: navy header + footer --- */
+html.gi-page body .header {
+  background: #0F172A;
+}
+html.gi-page body .footer {
+  background: #0F172A;
+}
+html.gi-page body .footer,
+html.gi-page body .footer a,
+html.gi-page body .footer__copyright {
+  color: #94A3B8 !important;
+}
+html.gi-page body .footer a:hover {
+  color: #F59E0B !important;
+}

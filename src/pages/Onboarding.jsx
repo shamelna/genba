@@ -43,7 +43,7 @@ function LabelledSlider({ label, value, onChange }) {
         onChange={(e) => onChange(Number(e.target.value))}
         className="w-full h-1 appearance-none rounded-full cursor-pointer"
         style={{
-          background: `linear-gradient(to right, #FFD559 0%, #FFD559 ${(value - 1) / 9 * 100}%, #4A6478 ${(value - 1) / 9 * 100}%, #4A6478 100%)`,
+          background: `linear-gradient(to right, #F59E0B 0%, #F59E0B ${(value - 1) / 9 * 100}%, #64748B ${(value - 1) / 9 * 100}%, #64748B 100%)`,
           outline: 'none',
         }}
       />
@@ -58,47 +58,47 @@ function LabelledSlider({ label, value, onChange }) {
 // ─── SVG Icons ────────────────────────────────────────────────────────────────
 const PracticeIcon = () => (
   <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <circle cx="16" cy="13" r="7" stroke="#FFD559" strokeWidth="1.5" fill="none"/>
-    <path d="M12 13c0-2.2 1.8-4 4-4" stroke="#FFD559" strokeWidth="1.5" strokeLinecap="round"/>
-    <path d="M14 20v3M18 20v3" stroke="#FFD559" strokeWidth="1.5" strokeLinecap="round"/>
-    <path d="M13 23h6" stroke="#FFD559" strokeWidth="1.5" strokeLinecap="round"/>
+    <circle cx="16" cy="13" r="7" stroke="#F59E0B" strokeWidth="1.5" fill="none"/>
+    <path d="M12 13c0-2.2 1.8-4 4-4" stroke="#F59E0B" strokeWidth="1.5" strokeLinecap="round"/>
+    <path d="M14 20v3M18 20v3" stroke="#F59E0B" strokeWidth="1.5" strokeLinecap="round"/>
+    <path d="M13 23h6" stroke="#F59E0B" strokeWidth="1.5" strokeLinecap="round"/>
   </svg>
 );
 
 const CaseStudyIcon = () => (
   <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <rect x="6" y="8" width="12" height="9" rx="2" stroke="#FFD559" strokeWidth="1.5" fill="none"/>
-    <path d="M9 11h6M9 14h4" stroke="#FFD559" strokeWidth="1.5" strokeLinecap="round"/>
-    <path d="M18 11h2" stroke="#4A6478" strokeWidth="1.5" strokeLinecap="round"/>
-    <rect x="14" y="15" width="12" height="9" rx="2" stroke="#7A9BB0" strokeWidth="1.5" fill="none"/>
-    <path d="M17 18h6M17 21h4" stroke="#7A9BB0" strokeWidth="1.5" strokeLinecap="round"/>
+    <rect x="6" y="8" width="12" height="9" rx="2" stroke="#F59E0B" strokeWidth="1.5" fill="none"/>
+    <path d="M9 11h6M9 14h4" stroke="#F59E0B" strokeWidth="1.5" strokeLinecap="round"/>
+    <path d="M18 11h2" stroke="#64748B" strokeWidth="1.5" strokeLinecap="round"/>
+    <rect x="14" y="15" width="12" height="9" rx="2" stroke="#94A3B8" strokeWidth="1.5" fill="none"/>
+    <path d="M17 18h6M17 21h4" stroke="#94A3B8" strokeWidth="1.5" strokeLinecap="round"/>
   </svg>
 );
 
 const SummaryIcon = () => (
   <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <rect x="7" y="6" width="18" height="20" rx="2" stroke="#FFD559" strokeWidth="1.5" fill="none"/>
-    <path d="M11 12h10M11 16h10M11 20h6" stroke="#FFD559" strokeWidth="1.5" strokeLinecap="round"/>
-    <circle cx="24" cy="24" r="5" fill="#1C2B3A" stroke="#FFD559" strokeWidth="1.5"/>
-    <path d="M22 24l1.5 1.5L26 22" stroke="#FFD559" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+    <rect x="7" y="6" width="18" height="20" rx="2" stroke="#F59E0B" strokeWidth="1.5" fill="none"/>
+    <path d="M11 12h10M11 16h10M11 20h6" stroke="#F59E0B" strokeWidth="1.5" strokeLinecap="round"/>
+    <circle cx="24" cy="24" r="5" fill="#0F172A" stroke="#F59E0B" strokeWidth="1.5"/>
+    <path d="M22 24l1.5 1.5L26 22" stroke="#F59E0B" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
   </svg>
 );
 
 const JournalIcon = () => (
   <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <rect x="8" y="6" width="24" height="28" rx="3" stroke="#FFD559" strokeWidth="1.5" fill="none"/>
-    <path d="M8 12h4M8 20h4M8 28h4" stroke="#FFD559" strokeWidth="1.5" strokeLinecap="round"/>
-    <path d="M15 13h13M15 17h13M15 21h10M15 25h8" stroke="#7A9BB0" strokeWidth="1.5" strokeLinecap="round"/>
+    <rect x="8" y="6" width="24" height="28" rx="3" stroke="#F59E0B" strokeWidth="1.5" fill="none"/>
+    <path d="M8 12h4M8 20h4M8 28h4" stroke="#F59E0B" strokeWidth="1.5" strokeLinecap="round"/>
+    <path d="M15 13h13M15 17h13M15 21h10M15 25h8" stroke="#94A3B8" strokeWidth="1.5" strokeLinecap="round"/>
   </svg>
 );
 
 const AssessmentIcon = () => (
   <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <circle cx="24" cy="24" r="18" stroke="#FFD559" strokeWidth="1.5" fill="none" opacity="0.3"/>
-    <circle cx="24" cy="24" r="12" stroke="#FFD559" strokeWidth="1.5" fill="none" opacity="0.5"/>
-    <circle cx="24" cy="24" r="6" stroke="#FFD559" strokeWidth="1.5" fill="none"/>
-    <circle cx="24" cy="24" r="2" fill="#FFD559"/>
-    <path d="M24 6v4M24 38v4M6 24h4M38 24h4" stroke="#FFD559" strokeWidth="1.5" strokeLinecap="round" opacity="0.4"/>
+    <circle cx="24" cy="24" r="18" stroke="#F59E0B" strokeWidth="1.5" fill="none" opacity="0.3"/>
+    <circle cx="24" cy="24" r="12" stroke="#F59E0B" strokeWidth="1.5" fill="none" opacity="0.5"/>
+    <circle cx="24" cy="24" r="6" stroke="#F59E0B" strokeWidth="1.5" fill="none"/>
+    <circle cx="24" cy="24" r="2" fill="#F59E0B"/>
+    <path d="M24 6v4M24 38v4M6 24h4M38 24h4" stroke="#F59E0B" strokeWidth="1.5" strokeLinecap="round" opacity="0.4"/>
   </svg>
 );
 

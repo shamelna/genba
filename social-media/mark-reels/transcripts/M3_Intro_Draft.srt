@@ -1,0 +1,696 @@
+1
+00:00:00,240 --> 00:00:08,640
+Hello, welcome back to the course, and today I'd like to talk about section 3, Leading
+
+2
+00:00:08,640 --> 00:00:16,039
+Through Problem Solving, from the book, Gamba Ikigai Leading to Serve.
+
+3
+00:00:16,039 --> 00:00:17,280
+There are four habits.
+
+4
+00:00:17,280 --> 00:00:20,440
+The first habit, the habit of improving flow.
+
+5
+00:00:20,440 --> 00:00:24,120
+Now I'm not going to be focusing on flow in terms of process, and I want to be
+
+6
+00:00:24,120 --> 00:00:30,519
+talking about flow in terms of the way we engage people, the way we increase their
+
+7
+00:00:30,519 --> 00:00:36,079
+self-reliance, and the way we develop them to become better problem solvers.
+
+8
+00:00:36,079 --> 00:00:43,560
+So all these things can be measured under SPQDC, which are my favourite KPIs
+
+9
+00:00:43,560 --> 00:00:51,479
+in that order, safety people, quality delivery, and cost, and so let's have a
+
+10
+00:00:51,479 --> 00:00:56,600
+look to see what the habit of improving flow, habit 9, is about.
+
+11
+00:00:56,600 --> 00:01:04,480
+One of the sections I cover here is mudha, but not from a process perspective, but from
+
+12
+00:01:04,480 --> 00:01:05,879
+a behavioural perspective.
+
+13
+00:01:05,879 --> 00:01:11,359
+For example, I take transport, and I say that sending someone on errands when they
+
+14
+00:01:11,359 --> 00:01:17,319
+could have accomplished the task in one visit, or how the meeting online is a prime
+
+15
+00:01:17,319 --> 00:01:26,840
+example, or requesting presentations, reports, and analysis that require excessive movement
+
+16
+00:01:26,840 --> 00:01:30,760
+in terms of being able to prepare that information.
+
+17
+00:01:30,760 --> 00:01:36,359
+Here that's why I recommend the A3 reporting method and the D4 as a very useful way of
+
+18
+00:01:36,359 --> 00:01:40,920
+reporting because you don't have to actually prepare anything, it's actually prepared
+
+19
+00:01:40,920 --> 00:01:44,079
+for you during your problem solving process.
+
+20
+00:01:44,079 --> 00:01:45,680
+The next one is inventory.
+
+21
+00:01:45,680 --> 00:01:50,799
+No one talks about reducing inventory, but no one talks about reducing inventory in terms
+
+22
+00:01:50,799 --> 00:01:53,640
+of what we keep in our hearts and our minds.
+
+23
+00:01:53,640 --> 00:02:01,079
+As a warehouse filled with malevolence and mediocrity and uncertainty and bad feelings
+
+24
+00:02:01,079 --> 00:02:08,840
+and resentment, it's towards ourselves and also towards other people, so reduce
+
+25
+00:02:08,840 --> 00:02:12,680
+that warehouse of inventory which you have towards yourself and other people.
+
+26
+00:02:12,680 --> 00:02:17,319
+If you have any negative thoughts, that means you're feeding the bad wolf, this is not going
+
+27
+00:02:17,319 --> 00:02:22,520
+in the right direction, feed the positive wolf, the one that's going to bring us results.
+
+28
+00:02:22,520 --> 00:02:31,759
+Motion, one of the mudha, non-value added, I talk about again, motion, this is
+
+29
+00:02:31,759 --> 00:02:36,840
+about pulling people away from their work because suddenly the boss needs to talk to
+
+30
+00:02:36,840 --> 00:02:39,120
+them and I go into detail.
+
+31
+00:02:39,120 --> 00:02:45,360
+Waiting is another one, I very often heard managers say, well, manager, director, well,
+
+32
+00:02:45,360 --> 00:02:50,280
+in my position they can wait for me, I'm going to be late or you know, they just
+
+33
+00:02:50,280 --> 00:02:57,240
+expect that, but if somebody was late for them, they would absolutely be very unhappy
+
+34
+00:02:57,240 --> 00:03:04,400
+about that situation, so waiting is something people do in order to meet their direction
+
+35
+00:03:04,400 --> 00:03:12,039
+is another issue here, again, not overproduction of product, but overproduction of presentations
+
+36
+00:03:12,039 --> 00:03:20,120
+and reports, for example, visual management, A3, D4, Kanban system from a visual perspective,
+
+37
+00:03:20,120 --> 00:03:26,719
+these are fantastic tools that we can use to limit the amount of overproduction and
+
+38
+00:03:26,719 --> 00:03:29,599
+present just that which is needed.
+
+39
+00:03:29,599 --> 00:03:36,319
+So another one is overprocessing, very often I see at meetings, we have too many people
+
+40
+00:03:36,319 --> 00:03:46,039
+in the meetings, the meetings take too long, discussing an agenda which sometimes is not
+
+41
+00:03:46,039 --> 00:03:52,680
+very well prepared, it's not well balanced and then revisiting an issue unnecessarily
+
+42
+00:03:52,680 --> 00:03:56,560
+and then actually not doing anything about it afterwards.
+
+43
+00:03:56,560 --> 00:04:03,560
+So another one is defects, what kind of defects are we talking about here in terms of behavior?
+
+44
+00:04:03,560 --> 00:04:08,800
+Quite simple, defects as failure of management to provide reliable and timely information
+
+45
+00:04:08,800 --> 00:04:16,519
+and honest, honest with integrity information to people, people have a right to know.
+
+46
+00:04:16,519 --> 00:04:20,040
+So that is a short intro into the...
+
+47
+00:04:20,040 --> 00:04:25,199
+Hello, welcome back to section three and now I just want to say a few words about
+
+48
+00:04:25,240 --> 00:04:35,079
+Habit 10, the habit of being a problem-solving coach, Habit 10 is, in my view, perhaps one
+
+49
+00:04:35,079 --> 00:04:39,560
+of the most important competencies any leader should have.
+
+50
+00:04:39,560 --> 00:04:48,439
+If you're a team leader, a group leader, a hand show or hand show, a manager or director,
+
+51
+00:04:48,439 --> 00:04:58,689
+if you are not able to be a problem-solving coach for others, I would question whether
+
+52
+00:04:58,689 --> 00:05:02,129
+we really have the right person on the team.
+
+53
+00:05:02,129 --> 00:05:08,449
+Here we go, treat problems as opportunities to coach and develop others into becoming
+
+54
+00:05:08,449 --> 00:05:16,290
+independent and develop others into becoming independent problem solvers.
+
+55
+00:05:16,290 --> 00:05:23,009
+Yeah, so problems are opportunities but it doesn't mean that you send somebody off
+
+56
+00:05:23,009 --> 00:05:25,970
+and say that's a problem, it's an opportunity, isn't it?
+
+57
+00:05:25,970 --> 00:05:36,250
+Well, go off and solve that problem yourself, I think you have to judge whether you just
+
+58
+00:05:36,250 --> 00:05:43,129
+need to give that person some emotional support or some direction or whether you need
+
+59
+00:05:43,129 --> 00:05:49,689
+to do some PDCA on a regular cycle during the problem-solving process or whether it's
+
+60
+00:05:49,689 --> 00:05:59,689
+something that you have to take from that individual and take ownership of the problem.
+
+61
+00:05:59,689 --> 00:06:05,209
+Now if, so there is something I'd like to talk about here, it's called you should
+
+62
+00:06:05,209 --> 00:06:12,129
+not take the monkey off the shoulders of a person facing the challenge or the problem.
+
+63
+00:06:12,129 --> 00:06:16,850
+So once again, whether they have to go off and do it themselves, whether you are going
+
+64
+00:06:16,850 --> 00:06:21,290
+to support them or whether you're going to take that on away from them, you're going
+
+65
+00:06:21,290 --> 00:06:27,290
+to take the monkey on your shoulders, it is an opportunity to say what can I do to
+
+66
+00:06:27,290 --> 00:06:34,170
+improve my skills as a coach, as a leader that is able to coach to develop other people,
+
+67
+00:06:34,170 --> 00:06:37,889
+to develop these people during this process.
+
+68
+00:06:37,889 --> 00:06:47,170
+Very often I find that, I mentioned the two wheels that I feel is the framework behind
+
+69
+00:06:47,170 --> 00:06:53,850
+the Toyota house that actually makes the Toyota house work and I go into detail, there
+
+70
+00:06:53,850 --> 00:07:02,129
+are only two books around on the planet right now, this is 2026, that actually describe
+
+71
+00:07:02,129 --> 00:07:09,649
+the two wheels as the Toyota model for thinking and behaving in order to make the Toyota
+
+72
+00:07:09,649 --> 00:07:16,370
+house or the lean way come into existence.
+
+73
+00:07:16,370 --> 00:07:21,009
+Another quote here from the book, there is a permanent relationship between the needs
+
+74
+00:07:21,009 --> 00:07:23,649
+of the business and the needs of the employees.
+
+75
+00:07:23,649 --> 00:07:28,209
+You have to meet both, you can't put one aside and say well when we have profits,
+
+76
+00:07:28,209 --> 00:07:35,649
+when we satisfied our customers will supply the needs of our employees.
+
+77
+00:07:35,649 --> 00:07:41,329
+One of the things I heard from the CEO of the Toyota plant when I joined, it was my
+
+78
+00:07:41,329 --> 00:07:47,689
+first day, he said to me this, to solve problems in the company we must provide our
+
+79
+00:07:47,689 --> 00:07:54,689
+employees with the tools, however for them to use the tools effectively we must
+
+80
+00:07:54,689 --> 00:07:59,089
+first create an environment in which they want to be able to use them.
+
+81
+00:07:59,089 --> 00:08:05,649
+So your ability, your skills, your tough skills, your behavioral skills, your habits
+
+82
+00:08:05,649 --> 00:08:10,449
+in being a problem solving coach here are absolutely important.
+
+83
+00:08:10,449 --> 00:08:20,730
+So every opportunity is for us to be better at fishing and also an opportunity, a problem
+
+84
+00:08:20,730 --> 00:08:25,370
+is an opportunity, it's an opportunity to teach others how to fish, the next time there
+
+85
+00:08:25,370 --> 00:08:29,569
+is a problem, the next time they're hungry they'll be more self-reliant in being able
+
+86
+00:08:29,569 --> 00:08:35,409
+to problem solve and of course we'll be leveraging the gift, the talent and the time
+
+87
+00:08:35,409 --> 00:08:41,289
+that these people have been given to be able to develop themselves.
+
+88
+00:08:41,289 --> 00:08:46,929
+So to finish off, the higher you are in the organization, the more responsible you
+
+89
+00:08:46,929 --> 00:08:54,409
+are for supporting the development of others, provide organizational direction, provide
+
+90
+00:08:54,409 --> 00:09:01,490
+the resources and personal support for engagement, self-reliance and problem solving.
+
+91
+00:09:01,490 --> 00:09:08,690
+I hope you enjoy this habit as you go through the material with Kaizen Academy and thank
+
+92
+00:09:08,690 --> 00:09:10,090
+you for listening.
+
+93
+00:09:10,090 --> 00:09:20,700
+Hello, welcome to habit number 11, the habit of knowing the numbers or as I write here
+
+94
+00:09:20,700 --> 00:09:26,519
+transparency through numbers.
+
+95
+00:09:26,519 --> 00:09:32,120
+Very often people key in information about how many pieces they made, how many rejects
+
+96
+00:09:32,120 --> 00:09:36,919
+there were, how many phone calls they made, how many deliveries they made and they
+
+97
+00:09:36,919 --> 00:09:43,240
+enter it into the system, into the computer, through the keyboard and press enter and you
+
+98
+00:09:43,240 --> 00:09:44,440
+know what happens at that point?
+
+99
+00:09:44,440 --> 00:09:46,519
+They completely forget about what they did.
+
+100
+00:09:46,519 --> 00:09:53,279
+So depending on where we are and what kind of business environment we're working
+
+101
+00:09:53,279 --> 00:10:03,600
+in, I'm a great one for actually registering things on a whiteboard with a marker pen.
+
+102
+00:10:03,600 --> 00:10:19,240
+I think that has a very important impact on then being able to actually see what we
+
+103
+00:10:19,240 --> 00:10:20,799
+have done.
+
+104
+00:10:20,799 --> 00:10:24,700
+It has more of a human touch to it as well.
+
+105
+00:10:24,700 --> 00:10:30,679
+One of my sente said to me, Mark-san, we allow suppliers, customers and competitors
+
+106
+00:10:30,679 --> 00:10:33,320
+to come into our factories.
+
+107
+00:10:33,320 --> 00:10:40,159
+They will observe many things and be really impressed and they will understand little
+
+108
+00:10:40,159 --> 00:10:49,580
+and miss what they really truly need to see and much of what TPS effectively resides
+
+109
+00:10:49,580 --> 00:10:54,919
+in the hearts and minds of each person in thinking and how they see and how they
+
+110
+00:10:54,919 --> 00:10:58,200
+work and how they behave.
+
+111
+00:10:58,200 --> 00:11:05,120
+So knowing the number, of course we have to base our decisions, our discussions, our
+
+112
+00:11:05,120 --> 00:11:10,759
+meetings, our problem-solving activities, our root cause analysis based on facts.
+
+113
+00:11:10,759 --> 00:11:15,639
+We don't have a right to have an opinion, opinions we can have afterwards when we're
+
+114
+00:11:15,639 --> 00:11:21,840
+sitting down having a drink, but we have to base them on facts.
+
+115
+00:11:21,840 --> 00:11:26,720
+So knowing the numbers is very important that we are talking about facts and not conjecture
+
+116
+00:11:26,720 --> 00:11:35,039
+or opinion or emotions and I go through is infinite because of their hearts and minds
+
+117
+00:11:35,039 --> 00:11:41,240
+and I do feel that very often we come to this glass ceiling in many organizations that
+
+118
+00:11:41,240 --> 00:11:44,799
+people are happy with the result, they're happy with their pay, they're happy with
+
+119
+00:11:44,799 --> 00:11:47,919
+the perks they get with the job and it becomes this ceiling.
+
+120
+00:11:47,919 --> 00:11:50,840
+When I was at Toyota there was never this ceiling.
+
+121
+00:11:50,840 --> 00:11:56,799
+It was always congratulations, celebration, what did we learn and what could we do better.
+
+122
+00:11:56,799 --> 00:12:03,600
+So a lot of you need to see the figures on your desk or computer but share the figures,
+
+123
+00:12:03,600 --> 00:12:04,919
+share the figures with people.
+
+124
+00:12:04,919 --> 00:12:10,480
+There is this cultural issue that people, that management don't like to share certain
+
+125
+00:12:10,480 --> 00:12:12,519
+information with employees.
+
+126
+00:12:12,519 --> 00:12:17,039
+Well maybe your assumptions are wrong and maybe we will show more respect and more
+
+127
+00:12:17,039 --> 00:12:23,399
+engagement if we did show more of the figures and numbers that they actually generate.
+
+128
+00:12:23,399 --> 00:12:27,840
+And finally earn the right to automate your numbers.
+
+129
+00:12:27,840 --> 00:12:35,879
+So first manage to run the business through visualization, through knowing the numbers,
+
+130
+00:12:35,879 --> 00:12:41,240
+through being problem-solving people, through developing others through problem-solving.
+
+131
+00:12:41,240 --> 00:12:46,240
+Hello and welcome back to section three and now we're going to be talking about habit
+
+132
+00:12:46,240 --> 00:12:52,879
+number 12 and this is the habit of focusing on facts and foxes.
+
+133
+00:12:52,879 --> 00:12:57,600
+And I start off by saying leaders cannot have opinions.
+
+134
+00:12:57,600 --> 00:13:01,120
+You say well what does that mean, I'm sure I can have an opinion.
+
+135
+00:13:01,120 --> 00:13:06,480
+Well habit 12, the habit of focusing on facts and foxes follows directly from habit
+
+136
+00:13:06,480 --> 00:13:09,399
+11, the habit of knowing the numbers.
+
+137
+00:13:09,399 --> 00:13:15,279
+And so basically the point I'm trying to make here is try to set yourself a principle
+
+138
+00:13:15,320 --> 00:13:20,159
+to say that all your discussions and all the decisions that you make are going to be based
+
+139
+00:13:20,159 --> 00:13:22,279
+on facts.
+
+140
+00:13:22,279 --> 00:13:28,720
+And listen very quickly to the Macbeth effect, I'm not sure how many of you remember or
+
+141
+00:13:28,720 --> 00:13:34,960
+have read Shakespeare's Macbeth syndrome which I refer to, but basically Macbeth listened
+
+142
+00:13:34,960 --> 00:13:42,320
+to three uninspiring individuals and ended up killing his cousin and became king which
+
+143
+00:13:42,360 --> 00:13:45,679
+he later regretted and then committed suicide.
+
+144
+00:13:45,679 --> 00:13:51,039
+So a little bit like running a business and making decisions, listening to your production
+
+145
+00:13:51,039 --> 00:13:56,559
+manager or director, listening to the sales director and listening to the planning officer
+
+146
+00:13:56,559 --> 00:14:01,240
+and everyone pulling in their own direction and nothing is based on fact and in the
+
+147
+00:14:01,240 --> 00:14:05,320
+end you say right this is my decision and it wasn't based on fact.
+
+148
+00:14:05,320 --> 00:14:11,039
+You have to take away that the majority of results stem from a minority of causes
+
+149
+00:14:11,039 --> 00:14:15,440
+while the minority of results arise from most causes.
+
+150
+00:14:15,440 --> 00:14:21,240
+So that's something we talk about and then I talk about rabbits as well so here we are
+
+151
+00:14:21,240 --> 00:14:23,120
+we're talking about Macbeth.
+
+152
+00:14:23,120 --> 00:14:26,320
+Your approach should be to fix one problem at a time.
+
+153
+00:14:26,320 --> 00:14:31,519
+There will always be plenty of rabbits to chase later that are saying come on play
+
+154
+00:14:31,519 --> 00:14:35,200
+with me, play with me, come and chase me, come and chase me, oh I think I'll deal
+
+155
+00:14:35,200 --> 00:14:36,840
+with that problem and that problem.
+
+156
+00:14:36,840 --> 00:14:39,919
+No, no, no focus on one fox at a time.
+
+157
+00:14:39,919 --> 00:14:45,600
+Maybe your boss won't be very happy with that because you're too focused on just one
+
+158
+00:14:45,600 --> 00:14:53,720
+or two tasks or one or two projects but I'm sure many of you are suffering from an
+
+159
+00:14:53,720 --> 00:14:58,320
+overload of work which is trying to do too many things at the same time and not doing
+
+160
+00:14:58,320 --> 00:14:59,679
+anything properly.
+
+161
+00:14:59,679 --> 00:15:04,320
+The taking on too many rabbits and treating them as foxes will lead to exhaustion and
+
+162
+00:15:04,320 --> 00:15:07,039
+frustration without chasing anything.
+
+163
+00:15:07,039 --> 00:15:12,600
+To make sure that you're suffering from an overload of work which is trying to do too
+
+164
+00:15:12,600 --> 00:15:15,679
+many things at the same time and not doing anything properly.
+
+165
+00:15:15,679 --> 00:15:20,320
+The taking on too many rabbits and treating them as foxes will lead to exhaustion and
+
+166
+00:15:20,320 --> 00:15:23,039
+frustration without chasing anything.
+
+167
+00:15:23,039 --> 00:15:30,279
+To make sure that you release your dogs on the one fox and once you've caught that fox
+
+168
+00:15:30,279 --> 00:15:36,080
+that root cause and eliminated that problem you can then focus onto the choose the next
+
+169
+00:15:36,120 --> 00:15:40,559
+rabbit then send them off and treat them as a fox and chase them.
+
+170
+00:15:40,559 --> 00:15:48,039
+At the end of this habit I've got a parable about the master craftsman and the worn
+
+171
+00:15:48,039 --> 00:15:49,039
+tools.
+
+172
+00:15:49,039 --> 00:15:53,919
+I think it's a very nice touching end to this series.
+
+173
+00:15:53,919 --> 00:15:56,879
+So that's the end of section three.
+
+174
+00:15:56,879 --> 00:15:58,919
+I hope you've enjoyed it.
+

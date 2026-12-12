@@ -1,0 +1,366 @@
+# Source: OneDrive Foundation\Module 4\M4_Habit13_Climbing_the_Mountain.pptx
+# Extracted text digest (original stays in OneDrive)
+
+--- SLIDE 1 ---
+MODULE 4 — LEADING ORGANISATIONAL CULTURE CHANGE — HABIT 13
+Climbing the Mountain
+PDCA
+Continuously review the current state and
+incrementally move toward the future possible state.
+One peak at a time.
+Mark Forkun  |  Genba Ikigai Foundations
+[NOTES] NARRATION — Slide 1: Title — Climbing the Mountain — PDCA
+
+Habit 13 is called Climbing the Mountain. Mark chose this metaphor deliberately — and it is worth pausing on why.
+
+A mountain has a summit. That summit is visible, it gives direction, it motivates the climb. But when you reach it, something important happens: a new, higher peak comes into view. One that was hidden before. One that was only visible from this new, higher ground.
+
+That is the nature of continuous improvement. It is not a project with a finish line. It is not a program with a launch date and a closure date. It is a direction. Permanently upward. Permanently forward.
+
+And the vehicle for that direction — the method that makes the climb structured, honest, and reproducible rather than random — is PDCA. Plan, Do, Check, Act.
+
+In the Introduction Module of this course, PDCA was introduced as a personal improvement framework. In Modules 1, 2, and 3, it was applied to individual habits. In the PDCA Integration lesson, we showed how the four habits of Module 4 map onto a single PDCA culture loop.
+
+Now, in this lesson, we go deeper. We look at what it actually means to practise PDCA as a permanent leadership mindset — not as a tool you pick up for a project and put down when the project ends. As a way of thinking. A way of seeing. A daily orientation toward the gap between where things are and where they could be.
+
+This lesson is for leaders who are ready to stop treating improvement as an event — and start treating it as a posture.
+--- SLIDE 2 ---
+HABIT 13 — CLIMBING THE MOUNTAIN — PDCA
+The Central Idea
+What Mark means when he writes about Climbing the Mountain.
+Improvement is not a destination. It is a direction.
+Every organisation has a current state and a potential future state. The leader's job is to close that gap — incrementally, honestly, and permanently.
+The gap is permanent
+There will always be a gap between where you are and where you could be. That is not a failure — it is the definition of a healthy, improving organisation.
+The climb requires a baseline
+You cannot plan a route without knowing your starting point. Every PDCA cycle begins with an honest assessment of current reality — not what you wish it were.
+The method is PDCA
+Plan the route. Do — take action and develop people through it. Check — verify honestly. Act — standardise what worked, then identify the next peak.
+[NOTES] NARRATION — Slide 2: The Central Idea
+
+Let us start with the central idea behind Habit 13, because it is deceptively simple — and the simplicity is the point.
+
+Every organisation has a current state. And every organisation has a potential future state — a state in which things work better, more reliably, with less waste, with more capability in the people. The gap between those two states is the improvement gap. And the leader's job is to close it. Not all at once. Not heroically. Incrementally, honestly, and permanently.
+
+Mark makes three specific points about this gap that matter.
+
+First: the gap is permanent. There will always be distance between where you are and where you could be. This is not a failure. It is not a sign that your organisation is broken. It is the definition of a healthy, improving organisation. The moment an organisation believes it has closed the gap — that there is nothing more to improve — it has begun to stagnate.
+
+Second: closing the gap requires a baseline. You cannot plan a route without knowing your starting point. This sounds obvious, but it is astonishing how many improvement initiatives begin with a target and no honest account of the current state. Mark insists on current state first — always. Not the current state as leadership believes it to be. As the evidence on the floor actually shows it to be. This requires going to the Genba. It requires looking honestly at the data. And sometimes it requires the courage to acknowledge a reality that is less comfortable than the one that appears in the quarterly report.
+
+Third: the method is PDCA. Plan the route. Do — take action and develop people through it. Check — verify honestly, with real data, against the real target. Act — standardise what worked, share it, then identify the next peak and begin the cycle again.
+
+That is the central idea. Clean, simple, and in practice, relentlessly demanding.
+--- SLIDE 3 ---
+HABIT 13 — CLIMBING THE MOUNTAIN — PDCA
+PDCA as a Leadership Mindset
+Not a project tool. A permanent way of thinking.
+P
+PLAN
+— Define the baseline — where are we, honestly?
+— Set the target — what is the next peak?
+— Map the route — what needs to change?
+D
+DO
+— Take action — implement planned changes
+— Develop people through the work itself
+— Assign responsibility with trust
+C
+CHECK
+— Verify — did it work? By how much?
+— Surface problems honestly
+— Compare result against target
+A
+ACT
+— Standardise what worked — capture it
+— Share it — Yokoten begins here
+— Identify the next peak — loop restarts
+[NOTES] NARRATION — Slide 3: PDCA as a Leadership Mindset
+
+Here is a distinction that matters: PDCA is not a project management tool. It is a leadership mindset.
+
+The difference is significant. A project management tool is something you apply to a specific initiative. You run the PDCA cycle, you get the result, you close the project, and you move on. The tool goes back in the drawer.
+
+A leadership mindset is something you carry with you. It shapes how you see the floor. It shapes how you ask questions. It shapes how you respond when a target is missed or exceeded. It shapes how you think about time — not in quarters, but in cycles. Not in outputs, but in learning.
+
+Mark's view — consistent with everything he observed across many organisations — is that the best lean leaders practise PDCA continuously, often without naming it. They are, in every conversation, every floor walk, every team meeting, asking some version of the four questions: where are we actually? What are we trying to achieve? What does the evidence say? What do we do with that?
+
+Each phase has a specific demand. Plan demands honesty — not a target that looks good in a presentation, but an honest account of current reality and a realistic, achievable next step. Do demands people development — the action phase is not just about getting results, it is about developing the people who take the action. The best leaders use the Do phase to grow capability, not just output. Check demands culture — you can only check honestly if your people feel safe telling you the truth. If the Check phase receives sanitised information, and it often does, the entire cycle adjusts based on fiction. This is why the Andon habit exists — it is the cultural infrastructure that makes honest checking possible. And Act demands discipline — standardising what worked, capturing it, sharing it. This requires deliberate effort. It will not happen automatically. And if it does not happen, the next cycle starts from the same baseline, and the organisation has learned nothing.
+
+These four demands are not separate. They reinforce each other — or they undermine each other. PDCA is a system. It is only as strong as its weakest phase.
+--- SLIDE 4 ---
+HABIT 13 — CLIMBING THE MOUNTAIN — PDCA
+The Four Stages of Organisational Development
+Mark uses this map to locate any organisation — and clarify what the next climb requires.
+1
+STAGE 1 — REACTIVE
+Firefighting daily. Problems hidden or denied. Standards absent. Leadership rarely present on the floor.
+2
+STAGE 2 — STABILISING
+Standards beginning to emerge. PDCA practised in pockets. Positive attitude building. Still regular blips.
+3
+STAGE 3 — PROACTIVE
+KPIs met regularly. Cross-department teamwork visible. Stakeholders see a well-managed organisation.
+4
+STAGE 4 — EXCELLENCE
+Lean DNA embedded. Every individual moves in the same direction by habit. Culture self-sustains.
+[NOTES] NARRATION — Slide 4: The Four Stages of Organisational Development
+
+Mark uses the Four Stages of Organisational Development as the map that answers the question: where are we climbing from?
+
+Before you can plan the next peak, you need to know which stage your organisation currently occupies. And Mark is careful — sometimes blunt — about a consistent pattern he observes: most organisations significantly overestimate where they sit on this map. A leadership team that confidently places itself at Stage Three is very often operating at Stage One or Two. The overestimation is not dishonesty — it is the natural consequence of assessing the organisation from the perspective of the people who lead it, rather than from the evidence on the floor.
+
+Stage One is Reactive. This is the firefighting stage. Problems surface as crises because there are no early warning systems. Standards exist on paper but are not followed. Leadership is rarely present on the floor in a coaching or supporting capacity. The energy of the organisation is consumed by daily survival. There is no bandwidth for improvement because every day is an emergency.
+
+Stage Two is Stabilising. Standards begin to emerge. PDCA is practised in pockets — perhaps one team, one area, one enthusiastic manager. Positive attitude is building. But there are still regular blips — disruptions that expose the fragility of improvement that has not yet become systemic. Stage Two feels like progress, and it is. But it is not yet stable enough to sustain itself without active leadership support.
+
+Stage Three is Proactive. KPIs are met regularly. Teams work effectively across departments. Stakeholders see an organisation that appears to be functioning well. Stage Three is genuinely good — but not yet self-sustaining. The improvement depends on key individuals. Remove the right person and the stage drops.
+
+Stage Four is Excellence. At Stage Four, lean thinking is not a programme or an initiative — it is the DNA of the organisation. Every individual moves in the same direction by habit, because they have internalised the why behind the habits. The culture sustains itself. Leadership turnover does not destroy the system, because the system is not held together by any individual.
+
+The goal of Habit 13 is to give you the habits that move your organisation from wherever it currently sits — honestly — to the stage above it. One peak at a time.
+--- SLIDE 5 ---
+HABIT 13 — CLIMBING THE MOUNTAIN — PDCA
+How to Identify Your Stage
+Signals Mark observed across organisations — not self-reported data.
+Signs you are in Stage 1
+—  Problems solved by the same people every day — same fires, repeatedly
+—  Standards exist on paper but are not followed
+—  Leaders are rarely seen on the floor
+—  Data collected but not acted upon
+Signs you are in Stage 2
+—  Some teams run well; others still firefight
+—  PDCA used for specific projects but not as a daily habit
+—  Problems raised with immediate manager but not beyond
+—  Some visual management in place; not consistent
+Signs you are approaching Stage 3–4
+—  Problems surface quickly and are resolved at the right level
+—  Standards owned by the people who follow them
+—  Improvement ideas come from the floor, not just management
+—  Leaders coach — they do not solve every problem themselves
+[NOTES] NARRATION — Slide 5: How to Identify Your Stage
+
+The signals on this slide come from direct observation — from what Mark has seen, repeatedly, across many different organisations. The reason these signals matter is that self-assessment — asking the leadership team which stage they are at — is almost always unreliable. Not because leaders are dishonest, but because leaders naturally assess the organisation from the best examples they have seen. They think of the most improved team, the best-performing shift, the most engaged manager. And they extrapolate from that to the whole.
+
+The Genba does not lie.
+
+The most telling Stage One signal, in Mark's experience, is this: the same problems are being solved by the same people, every single day. If the same manager is firefighting the same issue on Monday that they firefighted the previous Monday — and the Monday before that — the organisation has not improved. It has simply survived another week. The problem has been contained but never resolved. There is no root cause investigation. There is no standard. There is no learning. There is only the next fire.
+
+The Stage Two signals are subtler. Things are improving somewhere — and the evidence is in the pockets of good practice. But the improvement is not yet spreading. Yokoten is absent. Good practice stays local. Leaders in Stage Two can feel they are doing well, and in their area they may be. But the rest of the organisation has not moved.
+
+The signal that an organisation is approaching Stage Three or Four is perhaps the most practically useful on this slide: problems surface quickly and are resolved at the right level. Not by the most senior person available. By the person closest to the work, with coaching support when needed. The leader who always needs to solve the problem is a Stage One or Two leader. The leader whose team solves problems at their own level — with the leader available to support but not required to intervene — is approaching Stage Three or Four.
+
+Take a moment to be honest with yourself about what these signals look like in your organisation. Not what you would like them to look like. What the evidence actually shows.
+--- SLIDE 6 ---
+The Path Is Not Well-Trodden.
+But It Is a Path of Improvement, Nonetheless.
+— Mark Forkun
+Climbing the Mountain does not mean knowing the route. It means committing to the direction — upward — and using PDCA to navigate the terrain honestly, one step at a time. The summit you reach today reveals the next summit.
+[NOTES] NARRATION — Slide 6: The Path Is Not Well-Trodden
+
+Mark wrote these words with care: climbing the mountain means following a path — one that is not well-trodden, but a path of improvement, nonetheless.
+
+This matters because many leaders resist starting the climb until the path is clear. They want certainty before commitment. They want a proven method, a guaranteed outcome, a roadmap that someone else has already walked. And in the absence of that certainty, they delay. They wait for the right conditions, the right resource level, the right moment. And the moment rarely arrives, because improvement never has perfect conditions.
+
+The mountain does not offer certainty. It offers direction.
+
+What PDCA offers is not a detailed map of every step. It is a compass. It tells you which direction is up. It tells you how to check whether you are climbing or drifting. It gives you the discipline to recognise when you have gone off course — and to correct, quickly, without drama.
+
+There is a deeper point here about what the path actually requires. Not expertise — you do not need to have solved this problem before to begin solving it now. Not perfect data — you begin with the best available picture of current reality and improve your understanding as you climb. Not ideal conditions — there will never be a period with no disruption, no competing priorities, no budget pressure. The conditions are always imperfect. The climb begins anyway.
+
+Climbing the Mountain does not mean knowing every step of the ascent before you begin. It means committing to the direction — upward — and using PDCA to navigate the terrain honestly, one step at a time. When you reach a checkpoint, you check your position. When you need to adjust your route, you adjust. And when you reach a peak, you look up and identify the next one.
+
+The summit you reach today reveals the next summit. That is not discouraging. It is the definition of an organisation that is alive.
+--- SLIDE 7 ---
+HABIT 13 — CLIMBING THE MOUNTAIN — PDCA
+PDCA in Practice — What It Actually Looks Like
+A real improvement cycle — not a template, a way of thinking.
+PLAN
+Define the current state honestly
+Walk the floor. Read the data. Talk to the people doing the work. What is the gap — measured, not estimated?
+DO
+Act — and develop people through the action
+Assign responsibility to the right person — with coaching, not hand-holding. The doing is where development happens.
+CHECK
+Verify — and ask why the result is what it is
+Compare actual result to target. If it worked: why? If it did not: why not? The check must be honest.
+ACT
+Standardise and share — then restart
+Capture what worked as a new standard. Share it. Then raise your eyes to the next peak and begin again.
+[NOTES] NARRATION — Slide 7: PDCA in Practice — What It Actually Looks Like
+
+Let us make this concrete. Because PDCA is often discussed at a level of abstraction that makes it difficult to connect to the daily reality of leading a team or managing an operation. Here is what each phase actually demands on the Genba.
+
+The Plan phase begins with a floor walk, not a spreadsheet. It begins with the question: what is actually happening here, and how does that compare to what should be happening? The baseline is established from direct observation and real data — not from a dashboard that aggregates last month's numbers into a reassuring average. The target is set with honesty: not what would look impressive in a presentation, but what is achievable from this starting point in this timeframe. And the route is mapped with specificity — what needs to change, in what order, and who will own each element.
+
+The Do phase is where leadership discipline is most tested. Because the temptation in this phase is to take over. The improvement is being implemented, problems are arising, and the leader can see solutions. The fastest path to the result is to implement those solutions directly.
+
+Resist that temptation. The Do phase is not just about results. It is about people development. The leader who assigns responsibility and then coaches — who asks questions rather than giving answers, who trusts rather than micromanages — is building capability. The leader who takes over is building dependency. One makes the organisation stronger. The other makes it more fragile.
+
+The Check phase demands courage — specifically, the courage to face an honest result. If the target was met, understand why. If it was not, understand why. Neither answer is acceptable without investigation. A target met by luck or by circumstances that cannot be replicated is not a success — it is a false baseline. And a target missed with its root cause understood is far more valuable than a target met without learning.
+
+The Act phase is where most organisations lose the value of the entire cycle. What worked must be captured as a standard — not as a story, not as an email, as a documented, teachable standard. Then it must be shared. And then the eyes go up. The new baseline is identified. And the next peak comes into view.
+--- SLIDE 8 ---
+HABIT 13 — CLIMBING THE MOUNTAIN — PDCA
+Act Does Not Mean Finished
+The most common misunderstanding of the PDCA cycle.
+The Mistake
+Many leaders treat the Act phase as a project close-out. The improvement is made. Nothing is captured. Nothing is shared. The next time the same type of problem appears — the wheel begins again from scratch.
+What Act Actually Means
+Standardise
+What worked becomes the new standard. Documented, taught, and followed — not held in one person's memory.
+Share
+The standard moves across the organisation through Yokoten. Others learn from this climb without having to repeat it.
+Raise the eye
+With the standard set, the next gap becomes visible. The next peak is identified. The climb continues.
+[NOTES] NARRATION — Slide 8: Act Does Not Mean Finished
+
+This point deserves its own slide because it is the most common — and most costly — misunderstanding of PDCA.
+
+In most organisations, the Act phase is treated as a close-out. The improvement has been made. The numbers have moved. The project is complete. Time to move on to the next initiative. And so the learning from this cycle — the specific understanding of why this worked, in this context, for this team — is never captured. It lives in the head of the person who led the improvement. And when that person changes roles, or moves to a different site, or simply gets busy with the next priority, the learning evaporates.
+
+Three months later, the same type of problem appears in a different area. A new improvement initiative begins. The wheel turns. The same discoveries are made, at the same cost of time and effort and disruption. The organisation is perpetually re-learning the same things. This is not a failure of intelligence. It is a failure of the Act phase.
+
+Act means three things — in sequence, and all three are essential.
+
+Standardise first. What worked must be captured as a standard. Not a verbal understanding, not a team memory, but a documented, teachable, maintainable standard that can be followed by anyone, not just the person who developed it. The standard is the vessel that holds the learning. Without it, the learning has nowhere to live.
+
+Then share. The standard moves through Yokoten — Habit 16 — to other parts of the organisation. Other teams learn from this climb without having to repeat it from the bottom. The organisation's collective baseline rises. Every team that learns from another team's standardised improvement is beginning their own Plan phase from a higher starting point.
+
+Then raise the eye. With the new standard in place, the gap between current reality and potential future state is recalculated. A new peak becomes visible. The next Plan phase begins.
+
+PDCA is not a circle that closes. It is a spiral that rises. Each cycle should leave the organisation at a higher point than the last. That only happens if the Act phase is taken seriously — if standardisation and sharing are treated as mandatory, not optional.
+--- SLIDE 9 ---
+HABIT 13 — CLIMBING THE MOUNTAIN — PDCA
+Patience — The Hidden Requirement
+The quality that separates leaders who sustain improvement from those who abandon it.
+The climb takes longer than expected
+Mark is honest: moving from Stage 1 to Stage 2 can take a year of consistent daily effort. Leaders who expect quick results often abandon the habits before they compound.
+Results lag behind behaviour
+The habits change first. The results follow — sometimes weeks or months later. Patience is the bridge between doing the right things and seeing the evidence.
+Patience is not passivity
+A patient leader is not a passive leader. Patience means trusting the method while maintaining urgency on the floor.
+[NOTES] NARRATION — Slide 9: Patience — The Hidden Requirement
+
+Mark writes explicitly about patience as a leadership quality in the context of Habit 13. And he does so because he has observed, repeatedly, what happens to PDCA improvement efforts when patience is absent.
+
+The pattern is consistent. A leadership team commits to lean improvement. The habits begin to change. The floor walks become more regular. The coaching conversations start to happen. The PDCA cycles begin to turn.
+
+And then, six or eight weeks in, the results have not moved significantly. The KPIs look similar to what they looked like before the commitment was made. And pressure begins to build — is this working? Are we doing the right thing? Should we try something different?
+
+This is the moment that separates organisations that reach Stage Three and Four from those that remain at Stage One and Two. Not the quality of the method. Not the intelligence of the leadership. The patience to stay with the method through the period when the habits are changing but the results have not yet followed.
+
+Mark is honest about the timescale. Moving from Stage One to Stage Two can require a year of consistent daily effort. Not because the method is slow — but because culture is slow. Trust is slow. The habits that have to change — on both sides of the leader-team relationship — have years of prior conditioning to overcome. They do not change in weeks.
+
+The critical insight here is this: results lag behind behaviour. The habits change first. Then the culture changes. Then the results follow. Leaders who need the results to change first — who need the evidence before they commit to the method — will always be too late. The evidence of cultural change arrives after the cultural change has already happened.
+
+Patience, in Mark's framework, is not passivity. A patient leader is still walking the floor every day. Still asking the questions. Still holding the standard. Still coaching through problems rather than solving them. Still running the PDCA cycles with discipline and honesty. They are not waiting. They are working. And they are trusting.
+
+Patience is trusting the method when the results have not yet confirmed it. That trust is earned through understanding — understanding why each phase of PDCA produces what it produces, and on what timescale. The leader who understands the method deeply enough to trust it through the slow period is the leader who reaches Stage Four.
+--- SLIDE 10 ---
+HABIT 13 — CLIMBING THE MOUNTAIN — PDCA
+The Mountain Begins with You
+Mark is consistent: any development within an organisation must begin with the personal development of its leaders.
+"Kaizen yourself first."
+— Mark Forkun
+What this means for Habit 13:
+—  Before applying PDCA to the organisation, apply it to your own leadership. What is your current state as a leader — honestly? What is the next peak?
+—  The baseline assessment in this course is your personal PDCA Plan phase — an honest account of where you stand as a leader today.
+—  Each habit in this module is a Do phase for your own development. These are the actions that close the gap between where you are and where you need to be.
+—  Your Genba Ikigai Moment reflection at the end of this module is your Check and Act phase — what changed, what will you standardise?
+[NOTES] NARRATION — Slide 10: The Mountain Begins with You
+
+Mark's personal application of Habit 13 comes down to one sentence that he returns to throughout the entire programme: kaizen yourself first.
+
+Before a leader can apply PDCA to an organisation, they must be willing to apply it to themselves. Their own leadership is their first mountain. And the discipline required — the honesty about current state, the willingness to identify a next peak, the patience to stay with the method through slow periods — is harder to practise on yourself than on any system or process.
+
+The baseline assessment completed at the start of this course was the learner's personal Plan phase. An honest account of where their leadership habits currently stand — not where they would like them to stand, but where the evidence actually places them. That assessment is the baseline. The starting point of the climb.
+
+Each lesson in this module is a Do phase for personal development. Engaging Others, Andon, Yokoten — these habits are the actions that close the gap between the leader you are now and the leader you need to become to build the culture this module describes.
+
+The Genba Ikigai Moment reflection at the end of Module 4 is the Check and Act phase. What changed? What did you learn about yourself as a leader through the experience of this course? What will you standardise into your daily practice — not as an intention, but as a specific, named habit that you will perform at a specific time in a specific context?
+
+And then: what is the next peak?
+
+Because there is always a next peak. The leader who completes this course is not a finished leader. They are a leader who now has a clearer map, a better compass, and a deeper understanding of the terrain. The climb continues. Mark's invitation throughout this module is this: take the method seriously. Apply it to yourself with the same rigour you would apply it to a production cell or a logistics operation. Your leadership is the most important system in your organisation. It deserves PDCA.
+
+Kaizen yourself first. The organisation will follow.
+--- SLIDE 11 ---
+HABIT 13 — CLIMBING THE MOUNTAIN — PDCA
+Why PDCA Fails in Practice
+Mark identified these patterns consistently across organisations at every stage.
+Skipping the baseline
+The Plan phase begins with a target, not a current state. The PDCA cycle runs on hope, not data.
+Do without development
+Action taken by the same senior people who always act. The Do phase produces results but no capability growth.
+Check without honesty
+Results reported upward selectively. The Check phase receives sanitised information — and the cycle adjusts based on fiction.
+Act without standardisation
+The improvement works but is not captured. Three months later, the same problem recurs. The organisation cannot accumulate learning.
+PDCA as a one-time project
+The cycle is run once for a specific initiative and then shelved. The mindset never becomes daily. The mountain is climbed once and abandoned.
+[NOTES] NARRATION — Slide 11: Why PDCA Fails in Practice
+
+Mark is honest about why PDCA fails — because he has seen it fail, repeatedly, in well-intentioned organisations led by capable people. And the failures are almost always the same five patterns.
+
+The first is skipping the baseline. The improvement initiative begins with a target — a number someone wants to reach — and no honest account of where things currently stand. The gap is assumed rather than measured. The problem is characterised without being understood. When the results do not match the target, there is no honest way to understand why, because there was no honest starting point to compare against. The PDCA cycle runs on ambition rather than data.
+
+The second is doing without developing. Action is taken — real action, with real results. But the action is taken by the same small group of senior people who always act. The team below them watches and participates when directed, but does not own the improvement and does not develop through it. When those senior people are unavailable, the improvement stalls. The organisation has produced results but has not grown its capability. It has become more dependent, not less.
+
+The third is checking without honesty. The Check phase receives information — but the information has been filtered. Problems have been minimised. Good news has been emphasised. The actual result is presented in the best possible light. And the PDCA cycle adjusts based on a picture of reality that does not match the Genba. The cycle is running, the numbers are being reviewed, the meetings are happening — and none of it is connected to what is actually occurring on the floor.
+
+The fourth is acting without standardisation. The improvement works. The team is proud of it. And it stays with that team. It is never documented. It is never shared. Three months later, another team invests weeks solving the same type of problem — and rediscovers the same solution. The organisation is paying repeatedly for learning it already possesses but has not shared.
+
+The fifth is treating PDCA as a one-time project. The cycle is run for a specific initiative. The initiative concludes. PDCA goes back in the project manager's toolkit. The mindset never becomes daily. The mountain is climbed once, and the organisation camps at that altitude and calls it excellence.
+
+The antidote to all five failures is not a better PDCA template. It is the other fifteen habits. Culture, presence, humility, data discipline, Andon, Yokoten — these are what make PDCA work. PDCA without the habits is a form without a function.
+--- SLIDE 12 ---
+HABIT 13 — CLIMBING THE MOUNTAIN — PDCA
+The Leader's Responsibility in Habit 13
+What Climbing the Mountain asks of the person at the front.
+Know your organisation's stage
+Locate yourself on the four-stage map — honestly, from evidence, not aspiration.
+Set the next peak, not the summit
+Plan the next achievable stage. Visible, measurable, time-bound.
+Protect the Check phase
+Build the culture where problems are raised. Without it, PDCA runs blind.
+Standardise and share every success
+Capture what worked. Share it. Do not allow good practice to die in one team.
+Model the patience the method requires
+Be the leader who trusts the method when the results are not yet visible.
+[NOTES] NARRATION — Slide 12: The Leader's Responsibility in Habit 13
+
+Let us make this personal. Because Habit 13 is not something an organisation does — it is something a leader practises. And the leader's practice is what determines whether the organisation climbs or stays at the same altitude.
+
+Mark summarises the leader's responsibility in Habit 13 across five specific commitments.
+
+The first commitment is to know your organisation's stage — from evidence, not from aspiration. Walk the floor. Talk to the people doing the work. Ask the questions that reveal the real signals. Are problems being raised or hidden? Are the same fires recurring? Are standards being followed? Is improvement happening at every level or only at the top? The answer to these questions tells you which stage you are in. And you cannot plan the next climb until you know your current altitude.
+
+The second commitment is to set the next peak — not the summit. Do not attempt to move from Stage One to Stage Four in a single initiative. Identify the specific, measurable, achievable improvement that would move your organisation to the next stage. Not where you want to be in five years. Where you can credibly be, with the resources and the time and the cultural capacity you currently have. Commit to that peak. And climb.
+
+The third commitment is to protect the Check phase — which means protecting the culture of honesty that makes checking possible. The leader who responds badly to bad news destroys the Check phase for every future cycle. The leader who receives honest information with calm and genuine investigation builds a culture where truth travels upward. That culture is the most valuable infrastructure in a lean organisation.
+
+The fourth commitment is to standardise and share every meaningful success — not just the large improvements, the small ones too. The process adjustment. The visual management tool that one team designed that every team could use. Capture it. Share it. Do not allow good practice to live and die in one team.
+
+The fifth commitment is to model the patience the method requires. Because the team is watching. If the leader abandons PDCA when results are slow, the team learns that PDCA is optional. If the leader stays committed — continues walking the floor, continues asking the questions, continues running the cycles — the team learns that this is how we work here. That is culture. And that is how Stage Four begins.
+--- SLIDE 13 ---
+HABIT 13 — CLIMBING THE MOUNTAIN — PDCA
+The summit you reach today
+reveals the next summit.
+That is not a burden.
+It is the definition of an organisation that is alive.
+Kaizen yourself first. Enjoy the journey.
+Mark Forkun  |  Genba Ikigai Foundations
+[NOTES] NARRATION — Slide 13: Closing
+
+Mark closes his writing on Habit 13 with an idea that has stayed with many of the leaders who encountered his work: the summit you reach today reveals the next summit.
+
+And he is deliberate about the way he frames this. It is not a burden. It is not a reminder that you will never be finished, that there is always more to do, that improvement is a treadmill with no exit. It is the definition of an organisation that is alive.
+
+A static organisation — one that has solved its problems, reached its targets, and has no next peak — is not healthy. It is stagnant. It is one disruption away from exposure. The drive to keep climbing, to keep applying PDCA with honesty and patience, to keep standardising and sharing and raising the eye to the next possible state — this is what separates a lean culture from a lean initiative. Lean initiatives end. They have a project plan and a close-out meeting and a final presentation. Lean culture does not end. It has only the next PDCA cycle, the next improvement conversation, the next standard to write and share and build upon.
+
+Habit 13 asks something significant of a leader. It asks them to make peace with the permanence of the gap — to stop experiencing the distance between current state and future state as a sign of failure, and to start experiencing it as the condition of growth. It asks them to trust a method that delivers results on a longer timescale than most organisations are comfortable with. And it asks them to model, daily, the behaviours that make the climb possible for everyone around them.
+
+This is not a small ask. But it is what the long game requires.
+
+Kaizen yourself first. Enjoy the journey.

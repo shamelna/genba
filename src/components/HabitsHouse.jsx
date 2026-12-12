@@ -7,17 +7,17 @@ import { MODULE_LABELS } from '../data/caseStudies';
 // hover / focus  → lightweight preview (clears 180ms after leaving)
 // click / tap / Enter → pinned selection (stays until toggled off or Esc)
 
-const NAVY = '#0F1C26';
+const NAVY = '#0F172A';
 const PANEL = '#192838';
-const CARD = '#1C2B3A';
+const CARD = '#0F172A';
 const INSET = '#14222E';
-const TILE = '#1F3241';
-const TILE_ACTIVE = '#3A5269';
-const BORDER = '#253545';
-const MIST = '#7A9BB0';
-const TEXT = '#E8EFF5';
-const GOLD = '#FFD559';
-const TEAL = '#4AB3A0';
+const TILE = '#1E293B';
+const TILE_ACTIVE = '#334155';
+const BORDER = '#1E293B';
+const MIST = '#94A3B8';
+const TEXT = '#FFFFFF';
+const GOLD = '#F59E0B';
+const TEAL = '#10B981';
 
 function habitState(habit, progress) {
   const p = progress?.[habit.moduleId];
@@ -56,7 +56,7 @@ function HabitTile({ habit, state, isActive, isPinned, isHighlighted, onEnter, o
       }}
       style={{
         background: lit ? TILE_ACTIVE : TILE,
-        border: `1px solid ${lit ? 'rgba(255,213,89,0.6)' : isHighlighted ? 'rgba(255,213,89,0.35)' : '#253545'}`,
+        border: `1px solid ${lit ? 'rgba(245,158,11,0.6)' : isHighlighted ? 'rgba(245,158,11,0.35)' : '#1E293B'}`,
         borderRadius: 8,
         padding: '7px 9px',
         cursor: 'pointer',
@@ -69,7 +69,7 @@ function HabitTile({ habit, state, isActive, isPinned, isHighlighted, onEnter, o
       }}
     >
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 4 }}>
-        <span style={{ display: 'flex', alignItems: 'center', gap: 5, fontSize: 9, color: '#FFD559', fontWeight: 700, letterSpacing: '0.05em' }}>
+        <span style={{ display: 'flex', alignItems: 'center', gap: 5, fontSize: 9, color: '#F59E0B', fontWeight: 700, letterSpacing: '0.05em' }}>
           <Glyph name={habit.glyph} size={13} color={GOLD} strokeWidth={1.8} />
           #{habit.id}
         </span>
@@ -85,7 +85,7 @@ function HabitTile({ habit, state, isActive, isPinned, isHighlighted, onEnter, o
           {state === 'started' && (
             <span style={{
               width: 8, height: 8, borderRadius: '50%', background: TEAL,
-              boxShadow: '0 0 6px rgba(74,179,160,0.8)',
+              boxShadow: '0 0 6px rgba(16,185,129,0.8)',
             }} aria-label="Module in progress" />
           )}
         </span>
@@ -116,7 +116,7 @@ function PillarTile({ glyph, label, info, isActive, isPinned, isHighlighted, cou
       }}
       style={{
         background: lit ? TILE_ACTIVE : TILE,
-        border: `1px solid ${lit ? 'rgba(255,213,89,0.6)' : isHighlighted ? 'rgba(255,213,89,0.35)' : '#253545'}`,
+        border: `1px solid ${lit ? 'rgba(245,158,11,0.6)' : isHighlighted ? 'rgba(245,158,11,0.35)' : '#1E293B'}`,
         borderRadius: 8,
         padding: '9px 12px',
         textAlign: 'center',
@@ -131,7 +131,7 @@ function PillarTile({ glyph, label, info, isActive, isPinned, isHighlighted, cou
     >
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 6, marginBottom: 2 }}>
         {glyph && <Glyph name={glyph} size={14} color={GOLD} strokeWidth={1.8} />}
-        <span style={{ fontSize: 10.5, fontWeight: 700, letterSpacing: '0.08em', color: '#F4F7FA', textTransform: 'uppercase', whiteSpace: 'pre-line', lineHeight: 1.35 }}>
+        <span style={{ fontSize: 10.5, fontWeight: 700, letterSpacing: '0.08em', color: '#FFFFFF', textTransform: 'uppercase', whiteSpace: 'pre-line', lineHeight: 1.35 }}>
           {label}
         </span>
       </div>
@@ -207,10 +207,10 @@ function DetailContent({ active, onOpenModule, onUnpin, isPinned }) {
 function EmptyHint() {
   return (
     <div style={{ textAlign: 'center' }}>
-      <div style={{ fontSize: 11, color: '#4A6478', letterSpacing: '0.05em' }}>
+      <div style={{ fontSize: 11, color: '#64748B', letterSpacing: '0.05em' }}>
         Hover, tap, or focus any tile to explore a habit
       </div>
-      <div style={{ fontSize: 10, color: '#3A5269', marginTop: 4 }}>
+      <div style={{ fontSize: 10, color: '#334155', marginTop: 4 }}>
         16 habits · 3 pillars · 1 foundation · infinite growth
       </div>
     </div>
@@ -233,7 +233,7 @@ function FloatingDetail({ active, isPinned, onEnter, onLeave, onClose, onOpenMod
         zIndex: 9000,
         background: 'rgba(15,28,38,0.97)',
         backdropFilter: 'blur(16px)',
-        borderTop: `1px solid ${isPinned ? 'rgba(255,213,89,0.4)' : BORDER}`,
+        borderTop: `1px solid ${isPinned ? 'rgba(245,158,11,0.4)' : BORDER}`,
         padding: '14px 20px',
         paddingBottom: 'max(14px, env(safe-area-inset-bottom))',
       }}
@@ -343,7 +343,7 @@ export default function HabitsHouse({ progress, currentModuleId, surface = 'popu
   const column = (key, label, habits, children) => (
     <div style={{
       background: PANEL,
-      border: `1px solid ${highlightSection === key ? 'rgba(255,213,89,0.35)' : BORDER}`,
+      border: `1px solid ${highlightSection === key ? 'rgba(245,158,11,0.35)' : BORDER}`,
       borderRadius: 8, padding: '6px 6px',
       transition: 'border-color 0.2s ease',
     }}>
@@ -355,7 +355,7 @@ export default function HabitsHouse({ progress, currentModuleId, surface = 'popu
   return (
     <>
       <div style={{
-        fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
+        fontFamily: '"DM Sans", "Trebuchet MS", system-ui, sans-serif',
         maxWidth: 600, margin: '0 auto', padding: '4px 0',
       }}>
 
@@ -364,7 +364,7 @@ export default function HabitsHouse({ progress, currentModuleId, surface = 'popu
           <div style={{
             position: 'absolute', top: -6, left: '50%', transform: 'translateX(-50%)',
             width: 34, height: 34, borderRadius: '50%', zIndex: 1,
-            background: CARD, border: `2px solid ${highlightSection === 'roof' ? GOLD : '#4A6478'}`,
+            background: CARD, border: `2px solid ${highlightSection === 'roof' ? GOLD : '#64748B'}`,
             display: 'flex', alignItems: 'center', justifyContent: 'center',
             transition: 'border-color 0.2s ease',
           }}>
@@ -390,7 +390,7 @@ export default function HabitsHouse({ progress, currentModuleId, surface = 'popu
                 {/* PDCA ring — animated arc loop */}
                 <div style={{ position: 'absolute', top: '50%', left: '50%', transform: 'translate(-50%, -50%)', pointerEvents: 'none' }}>
                   <svg width="150" height="150" viewBox="0 0 150 150" aria-hidden="true">
-                    <circle cx="75" cy="75" r="58" fill="none" stroke="#253545" strokeWidth="14" opacity="0.55" />
+                    <circle cx="75" cy="75" r="58" fill="none" stroke="#1E293B" strokeWidth="14" opacity="0.55" />
                     <circle className="gi-pdca-arc" cx="75" cy="75" r="58" fill="none"
                       stroke={GOLD} strokeWidth="2.5" strokeLinecap="round"
                       strokeDasharray="24 340" opacity="0.7" />
@@ -411,7 +411,7 @@ export default function HabitsHouse({ progress, currentModuleId, surface = 'popu
         {/* Foundation — Leading Self */}
         <div {...anim(4)} style={{
           background: PANEL,
-          border: `1px solid ${highlightSection === 'foundation' ? 'rgba(255,213,89,0.35)' : BORDER}`,
+          border: `1px solid ${highlightSection === 'foundation' ? 'rgba(245,158,11,0.35)' : BORDER}`,
           borderRadius: 8, padding: '5px 7px',
           transition: 'border-color 0.2s ease',
         }}>

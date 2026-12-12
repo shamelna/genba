@@ -1,0 +1,453 @@
+# Source: OneDrive Foundation\Module 2\module2_pdca_integration.pptx
+# Extracted text digest (original stays in OneDrive)
+
+--- SLIDE 1 ---
+MODULE 2  |  LEADING THE TRIBE
+How These Four Habits
+Connect to PDCA
+Visual Management · Building the Tribe · Mendoumi · Celebrating
+PDCA without these habits produces data.
+With them, it produces improvement.
+Genba Ikigai — Leading to Serve  |  Mark Forkun
+PDCA Integration — Module 2
+[NOTES] NARRATION — SLIDE 1
+
+[calm, purposeful]
+
+Every module in this course introduces four habits. And every module ends with the same question: how do these habits connect to PDCA?
+
+[pause]
+
+This is not a theoretical exercise. PDCA — Plan, Do, Check, Act — is the governing framework of lean leadership. It is the discipline through which continuous improvement actually happens. And it only works when leaders have the right behaviours operating underneath it.
+
+[pause]
+
+In Module 2, you have studied four habits. Visual Management. Building and Leading the Tribe. Mendoumi — Caring for Others. And Celebrating.
+
+What you are going to see in this lesson is that those four habits are not separate from PDCA. They are PDCA — expressed in human behaviour rather than in process steps.
+
+[slight smile]
+
+Let me show you what I mean.
+
+---
+GEMINI IMAGE PROMPT — Slide 1 (right panel, 4.42w × 5.47h — 4:5 portrait):
+Flat minimalist illustration. A large circular PDCA diagram — four clean geometric quadrants arranged in a circle: blue (Plan), teal-green (Do), amber (Check), gold (Act). Each quadrant contains a simple geometric icon: a board with columns for Plan, a group of silhouettes for Do, a magnifying figure for Check, a star for Act. The overall composition is balanced and purposeful. Background: deep navy (#0F172A). Quadrant fills use the PDCA colours. Geometric, flat vector style. No gradients, no faces, no textures. 4:5 portrait ratio.
+--- SLIDE 2 ---
+PDCA + LEADING THE TRIBE
+PDCA Is a Framework.
+Habits Are What Make It Work.
+PDCA WITHOUT THE HABITS
+A board meeting becomes a status report
+The team executes individually — not together
+Problems are only surfaced when they escalate
+Progress passes by with no acknowledgment
+Compliance — but not ownership
+PDCA WITH THE HABITS
+The board creates honest dialogue — not reporting
+The tribe executes together with shared purpose
+Problems surface daily because it is safe to raise them
+Progress is named specifically and publicly
+Ownership — because people are engaged with the cycle
+The four habits are not decorations around the PDCA cycle. They are what give it life.
+Genba Ikigai — Leading to Serve  |  Mark Forkun
+PDCA Integration  |  Slide 2
+[NOTES] NARRATION — SLIDE 2
+
+[direct]
+
+I want to start with something honest.
+
+PDCA — on its own — is just a template. Plan, Do, Check, Act. Four boxes. A cycle. You could run it perfectly and produce nothing but data and frustration if the right behaviours are not present underneath it.
+
+[pause]
+
+Look at the left column. PDCA without the tribe habits.
+
+The board meeting becomes a status report — numbers in, numbers out, nobody challenged anything. The team executes individually, each in their own lane. Problems only surface when they escalate to a level that cannot be ignored. Progress passes by unacknowledged. And what you get is compliance. People doing what they are told because they are told.
+
+[pause]
+
+Now look at the right.
+
+The board creates honest dialogue. The tribe executes together — because they share a direction, not just a manager. Problems surface daily, early, at the right time — because the leader has built the conditions for honesty. Progress is named specifically and in public. And what you get is ownership.
+
+[amused, warmly]
+
+The difference between those two columns is not the PDCA cycle. The cycle is identical. The difference is four habits.
+
+[pause]
+
+Those four habits are not decorations around the cycle. They are what give it life.
+--- SLIDE 3 ---
+PLAN  ·  HABIT 5
+P
+Visual Management
+The board is not a report. It is the shared plan made visible.
+The board makes the plan real
+In PDCA, Plan is where you establish what you know, what you are tracking, and what the current state actually is. Visual Management is exactly that — a living display of the real situation, updated daily, owned by the team.
+Without visibility, the plan lives in someone's head
+A plan that only the leader sees is not a shared plan. The board transfers ownership of the situation from the leader to the team — which is the only way the Do phase can be genuinely collective.
+The board meeting is the daily Plan moment
+Five minutes. Real numbers. A raised problem. An action with a name and a date. That is PDCA's Plan step executed every single morning — not once a quarter.
+Genba Ikigai — Leading to Serve  |  Mark Forkun
+PDCA Integration  |  Slide 3
+[NOTES] NARRATION — SLIDE 3
+
+[deliberate, leaning in]
+
+Plan.
+
+In PDCA, the Plan step is where you establish what you know, what you are tracking, and what the real current state of your operation is. Before you can improve anything, you need to see it clearly.
+
+[pause]
+
+Visual Management — Habit 5 — is that. Exactly that.
+
+The board is not a report. It is not a summary of what happened. It is the shared plan made visible. When the board reflects reality — honestly, daily, with the team's full ownership — the Plan step is already happening every morning before anyone has said the word PDCA.
+
+[pause]
+
+And here is what most organisations miss.
+
+A plan that only the leader sees is not a shared plan. A board that the manager prepares before the team arrives is a report disguised as a plan. The board transfers ownership of the situation from the individual to the collective — and that transfer is what makes the next step, Do, genuinely collective rather than individually assigned.
+
+[slightly emphatic]
+
+The daily board meeting is your Plan step. Five minutes. Real numbers. One problem surfaced. One action with a name and a date attached to it.
+
+That is not a nice-to-have. That is PDCA's Plan step — executed every single morning.
+--- SLIDE 4 ---
+DO  ·  HABIT 6
+D
+Building and Leading the Tribe
+Execution happens through people. The tribe is the Do step.
+The tribe executes — not individuals in parallel
+The Do step requires coordinated action. A team where everyone works independently, waiting for direction, cannot execute a shared plan. The tribe — with its shared purpose, cross-shift communication, and daily connection — is the only structure through which Do actually happens.
+How you build the tribe determines how well the plan runs
+Monozukuri, Hitozukuri, Kotozukuri — craft, people development, and shared meaning — are not cultural extras. They are the conditions under which execution is consistent, resilient, and self-sustaining rather than dependent on the leader's constant presence.
+A tribe raises problems during Do — not after
+In a team, problems during execution are concealed until they become unavoidable. In a tribe, they are raised immediately — because the safety to do so has been built. That is the difference between catching a deviation at the source and discovering a crisis at the review.
+Genba Ikigai — Leading to Serve  |  Mark Forkun
+PDCA Integration  |  Slide 4
+[NOTES] NARRATION — SLIDE 4
+
+[grounded, steady]
+
+Do.
+
+The Do step in PDCA is where the plan is executed. Where the work actually happens. And here is the question most organisations do not ask clearly enough.
+
+Who is executing?
+
+[pause]
+
+If the answer is individuals — each working in their own lane, waiting for the leader to make the next call — then what you have is parallel effort, not coordinated execution. That is a team. And teams, as we established in Habit 6, do not execute plans. They follow instructions.
+
+A tribe executes a plan.
+
+[pause]
+
+The three crafts — Monozukuri, Hitozukuri, Kotozukuri — the craft of making things, the craft of developing people, the craft of creating meaning — are not cultural additions to the Do step. They are the conditions under which Do is consistent, self-sustaining, and capable of surviving a difficult day without the leader holding everything together.
+
+[pause]
+
+And here is the most important connection between Habit 6 and the Do step.
+
+In a team, problems during execution are concealed. People manage them quietly, informally, between themselves, until they become unavoidable.
+
+[slightly urgent]
+
+In a tribe, problems are raised immediately. Because the leader has built the conditions for honesty. That is not a cultural nicety — that is the difference between catching a deviation early and discovering a crisis late.
+--- SLIDE 5 ---
+CHECK  ·  HABIT 7
+C
+Mendoumi — Caring for Others
+Check is not only operational. The human element of the tribe must also be checked.
+The Check step has two dimensions — operational and human
+Most PDCA practitioners only check the numbers. Mendoumi is the discipline of checking the people. Are they engaged? Are they carrying something that is not visible on any board? Are they growing — or quietly burning out?
+Mendoumi surfaces problems before the metrics do
+A board shows you what has already happened. A leader practising Mendoumi — walking the Genba, asking genuine questions, noticing what is different today — catches problems upstream of the data. That is a faster, more accurate Check than any dashboard.
+The Andon signal is the Check step made human
+When a team member raises a problem — an Andon signal — that is the Check step happening in real time. How the leader responds to it determines whether the Check step works next time. Calmly and constructively: the cycle improves. With irritation: it breaks.
+Genba Ikigai — Leading to Serve  |  Mark Forkun
+PDCA Integration  |  Slide 5
+[NOTES] NARRATION — SLIDE 5
+
+[measured, slightly pointed]
+
+Check.
+
+The Check step is where you assess whether what was planned and executed is actually working. Most leaders do this by looking at numbers. KPIs. Metrics. The board.
+
+And that is necessary. But it is incomplete.
+
+[pause]
+
+Mendoumi — Habit 7 — is the Check step applied to the human dimension of the tribe.
+
+Are your people engaged? Are they carrying something that does not appear on any board? Are they developing — or quietly, gradually, burning out behind a consistently green KPI?
+
+[pause]
+
+Here is something worth sitting with.
+
+A board shows you what has already happened. Mendoumi — walking the floor with genuine attention, asking real questions, noticing that someone is different today — catches problems upstream of the data. That is not a softer version of Check. That is a faster and often more accurate one.
+
+[pause]
+
+And the Andon signal — when a team member surfaces a problem in real time — that is the Check step happening at the exact right moment. Before it escalates. Before it becomes a crisis.
+
+[direct]
+
+How the leader responds to that signal determines whether the Check step functions next time. Respond with calm and genuine attention: the cycle improves. Respond with irritation or dismissal — even once — and the signal stops coming.
+
+That is Mendoumi's role in PDCA. It is not soft. It is essential.
+--- SLIDE 6 ---
+ACT  ·  HABIT 8
+A
+Celebrating
+Celebrating closes the loop — and fuels the next cycle.
+Act reinforces what works — Celebrating names it
+The Act step asks: what should we keep, standardise, and carry into the next cycle? Celebrating — done specifically and publicly — is the human version of that question. It tells the tribe exactly what the leader wants to see more of.
+Without celebration, the cycle loses its energy
+PDCA is a continuous loop. Each cycle needs to generate the motivation for the next. A team that completes a cycle and hears nothing — no acknowledgment, no specific recognition — gradually stops investing in the improvement. The effort becomes invisible, and invisible effort diminishes.
+Celebrating small progress closes small loops
+Most leaders wait for the big win to celebrate. But PDCA runs in small cycles — daily, weekly, per shift. Each of those cycles deserves its own Act moment. A specific acknowledgment at the morning huddle is an Act step. It closes the loop and opens the next one.
+Genba Ikigai — Leading to Serve  |  Mark Forkun
+PDCA Integration  |  Slide 6
+[NOTES] NARRATION — SLIDE 6
+
+[warm, building energy]
+
+Act.
+
+The Act step is where you close the loop. You have planned, executed, and checked. Now you ask: what worked? What do we standardise? What do we carry into the next cycle?
+
+[pause]
+
+Celebrating — Habit 8 — is the human version of that question.
+
+When you acknowledge something specific and publicly — when you name what a team member did, why it mattered, and what it tells the tribe about the standard they are building toward — you are performing the Act step.
+
+[pause]
+
+You are telling the tribe: this is what worked. This is what we keep. This is what the next cycle should look like.
+
+[slight warmth, genuine]
+
+And here is something that I think gets missed.
+
+PDCA is a continuous loop. Each cycle needs to generate the energy for the next one. A team that completes a cycle of improvement — that solves a problem, holds a new standard, does something well — and hears nothing back from their leader... that team gradually stops investing. The improvement becomes invisible. And invisible effort, sustained over time, diminishes.
+
+[direct]
+
+Most leaders wait for the big win. But PDCA runs in small cycles — daily, weekly, per shift. Each one deserves its own Act moment.
+
+[amused, lightly]
+
+A specific acknowledgment at the morning huddle. Thirty seconds. That is an Act step. It closes one loop and opens the next one.
+
+You do not need a ceremony. You need a habit.
+--- SLIDE 7 ---
+THE COMPLETE SYSTEM
+The Four Habits Form
+a Single PDCA Cycle.
+P
+Habit 5 — Visual Management
+The board makes the plan visible to everyone. It creates shared information, surfaces problems, and transfers ownership from the leader to the tribe.
+D
+Habit 6 — Building and Leading the Tribe
+Execution happens through the tribe — not through individuals waiting for direction. How you build the tribe determines how well every plan is carried out.
+C
+Habit 7 — Mendoumi — Caring for Others
+Check is operational and human. Are your people well? Are they growing? Are they carrying problems quietly that the board cannot show? Mendoumi is the human check.
+A
+Habit 8 — Celebrating
+Act closes the loop. Celebrating what worked — specifically and publicly — reinforces the standard, signals what to keep, and generates the energy for the next cycle.
+Remove any one habit and the cycle weakens. They work together — or they do not truly work.
+Genba Ikigai — Leading to Serve  |  Mark Forkun
+PDCA Integration  |  Slide 7
+[NOTES] NARRATION — SLIDE 7
+
+[building, drawing it together]
+
+Let me put this together now.
+
+[pause]
+
+Four habits. One PDCA cycle.
+
+Visual Management is Plan — the board makes the real situation visible to everyone, every day. It creates the shared information that a tribe needs to operate from a common understanding of reality.
+
+Building and Leading the Tribe is Do — execution happens through the tribe, not through individuals waiting for direction. The quality and consistency of your Do step depends entirely on the quality of the tribe you have built.
+
+Mendoumi is Check — the human check that runs alongside the operational one. Are your people okay? Are they growing? Are they surfacing problems early because it is safe to do so?
+
+And Celebrating is Act — it closes the loop. Specifically, publicly, and with intention. It tells the tribe what worked, what to keep, and why the effort mattered. And it opens the next cycle.
+
+[pause]
+
+Now — remove any one of these.
+
+Without Visual Management, the plan lives in people's heads and the tribe has no shared reality.
+
+Without a built tribe, execution is fragmented. The Do step becomes parallel effort rather than coordinated action.
+
+Without Mendoumi, the Check step only sees numbers. Problems accumulate below the surface until they can no longer be contained.
+
+Without Celebrating, the Act step is silent. The tribe completes cycles of improvement and hears nothing. Over time, they stop trying.
+
+[quietly direct]
+
+They work together. Or they do not truly work.
+--- SLIDE 8 ---
+THE POINT OF ALL THIS
+PDCA Is Not a Process Tool.
+It Is a Leadership Discipline.
+"PDCA without these habits produces data. With them, it produces people who own the improvement — and a tribe that sustains it when the leader is not in the room."
+Does your board currently reflect reality — or comfort?
+If the huddle ends every morning without a problem raised, the Plan step is not working.
+Does your tribe execute together — or wait?
+If the answer to every problem is you, the Do step is dependent on a single point of failure.
+When did you last close a PDCA loop with a specific, public acknowledgment?
+If you cannot remember — the Act step has been silent. The tribe has felt it, even if they have not said so.
+Genba Ikigai — Leading to Serve  |  Mark Forkun
+PDCA Integration  |  Slide 8
+[NOTES] NARRATION — SLIDE 8
+
+[reflective, slightly challenging]
+
+I want to leave you with something honest before we move to the next section of this module.
+
+[pause]
+
+PDCA is often presented as a process tool. A quality framework. A continuous improvement methodology. And it is all of those things.
+
+But underneath all of those labels, PDCA is a leadership discipline. It is the daily practice of honest assessment, coordinated execution, attentive checking, and deliberate reinforcement of what works.
+
+[pause]
+
+And whether that discipline functions — whether it genuinely improves things over time — depends entirely on whether the four habits are present.
+
+[three beats, slower]
+
+So let me ask you three honest questions.
+
+Does your board currently reflect reality — or does it reflect the version of reality everyone finds comfortable? Because if your huddle ends every morning without a problem raised, the Plan step is not working.
+
+Does your tribe execute together — or do they wait? If the answer to every problem flows through you, the Do step has a single point of failure. And that point of failure is you.
+
+[pause]
+
+When did you last close a PDCA loop with a specific, public acknowledgment of what worked?
+
+[gently pointed]
+
+If you cannot remember — the Act step has been silent for some time. Your tribe has felt that silence. Even if they have not said so.
+
+These are not comfortable questions. But they are the right ones.
+--- SLIDE 9 ---
+IN PRACTICE — A TYPICAL SHIFT
+What PDCA + the Four Habits
+Looks Like on the Floor
+06:45
+P
+Visual Management
+Walk the Genba for five minutes before the huddle. Look at the actual state of the operation — not the board version of it.
+07:00
+P
+Visual Management
+Run the huddle. Board reviewed. One problem raised and named. Action assigned with an owner and a date. Five minutes. Done.
+09:30
+D
+Building the Tribe
+Walk the floor. Two team leaders working through a handover issue together without being asked. Note it — do not solve it for them.
+11:00
+C
+Mendoumi
+Brief conversation with a team member who seemed quieter this morning. Ask one genuine question. Stay for the real answer.
+14:00
+A
+Celebrating
+At shift close: name what the team leader did with the handover issue — specifically, what they did, why it mattered, in front of two colleagues.
+This is not a special programme. This is what a leader who has built the habits does on an ordinary shift.
+Genba Ikigai — Leading to Serve  |  Mark Forkun
+PDCA Integration  |  Slide 9
+[NOTES] NARRATION — SLIDE 9
+
+[conversational, grounded]
+
+Let me make this concrete. Because theory is easy and the floor is harder.
+
+Here is what PDCA plus these four habits actually looks like on a typical shift.
+
+[pause]
+
+06:45. Before the huddle. You walk the Genba for five minutes. Not to check anything. To see the actual state of the operation before you read the board version of it. That is your Plan step beginning — with your eyes, not your spreadsheet.
+
+07:00. The huddle. Board reviewed. One problem surfaced. One action assigned — with a name, not a category, and a date, not "as soon as possible". Five minutes. Done. The Plan step is complete.
+
+[pause]
+
+09:30. You are on the floor. Two team leaders are working through a handover issue together — without being asked. You notice it. You do not step in. You do not solve it for them. You let the tribe do what a tribe does. That is Do — working.
+
+11:00. Brief conversation. Someone seemed quieter than usual this morning. One genuine question. You stay for the real answer. That is the Check step — applied to a person, not a metric.
+
+[pause]
+
+14:00. End of shift. You name what those two team leaders did with the handover. Specifically. What they did, why it mattered, in front of two colleagues. Thirty seconds. The Act step.
+
+[simply]
+
+That is not a programme. That is not a Kaizen event. That is what a leader who has built the habits does on an ordinary shift.
+
+Every single one of those moments is PDCA. Every single one of them is a habit you have studied in this module.
+--- SLIDE 10 ---
+PDCA INTEGRATION  |  CLOSING
+What You
+Carry Forward
+PDCA without the habits produces data — with them, it produces improvement
+Visual Management is Plan — the board makes the real situation visible daily
+Building the Tribe is Do — execution is collective, not individually assigned
+Mendoumi is Check — the human check runs alongside the operational one
+Celebrating is Act — it closes the loop and fuels the next cycle
+Remove any one habit and the cycle weakens
+PDCA is how improvement happens. Habits are how people sustain it.
+Genba Ikigai — Leading to Serve  |  Mark Forkun
+PDCA Integration  |  Slide 10
+[NOTES] NARRATION — SLIDE 10
+
+[warm, drawing together]
+
+Six things to carry forward from this lesson.
+
+PDCA without the habits produces data. With them, it produces people who own the improvement — and a tribe that sustains it when the leader is not in the room.
+
+Visual Management is Plan. The board makes the real situation visible to everyone, every day. Not the comfortable version. The actual one.
+
+Building the Tribe is Do. Execution happens through the tribe — collectively, with shared purpose. Not through individuals waiting to be directed.
+
+Mendoumi is Check. The human check. Are your people well? Are they growing? Are they surfacing problems early because they trust that the leader wants to know?
+
+Celebrating is Act. It closes the loop. Specifically, publicly, and with genuine intention. It tells the tribe what worked and opens the next cycle.
+
+[pause]
+
+And remove any one of these — and the cycle weakens. Not dramatically, at first. But consistently, over time, it diminishes.
+
+[pause]
+
+PDCA is how improvement happens.
+
+[quietly, but firmly]
+
+Habits are how people sustain it.
+
+[beat]
+
+That is the connection. Take it to the floor.
+
+---
+GEMINI IMAGE PROMPT — Slide 10 (right panel, 3.9w × 4.65h — 5:6 portrait):
+Flat minimalist illustration. A circular PDCA cycle diagram — four clean geometric quadrants (blue Plan, teal-green Do, amber Check, gold Act) arranged in a circle. Around the outer edge of the circle, four simplified geometric silhouette figures — one per quadrant — each with the accent colour of their corresponding PDCA stage. The composition suggests the habits orbiting and sustaining the cycle. Background: deep navy (#0F172A). Flat vector style. No gradients, no faces, no textures. 5:6 portrait ratio.

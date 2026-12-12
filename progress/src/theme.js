@@ -17,7 +17,7 @@ export const colors = {
 
 export const fonts = {
   display: "Georgia, serif",
-  body: "'Trebuchet MS', 'DM Sans', sans-serif",
+  body: "'DM Sans', 'Trebuchet MS', system-ui, sans-serif",
 }
 
 // Distribution-bar colours, low progress -> high progress

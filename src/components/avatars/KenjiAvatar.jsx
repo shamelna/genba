@@ -51,20 +51,20 @@ export default function KenjiAvatar({ size = 80 }) {
       aria-label="Kenji avatar"
     >
       {/* Background circle */}
-      <circle cx={r} cy={r} r={r} fill="#0F6E56" />
+      <circle cx={r} cy={r} r={r} fill="#065F46" />
       {/* Subtle inner ring */}
       <circle cx={r} cy={r} r={r - size * 0.05} fill="none" stroke="rgba(255,255,255,0.12)" strokeWidth={size * 0.025} />
       {/* Mountain body */}
-      <path d={mountainPath} fill="#0A4A3A" />
+      <path d={mountainPath} fill="#065F46" />
       {/* Snow cap on peak */}
-      <path d={snowPath} fill="#FFD559" />
+      <path d={snowPath} fill="#F59E0B" />
       {/* Subtle horizon line */}
       <line
         x1={pad}
         y1={baseY}
         x2={size - pad}
         y2={baseY}
-        stroke="rgba(255,213,89,0.25)"
+        stroke="rgba(245,158,11,0.25)"
         strokeWidth={size * 0.025}
       />
     </svg>

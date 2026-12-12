@@ -1,0 +1,635 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --gi-deep:     #1C2B3A;
+    --gi-slate:    #2E4156;
+    --gi-mist:     #4A6478;
+    --gi-horizon:  #7A9BB0;
+    --gi-stone:    #3D3530;
+    --gi-water:    #E8EFF5;
+    --gi-white:    #F4F7FA;
+    --gi-gold:     #FFD559;
+    --gi-ember:    #C0392B;
+    --surface-0:   #1C2B3A;
+    --surface-1:   #253545;
+    --surface-2:   #2E4156;
+    --surface-3:   #3A5269;
+  }
+
+  body {
+    background-color: #1C2B3A;
+    color: #F4F7FA;
+    font-family: 'Inter', 'SF Pro Display', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  /* Primary button — gold accent */
+  .btn-primary {
+    @apply bg-gi-gold text-gi-deep font-semibold
+           px-6 py-3 rounded-gi
+           transition-opacity duration-200
+           hover:opacity-90 active:opacity-80;
+  }
+
+  /* gi-button-* aliases — the names used across pages */
+  .gi-button-primary {
+    @apply bg-gi-gold text-gi-deep font-semibold
+           px-6 py-3 rounded-gi
+           transition-opacity duration-200
+           hover:opacity-90 active:opacity-80
+           disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .gi-button-secondary {
+    @apply bg-transparent text-gi-white
+           border border-gi-mist
+           px-6 py-3 rounded-gi
+           transition-colors duration-200
+           hover:border-gi-horizon
+           disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  /* CSS Geometric Icons */
+  
+  /* Navigation Icons */
+  .icon-home {
+    width: 24px;
+    height: 24px;
+    background: linear-gradient(135deg, var(--gi-gold) 0%, #FCD34D 100%);
+    transform: rotate(45deg);
+    position: relative;
+    margin: 8px;
+  }
+
+  .icon-home::before {
+    content: '';
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    background: var(--gi-deep);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 2px;
+  }
+
+  .icon-arrow-right {
+    width: 0;
+    height: 0;
+    border-left: 12px solid var(--gi-gold);
+    border-top: 8px solid transparent;
+    border-bottom: 8px solid transparent;
+    margin-left: 4px;
+  }
+
+  .icon-arrow-left {
+    width: 0;
+    height: 0;
+    border-right: 12px solid var(--gi-gold);
+    border-top: 8px solid transparent;
+    border-bottom: 8px solid transparent;
+    margin-right: 4px;
+  }
+
+  .icon-menu {
+    width: 24px;
+    height: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .icon-menu span {
+    width: 100%;
+    height: 3px;
+    background: var(--gi-gold);
+    border-radius: 2px;
+  }
+
+  /* Action Icons */
+  .icon-check {
+    width: 20px;
+    height: 20px;
+    position: relative;
+  }
+
+  .icon-check::after {
+    content: '';
+    position: absolute;
+    width: 8px;
+    height: 16px;
+    background: #10B981;
+    transform: rotate(45deg);
+    top: -2px;
+    left: 6px;
+    clip-path: polygon(0 100%, 0 40%, 60% 40%, 60% 0, 100% 0, 100% 100%);
+  }
+
+  .icon-close {
+    width: 24px;
+    height: 24px;
+    position: relative;
+  }
+
+  .icon-close::before,
+  .icon-close::after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 3px;
+    background: var(--gi-mist);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(45deg);
+  }
+
+  .icon-close::after {
+    transform: translate(-50%, -50%) rotate(-45deg);
+  }
+
+  .icon-edit {
+    width: 20px;
+    height: 20px;
+    background: linear-gradient(135deg, var(--gi-gold) 0%, #FCD34D 100%);
+    transform: rotate(45deg);
+    position: relative;
+    border-radius: 2px;
+  }
+
+  .icon-edit::before {
+    content: '';
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background: var(--gi-deep);
+    top: -3px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 1px;
+  }
+
+  .icon-plus {
+    width: 24px;
+    height: 24px;
+    position: relative;
+  }
+
+  .icon-plus::before,
+  .icon-plus::after {
+    content: '';
+    position: absolute;
+    background: var(--gi-gold);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .icon-plus::before {
+    width: 20px;
+    height: 4px;
+  }
+
+  .icon-plus::after {
+    width: 4px;
+    height: 20px;
+  }
+
+  /* Status Icons */
+  .icon-complete {
+    width: 24px;
+    height: 24px;
+    border: 3px solid #10B981;
+    border-radius: 50%;
+    position: relative;
+    background: rgba(16, 185, 129, 0.1);
+  }
+
+  .icon-complete::after {
+    content: '';
+    position: absolute;
+    width: 8px;
+    height: 14px;
+    background: #10B981;
+    transform: rotate(45deg);
+    top: 2px;
+    left: 7px;
+    clip-path: polygon(0 100%, 0 40%, 40% 40%, 40% 0, 100% 0, 100% 100%);
+  }
+
+  .icon-progress {
+    width: 24px;
+    height: 24px;
+    border: 3px solid var(--gi-gold);
+    border-radius: 50%;
+    position: relative;
+    background: conic-gradient(var(--gi-gold) 0deg 180deg, transparent 180deg);
+  }
+
+  .icon-progress::before {
+    content: '';
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    background: var(--gi-deep);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+  }
+
+  .icon-lock {
+    width: 24px;
+    height: 24px;
+    background-image: url('/src/assets/icons/lock.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+
+  /* Enhanced Navigation Icons */
+  .icon-home-enhanced {
+    width: 36px;
+    height: 36px;
+    background-image: url('/src/assets/icons/cairn-icon.svg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+
+  .icon-dashboard {
+    width: 36px;
+    height: 36px;
+    background-image: url('/src/assets/icons/dashboard.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+
+  .icon-journal-enhanced {
+    width: 36px;
+    height: 36px;
+    background-image: url('/src/assets/icons/Journal.jpg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+
+  .icon-settings {
+    width: 36px;
+    height: 36px;
+    background-image: url('/src/assets/icons/settings.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+
+  .icon-profile {
+    width: 36px;
+    height: 36px;
+    background-image: url('/src/assets/icons/profile.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+
+  .icon-lock {
+    width: 36px;
+    height: 36px;
+    background-image: url('/src/assets/icons/lock.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+
+  /* Content Icons */
+  .icon-book {
+    width: 20px;
+    height: 24px;
+    background: linear-gradient(135deg, var(--gi-gold) 0%, #FCD34D 100%);
+    position: relative;
+    border-radius: 2px;
+  }
+
+  .icon-book::before {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-left: 8px solid var(--gi-deep);
+    border-top: 6px solid transparent;
+    border-bottom: 6px solid transparent;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .icon-journal {
+    width: 20px;
+    height: 24px;
+    background: var(--gi-slate);
+    position: relative;
+    border-radius: 2px;
+  }
+
+  .icon-journal::before,
+  .icon-journal::after {
+    content: '';
+    position: absolute;
+    width: 12px;
+    height: 2px;
+    background: var(--gi-gold);
+    left: 4px;
+  }
+
+  .icon-journal::before {
+    top: 6px;
+  }
+
+  .icon-journal::after {
+    top: 12px;
+  }
+
+  .icon-question {
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--gi-gold);
+    border-radius: 50%;
+    position: relative;
+  }
+
+  .icon-question::before {
+    content: '';
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background: var(--gi-gold);
+    border-radius: 50%;
+    bottom: 4px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .icon-question::after {
+    content: '';
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    border: 2px solid var(--gi-gold);
+    border-radius: 50%;
+    top: 4px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  /* Interactive States */
+  .icon-hover:hover {
+    transform: scale(1.1);
+    transition: transform 0.2s ease;
+  }
+
+  .icon-hover:hover::before,
+  .icon-hover:hover::after {
+    filter: brightness(1.2);
+  }
+
+  .icon-active {
+    background: var(--gi-gold);
+    color: var(--gi-deep);
+  }
+
+  .icon-disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+  }
+
+  /* Secondary button — outlined */
+  .btn-secondary {
+    @apply bg-transparent text-gi-white
+           border border-gi-mist
+           px-6 py-3 rounded-gi
+           transition-colors duration-200
+           hover:border-gi-horizon;
+  }
+
+  /* Danger button — Red Bus / errors only */
+  .btn-danger {
+    @apply bg-gi-ember text-gi-white font-semibold
+           px-6 py-3 rounded-gi
+           transition-opacity duration-200
+           hover:opacity-90;
+  }
+
+  /* Standard card */
+  .gi-card {
+    @apply bg-surface-1 border border-surface-3
+           rounded-gi shadow-gi-card;
+  }
+
+  /* Translucent card (for use over background images) */
+  .gi-card-translucent {
+    @apply bg-surface-1/80 backdrop-blur-sm border border-surface-3
+           rounded-gi shadow-gi-card;
+  }
+
+  /* Elevated card */
+  .gi-card-elevated {
+    @apply bg-surface-2 border border-surface-3
+           rounded-gi shadow-gi-deep;
+  }
+
+  /* Section label style */
+  .gi-label {
+    @apply text-gi-mist uppercase tracking-widest-md
+           text-xs font-medium;
+  }
+
+  /* Hero title style */
+  .gi-title {
+    @apply text-gi-white font-light tracking-widest-lg;
+  }
+  .gi-score-high {
+    @apply bg-green-700 text-white;
+  }
+  
+  .gi-score-medium {
+    @apply bg-yellow-700 text-white;
+  }
+  
+  .gi-score-low {
+    @apply bg-gi-ember text-white;
+  }
+}
+
+/* ── Custom Scrollbar ──────────────────────────────────────────────────────── */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #2E4156 #1C2B3A;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: #1C2B3A;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: #2E4156;
+  border-radius: 9999px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: #FFD559;
+}
+
+*::-webkit-scrollbar-corner {
+  background: #1C2B3A;
+}
+
+/* ── Interaction polish ────────────────────────────────────────────────────── */
+
+/* Keyboard focus ring — mouse clicks stay clean, Tab always shows a ring */
+button:focus-visible,
+a:focus-visible,
+[role="button"]:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--gi-gold) !important;
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* Selection */
+::selection {
+  background: rgba(255, 213, 89, 0.28);
+  color: var(--gi-white);
+}
+
+/* Disabled controls */
+button:disabled,
+[role="button"][aria-disabled="true"] {
+  cursor: not-allowed;
+}
+
+/* Press feedback — under the 100 ms Doherty threshold.
+   Scoped to button classes: a blanket rule would drop translate-based
+   positioning (Tailwind translate utilities share the transform property). */
+button,
+[role="button"] {
+  -webkit-tap-highlight-color: transparent;
+}
+.btn-primary:not(:disabled):active,
+.btn-secondary:not(:disabled):active,
+.btn-danger:not(:disabled):active,
+.gi-button-primary:not(:disabled):active,
+.gi-button-secondary:not(:disabled):active {
+  transform: scale(0.98);
+  transition-duration: 0.08s;
+}
+
+/* Anchored headings clear the fixed header (64 px nav + breathing room) */
+[id] {
+  scroll-margin-top: 80px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Reduced motion — calm every transition/animation */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ── Toast — bottom-right on desktop, top-center on mobile ─────────────────── */
+.gi-toast {
+  position: fixed;
+  z-index: 9999;
+  left: 50%;
+  top: 72px;
+  transform: translateX(-50%);
+  animation: gi-toast-in 0.25s ease-out;
+}
+.gi-toast.gi-toast-leaving {
+  opacity: 0;
+  transform: translateX(-50%) translateY(-8px);
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+@keyframes gi-toast-in {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+@media (min-width: 640px) {
+  .gi-toast {
+    left: auto;
+    right: 24px;
+    top: auto;
+    bottom: 24px;
+    transform: none;
+    animation-name: gi-toast-in-desktop;
+  }
+  .gi-toast.gi-toast-leaving {
+    transform: translateY(8px);
+  }
+  @keyframes gi-toast-in-desktop {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+/* ── 16 Habits interactions ─────────────────────────────────────────────── */
+@keyframes gi-fade-up {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.gi-fade-up {
+  animation: gi-fade-up 0.2s ease-out both;
+}
+
+/* PDCA loop arc — continuous slow sweep; still under prefers-reduced-motion */
+@keyframes gi-pdca-sweep {
+  to { stroke-dashoffset: -364; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .gi-pdca-arc {
+    animation: gi-pdca-sweep 8s linear infinite;
+    transform-origin: center;
+  }
+  .gi-fade-up {
+    animation-duration: 0.22s;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gi-fade-up {
+    animation: none;
+  }
+}

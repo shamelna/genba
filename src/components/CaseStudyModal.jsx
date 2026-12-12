@@ -175,7 +175,7 @@ function CaseStudyModal({ study, moduleId, onClose, onComplete, savedAnswers = {
             <div className="space-y-8">
               <div>
                 <h3 className="text-2xl font-bold text-gi-white">Reflection Questions</h3>
-                <p className="text-sm mt-1" style={{ color: allAnswered ? '#4AB3A0' : '#F59E0B' }}>
+                <p className="text-sm mt-1" style={{ color: allAnswered ? '#10B981' : '#F59E0B' }}>
                   {answeredCount}/{questions.length} answered — all required to complete
                 </p>
               </div>
@@ -214,7 +214,7 @@ function CaseStudyModal({ study, moduleId, onClose, onComplete, savedAnswers = {
                   <div
                     key={i}
                     className="w-2 h-2 rounded-full transition-all"
-                    style={{ background: i === currentActIndex ? '#FFD559' : i < currentActIndex ? '#4AB3A0' : '#2E4156' }}
+                    style={{ background: i === currentActIndex ? '#F59E0B' : i < currentActIndex ? '#10B981' : '#1E293B' }}
                   />
                 ))}
               </div>

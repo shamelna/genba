@@ -6,22 +6,22 @@ import { moduleSummaries } from '../data/moduleSummaries';
 function Collapsible({ title, children }) {
   const [open, setOpen] = useState(false);
   return (
-    <div style={{ background: '#1C2B3A', border: '1px solid rgba(255,213,89,0.12)', borderRadius: 8, overflow: 'hidden', marginBottom: 12 }}>
+    <div style={{ background: '#0F172A', border: '1px solid rgba(245,158,11,0.12)', borderRadius: 8, overflow: 'hidden', marginBottom: 12 }}>
       <button
         onClick={() => setOpen(o => !o)}
         style={{
           width: '100%', padding: '14px 18px', display: 'flex', justifyContent: 'space-between',
-          alignItems: 'center', background: open ? 'rgba(255,213,89,0.10)' : '#1C2B3A',
-          borderBottom: open ? '2px solid #FFD559' : 'none', cursor: 'pointer',
-          color: '#F4F7FA', fontSize: 14, fontWeight: 500, textAlign: 'left',
+          alignItems: 'center', background: open ? 'rgba(245,158,11,0.10)' : '#0F172A',
+          borderBottom: open ? '2px solid #F59E0B' : 'none', cursor: 'pointer',
+          color: '#FFFFFF', fontSize: 14, fontWeight: 500, textAlign: 'left',
           transition: 'background 0.2s',
         }}
       >
         <span>{title}</span>
-        <span style={{ color: '#FFD559', fontSize: 16, transform: open ? 'rotate(180deg)' : 'none', transition: 'transform 0.25s' }}>▼</span>
+        <span style={{ color: '#F59E0B', fontSize: 16, transform: open ? 'rotate(180deg)' : 'none', transition: 'transform 0.25s' }}>▼</span>
       </button>
       {open && (
-        <div style={{ padding: '14px 18px', borderTop: '1px solid rgba(255,213,89,0.1)', color: '#CBD5E1', fontSize: 13, lineHeight: 1.8 }}>
+        <div style={{ padding: '14px 18px', borderTop: '1px solid rgba(245,158,11,0.1)', color: '#E2E8F0', fontSize: 13, lineHeight: 1.8 }}>
           {children}
         </div>
       )}
@@ -31,12 +31,12 @@ function Collapsible({ title, children }) {
 
 // ── Shared sub-components ───────────────────────────────────────────────────
 function SectionTitle({ children }) {
-  return <p style={{ fontSize: 11, fontWeight: 600, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#FFD559', marginBottom: 10, paddingBottom: 6, borderBottom: '1px solid #2E4156' }}>{children}</p>;
+  return <p style={{ fontSize: 11, fontWeight: 600, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#F59E0B', marginBottom: 10, paddingBottom: 6, borderBottom: '1px solid #1E293B' }}>{children}</p>;
 }
 
 function Quote({ children }) {
   return (
-    <div style={{ borderLeft: '4px solid #FFD559', padding: '10px 14px', background: 'rgba(255,213,89,0.05)', borderRadius: '0 6px 6px 0', margin: '14px 0', fontStyle: 'italic', color: '#E2E8F0', fontSize: 14 }}>
+    <div style={{ borderLeft: '4px solid #F59E0B', padding: '10px 14px', background: 'rgba(245,158,11,0.05)', borderRadius: '0 6px 6px 0', margin: '14px 0', fontStyle: 'italic', color: '#E2E8F0', fontSize: 14 }}>
       {children}
     </div>
   );
@@ -44,8 +44,8 @@ function Quote({ children }) {
 
 function AppCard({ label, children }) {
   return (
-    <div style={{ background: 'rgba(74,179,160,0.08)', borderLeft: '4px solid #4AB3A0', borderRadius: '0 8px 8px 0', padding: '12px 16px', margin: '12px 0', fontSize: 13, color: '#6EE7B7' }}>
-      <div style={{ fontSize: 10, fontWeight: 600, textTransform: 'uppercase', color: '#4AB3A0', marginBottom: 4, letterSpacing: '0.05em' }}>{label}</div>
+    <div style={{ background: 'rgba(16,185,129,0.08)', borderLeft: '4px solid #10B981', borderRadius: '0 8px 8px 0', padding: '12px 16px', margin: '12px 0', fontSize: 13, color: '#6EE7B7' }}>
+      <div style={{ fontSize: 10, fontWeight: 600, textTransform: 'uppercase', color: '#10B981', marginBottom: 4, letterSpacing: '0.05em' }}>{label}</div>
       {children}
     </div>
   );
@@ -53,7 +53,7 @@ function AppCard({ label, children }) {
 
 function Tip({ children }) {
   return (
-    <div style={{ background: 'rgba(255,213,89,0.06)', borderLeft: '4px solid #FFD559', borderRadius: '0 6px 6px 0', padding: '10px 14px', fontSize: 12, color: '#FDE68A', margin: '12px 0' }}>
+    <div style={{ background: 'rgba(245,158,11,0.06)', borderLeft: '4px solid #F59E0B', borderRadius: '0 6px 6px 0', padding: '10px 14px', fontSize: 12, color: '#FDE68A', margin: '12px 0' }}>
       {children}
     </div>
   );
@@ -64,7 +64,7 @@ function Checklist({ items }) {
     <ul style={{ listStyle: 'none', margin: '10px 0' }}>
       {items.map((item, i) => (
         <li key={i} style={{ paddingLeft: 24, position: 'relative', color: '#E2E8F0', fontSize: 13, paddingTop: 8, paddingBottom: 2 }}>
-          <span style={{ position: 'absolute', left: 0, color: '#4AB3A0', fontWeight: 700 }}>✓</span>
+          <span style={{ position: 'absolute', left: 0, color: '#10B981', fontWeight: 700 }}>✓</span>
           {item}
         </li>
       ))}
@@ -73,7 +73,7 @@ function Checklist({ items }) {
 }
 
 function P({ children, style }) {
-  return <p style={{ color: '#CBD5E1', marginBottom: 10, fontSize: 13, lineHeight: 1.8, ...style }}>{children}</p>;
+  return <p style={{ color: '#E2E8F0', marginBottom: 10, fontSize: 13, lineHeight: 1.8, ...style }}>{children}</p>;
 }
 
 // ── Tab content definitions ─────────────────────────────────────────────────
@@ -90,7 +90,7 @@ function TabKeyTerms() {
     <div>
       <div style={{ marginBottom: 20 }}>
         <SectionTitle>Part 1</SectionTitle>
-        <p style={{ fontSize: 18, fontWeight: 600, color: '#F4F7FA', marginBottom: 10 }}>Key Terms and Concepts</p>
+        <p style={{ fontSize: 18, fontWeight: 600, color: '#FFFFFF', marginBottom: 10 }}>Key Terms and Concepts</p>
         <P>Before anything else, two words. Every concept in this course flows from understanding these two words precisely.</P>
       </div>
       <Collapsible title={<><strong>Genba</strong> (現場)</>}>
@@ -117,7 +117,7 @@ function TabServe() {
     <div>
       <div style={{ marginBottom: 20 }}>
         <SectionTitle>Part 2</SectionTitle>
-        <p style={{ fontSize: 18, fontWeight: 600, color: '#F4F7FA', marginBottom: 10 }}>The Big Idea: Leading to Serve</p>
+        <p style={{ fontSize: 18, fontWeight: 600, color: '#FFFFFF', marginBottom: 10 }}>The Big Idea: Leading to Serve</p>
       </div>
       <Collapsible title={<><strong>Purpose Is Not Found. It Is Built.</strong></>}>
         <P>Most leadership programmes tell you to find your purpose. Genba Ikigai proposes something different: <strong style={{ color: '#fff' }}>purpose is built.</strong> It is constructed, daily, through acts of service and honest leadership at the actual place where work happens.</P>
@@ -139,7 +139,7 @@ function TabHabits() {
     <div>
       <div style={{ marginBottom: 20 }}>
         <SectionTitle>Part 3</SectionTitle>
-        <p style={{ fontSize: 18, fontWeight: 600, color: '#F4F7FA', marginBottom: 10 }}>The 16 Habits: Your Leadership Operating System</p>
+        <p style={{ fontSize: 18, fontWeight: 600, color: '#FFFFFF', marginBottom: 10 }}>The 16 Habits: Your Leadership Operating System</p>
         <P>The 16 Habits were forged at the Genba over more than thirty years and 140+ organisations. They are organised into four pillars, each building on the previous.</P>
       </div>
       <Collapsible title={<>Pillar 1 — <strong>Leading Self</strong> (Habits 1–4)</>}>
@@ -167,7 +167,7 @@ function TabTwoPaths() {
     <div>
       <div style={{ marginBottom: 20 }}>
         <SectionTitle>Part 4</SectionTitle>
-        <p style={{ fontSize: 18, fontWeight: 600, color: '#F4F7FA', marginBottom: 10 }}>The Two Paths</p>
+        <p style={{ fontSize: 18, fontWeight: 600, color: '#FFFFFF', marginBottom: 10 }}>The Two Paths</p>
         <P>Every day, every leader faces a choice. Not in one dramatic moment, but in dozens of small ones.</P>
       </div>
       <Collapsible title={<><strong>Path A vs. Path B</strong></>}>
@@ -186,7 +186,7 @@ function TabReflection() {
     <div>
       <div style={{ marginBottom: 20 }}>
         <SectionTitle>Part 5</SectionTitle>
-        <p style={{ fontSize: 18, fontWeight: 600, color: '#F4F7FA', marginBottom: 10 }}>Your First Personal Reflection</p>
+        <p style={{ fontSize: 18, fontWeight: 600, color: '#FFFFFF', marginBottom: 10 }}>Your First Personal Reflection</p>
         <P><strong style={{ color: '#fff' }}>This is the most important section.</strong> Everything before this was preparation. This is where you begin your own journey.</P>
       </div>
       <Collapsible title={<><strong>Your Genba Ikigai Moment</strong></>}>
@@ -201,10 +201,10 @@ function TabReflection() {
         <P><strong style={{ color: '#fff' }}>You will revisit these at the end of Module 4.</strong></P>
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12, margin: '16px 0' }}>
           {['Leading Self', 'Leading the Tribe', 'Leading Through Problem-Solving', 'Leading Culture Change'].map(label => (
-            <div key={label} style={{ background: '#2E4156', border: '1px solid rgba(255,213,89,0.12)', borderRadius: 8, padding: 14, textAlign: 'center' }}>
-              <div style={{ fontSize: 12, color: '#7A9BB0', marginBottom: 8 }}>{label}</div>
+            <div key={label} style={{ background: '#1E293B', border: '1px solid rgba(245,158,11,0.12)', borderRadius: 8, padding: 14, textAlign: 'center' }}>
+              <div style={{ fontSize: 12, color: '#94A3B8', marginBottom: 8 }}>{label}</div>
               <input type="number" min="1" max="10" placeholder="1–10"
-                style={{ width: '100%', background: '#1C2B3A', border: '2px solid #FFD559', color: '#fff', padding: '6px', borderRadius: 4, fontSize: 14, fontWeight: 600, textAlign: 'center' }} />
+                style={{ width: '100%', background: '#0F172A', border: '2px solid #F59E0B', color: '#fff', padding: '6px', borderRadius: 4, fontSize: 14, fontWeight: 600, textAlign: 'center' }} />
             </div>
           ))}
         </div>
@@ -219,7 +219,7 @@ function TabCompletion() {
     <div>
       <div style={{ marginBottom: 20 }}>
         <SectionTitle>Part 6</SectionTitle>
-        <p style={{ fontSize: 18, fontWeight: 600, color: '#F4F7FA', marginBottom: 10 }}>Before You Move On</p>
+        <p style={{ fontSize: 18, fontWeight: 600, color: '#FFFFFF', marginBottom: 10 }}>Before You Move On</p>
         <P>Complete all four of the following before you start Module 1. These are the completion criteria for the Introduction Module.</P>
       </div>
       <Collapsible title={<><strong>✓ Completion Checklist</strong></>}>
@@ -265,8 +265,8 @@ export default function ModuleSummaryModal({ moduleLabel, onClose, onComplete, i
         <div
           onClick={e => e.stopPropagation()}
           style={{
-            background: '#1C2B3A',
-            border: '1px solid rgba(255,213,89,0.15)',
+            background: '#0F172A',
+            border: '1px solid rgba(245,158,11,0.15)',
             borderRadius: 12,
             width: '100%',
             maxWidth: 900,
@@ -278,9 +278,9 @@ export default function ModuleSummaryModal({ moduleLabel, onClose, onComplete, i
           }}
         >
           {/* Header */}
-          <div style={{ padding: '18px 24px', borderBottom: '1px solid rgba(255,213,89,0.15)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexShrink: 0 }}>
+          <div style={{ padding: '18px 24px', borderBottom: '1px solid rgba(245,158,11,0.15)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexShrink: 0 }}>
             <div>
-              <h2 style={{ fontSize: 18, fontWeight: 600, color: '#FFD559', marginBottom: 2 }}>Genba Ikigai — {moduleLabel}</h2>
+              <h2 style={{ fontSize: 18, fontWeight: 600, color: '#F59E0B', marginBottom: 2 }}>Genba Ikigai — {moduleLabel}</h2>
               <p style={{ fontSize: 12, color: 'rgba(255,255,255,0.4)' }}>Final Assessment</p>
             </div>
             <button onClick={onClose} style={{ color: 'rgba(255,255,255,0.6)', fontSize: 24, background: 'none', border: 'none', cursor: 'pointer', lineHeight: 1 }}>&times;</button>
@@ -322,7 +322,7 @@ export default function ModuleSummaryModal({ moduleLabel, onClose, onComplete, i
           onClick={e => e.stopPropagation()}
           style={{
             background: '#0F172A',
-            border: '1px solid rgba(255,213,89,0.15)',
+            border: '1px solid rgba(245,158,11,0.15)',
             borderRadius: 12,
             width: '100%',
             maxWidth: 780,
@@ -334,9 +334,9 @@ export default function ModuleSummaryModal({ moduleLabel, onClose, onComplete, i
           }}
         >
           {/* Header */}
-          <div style={{ padding: '18px 24px', borderBottom: '1px solid rgba(255,213,89,0.15)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexShrink: 0 }}>
+          <div style={{ padding: '18px 24px', borderBottom: '1px solid rgba(245,158,11,0.15)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexShrink: 0 }}>
             <div>
-              <h2 style={{ fontSize: 18, fontWeight: 600, color: '#FFD559', marginBottom: 2 }}>Genba Ikigai — {moduleLabel}</h2>
+              <h2 style={{ fontSize: 18, fontWeight: 600, color: '#F59E0B', marginBottom: 2 }}>Genba Ikigai — {moduleLabel}</h2>
               <p style={{ fontSize: 12, color: 'rgba(255,255,255,0.4)' }}>Module Summary</p>
             </div>
             <button onClick={onClose} style={{ color: 'rgba(255,255,255,0.6)', fontSize: 24, background: 'none', border: 'none', cursor: 'pointer', lineHeight: 1 }}>&times;</button>
@@ -353,17 +353,17 @@ export default function ModuleSummaryModal({ moduleLabel, onClose, onComplete, i
           </div>
 
           {/* Footer */}
-          <div style={{ padding: '14px 24px', borderTop: '1px solid rgba(255,213,89,0.1)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexShrink: 0 }}>
-            <p style={{ fontSize: 11, color: '#4A6478', letterSpacing: '0.05em' }}>Genba Ikigai — Leading to Serve  |  Mark Forkun</p>
+          <div style={{ padding: '14px 24px', borderTop: '1px solid rgba(245,158,11,0.1)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexShrink: 0 }}>
+            <p style={{ fontSize: 11, color: '#64748B', letterSpacing: '0.05em' }}>Genba Ikigai — Leading to Serve  |  Mark Forkun</p>
             {!isCompleted ? (
               <button
                 onClick={onComplete}
-                style={{ background: '#FFD559', color: '#1C2B3A', padding: '9px 22px', borderRadius: 8, fontWeight: 700, fontSize: 13, border: 'none', cursor: 'pointer' }}
+                style={{ background: '#F59E0B', color: '#0F172A', padding: '9px 22px', borderRadius: 8, fontWeight: 700, fontSize: 13, border: 'none', cursor: 'pointer' }}
               >
                 Mark as Complete ✓
               </button>
             ) : (
-              <span style={{ fontSize: 13, color: '#4AB3A0', fontWeight: 500 }}>◆ Complete</span>
+              <span style={{ fontSize: 13, color: '#10B981', fontWeight: 500 }}>◆ Complete</span>
             )}
           </div>
         </div>
@@ -387,8 +387,8 @@ export default function ModuleSummaryModal({ moduleLabel, onClose, onComplete, i
       <div
         onClick={e => e.stopPropagation()}
         style={{
-          background: '#1C2B3A',
-          border: '1px solid rgba(255,213,89,0.15)',
+          background: '#0F172A',
+          border: '1px solid rgba(245,158,11,0.15)',
           borderRadius: 12,
           width: '100%',
           maxWidth: 760,
@@ -400,16 +400,16 @@ export default function ModuleSummaryModal({ moduleLabel, onClose, onComplete, i
         }}
       >
         {/* Header */}
-        <div style={{ padding: '18px 24px', borderBottom: '1px solid rgba(255,213,89,0.15)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexShrink: 0 }}>
+        <div style={{ padding: '18px 24px', borderBottom: '1px solid rgba(245,158,11,0.15)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexShrink: 0 }}>
           <div>
-            <h2 style={{ fontSize: 18, fontWeight: 600, color: '#FFD559', marginBottom: 2 }}>Genba Ikigai — {moduleLabel}</h2>
+            <h2 style={{ fontSize: 18, fontWeight: 600, color: '#F59E0B', marginBottom: 2 }}>Genba Ikigai — {moduleLabel}</h2>
             <p style={{ fontSize: 12, color: 'rgba(255,255,255,0.4)' }}>Module Summary</p>
           </div>
           <button onClick={onClose} style={{ color: 'rgba(255,255,255,0.6)', fontSize: 24, background: 'none', border: 'none', cursor: 'pointer', lineHeight: 1 }}>&times;</button>
         </div>
 
         {/* Tab Bar */}
-        <div style={{ display: 'flex', overflowX: 'auto', borderBottom: '2px solid #2E4156', flexShrink: 0 }}>
+        <div style={{ display: 'flex', overflowX: 'auto', borderBottom: '2px solid #1E293B', flexShrink: 0 }}>
           {TABS.map(tab => (
             <button
               key={tab.id}
@@ -417,8 +417,8 @@ export default function ModuleSummaryModal({ moduleLabel, onClose, onComplete, i
               style={{
                 background: 'transparent', border: 'none', cursor: 'pointer',
                 padding: '12px 16px', fontSize: 13, fontWeight: 500, whiteSpace: 'nowrap',
-                color: activeTab === tab.id ? '#FFD559' : '#7A9BB0',
-                borderBottom: activeTab === tab.id ? '3px solid #FFD559' : '3px solid transparent',
+                color: activeTab === tab.id ? '#F59E0B' : '#94A3B8',
+                borderBottom: activeTab === tab.id ? '3px solid #F59E0B' : '3px solid transparent',
                 transition: 'all 0.2s',
               }}
             >
@@ -433,17 +433,17 @@ export default function ModuleSummaryModal({ moduleLabel, onClose, onComplete, i
         </div>
 
         {/* Footer */}
-        <div style={{ padding: '14px 24px', borderTop: '1px solid rgba(255,213,89,0.1)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexShrink: 0 }}>
-          <p style={{ fontSize: 11, color: '#4A6478', letterSpacing: '0.05em' }}>Genba Ikigai — Leading to Serve  |  Mark Forkun</p>
+        <div style={{ padding: '14px 24px', borderTop: '1px solid rgba(245,158,11,0.1)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexShrink: 0 }}>
+          <p style={{ fontSize: 11, color: '#64748B', letterSpacing: '0.05em' }}>Genba Ikigai — Leading to Serve  |  Mark Forkun</p>
           {!isCompleted ? (
             <button
               onClick={onComplete}
-              style={{ background: '#FFD559', color: '#1C2B3A', padding: '9px 22px', borderRadius: 8, fontWeight: 700, fontSize: 13, border: 'none', cursor: 'pointer' }}
+              style={{ background: '#F59E0B', color: '#0F172A', padding: '9px 22px', borderRadius: 8, fontWeight: 700, fontSize: 13, border: 'none', cursor: 'pointer' }}
             >
               Mark as Complete ✓
             </button>
           ) : (
-            <span style={{ fontSize: 13, color: '#4AB3A0', fontWeight: 500 }}>◆ Complete</span>
+            <span style={{ fontSize: 13, color: '#10B981', fontWeight: 500 }}>◆ Complete</span>
           )}
         </div>
       </div>

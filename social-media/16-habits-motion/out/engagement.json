@@ -1,0 +1,46 @@
+{
+  "video": "out/16-habits-enrol-v12-ln.mp4",
+  "platform": "lesson",
+  "rows": [
+    {
+      "check": "length",
+      "status": "PASS",
+      "detail": "134.5s (target 120-480s for lesson)"
+    },
+    {
+      "check": "hook motion",
+      "status": "PASS",
+      "detail": "first visual change at 0.0s (need <= 8.0s)"
+    },
+    {
+      "check": "visual pacing",
+      "status": "PASS",
+      "detail": "longest static stretch 3.8s at 6.0s (max 20.0s); 77 changes/min"
+    },
+    {
+      "check": "opening frame",
+      "status": "PASS",
+      "detail": "first-second brightness 34/255 (a black or fade-from-black opener loses the scroll)"
+    },
+    {
+      "check": "silent start",
+      "status": "PASS",
+      "detail": "audio starts at 0.0s"
+    },
+    {
+      "check": "caption coverage",
+      "status": "PASS",
+      "detail": "98% of speech time captioned (need >= 90%)"
+    },
+    {
+      "check": "hook text",
+      "status": "PASS",
+      "detail": "caption/text on screen by 8.0s: yes"
+    },
+    {
+      "check": "loudness",
+      "status": "PASS",
+      "detail": "-16.1 LUFS (target -17)"
+    }
+  ]
+}

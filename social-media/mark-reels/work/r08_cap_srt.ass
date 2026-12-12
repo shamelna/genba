@@ -1,0 +1,45 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,TertiaryColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Cap,Trebuchet MS,64,&H00F8FAFC,&H000B9EF5,&H00F8FAFC,&H9612170F,-1,0,0,0,100,100,0,0,1,3,0,2,30,30,60,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:02.00,0:00:04.08,Cap,,0,0,0,,{\k56}developing {\k52}others {\k48}through {\k52}clear
+Dialogue: 0,0:00:04.08,0:00:06.62,Cap,,0,0,0,,{\k78}visual {\k72}shared {\k68}information {\k36}as
+Dialogue: 0,0:00:06.62,0:00:07.54,Cap,,0,0,0,,{\k16}the {\k20}people {\k28}hear {\k28}things
+Dialogue: 0,0:00:07.54,0:00:08.74,Cap,,0,0,0,,{\k22}but {\k28}they {\k54}see {\k16}and
+Dialogue: 0,0:00:08.74,0:00:09.86,Cap,,0,0,0,,{\k32}remember {\k26}other {\k26}things {\k28}it's
+Dialogue: 0,0:00:09.86,0:00:11.02,Cap,,0,0,0,,{\k12}good {\k50}to {\k36}double {\k18}the
+Dialogue: 0,0:00:11.02,0:00:12.14,Cap,,0,0,0,,{\k26}message {\k22}by {\k36}saying {\k28}and
+Dialogue: 0,0:00:12.14,0:00:13.88,Cap,,0,0,0,,{\k26}also {\k38}showing {\k110}showing {\k1}what
+Dialogue: 0,0:00:13.88,0:00:15.36,Cap,,0,0,0,,{\k32}you're {\k42}explaining {\k34}to {\k40}visual
+Dialogue: 0,0:00:15.36,0:00:16.72,Cap,,0,0,0,,{\k30}board {\k74}visual {\k1}management {\k32}now
+Dialogue: 0,0:00:16.72,0:00:17.58,Cap,,0,0,0,,{\k18}what {\k20}else {\k14}can {\k34}i
+Dialogue: 0,0:00:17.58,0:00:18.02,Cap,,0,0,0,,{\k24}just {\k1}cover {\k1}first {\k20}about
+Dialogue: 0,0:00:18.02,0:00:19.88,Cap,,0,0,0,,{\k14}this {\k32}book {\k80}uh {\k60}is
+Dialogue: 0,0:00:19.88,0:00:21.70,Cap,,0,0,0,,{\k36}the {\k26}hundred {\k120}eighty {\k1}second
+Dialogue: 0,0:00:21.70,0:00:23.98,Cap,,0,0,0,,{\k54}principle {\k128}it's {\k1}called {\k46}the
+Dialogue: 0,0:00:23.98,0:00:26.64,Cap,,0,0,0,,{\k52}um {\k96}1-3-10 {\k48}principle {\k70}it's
+Dialogue: 0,0:00:26.64,0:00:28.44,Cap,,0,0,0,,{\k30}basically {\k56}that {\k48}you {\k46}just
+Dialogue: 0,0:00:28.44,0:00:29.26,Cap,,0,0,0,,{\k26}need {\k24}no {\k20}more {\k12}than
+Dialogue: 0,0:00:29.26,0:00:30.62,Cap,,0,0,0,,{\k60}180 {\k40}seconds {\k22}to {\k14}be
+Dialogue: 0,0:00:30.62,0:00:31.86,Cap,,0,0,0,,{\k20}able {\k4}to {\k100}go {\k1}into
+Dialogue: 0,0:00:31.86,0:00:33.12,Cap,,0,0,0,,{\k1}any {\k74}department {\k22}in {\k30}any
+Dialogue: 0,0:00:33.12,0:00:35.48,Cap,,0,0,0,,{\k106}organization {\k36}and {\k20}with {\k74}180
+Dialogue: 0,0:00:35.48,0:00:37.12,Cap,,0,0,0,,{\k50}seconds {\k64}you {\k26}should {\k24}be
+Dialogue: 0,0:00:37.12,0:00:39.12,Cap,,0,0,0,,{\k26}able {\k70}to {\k58}understand {\k46}exactly
+Dialogue: 0,0:00:39.12,0:00:40.18,Cap,,0,0,0,,{\k22}what {\k28}happened {\k20}here {\k36}today
+Dialogue: 0,0:00:40.18,0:00:41.44,Cap,,0,0,0,,{\k48}what {\k30}goals {\k22}we're {\k26}aiming
+Dialogue: 0,0:00:41.44,0:00:42.82,Cap,,0,0,0,,{\k28}for {\k34}tomorrow {\k60}what {\k16}has
+Dialogue: 0,0:00:42.82,0:00:43.88,Cap,,0,0,0,,{\k18}been {\k18}the {\k32}trend {\k38}over
+Dialogue: 0,0:00:43.88,0:00:44.86,Cap,,0,0,0,,{\k16}the {\k18}last {\k26}few {\k38}weeks
+Dialogue: 0,0:00:44.86,0:00:46.44,Cap,,0,0,0,,{\k72}and {\k28}what {\k40}problems {\k18}are
+Dialogue: 0,0:00:46.44,0:00:47.56,Cap,,0,0,0,,{\k18}being {\k48}solved {\k22}by {\k24}looking
+Dialogue: 0,0:00:47.56,0:00:48.46,Cap,,0,0,0,,{\k14}at {\k14}the {\k26}problem {\k36}solving
+Dialogue: 0,0:00:48.46,0:00:48.82,Cap,,0,0,0,,{\k36}boards

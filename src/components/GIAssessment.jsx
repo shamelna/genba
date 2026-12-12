@@ -57,7 +57,7 @@ function AssessmentResults({ results, takenAt, onRetake, isLatest }) {
       {/* Overall */}
       <div
         className="rounded-lg p-5 text-center"
-        style={{ background: 'linear-gradient(135deg, #065F46 0%, #0D2418 100%)', border: '1px solid #10B981' }}
+        style={{ background: '#0D2418', border: '1px solid #10B981' }}
       >
         <p className="text-xs text-green-300 uppercase tracking-widest mb-1">Overall Genba Ikigai Score</p>
         <p className="text-5xl font-light text-green-400 mb-1">{overall}</p>

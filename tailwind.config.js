@@ -1,5 +1,42 @@
+import giPreset from './design-system/tokens/tailwind.preset.js'
+import defaultTheme from 'tailwindcss/defaultTheme'
+
+// Canonical Genba Ikigai values (design-system/tokens/tokens.json).
+// gi-* names are legacy aliases: they now resolve to the v2 palette.
+// surface-* are the app's own layer names mapped to canonical fills.
+// Literal hexes (not var()) so Tailwind alpha modifiers (/10, /50) work.
+const GI = {
+  'gi-deep':    '#0F172A',  // deep — primary bg, nav
+  'gi-slate':   '#1E293B',  // slate — cards, panels
+  'gi-mist':    '#64748B',  // muted — placeholders, disabled, control borders
+  'gi-horizon': '#94A3B8',  // gray — secondary text, dividers
+  'gi-stone':   '#334155',  // light — decorative accents
+  'gi-water':   '#FFFFFF',  // white — used at low alpha for input washes
+  'gi-white':   '#FFFFFF',  // white — primary text on dark
+  'gi-gold':    '#F59E0B',  // accent (amber) — primary accent, CTAs, focus
+  'gi-ember':   '#EF4444',  // error — errors, Red Bus only
+  'gi-teal':    '#10B981',  // green — success, positive status
+  // Surface layers
+  'surface-0':  '#0F172A',
+  'surface-1':  '#1E293B',
+  'surface-2':  '#334155',
+  'surface-3':  '#334155',
+}
+
+// The v2 preset would flatten these default scales with single values;
+// DEFAULT-merge keeps the scale (bg-green-700) and adds the token (bg-green).
+const SCALE_DEFAULTS = {
+  amber:  { ...defaultTheme.colors.amber,  DEFAULT: 'var(--amber)' },
+  slate:  { ...defaultTheme.colors.slate,  DEFAULT: 'var(--slate)' },
+  gray:   { ...defaultTheme.colors.gray,   DEFAULT: 'var(--gray)' },
+  green:  { ...defaultTheme.colors.green,  DEFAULT: 'var(--green)' },
+  blue:   { ...defaultTheme.colors.blue,   DEFAULT: 'var(--blue)' },
+  purple: { ...defaultTheme.colors.purple, DEFAULT: 'var(--purple)' },
+}
+
 /** @type {import('tailwindcss').Config} */
 export default {
+  presets: [giPreset],
   content: [
     "./index.html",
     "./src/**/*.{js,ts,jsx,tsx}",
@@ -7,7 +44,7 @@ export default {
   safelist: [
     // Custom color utilities
     'bg-gi-deep',
-    'bg-gi-slate', 
+    'bg-gi-slate',
     'bg-gi-mist',
     'bg-gi-horizon',
     'bg-gi-stone',
@@ -16,12 +53,12 @@ export default {
     'bg-gi-gold',
     'bg-gi-ember',
     'bg-surface-0',
-    'bg-surface-1', 
+    'bg-surface-1',
     'bg-surface-2',
     'bg-surface-3',
     'text-gi-deep',
     'text-gi-slate',
-    'text-gi-mist', 
+    'text-gi-mist',
     'text-gi-horizon',
     'text-gi-stone',
     'text-gi-water',
@@ -50,26 +87,9 @@ export default {
   ],
   theme: {
     extend: {
-      colors: {
-        // Genba Ikigai Design System
-        'gi-deep':    '#1C2B3A',  // primary bg, nav
-        'gi-slate':   '#2E4156',  // card bg, panels
-        'gi-mist':    '#4A6478',  // secondary text, borders
-        'gi-horizon': '#7A9BB0',  // dividers, inactive
-        'gi-stone':   '#3D3530',  // icon accents
-        'gi-water':   '#E8EFF5',  // light bg, inputs
-        'gi-white':   '#F4F7FA',  // primary text on dark
-        'gi-gold':    '#FFD559',  // accent only (CTAs)
-        'gi-ember':   '#C0392B',  // errors, Red Bus only
-        'gi-teal':    '#4AB3A0',  // in-progress, positive status
-        // Surface layers
-        'surface-0':  '#1C2B3A',
-        'surface-1':  '#253545',
-        'surface-2':  '#2E4156',
-        'surface-3':  '#3A5269',
-      },
+      colors: { ...SCALE_DEFAULTS, ...GI },
       fontFamily: {
-        sans: ['Inter', 'SF Pro Display', 'system-ui', 'sans-serif'],
+        sans: ['"DM Sans"', '"Trebuchet MS"', 'system-ui', 'sans-serif'],
       },
       letterSpacing: {
         'widest-xl': '0.15em',
@@ -77,15 +97,11 @@ export default {
         'widest-md': '0.08em',
       },
       boxShadow: {
-        'gi-card': '0 4px 20px rgba(0, 0, 0, 0.3)',
+        'gi-card': 'var(--shadow-card)',
         'gi-deep': '0 8px 32px rgba(0, 0, 0, 0.5)',
       },
-      backgroundImage: {
-        'gi-gradient': 'linear-gradient(180deg, #1C2B3A 0%, #2E4156 50%, #1C2B3A 100%)',
-        'gi-slider':   'linear-gradient(90deg, #4A6478, #FFD559)',
-      },
       borderRadius: {
-        'gi': '12px',
+        'gi': '8px',
       },
     },
   },

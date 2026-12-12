@@ -3,7 +3,7 @@ type: source
 title: Biotech case study series — student reference
 source: docs/biotech-series-student-reference.html / .pdf (verbatim in raw/)
 status: current
-updated: 2026-10-04
+updated: 2026-11-03
 aliases: [biotech series, NVX-214, student reference]
 ---
 
@@ -18,3 +18,4 @@ Original: `docs/biotech-series-student-reference.html` / `.pdf`; verbatim copies
 ## Connects to
 - This **is source for** [[sensei-loop-leadership-challenges]]
 - This **is hosted in** [[companion-app]]
+- This **is derived from** [[biotech-case-studies-20-doc]]

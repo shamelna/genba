@@ -3,7 +3,6 @@ import { useNavigate } from 'react-router-dom';
 import Glyph from './Glyph';
 import HabitsHouse from './HabitsHouse';
 import { useOptionalProgress } from '../contexts/ProgressContext';
-import cairnIcon from '../assets/icons/cairn-icon.svg';
 
 // ─── Floating 16 Habits reference ────────────────────────────────────────────
 // FAB (bottom-right, above nav) → modal containing the shared HabitsHouse.
@@ -66,29 +65,38 @@ export default function GenbIkigaiWidget() {
           width: 54,
           height: 54,
           borderRadius: '50%',
-          background: 'linear-gradient(135deg, #FFD559 0%, #e6a800 100%)',
+          background: '#F59E0B',
           border: '2px solid rgba(255,255,255,0.18)',
           cursor: 'pointer',
           display: 'flex',
           flexDirection: 'column',
           alignItems: 'center',
           justifyContent: 'center',
-          boxShadow: '0 4px 22px rgba(255,213,89,0.50), 0 2px 8px rgba(0,0,0,0.4)',
+          boxShadow: '0 4px 22px rgba(245,158,11,0.50), 0 2px 8px rgba(0,0,0,0.4)',
           zIndex: 9999,
           transition: 'transform 0.2s ease, box-shadow 0.2s ease',
           padding: 0,
         }}
         onMouseEnter={e => {
           e.currentTarget.style.transform = 'scale(1.13)';
-          e.currentTarget.style.boxShadow = '0 6px 30px rgba(255,213,89,0.70), 0 2px 8px rgba(0,0,0,0.4)';
+          e.currentTarget.style.boxShadow = '0 6px 30px rgba(245,158,11,0.70), 0 2px 8px rgba(0,0,0,0.4)';
         }}
         onMouseLeave={e => {
           e.currentTarget.style.transform = 'scale(1)';
-          e.currentTarget.style.boxShadow = '0 4px 22px rgba(255,213,89,0.50), 0 2px 8px rgba(0,0,0,0.4)';
+          e.currentTarget.style.boxShadow = '0 4px 22px rgba(245,158,11,0.50), 0 2px 8px rgba(0,0,0,0.4)';
         }}
       >
-        <img src={cairnIcon} alt="" width={26} height={26} style={{ display: 'block' }} />
-        <span style={{ fontSize: 7, fontWeight: 800, color: '#1C2B3A', letterSpacing: '0.04em', marginTop: 2 }}>
+        <span
+          aria-hidden="true"
+          style={{
+            display: 'block', width: 26, height: 26, backgroundColor: '#0F172A',
+            WebkitMaskImage: "url('/icons/gi-cairn.svg')", maskImage: "url('/icons/gi-cairn.svg')",
+            WebkitMaskRepeat: 'no-repeat', maskRepeat: 'no-repeat',
+            WebkitMaskPosition: 'center', maskPosition: 'center',
+            WebkitMaskSize: 'contain', maskSize: 'contain',
+          }}
+        />
+        <span style={{ fontSize: 7, fontWeight: 800, color: '#0F172A', letterSpacing: '0.04em', marginTop: 2 }}>
           16 HABITS
         </span>
       </button>
@@ -102,26 +110,26 @@ export default function GenbIkigaiWidget() {
             right: 82,
             bottom: 102,
             zIndex: 9998,
-            background: '#1C2B3A',
-            border: '1px solid rgba(255,213,89,0.5)',
+            background: '#0F172A',
+            border: '1px solid rgba(245,158,11,0.5)',
             borderRadius: 10,
             padding: '8px 12px',
             fontSize: 11,
-            color: '#E8EFF5',
+            color: '#FFFFFF',
             lineHeight: 1.4,
             maxWidth: 190,
             boxShadow: '0 6px 24px rgba(0,0,0,0.5)',
             pointerEvents: 'none',
           }}
         >
-          <span style={{ color: '#FFD559', fontWeight: 700 }}>Explore the 16 habits</span>
+          <span style={{ color: '#F59E0B', fontWeight: 700 }}>Explore the 16 habits</span>
           <br />Hover any tile — see what each habit means and how to practice it.
           <span style={{
             position: 'absolute', right: -6, top: '50%',
             width: 12, height: 12, transform: 'translateY(-50%) rotate(45deg)',
-            background: '#1C2B3A',
-            borderTop: '1px solid rgba(255,213,89,0.5)',
-            borderRight: '1px solid rgba(255,213,89,0.5)',
+            background: '#0F172A',
+            borderTop: '1px solid rgba(245,158,11,0.5)',
+            borderRight: '1px solid rgba(245,158,11,0.5)',
           }} />
         </div>
       )}
@@ -148,7 +156,7 @@ export default function GenbIkigaiWidget() {
             aria-label="Genba Ikigai 16 Leadership Habits"
             className="gi-fade-up"
             style={{
-              background: '#1C2B3A',
+              background: '#0F172A',
               borderRadius: 16,
               width: '100%',
               maxWidth: 700,
@@ -156,7 +164,7 @@ export default function GenbIkigaiWidget() {
               overflowY: 'auto',
               position: 'relative',
               boxShadow: '0 24px 80px rgba(0,0,0,0.75)',
-              border: '1px solid #2E4156',
+              border: '1px solid #1E293B',
             }}
           >
             {/* Close button */}
@@ -173,8 +181,8 @@ export default function GenbIkigaiWidget() {
                 width: 32,
                 height: 32,
                 borderRadius: '50%',
-                background: '#2E4156',
-                border: '1px solid #4A6478',
+                background: '#1E293B',
+                border: '1px solid #64748B',
                 cursor: 'pointer',
                 display: 'flex',
                 alignItems: 'center',
@@ -183,15 +191,15 @@ export default function GenbIkigaiWidget() {
                 flexShrink: 0,
               }}
             >
-              <Glyph name="close" size={14} color="#E8EFF5" strokeWidth={2} />
+              <Glyph name="close" size={14} color="#FFFFFF" strokeWidth={2} />
             </button>
 
             <div style={{ padding: '20px 14px 0', clear: 'both' }}>
               <div style={{ textAlign: 'center', marginBottom: 10 }}>
-                <div style={{ fontSize: 10, fontWeight: 700, color: '#FFD559', letterSpacing: '0.14em', textTransform: 'uppercase' }}>
+                <div style={{ fontSize: 10, fontWeight: 700, color: '#F59E0B', letterSpacing: '0.14em', textTransform: 'uppercase' }}>
                   Genba Ikigai
                 </div>
-                <div style={{ fontSize: 16, fontWeight: 700, color: '#F4F7FA', marginTop: 2 }}>
+                <div style={{ fontSize: 16, fontWeight: 700, color: '#FFFFFF', marginTop: 2 }}>
                   16 Leadership Habits
                 </div>
               </div>

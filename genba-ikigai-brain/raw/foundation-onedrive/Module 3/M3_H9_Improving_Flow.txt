@@ -1,0 +1,309 @@
+# Source: OneDrive Foundation\Module 3\M3_H9_Improving_Flow.pptx
+# Extracted text digest (original stays in OneDrive)
+
+--- SLIDE 1 ---
+HABIT 9
+Improving Flow
+The leader's job is to protect the heartbeat
+of the Genba.
+Pillar 3 — Leading Through Problem-Solving
+Genba Ikigai Foundations  |  Mark Forkun
+What is Flow?
+The unobstructed movement of work, people, and information — the Genba's pulse.
+TIMWOOD
+The seven wastes — applied not just to production, but to leadership behaviour.
+The Leader as Blockage
+The most expensive waste on many floors is caused by the person trying to prevent it.
+Restoring Flow
+Remove what stops people, not just what stops product.
+1
+[NOTES] [direct, floor-based]
+
+Flow. It sounds simple. In practice, it is one of the most misunderstood concepts in lean leadership. [pause]
+
+Most leaders think of flow as what happens on the production line — the movement of materials, the throughput, the cycle time. All of that matters. But Habit 9 begins somewhere else entirely. [pause]
+
+It begins with the leader. Because in Mark Forkun's experience across more than 140 organisations, the most consistent source of flow disruption on any floor is not a machine, not a process, not a supplier. It is the leader themselves — and they almost never know it. [pause]
+
+This session covers what flow really means in a leadership context. How the seven wastes — TIMWOOD — apply to how you lead, not just how you produce. And what restoring flow actually looks like when you start applying it to your own behaviour.
+
+PRONUNCIATION: Genba = GEN-ba. Kaizen = KY-zen. Men-dou-mi = men-DOH-mee.
+--- SLIDE 2 ---
+WHAT IS FLOW?
+More Than a Production Concept
+DEFINITION
+Flow is the unobstructed movement of work, information, and people — the natural rhythm of a healthy Genba. When flow is present, the right work reaches the right person at the right time, without waiting, rework, or unnecessary effort.
+Physical Flow
+Materials, products, and components moving without interruption, waiting, or backtracking.
+Information Flow
+Clear, timely, accurate communication — no decisions delayed for lack of data.
+People Flow
+Team members working without unnecessary motion, waiting, or unclear priorities.
+Key insight: flow is a leadership responsibility — not a production engineering problem.
+GENBA IKIGAI FOUNDATIONS  |  HABIT 9 — IMPROVING FLOW
+Mark Forkun
+2
+[NOTES] [direct]
+
+Flow is not what happens between machines. Flow is what happens between people. [pause]
+
+There are three dimensions of flow on any Genba. Physical flow — the movement of materials and products. Information flow — the movement of decisions, instructions, and feedback. And people flow — the movement of skill, attention, and effort without friction. [pause]
+
+All three can be disrupted. All three are the leader's responsibility. And the critical insight — the one most leaders resist — is that flow is not an engineering problem. It is a leadership problem. [pause]
+
+When the team is waiting, it is usually waiting for a decision. When information is unclear, it is usually because the leader has not made it clear. When people are moving unnecessarily, it is usually because priorities shifted without warning. [pause]
+
+Flow begins at the top of the team. That is where Habit 9 starts.
+--- SLIDE 3 ---
+TIMWOOD — THE SEVEN WASTES
+The Rocks in the River
+Imagine the Genba as a river. When flow is healthy, work moves smoothly from one point to the next. The seven wastes are the boulders that block it — and every leader creates at least some of them.
+T
+Transport
+Unnecessary movement of decisions — sending work back and forth for approvals.
+I
+Inventory
+Backlogs of unactioned tasks, waiting decisions, or unresolved problems.
+M
+Motion
+Unnecessary movement of people caused by unclear workstation or priority design.
+W
+Waiting
+Team members idle, waiting for your decision, approval, or instruction.
+O
+Overproduction
+Producing reports, meetings, or updates nobody uses or asked for.
+O
+Overprocessing
+Adding complexity, sign-offs, or steps beyond what the task actually requires.
+D
+Defects
+Rework caused by unclear briefs, changed priorities, or miscommunication.
+GENBA IKIGAI FOUNDATIONS  |  HABIT 9 — IMPROVING FLOW
+Mark Forkun
+3
+[NOTES] [direct, purposeful]
+
+TIMWOOD. Transport, Inventory, Motion, Waiting, Overproduction, Overprocessing, Defects. [pause]
+
+Every lean practitioner knows these seven wastes as they apply to production. But Habit 9 applies them somewhere different — to the leader's own behaviour. [pause]
+
+Think about Waiting. When a team member is idle, waiting for a decision — that waiting is almost always created by the leader. The question is not whether the team member waited. The question is: what did the leader do that created the wait? [pause]
+
+Think about Overprocessing. How many approval steps exist in your team because you added them? How many reports are produced that nobody reads? [pause]
+
+These are leadership wastes. They are invisible to most leaders because they are created by habit — by patterns of behaviour that feel like good management. [pause]
+
+Habit 9 starts with the courage to look at your own behaviour through the TIMWOOD lens. Not your team's. Yours.
+--- SLIDE 4 ---
+THE LEADER AS FLOW DISRUPTOR
+The Invisible Source of Waste
+"The leader is often the biggest single source of waste on the floor — and the last person to know it."
+Last-Minute Priority Changes
+Shifting the team's focus mid-task creates motion, rework, and psychological waste. Each change costs more than the leader sees.
+Approval Bottlenecks
+Decisions that sit with the leader create waiting waste downstream. Every hour of delay multiplies across the team.
+Unclear Briefs
+Starting a task without clarity guarantees defects. The cost of a two-minute conversation is far less than one hour of rework.
+Over-Involvement
+A leader who inserts themselves into every decision creates dependency, reduces team capability, and slows everything down.
+GENBA IKIGAI FOUNDATIONS  |  HABIT 9 — IMPROVING FLOW
+Mark Forkun
+4
+[NOTES] [amused, then direct]
+
+Here is the uncomfortable truth about flow — and most leaders will recognise themselves in at least one of these patterns. [pause]
+
+[amused] Last-minute priority changes. How many times this week did you redirect the team away from something they were already working on? Each change is not just a task switch — it is motion waste, waiting waste, and often defect waste, all at once. [pause]
+
+Approval bottlenecks. When a decision needs to go through you — and you are in three meetings — the team waits. They do not tell you they are waiting. They find something else to do. And the original task gets done later, with less energy, and often not quite right. [pause]
+
+[direct] Unclear briefs. This is perhaps the most expensive waste of all, because the defects it creates are often invisible until far downstream — when fixing them costs ten times as much. [pause]
+
+And over-involvement. A leader who is in every decision is a bottleneck dressed as a manager. The team learns not to decide without you. And that dependency is the opposite of what Pillar 3 is building.
+--- SLIDE 5 ---
+READING FLOW ON THE GENBA
+What to Look For — and What It Tells You
+Genchi Genbutsu — go and see. Flow cannot be read from a report or a dashboard. It must be observed at the Genba. Here is what Mark Forkun looks for on a flow walk:
+01
+People waiting or idle
+→ A decision, instruction, or material has not arrived. Trace back — where is the blockage?
+02
+Piles of work in progress
+→ Work is accumulating somewhere — a bottleneck or handoff failure. The pile is always downstream of the real problem.
+03
+People moving without working
+→ Something in the layout, process, or priority structure is forcing unnecessary motion. Question it.
+04
+Repeated questions to the leader
+→ The leader has not made the standard clear enough. Each question is a defect in communication.
+05
+Rework or corrections
+→ A defect escaped an earlier step. The root cause is almost always upstream — brief, instruction, or handoff quality.
+Rule: always walk the flow before you attend the report. The floor always tells the truth. The report tells yesterday's version of it.
+GENBA IKIGAI FOUNDATIONS  |  HABIT 9 — IMPROVING FLOW
+Mark Forkun
+5
+[NOTES] [floor-based, direct]
+
+Genchi Genbutsu. Go and see. It is one of the most fundamental principles in lean — and it is the foundation of reading flow. [pause]
+
+You cannot diagnose a flow problem from a meeting room. The data will tell you that there is a problem. The Genba will tell you what the problem actually is. [pause]
+
+When walking the Genba for flow, there are five things to look for. People waiting — something upstream has failed. Piles of work in progress — there is a bottleneck somewhere, and the pile is never at the bottleneck; it is always just downstream of it. [pause]
+
+People moving without working — this signals a design failure, in layout, process, or priority. Repeated questions to the leader — this signals a communication or standard failure. And rework — which almost always points back upstream, to a brief, handoff, or instruction that was not clear enough. [pause]
+
+[direct] The rule is simple: walk the floor before you read the report. The floor always tells the truth. The report tells yesterday's version of it.
+--- SLIDE 6 ---
+APPLYING TIMWOOD TO YOURSELF
+The Leadership Waste Audit
+Seven honest questions — one for each waste:
+T
+How many times this week did you move a decision unnecessarily between people?
+I
+How many unresolved problems are sitting in your queue right now?
+M
+How much unnecessary movement did your team do because of unclear priorities?
+W
+How long did your team wait for you this week — for decisions, approvals, or direction?
+O
+What meetings, reports, or updates did you create that nobody actually needed?
+O
+What steps, sign-offs, or processes did you add that created no real value?
+D
+What rework happened this week because your brief or instruction was unclear?
+Honest answers to these questions are the starting point for Habit 9. Not comfortable answers — honest ones.
+GENBA IKIGAI FOUNDATIONS  |  HABIT 9 — IMPROVING FLOW
+Mark Forkun
+6
+[NOTES] [direct, measured]
+
+This is the mirror slide. And it is the one most leaders find the most uncomfortable. [pause]
+
+Seven questions. One for each waste — applied not to the production line, but to the leader's own week. [pause]
+
+The Waiting question is usually the most revealing. How long did your team wait for you this week? Not for a machine to be repaired, or a part to arrive. For you. For a decision. For a response. For a direction. [pause]
+
+The Defects question is usually the most surprising. Because most leaders do not connect their own communication quality to the rework that happens downstream. But the connection is almost always there — in the brief that was incomplete, the instruction that changed, the expectation that was never stated clearly. [pause]
+
+[direct] The practice is simple. At the end of each week, answer these seven questions honestly. Not optimistically — honestly. That is where Habit 9 begins: not on the floor, but in the mirror.
+--- SLIDE 7 ---
+PROTECTING FLOW — LEADERSHIP BEHAVIOURS
+What a Flow-Protecting Leader Does Differently
+FLOW-PROTECTING BEHAVIOUR
+DEFAULT LEADERSHIP BEHAVIOUR
+Make decisions at the lowest capable level — push authority down
+Centralise decisions — keep control, approve everything
+Establish clear standards so the team can act without asking
+Keep standards in your head — the team learns to ask you instead
+Front-load clarity — invest in the brief before the task begins
+Start fast and correct mid-way — feels efficient, creates rework
+Batch non-urgent decisions into scheduled slots
+Interrupt the team whenever something comes to mind
+Walk the floor first — diagnose before intervening
+Respond to the loudest problem, not the root cause
+GENBA IKIGAI FOUNDATIONS  |  HABIT 9 — IMPROVING FLOW
+Mark Forkun
+7
+[NOTES] [direct, warmly]
+
+Protecting flow is not a complex programme. It is a set of consistent daily behaviours — most of which require the leader to do less, not more. [pause]
+
+The most powerful behaviour on this list is the first one: push decisions down to the lowest capable level. Not the lowest comfortable level. The lowest capable level. This requires knowing who is capable of what — which comes from the Mendoumi habit of Module 2. [pause]
+
+Front-loading clarity is equally important. Every minute spent making the brief clear before the task begins saves five to ten minutes of correction afterwards. Most leaders know this. Very few practise it consistently. [pause]
+
+[warmly] And the floor walk. Starting the day by walking the flow — before the inbox, before the meetings, before the reports — is one of the highest-value habits a leader can build. It takes twenty minutes. It prevents hours of reactive problem-solving. [pause]
+
+These behaviours are not difficult to understand. They are difficult to sustain when the pressure is on. That is why they are habits — not techniques.
+--- SLIDE 8 ---
+VISUAL MANAGEMENT AND FLOW
+Making Flow Visible — and Protecting It
+CONNECTION TO HABIT 5 — VISUAL MANAGEMENT
+The visual management board built in Module 2 is also a flow diagnostic tool. If the board shows blockages — tasks stuck in one column, waiting queues building — that is flow data requiring a leadership response.
+SIGNAL
+Tasks clustered in one column
+LEADER RESPONSE
+A bottleneck exists at that stage. Go and see — do not move the column marker.
+SIGNAL
+Tickets with no movement for 24h
+LEADER RESPONSE
+Something is blocking that work item. Ask: what does this person need to move forward?
+SIGNAL
+Items moving backwards
+LEADER RESPONSE
+A defect has been found downstream. Trace it to the source before fixing the symptom.
+Principle: the board does not fix the problem. It shows the leader where to look. The leader's job is then to go and see — not to move the card.
+GENBA IKIGAI FOUNDATIONS  |  HABIT 9 — IMPROVING FLOW
+Mark Forkun
+8
+[NOTES] [direct]
+
+Visual management and flow are inseparable. The board that was built in Module 2 — Habit 5 — is not just a task tracker. It is a flow diagnostic tool. [pause]
+
+When tasks cluster in one column, that is a bottleneck signal. When items stop moving for twenty-four hours, that is a blockage signal. When items move backwards — from Done to In Progress — that is a defect signal. [pause]
+
+But here is the critical leadership discipline: the board does not fix the problem. It shows the leader where to look. [pause]
+
+The wrong response to a clustered column is to move the cards. The right response is to go to that stage, see what is actually happening, and ask: what does this person need to move forward? [pause]
+
+This is where Habit 9 and Habit 10 — Being a Problem-Solving Coach — begin to connect. The board reveals the flow problem. The coach response to that problem determines whether the team member grows — or simply waits for the leader to solve it again.
+--- SLIDE 9 ---
+WHAT FLOW LOOKS LIKE WHEN IT'S WORKING
+The Restored River
+When Habit 9 is practised consistently, the Genba feels different. Not just more productive — different in quality. Here is what that looks like:
+The team makes decisions without you
+Because standards are clear and authority has been correctly placed.
+Problems surface quickly — not late
+Because the board and the floor walk reveal them before they grow.
+Rework is rare
+Because briefs are front-loaded with clarity rather than corrected mid-task.
+The leader is present — but not indispensable
+Because the team has the tools, authority, and clarity to flow without constant input.
+GENBA IKIGAI FOUNDATIONS  |  HABIT 9 — IMPROVING FLOW
+Mark Forkun
+9
+[NOTES] [warmly, direct]
+
+When flow is working, the Genba feels different. Not just faster — different in quality. [pause]
+
+The most visible sign: the leader is present on the floor, but the team does not stop working to wait for them. Decisions are being made. Work is moving. Problems are being surfaced and addressed — by the team. [pause]
+
+This is not a sign that the leader is not needed. It is a sign that the leader has done the right kind of work — the work of building standards, clarity, authority, and capability. [pause]
+
+The restored river does not mean there are no rocks. It means the rocks have been named, their impact understood, and the flow has found its path around or through them. [pause]
+
+[direct] That is the standard Habit 9 is building toward. Not a perfect floor — a floor that keeps moving even when things go wrong.
+--- SLIDE 10 ---
+YOUR PRACTICE — HABIT 9
+What to Do This Week
+01
+Run the TIMWOOD self-audit
+Answer the seven waste questions honestly — one for each waste type applied to your own leadership behaviour this week. Write your answers down.
+02
+Walk the flow — before any meeting
+Choose one morning this week. Walk the floor before you open your inbox or attend a meeting. Look for the five flow signals. Note what you find.
+03
+Identify one flow blockage you are creating
+Based on your TIMWOOD audit and your floor walk — name one specific flow disruption that is caused by your own behaviour. Be specific.
+04
+Remove one blockage
+Take one concrete action to remove the blockage you identified. Push a decision down, clarify a standard, or front-load a brief. Do it this week.
+Kaizen yourself first. Enjoy the journey.
+GENBA IKIGAI FOUNDATIONS  |  HABIT 9 — IMPROVING FLOW
+Mark Forkun
+10
+[NOTES] [direct, warmly at the close]
+
+Four practices. Not four theories — four things to actually do this week. [pause]
+
+The TIMWOOD self-audit is the most important. Seven questions, applied honestly to your own leadership behaviour. Not to your team's. Yours. Write the answers down — because if you only think them, they become comfortable. Written answers stay honest. [pause]
+
+The floor walk is the most immediately rewarding. Twenty minutes, before any meeting or message, walking the flow. Most leaders who do this for the first time are surprised by what they find. Not because the problems are new — but because they have been invisible behind the report and the inbox. [pause]
+
+The third practice — naming one specific blockage you are creating — is the most confronting. It requires the Hansei habit from Module 1 — the honest self-examination without ego protection. [pause]
+
+And the fourth: remove it. Not plan to remove it. Not discuss removing it. Remove one blockage, concretely, this week. [pause]
+
+[warmly] Flow begins when the leader moves out of the way. Kaizen yourself first. Enjoy the journey.

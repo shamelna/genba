@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Checkout | Genba Ikigai</title>
+    <meta name="description" content="Secure Stripe checkout for Genba Ikigai programme enrolment.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #0F172A;
+            --navy-2: #111C31;
+            --amber: #F59E0B;
+            --gold: #FBBF24;
+            --light: #CBD5E1;
+            --muted: #94A3B8;
+            --white: #F8FAFC;
+            --green: #10B981;
+            --red: #EF4444;
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            color: var(--white);
+            background:
+                radial-gradient(circle at 20% 20%, rgba(245,158,11,.14), transparent 32rem),
+                radial-gradient(circle at 80% 70%, rgba(251,191,36,.08), transparent 28rem),
+                linear-gradient(135deg, #080D18 0%, var(--navy) 55%, #111827 100%);
+            display: grid;
+            place-items: center;
+            padding: 2rem;
+        }
+        main {
+            width: min(100%, 560px);
+            border: 1px solid rgba(245,158,11,.22);
+            border-radius: 24px;
+            background: rgba(15,23,42,.82);
+            box-shadow: 0 24px 80px rgba(0,0,0,.42);
+            overflow: hidden;
+        }
+        .brand {
+            padding: 1.5rem 2rem;
+            border-bottom: 1px solid rgba(255,255,255,.08);
+            background: rgba(255,255,255,.025);
+        }
+        .brand-mark {
+            color: var(--amber);
+            font-size: .86rem;
+            font-weight: 800;
+            letter-spacing: .22em;
+            text-transform: uppercase;
+        }
+        .brand-sub {
+            margin-top: .3rem;
+            color: var(--muted);
+            font-size: .72rem;
+            letter-spacing: .18em;
+            text-transform: uppercase;
+        }
+        .content { padding: 2.5rem 2rem; text-align: center; }
+        .icon-ring {
+            width: 76px;
+            height: 76px;
+            margin: 0 auto 1.5rem;
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            background: rgba(245,158,11,.1);
+            border: 1px solid rgba(245,158,11,.26);
+        }
+        .icon-ring svg { color: var(--amber); }
+        h1 {
+            margin: 0 0 .8rem;
+            font-size: clamp(1.7rem, 4vw, 2.3rem);
+            line-height: 1.15;
+            letter-spacing: -.03em;
+        }
+        p {
+            margin: 0 auto 1.25rem;
+            max-width: 38rem;
+            color: var(--light);
+            line-height: 1.7;
+        }
+        .status {
+            display: inline-flex;
+            align-items: center;
+            gap: .65rem;
+            margin: .6rem 0 1.4rem;
+            padding: .65rem .9rem;
+            border-radius: 999px;
+            background: rgba(255,255,255,.06);
+            color: var(--muted);
+            font-size: .88rem;
+            font-weight: 600;
+        }
+        .spinner {
+            width: 16px;
+            height: 16px;
+            border: 2px solid rgba(245,158,11,.24);
+            border-top-color: var(--amber);
+            border-radius: 50%;
+            animation: spin .85s linear infinite;
+        }
+        @keyframes spin { to { transform: rotate(360deg); } }
+        .actions {
+            display: flex;
+            justify-content: center;
+            gap: .8rem;
+            flex-wrap: wrap;
+            margin-top: 1.4rem;
+        }
+        .button {
+            appearance: none;
+            border: 0;
+            border-radius: 10px;
+            padding: .9rem 1.25rem;
+            color: var(--navy);
+            background: var(--amber);
+            font-weight: 800;
+            font-size: .95rem;
+            text-decoration: none;
+            cursor: pointer;
+            transition: transform .2s, background .2s;
+        }
+        .button:hover { background: var(--gold); transform: translateY(-1px); }
+        .button.secondary {
+            color: var(--white);
+            background: rgba(255,255,255,.08);
+            border: 1px solid rgba(255,255,255,.14);
+        }
+        .button.secondary:hover { background: rgba(255,255,255,.12); }
+        .error {
+            display: none;
+            margin: 1rem auto 0;
+            padding: 1rem;
+            border: 1px solid rgba(239,68,68,.38);
+            border-radius: 12px;
+            background: rgba(239,68,68,.1);
+            color: #FCA5A5;
+            line-height: 1.55;
+        }
+        .secure-note {
+            margin-top: 2rem;
+            padding-top: 1.3rem;
+            border-top: 1px solid rgba(255,255,255,.08);
+            color: var(--muted);
+            font-size: .82rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: .5rem;
+        }
+        @media (max-width: 520px) {
+            body { padding: 1rem; }
+            .content { padding: 2rem 1.2rem; }
+            .brand { padding: 1.25rem 1.2rem; }
+        }
+    </style>
+</head>
+<body>
+<main aria-live="polite">
+    <div class="brand">
+        <div class="brand-mark">Genba Ikigai</div>
+        <div class="brand-sub">Secure checkout</div>
+    </div>
+    <div class="content">
+        <div class="icon-ring" aria-hidden="true">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="10" rx="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+            </svg>
+        </div>
+        <h1>Taking you to secure Stripe checkout</h1>
+        <p id="offer-copy">We are preparing your enrolment checkout. You will complete payment on Stripe, then return here automatically while your Teachable access is activated.</p>
+        <div class="status" id="status"><span class="spinner" aria-hidden="true"></span><span>Preparing checkout…</span></div>
+        <div class="error" id="error"></div>
+        <div class="actions">
+            <button class="button" id="retry" type="button" style="display:none;">Try Again</button>
+            <a class="button secondary" id="back-link" href="/course/#enrol">Back to Pricing</a>
+        </div>
+        <div class="secure-note">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            Payments are processed by Stripe. Card details never touch Genba Ikigai servers.
+        </div>
+    </div>
+</main>
+<script>
+(function () {
+    const params = new URLSearchParams(window.location.search);
+    const offer = params.get('offer') || 'foundations';
+    const endpoint = 'https://us-central1-genba-d778a.cloudfunctions.net/createStripeCheckoutSession';
+    const statusEl = document.getElementById('status');
+    const errorEl = document.getElementById('error');
+    const retryButton = document.getElementById('retry');
+    const backLink = document.getElementById('back-link');
+    const offerCopy = document.getElementById('offer-copy');
+
+    const offers = {
+        foundations: {
+            label: 'Genba Ikigai Foundations',
+            back: '/course/#enrol',
+            copy: 'We are preparing your secure checkout for the full Genba Ikigai Foundations programme. After payment, your Teachable enrolment will be activated automatically.'
+        },
+        'first-ground': {
+            label: 'Genba Ikigai: First Ground — Module 1',
+            back: '/course/first-ground/#enrol',
+            copy: 'We are preparing your secure checkout for Module 1: Leading Self. After the first payment, your Teachable enrolment will be activated automatically and the plan will stop after three monthly payments.'
+        }
+    };
+
+    function showError(message) {
+        statusEl.style.display = 'none';
+        errorEl.style.display = 'block';
+        errorEl.textContent = message;
+        retryButton.style.display = 'inline-block';
+    }
+
+    async function startCheckout() {
+        const config = offers[offer];
+        if (!config) {
+            showError('This checkout link is not valid. Please return to the pricing page and choose an enrolment option.');
+            return;
+        }
+
+        document.title = 'Secure Checkout — ' + config.label + ' | Genba Ikigai';
+        offerCopy.textContent = config.copy;
+        backLink.href = config.back;
+        statusEl.style.display = 'inline-flex';
+        errorEl.style.display = 'none';
+        retryButton.style.display = 'none';
+
+        try {
+            const response = await fetch(endpoint, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ offer })
+            });
+            const data = await response.json();
+            if (!response.ok || !data.url) throw new Error(data.error || 'Checkout could not be started.');
+            window.location.assign(data.url);
+        } catch (error) {
+            showError(error.message + ' If this continues, contact learn@kaizenacademy.com.au.');
+        }
+    }
+
+    retryButton.addEventListener('click', startCheckout);
+    startCheckout();
+})();
+</script>
+</body>
+</html>

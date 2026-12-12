@@ -1,0 +1,57 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,TertiaryColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Cap,Trebuchet MS,64,&H00F8FAFC,&H000B9EF5,&H00F8FAFC,&H9612170F,-1,0,0,0,100,100,0,0,1,3,0,2,30,30,60,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:01.44,Cap,,0,0,0,,{\k122}One {\k1}fact {\k1}you {\k22}have
+Dialogue: 0,0:00:01.44,0:00:02.66,Cap,,0,0,0,,{\k16}to {\k50}take {\k32}away {\k24}that
+Dialogue: 0,0:00:02.66,0:00:03.96,Cap,,0,0,0,,{\k18}the {\k40}majority {\k30}of {\k42}results
+Dialogue: 0,0:00:03.96,0:00:05.70,Cap,,0,0,0,,{\k32}stem {\k48}from {\k44}a {\k50}minority
+Dialogue: 0,0:00:05.70,0:00:07.36,Cap,,0,0,0,,{\k28}of {\k54}causes {\k62}while {\k22}the
+Dialogue: 0,0:00:07.36,0:00:08.94,Cap,,0,0,0,,{\k54}minority {\k26}of {\k46}results {\k32}arise
+Dialogue: 0,0:00:08.94,0:00:10.14,Cap,,0,0,0,,{\k36}from {\k30}most {\k54}causes.
+Dialogue: 0,0:00:10.34,0:00:11.44,Cap,,0,0,0,,{\k20}So {\k46}that's {\k22}something {\k22}we
+Dialogue: 0,0:00:11.44,0:00:12.00,Cap,,0,0,0,,{\k16}talk {\k40}about.
+Dialogue: 0,0:00:12.58,0:00:13.44,Cap,,0,0,0,,{\k36}And {\k26}then {\k12}I {\k12}talk
+Dialogue: 0,0:00:13.44,0:00:14.54,Cap,,0,0,0,,{\k24}about {\k32}rabbits {\k34}as {\k20}well.
+Dialogue: 0,0:00:14.74,0:00:15.90,Cap,,0,0,0,,{\k1}So {\k84}here {\k16}we {\k16}are,
+Dialogue: 0,0:00:16.00,0:00:17.66,Cap,,0,0,0,,{\k4}we're {\k22}talking {\k76}about {\k64}your
+Dialogue: 0,0:00:17.66,0:00:18.96,Cap,,0,0,0,,{\k64}approach {\k30}should {\k16}be {\k20}to
+Dialogue: 0,0:00:18.96,0:00:20.04,Cap,,0,0,0,,{\k28}fix {\k28}one {\k34}problem {\k18}at
+Dialogue: 0,0:00:20.04,0:00:20.54,Cap,,0,0,0,,{\k14}a {\k36}time.
+Dialogue: 0,0:00:20.82,0:00:22.14,Cap,,0,0,0,,{\k14}There {\k12}will {\k70}always {\k36}be
+Dialogue: 0,0:00:22.14,0:00:23.74,Cap,,0,0,0,,{\k48}plenty {\k50}of {\k30}rabbits {\k32}to
+Dialogue: 0,0:00:23.74,0:00:25.28,Cap,,0,0,0,,{\k32}chase {\k56}later {\k52}that {\k14}are
+Dialogue: 0,0:00:25.28,0:00:26.18,Cap,,0,0,0,,{\k42}saying, {\k10}come {\k28}on, {\k10}play
+Dialogue: 0,0:00:26.18,0:00:26.96,Cap,,0,0,0,,{\k16}with {\k28}me, {\k14}play {\k20}with
+Dialogue: 0,0:00:26.96,0:00:27.64,Cap,,0,0,0,,{\k24}me, {\k10}come {\k20}and {\k14}chase
+Dialogue: 0,0:00:27.64,0:00:28.38,Cap,,0,0,0,,{\k30}me, {\k10}come {\k18}and {\k16}chase
+Dialogue: 0,0:00:28.38,0:00:29.28,Cap,,0,0,0,,{\k40}me, {\k16}go {\k16}I {\k18}think
+Dialogue: 0,0:00:29.28,0:00:30.12,Cap,,0,0,0,,{\k38}I'll {\k16}deal {\k14}with {\k16}that
+Dialogue: 0,0:00:30.12,0:00:31.18,Cap,,0,0,0,,{\k32}problem {\k18}and {\k14}that {\k42}problem.
+Dialogue: 0,0:00:31.58,0:00:32.26,Cap,,0,0,0,,{\k28}No, {\k12}no, {\k8}no, {\k20}focus
+Dialogue: 0,0:00:32.26,0:00:33.38,Cap,,0,0,0,,{\k26}on {\k22}one {\k32}fox {\k32}at
+Dialogue: 0,0:00:33.38,0:00:33.86,Cap,,0,0,0,,{\k10}a {\k38}time.
+Dialogue: 0,0:00:34.28,0:00:35.30,Cap,,0,0,0,,{\k26}Maybe {\k54}your {\k22}boss {\k1}won't
+Dialogue: 0,0:00:35.30,0:00:36.06,Cap,,0,0,0,,{\k10}be {\k22}very {\k26}happy {\k18}with
+Dialogue: 0,0:00:36.06,0:00:38.40,Cap,,0,0,0,,{\k20}that {\k28}because {\k108}you're {\k78}too
+Dialogue: 0,0:00:38.40,0:00:39.98,Cap,,0,0,0,,{\k36}focused {\k42}on {\k56}just {\k24}one
+Dialogue: 0,0:00:39.98,0:00:40.90,Cap,,0,0,0,,{\k12}or {\k18}two {\k40}tasks {\k22}or
+Dialogue: 0,0:00:40.90,0:00:43.32,Cap,,0,0,0,,{\k12}one {\k14}or {\k8}two {\k208}projects. {\k1}But {\k1}I'm {\k1}sure {\k1}many
+Dialogue: 0,0:00:43.32,0:00:43.84,Cap,,0,0,0,,{\k52}Many {\k1}of {\k1}you {\k1}are
+Dialogue: 0,0:00:43.84,0:00:45.58,Cap,,0,0,0,,{\k1}suffering {\k82}from {\k54}an {\k38}overload
+Dialogue: 0,0:00:45.58,0:00:47.32,Cap,,0,0,0,,{\k112}of {\k26}work {\k24}which {\k12}is
+Dialogue: 0,0:00:47.32,0:00:48.04,Cap,,0,0,0,,{\k18}trying {\k16}to {\k16}do {\k22}too
+Dialogue: 0,0:00:48.04,0:00:48.82,Cap,,0,0,0,,{\k20}many {\k26}things {\k18}at {\k14}the
+Dialogue: 0,0:00:48.82,0:00:49.50,Cap,,0,0,0,,{\k16}same {\k30}time {\k12}and {\k10}not
+Dialogue: 0,0:00:49.50,0:00:50.50,Cap,,0,0,0,,{\k18}doing {\k34}anything {\k48}properly.
+Dialogue: 0,0:00:50.50,0:00:51.80,Cap,,0,0,0,,{\k110}That's {\k1}taking {\k1}on {\k20}too
+Dialogue: 0,0:00:51.80,0:00:52.84,Cap,,0,0,0,,{\k20}many {\k28}rabbits {\k26}and {\k30}treating
+Dialogue: 0,0:00:52.84,0:00:53.96,Cap,,0,0,0,,{\k22}them {\k16}as {\k74}foxes.

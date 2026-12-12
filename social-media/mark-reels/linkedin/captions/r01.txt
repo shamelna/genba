@@ -1,0 +1,9 @@
+Most lean transformations don't fail on tools. They fail on behaviour.
+
+Mark Forkun on why leaders who adopt the tools but never change how they
+act lose the transformation before it starts.
+
+The Genba Ikigai Foundations Course:
+genba.kaizenacademy.education/course
+
+#LeanLeadership #Kaizen #GenbaIkigai

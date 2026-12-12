@@ -1,0 +1,560 @@
+:root {
+  --deep: #0F172A;
+  --slate: #1E293B;
+  --light: #334155;
+  --amber: #F59E0B;
+  --gold: #FCD34D;
+  --white: #FFFFFF;
+  --gray: #94A3B8;
+  --muted: #64748B;
+  --green: #10B981;
+  --blue: #3B82F6;
+  --error: #EF4444;
+  --dark-amber-bg: #2A1A05;
+  --amber-tip-text: #FDE68A;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Trebuchet MS', 'DM Sans', sans-serif;
+  background: var(--deep);
+  color: var(--white);
+}
+
+h1, h2, h3 {
+  font-family: Georgia, serif;
+}
+
+/* ===================== LAYOUT ===================== */
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.content {
+  flex: 1;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 1416px;
+}
+
+/* ===================== SIDEBAR ===================== */
+.sidebar {
+  width: 220px;
+  background: var(--slate);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.brand-mark {
+  position: relative;
+  width: 50px;
+  height: 38px;
+  margin-bottom: 12px;
+}
+.brand-gold-h {
+  position: absolute; top: 0; left: 0; width: 26px; height: 6px; background: var(--gold);
+}
+.brand-gold-v {
+  position: absolute; top: 0; left: 44px; width: 6px; height: 26px; background: var(--gold);
+}
+.brand-amber {
+  position: absolute; top: 0; left: 0; width: 6px; height: 20px; background: var(--amber);
+}
+
+.sidebar h1 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 2px;
+}
+.sidebar p {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--gray);
+}
+
+.sidebar nav {
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.nav-item, .nav-item-soon {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  color: var(--white);
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.nav-item:hover {
+  background: var(--light);
+}
+
+.nav-item.active {
+  background: var(--amber);
+  color: var(--deep);
+  font-weight: bold;
+}
+
+.nav-item-soon {
+  color: var(--muted);
+  cursor: default;
+}
+
+.nav-item-soon .soon-tag {
+  margin-left: auto;
+  font-size: 9px;
+  letter-spacing: 1px;
+  border: 1px solid var(--light);
+  border-radius: 8px;
+  padding: 1px 6px;
+}
+
+.nav-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.sidebar-footer {
+  margin-top: auto;
+  font-size: 10px;
+  color: var(--muted);
+}
+.sidebar-footer .divider {
+  border-top: 1px solid var(--light);
+  margin-bottom: 16px;
+}
+.sidebar-footer p {
+  font-size: 10px;
+  letter-spacing: normal;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+
+/* ===================== HEADER ===================== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  border-bottom: 1px solid var(--light);
+  padding-bottom: 16px;
+}
+.header h2 {
+  font-size: 22px;
+  font-weight: bold;
+}
+.header-controls {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.pill-select {
+  background: var(--slate);
+  color: var(--white);
+  border: 1px solid var(--light);
+  border-radius: 16px;
+  padding: 8px 16px;
+  font-size: 12px;
+  font-family: 'Trebuchet MS', sans-serif;
+}
+.pill-select.accent {
+  border-color: var(--amber);
+}
+
+.btn-primary {
+  background: var(--amber);
+  color: var(--deep);
+  border: none;
+  border-radius: 16px;
+  padding: 8px 20px;
+  font-size: 12px;
+  font-weight: bold;
+  font-family: 'Trebuchet MS', sans-serif;
+  cursor: pointer;
+}
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+/* ===================== CARDS ===================== */
+.card {
+  background: var(--slate);
+  border-radius: 10px;
+  padding: 20px 24px;
+}
+
+.card-label {
+  color: var(--amber);
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--light);
+  margin-bottom: 16px;
+}
+
+/* ===================== STAT CARDS ===================== */
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+@media (max-width: 1100px) {
+  .stat-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+.stat-card {
+  position: relative;
+  background: var(--slate);
+  border-radius: 10px;
+  padding: 20px 24px;
+  padding-left: 28px;
+  overflow: hidden;
+}
+.stat-accent {
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  width: 4px;
+  background: var(--amber);
+}
+.stat-value {
+  font-family: Georgia, serif;
+  font-size: 32px;
+  font-weight: bold;
+}
+.stat-label {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  color: var(--gray);
+  margin-top: 8px;
+}
+
+/* ===================== TWO COLUMN ROW ===================== */
+.row-2col {
+  display: grid;
+  grid-template-columns: 7fr 5fr;
+  gap: 20px;
+}
+@media (max-width: 1000px) {
+  .row-2col { grid-template-columns: 1fr; }
+}
+
+/* ===================== TABLES ===================== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th {
+  text-align: left;
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: var(--muted);
+  padding-bottom: 12px;
+  font-weight: normal;
+}
+td {
+  padding: 10px 0;
+  font-size: 12px;
+  border-top: 1px solid var(--light);
+  vertical-align: middle;
+}
+tr:first-of-type td {
+  border-top: none;
+}
+td.name { color: var(--white); }
+td.muted { color: var(--gray); font-size: 11px; }
+td.risk { color: var(--error); font-size: 11px; }
+
+/* ===================== PROGRESS BAR ===================== */
+.progress-bar {
+  width: 90px;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--light);
+  overflow: hidden;
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+.progress-bar-fill {
+  height: 100%;
+}
+
+/* ===================== COMPLETIONS LIST ===================== */
+.completion-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-top: 1px solid var(--light);
+}
+.completion-item:first-of-type {
+  border-top: none;
+}
+.completion-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--green);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.completion-info {
+  flex: 1;
+}
+.completion-info .name {
+  font-size: 12px;
+}
+.completion-info .course {
+  font-size: 10px;
+  color: var(--gray);
+}
+.badge-cert {
+  background: var(--dark-amber-bg);
+  color: var(--amber-tip-text);
+  border-radius: 12px;
+  padding: 4px 14px;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+/* ===================== COHORTS ===================== */
+.color-swatch {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+.chip {
+  display: inline-block;
+  background: var(--deep);
+  border: 1px solid var(--light);
+  border-radius: 11px;
+  padding: 3px 12px;
+  font-size: 10px;
+  font-family: 'Trebuchet MS', sans-serif;
+}
+.chip.accent {
+  border-color: var(--amber);
+}
+.chip.muted {
+  color: var(--muted);
+}
+
+.btn-outline {
+  background: none;
+  border: 1px solid var(--amber);
+  color: var(--amber);
+  border-radius: 13px;
+  padding: 5px 14px;
+  font-size: 10px;
+  font-family: 'Trebuchet MS', sans-serif;
+  cursor: pointer;
+}
+.btn-outline:hover {
+  background: rgba(245, 158, 11, 0.1);
+}
+
+.link-text {
+  font-size: 10px;
+  color: var(--muted);
+  margin-top: 16px;
+}
+
+/* ===================== FORMS ===================== */
+.form-group {
+  margin-bottom: 18px;
+}
+.form-group label {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: var(--gray);
+  margin-bottom: 8px;
+}
+.form-group input,
+.form-group select {
+  width: 100%;
+  background: var(--deep);
+  border: 1px solid var(--light);
+  border-radius: 6px;
+  padding: 8px 12px;
+  color: var(--white);
+  font-size: 11px;
+  font-family: 'Trebuchet MS', sans-serif;
+}
+.form-group input::placeholder {
+  color: var(--muted);
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+}
+.form-row > div { flex: 1; }
+
+.color-options {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+.color-option {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+.color-option.selected {
+  border-color: var(--white);
+}
+
+.coupon-chips {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+.coupon-chip {
+  background: var(--deep);
+  border: 1px solid var(--amber);
+  border-radius: 14px;
+  padding: 5px 14px;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.coupon-chip button {
+  background: none;
+  border: none;
+  color: var(--gray);
+  cursor: pointer;
+  font-size: 11px;
+  padding: 0;
+}
+
+.add-code-input {
+  display: flex;
+  gap: 8px;
+}
+.add-code-input input { flex: 1; }
+
+.form-actions {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-top: 8px;
+}
+.btn-text {
+  background: none;
+  border: none;
+  color: var(--gray);
+  font-size: 12px;
+  cursor: pointer;
+  font-family: 'Trebuchet MS', sans-serif;
+}
+
+.empty-note {
+  font-size: 10px;
+  color: var(--muted);
+  text-align: center;
+  padding: 24px 0;
+}
+
+/* ===================== PASSWORD GATE ===================== */
+.password-gate {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: var(--deep);
+  color: var(--white);
+}
+
+.password-card {
+  width: 360px;
+  max-width: 90%;
+  background: var(--slate);
+  border-radius: 10px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.password-card h1 {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--white);
+}
+
+.password-subtitle {
+  font-size: 12px;
+  color: var(--gray);
+}
+
+.password-card input {
+  width: 100%;
+  background: var(--deep);
+  border: 1px solid var(--light);
+  border-radius: 6px;
+  padding: 10px 12px;
+  color: var(--white);
+  font-size: 13px;
+  font-family: 'Trebuchet MS', sans-serif;
+}
+
+.password-card input:focus {
+  outline: none;
+  border-color: var(--amber);
+}
+
+.password-button {
+  background: var(--amber);
+  color: var(--deep);
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  font-size: 13px;
+  font-weight: bold;
+  font-family: 'Trebuchet MS', sans-serif;
+  cursor: pointer;
+}
+
+.password-button:hover {
+  opacity: 0.9;
+}
+
+.password-error {
+  color: var(--error);
+  font-size: 11px;
+}

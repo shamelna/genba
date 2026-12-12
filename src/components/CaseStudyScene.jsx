@@ -27,14 +27,14 @@ export default function CaseStudyScene({ scene, isNew = false }) {
         className="px-6 py-5 flex items-center gap-4"
         style={{ animation: isNew ? 'fadeIn 0.4s ease' : undefined }}
       >
-        <div className="flex-1 h-px" style={{ background: 'rgba(255,213,89,0.25)' }} />
+        <div className="flex-1 h-px" style={{ background: 'rgba(245,158,11,0.25)' }} />
         <span
           className="text-xs font-medium tracking-widest uppercase flex-shrink-0"
-          style={{ color: '#FFD559', letterSpacing: '0.12em' }}
+          style={{ color: '#F59E0B', letterSpacing: '0.12em' }}
         >
           {scene.label}
         </span>
-        <div className="flex-1 h-px" style={{ background: 'rgba(255,213,89,0.25)' }} />
+        <div className="flex-1 h-px" style={{ background: 'rgba(245,158,11,0.25)' }} />
       </div>
     );
   }
@@ -51,9 +51,9 @@ export default function CaseStudyScene({ scene, isNew = false }) {
         }}
       >
         <div className="flex items-center gap-3 mb-2">
-          <div className="flex-1 h-px" style={{ background: 'rgba(74,100,120,0.25)' }} />
+          <div className="flex-1 h-px" style={{ background: 'rgba(100,116,139,0.25)' }} />
           <span className="text-gi-mist text-xs uppercase tracking-widest flex-shrink-0">Scene</span>
-          <div className="flex-1 h-px" style={{ background: 'rgba(74,100,120,0.25)' }} />
+          <div className="flex-1 h-px" style={{ background: 'rgba(100,116,139,0.25)' }} />
         </div>
         <p className="text-gi-horizon text-sm italic text-center leading-relaxed">
           {scene.text}
@@ -80,7 +80,7 @@ export default function CaseStudyScene({ scene, isNew = false }) {
         <div
           className="text-gi-white text-sm leading-relaxed py-3 px-4"
           style={{
-            background: '#2a3d52',
+            background: '#1E293B',
             borderRadius: '4px 16px 16px 4px',
             maxWidth: 'calc(100% - 80px)',
             boxShadow: '0 2px 10px rgba(0,0,0,0.25)',

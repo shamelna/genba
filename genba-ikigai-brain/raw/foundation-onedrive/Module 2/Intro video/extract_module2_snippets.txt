@@ -1,0 +1,129 @@
+# Source: OneDrive Foundation\Module 2\Intro video\extract_module2_snippets.bat
+# Extracted text digest (original stays in OneDrive)
+
+@echo off
+REM ============================================================
+REM  MODULE 2 INTRO — SNIPPET EXTRACTION
+REM  Genba Ikigai Foundations
+REM  Source: Video_Project_7.mp4  (update filename if needed)
+REM ============================================================
+REM  Place this .bat file in the same folder as your video file.
+REM  Run it — all snippets will be exported to a \snippets folder.
+REM ============================================================
+
+SET SOURCE=Video_Project_7.mp4
+SET OUT=snippets
+IF NOT EXIST %OUT% mkdir %OUT%
+
+echo.
+echo  Extracting Module 2 intro snippets...
+echo  Source: %SOURCE%
+echo  Output: %OUT%\
+echo.
+
+REM ── SNIPPET A — The Hook ─────────────────────────────────────────────────────
+REM  Subs 44-47 | Original: 00:01:37 → 00:01:51
+REM  TRIM: cut "Thank you very much" — start on "Come back to the course"
+REM  Approx trim: +2.5 sec from segment start
+echo  [1/5] Snippet A — The Hook...
+ffmpeg -y -ss 00:01:40 -to 00:01:51 -i "%SOURCE%" ^
+  -c:v libx264 -preset fast -crf 18 ^
+  -c:a aac -b:a 192k ^
+  -avoid_negative_ts make_zero ^
+  "%OUT%\A_hook_01-40_to_01-51.mp4"
+
+REM ── SNIPPET B — Habit 5: Visual Management ───────────────────────────────────
+REM  Subs 148-201 | Original: 00:06:00 → 00:08:14
+REM  TRIM: cut "OK welcome back / My name's Mark Falkin" opener
+REM  Start on "Habit 5 — having the habit of managing through visualisation"
+REM  Approx trim: +8 sec from segment start
+echo  [2/5] Snippet B — Habit 5: Visual Management...
+ffmpeg -y -ss 00:06:08 -to 00:08:14 -i "%SOURCE%" ^
+  -c:v libx264 -preset fast -crf 18 ^
+  -c:a aac -b:a 192k ^
+  -avoid_negative_ts make_zero ^
+  "%OUT%\B_habit5_visual_mgmt_06-08_to_08-14.mp4"
+
+REM ── SNIPPET C — Habit 6: Building the Tribe ──────────────────────────────────
+REM  Subs 63-86 | Original: 00:02:29 → 00:03:27
+REM  TRIM START: cut Monozukuri/Hitozukuri intro (subs 48-62)
+REM    Start on "For an employee to find meaning and purpose" (sub 65)
+REM  TRIM END: cut book-promotion section (subs 87-104)
+REM    End after "super problem-solvers" (sub 86) ~00:03:27
+echo  [3/5] Snippet C — Habit 6: Building the Tribe...
+ffmpeg -y -ss 00:02:32 -to 00:03:27 -i "%SOURCE%" ^
+  -c:v libx264 -preset fast -crf 18 ^
+  -c:a aac -b:a 192k ^
+  -avoid_negative_ts make_zero ^
+  "%OUT%\C_habit6_tribe_02-32_to_03-27.mp4"
+
+REM ── SNIPPET D — Habit 7: Mendoumi ────────────────────────────────────────────
+REM  Subs 108-138 | Original: 00:04:20 → 00:05:37
+REM  TRIM START: cut "OK OK so" false start (subs 105-107)
+REM    Start on "When it comes to Mendoumi" (sub 108) ~00:04:20
+REM  TRIM END: cut "does that work? Thank you OK" (sub 139)
+REM    End after "trust and respect" (sub 135) ~00:05:34
+echo  [4/5] Snippet D — Habit 7: Mendoumi...
+ffmpeg -y -ss 00:04:20 -to 00:05:34 -i "%SOURCE%" ^
+  -c:v libx264 -preset fast -crf 18 ^
+  -c:a aac -b:a 192k ^
+  -avoid_negative_ts make_zero ^
+  "%OUT%\D_habit7_mendoumi_04-20_to_05-34.mp4"
+
+REM ── SNIPPET E — Habit 8: Celebrating ─────────────────────────────────────────
+REM  This snippet has TWO parts — Andon tangent (subs 22-32) is removed
+REM
+REM  PART 1: subs 5-21 | Start on "The habit of Celebrating — and we forget"
+REM    Cut "OK hello again / welcome to the series / Ken Vicki Guy" opener
+REM    Approx trim: +9 sec from recording start
+REM
+REM  PART 2: subs 33-42 | Resume after Andon tangent
+REM    "Don't forget to celebrate" through "life is too short"
+REM
+REM  These two parts are extracted separately then joined below.
+
+echo  [5/5] Snippet E — Habit 8: Celebrating (2 parts)...
+
+REM  Part E1
+ffmpeg -y -ss 00:00:09 -to 00:00:51 -i "%SOURCE%" ^
+  -c:v libx264 -preset fast -crf 18 ^
+  -c:a aac -b:a 192k ^
+  -avoid_negative_ts make_zero ^
+  "%OUT%\E1_habit8_celebrating_00-09_to_00-51.mp4"
+
+REM  Part E2
+ffmpeg -y -ss 00:01:14 -to 00:01:37 -i "%SOURCE%" ^
+  -c:v libx264 -preset fast -crf 18 ^
+  -c:a aac -b:a 192k ^
+  -avoid_negative_ts make_zero ^
+  "%OUT%\E2_habit8_celebrating_01-14_to_01-37.mp4"
+
+REM  Join E1 + E2 using concat demuxer
+echo  Joining Snippet E parts...
+(
+  echo file 'E1_habit8_celebrating_00-09_to_00-51.mp4'
+  echo file 'E2_habit8_celebrating_01-14_to_01-37.mp4'
+) > "%OUT%\E_concat_list.txt"
+
+ffmpeg -y -f concat -safe 0 ^
+  -i "%OUT%\E_concat_list.txt" ^
+  -c:v libx264 -preset fast -crf 18 ^
+  -c:a aac -b:a 192k ^
+  "%OUT%\E_habit8_celebrating_joined.mp4"
+
+echo.
+echo  ============================================================
+echo   All snippets extracted to .\snippets\
+echo  ============================================================
+echo.
+echo   A  A_hook_01-40_to_01-51.mp4                    (~11 sec)
+echo   B  B_habit5_visual_mgmt_06-08_to_08-14.mp4      (~2 min 06 sec)
+echo   C  C_habit6_tribe_02-32_to_03-27.mp4            (~55 sec)
+echo   D  D_habit7_mendoumi_04-20_to_05-34.mp4         (~1 min 14 sec)
+echo   E  E_habit8_celebrating_joined.mp4              (~1 min 05 sec)
+echo.
+echo   Recommended edit order in Canva:
+echo   Title card -> A -> Text overlay -> B -> C -> D -> E -> Outro
+echo   Total estimated runtime: ~5 min 45 sec
+echo.
+pause

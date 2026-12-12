@@ -15,9 +15,16 @@ const SSO_USERINFO_URL_TEMPLATE = (schoolId) =>
 // Fallback: the developer API token endpoint (kept for backward-compat logging)
 const DEV_TOKEN_URL = 'https://developers.teachable.com/v1/current_user/oauth2/token';
 
-// Course that grants access to the Genba Ikigai app. Only Teachable users
-// enrolled in this course may sign in. Override with the TEACHABLE_COURSE_ID env var.
-const REQUIRED_COURSE_ID = String(process.env.TEACHABLE_COURSE_ID || '2959484');
+// Courses that grant access to the Genba Ikigai app. TEACHABLE_COURSE_IDS may
+// carry a comma-separated override; the default admits the full programme and
+// the First Ground module because both include companion-app access.
+const REQUIRED_COURSE_IDS = new Set(
+  String(
+    process.env.TEACHABLE_COURSE_IDS ||
+    `${process.env.TEACHABLE_COURSE_ID || '2959484'},3034799`
+  ).split(',').map((id) => id.trim()).filter(Boolean)
+);
+const REQUIRED_COURSE_ID = Array.from(REQUIRED_COURSE_IDS)[0] || '2959484';
 
 // Notion integration for tracking assessment takers
 const NOTION_TOKEN = process.env.NOTION_TOKEN;
@@ -63,13 +70,14 @@ function collectCourseIds(obj) {
 //   3. Else (cannot verify, no API key) allow but log — so existing logins aren't
 //      silently broken. Set TEACHABLE_API_KEY to actually enforce the gate.
 async function checkCourseEnrolment(userData, email, teachableId) {
-  const wanted = REQUIRED_COURSE_ID;
+  const hasRequiredCourse = (ids) => Array.from(ids).some((id) => REQUIRED_COURSE_IDS.has(String(id)));
   let resolvedUserId = null;
 
   // 1) Enrolment embedded in userinfo
   const embedded = collectCourseIds(userData);
   if (embedded.size > 0) {
-    return { ok: embedded.has(wanted), reason: embedded.has(wanted) ? 'embedded' : 'embedded-not-enrolled', resolvedUserId: teachableId || null };
+    const ok = hasRequiredCourse(embedded);
+    return { ok, reason: ok ? 'embedded' : 'embedded-not-enrolled', resolvedUserId: teachableId || null };
   }
 
   // 2) Teachable Admin API lookup
@@ -96,7 +104,8 @@ async function checkCourseEnrolment(userData, email, teachableId) {
         if (res.ok) {
           const json = await res.json();
           const ids = collectCourseIds(json.user || json);
-          return { ok: ids.has(wanted), reason: ids.has(wanted) ? 'admin-api' : 'admin-api-not-enrolled', resolvedUserId };
+          const ok = hasRequiredCourse(ids);
+          return { ok, reason: ok ? 'admin-api' : 'admin-api-not-enrolled', resolvedUserId };
         }
         console.warn(`[enrolment] admin API user lookup failed status=${res.status}`);
       } else {
@@ -773,11 +782,11 @@ exports.sendAssessmentEmail = functions.https.onRequest(async (req, res) => {
     const isCorporate = preferredSolution === 'corporate';
     console.log('sendAssessmentEmail called:', { name, email, assessmentId, preferredSolution });
     const interpretation = getScoreInterpretation(overallScore);
-    const fromAddress = 'Kaizen Academy <learn@continuousimprovement.education>';
+    const fromAddress = 'Kaizen Academy <learn@kaizenacademy.com.au>';
 
     const ctaHtml = preferredSolution === 'individual'
       ? `<div style="text-align: center; margin: 20px 0;"><a href="https://genba.kaizenacademy.education/course/" class="cta-button">Enrol in Genba Ikigai Foundations</a></div>`
-      : `<div style="text-align: center; padding: 20px; background: #f5f5f5; border-radius: 8px; margin: 20px 0;"><p style="font-size: 16px; font-weight: bold; color: #0F172A; margin: 0 0 10px;">Thank you for your interest.</p><p style="margin: 0; color: #555;">We will reach out to you shortly to discuss your team.</p></div>`;
+      : `<div style="text-align: center; padding: 20px; background: #f5f5f5; border-radius: 8px; margin: 20px 0;"><p style="font-size: 16px; font-weight: bold; color: #0F172A; margin: 0 0 10px;">Thank you for your interest.</p><p style="margin: 0 0 15px; color: #555;">Tell us a little about your team's priorities so we can follow up properly — it takes about five minutes.</p><a href="https://forms.cloud.microsoft/r/wvsKDaErx1" class="cta-button">Fill Out the Short Form</a></div>`;
 
     const userHtml = `
       <!DOCTYPE html>
@@ -912,7 +921,7 @@ exports.sendAssessmentEmail = functions.https.onRequest(async (req, res) => {
         </html>
       `;
 
-      const adminEmails = ['learn@continuousimprovement.education', 'mark.forkun@llw-institute.com'];
+      const adminEmails = ['learn@kaizenacademy.com.au', 'mark.forkun@llw-institute.com'];
       for (const adminEmail of adminEmails) {
         try {
           const adminResponse = await getResend().emails.send({
@@ -929,6 +938,25 @@ exports.sendAssessmentEmail = functions.https.onRequest(async (req, res) => {
         } catch (adminError) {
           console.error(`Admin copy failed for ${adminEmail}:`, adminError);
         }
+      }
+
+      // Corporate leads get the same personal follow-up email as cohort form
+      // leads (MS Forms link, discovery-call framing), so they are not left
+      // waiting for manual outreach.
+      try {
+        await getResend().emails.send({
+          from: 'Kaizen Academy & Mark Forkun <learn@kaizenacademy.com.au>',
+          to: email,
+          cc: 'learn@kaizenacademy.com.au',
+          subject: 'Following up on your Genba Ikigai assessment',
+          html: buildFollowUpEmailHtml({
+            fullName: name,
+            company: profiling?.company || 'your organisation',
+            intro: 'Thanks for completing the Genba Ikigai assessment and flagging corporate interest',
+          }),
+        });
+      } catch (followUpError) {
+        console.error('Corporate follow-up email error:', followUpError);
       }
     }
 
@@ -996,6 +1024,55 @@ exports.getAssessmentResults = functions.https.onRequest(async (req, res) => {
   }
 });
 
+// Shared personal follow-up email — sent to cohort form leads and to corporate
+// assessment leads. Table-based layout + bgcolor attributes for Outlook Classic.
+function buildFollowUpEmailHtml({ fullName, company, intro }) {
+  return `
+      <!DOCTYPE html>
+      <html>
+        <body style="margin: 0; padding: 0; background: #f5f5f5; font-family: Arial, sans-serif; color: #333333;">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="#f5f5f5" style="background: #f5f5f5;">
+            <tr>
+              <td align="center" style="padding: 20px 10px;">
+                <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width: 600px;">
+                  <tr>
+                    <td bgcolor="#0F172A" style="background: #0F172A; padding: 24px 30px;">
+                      <div style="color: #F59E0B; font-size: 20px; font-weight: bold; letter-spacing: 2px;">GENBA IKIGAI</div>
+                      <div style="color: #94A3B8; font-size: 11px; letter-spacing: 2px; padding-top: 4px;">LEADING TO SERVE</div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td bgcolor="#ffffff" style="background: #ffffff; padding: 30px; line-height: 1.6; font-size: 15px;">
+                      <p style="margin: 0 0 16px 0;">Hi ${fullName},</p>
+                      <p style="margin: 0 0 16px 0;">${intro} for <strong>${company}</strong>. Wanted to follow up on this one myself rather than through our usual list.</p>
+                      <p style="margin: 0 0 16px 0;">I think there's a real conversation worth having about how the sixteen habits could fit against what your organisation is actually working through right now, not in general terms, but against your specific challenges and where you're trying to get to.</p>
+                      <p style="margin: 0 0 16px 0;">Before I bring Mark Forkun into this, could you fill out this short form? It helps us understand your current priorities properly, so when the conversation with Mark happens, it starts from something real instead of a general introduction.</p>
+                      <table role="presentation" cellpadding="0" cellspacing="0" style="margin: 24px 0;">
+                        <tr>
+                          <td bgcolor="#F59E0B" style="background: #F59E0B; padding: 12px 28px;">
+                            <a href="https://forms.cloud.microsoft/r/wvsKDaErx1" style="color: #0F172A; font-weight: bold; text-decoration: none; font-size: 15px;">Fill Out the Short Form</a>
+                          </td>
+                        </tr>
+                      </table>
+                      <p style="margin: 0 0 16px 0;">Once I've had a look through, I'll come back to you directly to set up a 45-minute discovery call with Mark. He'll want to understand where things stand and talk through where this could genuinely help, not a sales pitch, just a straight conversation about fit.</p>
+                      <p style="margin: 0 0 16px 0;">Takes about five minutes. Let me know if anything's unclear.</p>
+                      <p style="margin: 0;">Kaizen Academy Team</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="center" style="padding: 20px 0; color: #94A3B8; font-size: 12px;">
+                      Genba Ikigai — Leading to Serve · Developed by Mark Forkun in partnership with Kaizen Academy
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </body>
+      </html>
+    `;
+}
+
 // Function 3: Submit Cohort Lead Form
 exports.submitCohortLead = functions.https.onRequest(async (req, res) => {
   res.set('Access-Control-Allow-Origin', '*');
@@ -1031,45 +1108,18 @@ exports.submitCohortLead = functions.https.onRequest(async (req, res) => {
       createdAt: admin.firestore.FieldValue.serverTimestamp(),
     });
 
-    // Send confirmation email to user
-    const userHtmlContent = `
-      <!DOCTYPE html>
-      <html>
-        <head>
-          <style>
-            body { font-family: Arial, sans-serif; color: #333; }
-            .container { max-width: 600px; margin: 0 auto; padding: 20px; }
-            .header { background: linear-gradient(135deg, #F59E0B, #FCD34D); padding: 30px; color: #0F172A; text-align: center; border-radius: 8px; margin-bottom: 30px; }
-            .info-box { background: #f5f5f5; padding: 20px; border-radius: 8px; margin-bottom: 30px; border-left: 4px solid #F59E0B; }
-            .info-box p { margin: 8px 0; }
-            .info-label { font-weight: bold; color: #0F172A; }
-          </style>
-        </head>
-        <body>
-          <div class="container">
-            <div class="header">
-              <h1>Cohort Inquiry Received</h1>
-              <p>Genba Ikigai Foundations — Team & Organisation Pricing</p>
-            </div>
-            <p>Hi ${fullName},</p>
-            <p>Thank you for your interest in Genba Ikigai Foundations for your team or organisation. We have received your inquiry and will be in touch shortly with a tailored proposal.</p>
-            <div class="info-box">
-              <p><span class="info-label">Name:</span> ${fullName}</p>
-              <p><span class="info-label">Email:</span> ${email}</p>
-              <p><span class="info-label">Company:</span> ${company}</p>
-              ${phone ? `<p><span class="info-label">Phone:</span> ${phone}</p>` : ''}
-            </div>
-            <p>If you have any questions in the meantime, feel free to reach out to us at learn@continuousimprovement.education</p>
-            <p>Best regards,<br>The Genba Ikigai Team</p>
-          </div>
-        </body>
-      </html>
-    `;
+    // Send confirmation email to user — personal follow-up note on Genba Ikigai branding
+    const userHtmlContent = buildFollowUpEmailHtml({
+      fullName,
+      company,
+      intro: 'Thanks for your cohort inquiry',
+    });
 
     await getResend().emails.send({
-      from: 'Kaizen Academy <learn@continuousimprovement.education>',
+      from: 'Kaizen Academy & Mark Forkun <learn@kaizenacademy.com.au>',
       to: email,
-      subject: 'Cohort Inquiry Received — Genba Ikigai Foundations',
+      cc: 'learn@kaizenacademy.com.au',
+      subject: 'Following up on your Genba Ikigai cohort inquiry',
       html: userHtmlContent,
     });
 
@@ -1100,15 +1150,15 @@ exports.submitCohortLead = functions.https.onRequest(async (req, res) => {
               <p><span class="info-label">Company:</span> ${company}</p>
               ${phone ? `<p><span class="info-label">Phone:</span> ${phone}</p>` : ''}
             </div>
-            <p>Please follow up with this lead shortly to provide a tailored cohort proposal.</p>
+            <p>Please follow up with this lead shortly.</p>
           </div>
         </body>
       </html>
     `;
 
     await getResend().emails.send({
-      from: 'Kaizen Academy <learn@continuousimprovement.education>',
-      to: ['learn@continuousimprovement.education', 'mark.forkun@llw-institute.com'],
+      from: 'Kaizen Academy & Mark Forkun <learn@kaizenacademy.com.au>',
+      to: 'learn@kaizenacademy.com.au',
       subject: `New Cohort Lead: ${fullName} from ${company}`,
       html: adminHtmlContent,
     });
@@ -1186,7 +1236,7 @@ exports.sendExamPassEmail = functions.https.onRequest(async (req, res) => {
 
             <div class="footer">
               <p>Genba Ikigai Foundations — Kaizen Academy</p>
-              <p>Questions? Contact us at learn@continuousimprovement.education</p>
+              <p>Questions? Contact us at learn@kaizenacademy.com.au</p>
             </div>
           </div>
         </body>
@@ -1194,9 +1244,9 @@ exports.sendExamPassEmail = functions.https.onRequest(async (req, res) => {
     `;
 
     await getResend().emails.send({
-      from: 'Kaizen Academy <learn@continuousimprovement.education>',
+      from: 'Kaizen Academy <learn@kaizenacademy.com.au>',
       to: email,
-      cc: 'learn@continuousimprovement.education',
+      cc: 'learn@kaizenacademy.com.au',
       bcc: 'mark.forkun@llw-institute.com',
       subject: `🎉 Congratulations! You Passed the Genba Ikigai Exam — ${percentage}%`,
       html: htmlContent,
@@ -1365,8 +1415,8 @@ exports.submitFeedback = functions.https.onRequest(async (req, res) => {
       `;
 
       await getResend().emails.send({
-        from: 'Kaizen Academy <learn@continuousimprovement.education>',
-        to: ['mark.forkun@llw-institute.com', 'learn@continuousimprovement.education'],
+        from: 'Kaizen Academy <learn@kaizenacademy.com.au>',
+        to: ['mark.forkun@llw-institute.com', 'learn@kaizenacademy.com.au'],
         subject: `Feedback Submitted: ${name} — Rating: ${rating}/5`,
         html: htmlContent,
       });
@@ -1383,3 +1433,8 @@ exports.submitFeedback = functions.https.onRequest(async (req, res) => {
 
 // Leadership Challenge — per-section + closing Sensei feedback (see senseiFeedback.js)
 exports.senseiFeedback = require('./senseiFeedback').senseiFeedback;
+
+const stripeCheckout = require('./stripeCheckout');
+exports.createStripeCheckoutSession = functions.https.onRequest(stripeCheckout.createStripeCheckoutSession);
+exports.verifyStripeCheckoutSession = functions.https.onRequest(stripeCheckout.verifyStripeCheckoutSession);
+exports.stripeWebhook = functions.https.onRequest(stripeCheckout.stripeWebhook);

@@ -1,0 +1,129 @@
+# Source: OneDrive Foundation\Update\sarah_kenji_week1_script_MF_suggestions.docx
+# Extracted text digest (original stays in OneDrive)
+
+GENBA IKIGAI  —  LEADING TO SERVE
+Case Study Script
+Sarah and Kenji
+Week 1: The Diagnosis
+Introduction Module  |  Genba Ikigai Foundations Course
+Characters
+Act 1 — The Arrival
+Act 2 — The Walk
+Act 3 — The Office
+Act 4 — The Question
+Reflection Questions
+These three questions appear in the companion app at the end of Chapter 1. The learner must answer at least one before the journal entry prompt opens.
+Journal Prompt
+This prompt opens automatically in the app after the learner saves their reflection. It becomes their first journal entry of the course.
+Notes for Subsequent Chapters
+Chapter 2 (Module 1 — Leading Self) picks up on the Thursday visit. Kenji gives Sarah her first assignment: spend three days observing without fixing anything. She breaks it in four hours.
+Chapter 3 (Module 2 — Leading the Tribe) covers Weeks 5–8. Sarah has five individual conversations with her team members. One of them changes everything.
+Chapter 4 (Module 3 — Problem-Solving) covers Weeks 9–12. A quality crisis. Kenji stands beside Sarah and says: do not touch it. Ask a question instead.
+Chapter 5 (Module 4 — Culture Change) covers Weeks 13–16. Six months on. The ending is quiet. It is Yokoten made visible.
+Genba Ikigai — Leading to Serve  |  Case Study Script  |  Introduction Module  |  Mark Forkun  |  Yokoten Publications
+Sarah Chen | Production manager, 8 years experience. Technically strong, personally driven, working 70-hour weeks. Exhausted and stuck. She solves every problem herself and does not yet understand why harder work is making things worse.
+Kenji Tanaka | Lean-TPS Genba Coach, 30+ years experience. Trained under Toyota Sensei. He does not give answers — he asks questions. He walks the floor before he speaks. His method is patience, observation, and precise questions at the right moment.
+How to use this script
+This script is the source document for the interactive case study in the Genba Ikigai Companion App. Each scene corresponds to one screen in the app. Narrator lines are shown in gray italic and are displayed as scene-setting text between dialogue cards. Amber borders indicate Kenji speaking. Blue-dark borders indicate Sarah. Scene directions in the center set the physical context.
+The script is written to be read, not performed. Learners experience it as a scrolling conversation in the app, advancing one scene at a time.
+Monday morning. A manufacturing facility somewhere in Europe. The kind of place that has been running for thirty years and feels it.
+Sarah Chen has been the production manager here for eight years. She arrived at 6:45 this morning, as she does every morning. There are already three people waiting outside her office with questions.
+ | SARAH
+Not now — give me ten minutes. I need to check the night shift numbers first.
+Kenji Tanaka has been brought in by the company as an external Genba coach. He is 58 years old. He has worked in lean leadership for 31 years, beginning at Toyota UK and then independently across 140 organisations in 22 countries. He carries nothing with him except a small notebook and a pen.
+He arrives at 8:00. Sarah is in her office. She has been there since 6:45 and has already answered eleven messages, resolved a supplier delivery issue, and attended one unscheduled stand-up on the floor. She stands up to greet him.
+ | SARAH
+Mr Tanaka. Good to meet you. I hope you found us without trouble.
+ | KENJI
+I did. Thank you. Before we sit down — could we walk first?
+ | SARAH
+Of course. I can show you around and explain how we operate. Give me one moment to print the production summary —
+ | KENJI
+No need for the summary. I would just like to walk.
+Sarah pauses. She is not used to someone declining information. She puts the document down.
+ | SARAH
+All right. Follow me.
+They walk the production floor together. Kenji moves slowly. He stops frequently. He says almost nothing.
+Sarah fills the silence. She explains the layout, the throughput targets, the shift structure, the current quality challenge on Line 4. Kenji listens. He does not take notes.
+After several minutes, Kenji stops beside a visual management board. It is covered in handwritten notes. Several positions are crossed out. Two sticky notes have fallen and are lying on the floor beneath it. He asks himself, the following questions. I wonder who is the owner of this board?. How often do they meet at the board?. We runs the meetings?. Does the person running the meeting know what the process and behavioural goals and tasks are of this very important meeting?. By just examining the board, it seems the board maybe just expensive wall paper that is seldom used. There certainly is no 5S at this board.  Kenji casually asks, not to draw any specific attention to what is on his mind.
+ | KENJI
+Who updates this board?
+ | SARAH
+I do, mostly. Or my deputy when I am not here. We update it each morning.
+Kenji nods slowly. He does not respond. He continues walking.
+Three minutes later, they pass a quality problem on Line 3. A team member is crouching over a rejected part, examining it alone. Two colleagues are standing nearby, watching. No one is speaking. There seems to be no formalised process in solving this quality issue. At least for Kancji, he sees no methodology such as the PAI boards or the D4 (QRQC) method or 5 why. He watches a little longer, and realises, there is no process for solving problems. Then he moves on.
+ | SARAH
+That is Marek. He is one of our best. He will sort it. He likes to sort out these types of problems. That leaves the other  team members to get on with other things.
+Kenji stops again. He watches for a moment. Then he moves on.
+Near the end of the floor, two operators are standing idle beside a machine that has been paused. One of them spots Sarah and raises a hand — a question forming in the gesture. Sarah moves toward them immediately.
+ | SARAH
+What is it?
+The operator explains a small tooling issue. Sarah listens for 30 seconds, gives a clear answer, to which the operators, perform the taks she has set them, and the machine restarts. She rejoins Kenji.
+ | SARAH
+Sorry about that. These things come up.
+ | KENJI
+Of course they do.
+His tone is entirely neutral. It is impossible to tell if he approves or disapproves. He simply observes, as he has been doing since they stepped onto the floor.
+They return to Sarah’s office. She offers coffee. Kenji accepts. She sits across from him at her desk. There are papers, two screens, a whiteboard covered in initials and numbers, and a photo of her team from last year’s quality certification.
+She waits for his assessment. He is quiet for a moment. He looks at his notebook, which he has not opened. He looks up.
+ | KENJI
+Thank you for the Genba walk.
+ | SARAH
+Of course. I hope it was useful. I can pull together a full data pack for you — output figures, quality trends, absenteeism, overtime. It would give you a clearer picture.
+ | KENJI
+Perhaps later. I have a question first.
+ | SARAH
+Go ahead.
+ | KENJI
+When you are not here, Sarah — what happens?
+Sarah answers without hesitation.
+ | SARAH
+The team manages. They know the processes. I have trained them all myself. There are always small issues but nothing that cannot wait until I am back.
+ | KENJI
+I see.
+A pause.
+ | KENJI
+I did not ask what your team does when you are not here. I asked what happens.
+Sarah starts to respond, then stops. She begins again, differently. Then stops again.
+The silence that follows is the longest she has experienced in a work meeting in several years. She finds that she does not have an answer she believes in.
+ | KENJI
+I noticed three things on the floor this morning. The first: two operators stopped working and waited for you to answer a question they almost certainly could have resolved between themselves. They waited because they have learned that is what they should do. The second: one of your strongest people was solving a quality problem alone, in a corner, not asking anyone for input or support. He has learned to contain problems, not to surface them. The third: your visual board is maintained by you. It speaks your language, not the language of the people who work beside it every day.
+Sarah is quiet. Her instinct is to defend. She is very good at defending. But something in the precision of what he has just said stops her.
+ | SARAH
+Are you saying I am the problem.
+It is not quite a question.
+ | KENJI
+I am saying you may also be the solution. But only if you are willing to look honestly at what you have built here.
+He lets that sit for a moment.
+ | KENJI
+The floor told me something today. It told me that your team is capable. It also told me they have learned not to try without you. Those two things are connected. That is where we begin.
+ | SARAH
+What do you want me to do?
+ | KENJI
+For now? Nothing. I want you to think about one question. Not answer it today — just hold it.
+ | SARAH
+What is the question?
+ | KENJI
+Why does your team need you to be present for things to work?
+He picks up his notebook. He stands.
+ | KENJI
+I will come back on Thursday. Same time. We can walk again.
+ | SARAH
+That’s it? No report? No recommendations?
+ | KENJI
+Not yet. I have only been here for one morning. I do not know enough to recommend anything.
+He says this without irony. He means it completely.
+ | KENJI
+Enjoy the rest of your day, Sarah.
+He leaves. Sarah remains at her desk. The coffee has gone cold. On the floor outside her office, she can hear the familiar sound of someone waiting with a question.
+She does not go out immediately. For the first time in a long time, she sits with a thought that is not yet finished.
+END OF CHAPTER 1
+Week 1: The Diagnosis
+STOP AND THINK
+1.  When you are not present — what actually happens in your team or area of responsibility? Not what you think happens. What actually happens.
+
+2.  In what ways might your team have learned to depend on you rather than develop themselves? What did you do — even with good intentions — that taught them this?
+
+3.  What is one habit of yours that may be preventing the people around you from growing?
+Journal → New Entry → Genba Ikigai Moment
+Describe a recent situation where you solved a problem your team could have solved itself. What stopped you from stepping back? What did it cost them — in capability, in confidence, in trust?. Remember, it is fine to be present with your team during problem solving but ensure two things: there is a clearly defined process to solving the problem (PAI, 5W, D4, A3..), and don’t give all the answers. Make a list of “open questions” you could ask the team. Example: “If I were not here, how would you all go about solving this problem?”. “what would happen if you tried a structured, team based approach to solving the issue?”…… The key point is, take a look at yourself, as in a mirror and ask, what could you have done differently or better so that your team become more self-reliant in problem solving in the future, and if I could go back in time, what would I have done differently to avoid this situation today that we have!.

@@ -21,7 +21,7 @@
 }
 
 body {
-  font-family: 'Trebuchet MS', 'DM Sans', sans-serif;
+  font-family: 'DM Sans', 'Trebuchet MS', system-ui, sans-serif;
   background: var(--deep);
   color: var(--white);
 }
@@ -174,7 +174,7 @@ h1, h2, h3 {
   border-radius: 16px;
   padding: 8px 16px;
   font-size: 12px;
-  font-family: 'Trebuchet MS', sans-serif;
+  font-family: 'DM Sans', 'Trebuchet MS', system-ui, sans-serif;
 }
 .pill-select.accent {
   border-color: var(--amber);
@@ -188,7 +188,7 @@ h1, h2, h3 {
   padding: 8px 20px;
   font-size: 12px;
   font-weight: bold;
-  font-family: 'Trebuchet MS', sans-serif;
+  font-family: 'DM Sans', 'Trebuchet MS', system-ui, sans-serif;
   cursor: pointer;
 }
 .btn-primary:hover {
@@ -357,7 +357,7 @@ td.risk { color: var(--error); font-size: 11px; }
   border-radius: 11px;
   padding: 3px 12px;
   font-size: 10px;
-  font-family: 'Trebuchet MS', sans-serif;
+  font-family: 'DM Sans', 'Trebuchet MS', system-ui, sans-serif;
 }
 .chip.accent {
   border-color: var(--amber);
@@ -373,7 +373,7 @@ td.risk { color: var(--error); font-size: 11px; }
   border-radius: 13px;
   padding: 5px 14px;
   font-size: 10px;
-  font-family: 'Trebuchet MS', sans-serif;
+  font-family: 'DM Sans', 'Trebuchet MS', system-ui, sans-serif;
   cursor: pointer;
 }
 .btn-outline:hover {
@@ -406,7 +406,7 @@ td.risk { color: var(--error); font-size: 11px; }
   padding: 8px 12px;
   color: var(--white);
   font-size: 11px;
-  font-family: 'Trebuchet MS', sans-serif;
+  font-family: 'DM Sans', 'Trebuchet MS', system-ui, sans-serif;
 }
 .form-group input::placeholder {
   color: var(--muted);
@@ -478,7 +478,7 @@ td.risk { color: var(--error); font-size: 11px; }
   color: var(--gray);
   font-size: 12px;
   cursor: pointer;
-  font-family: 'Trebuchet MS', sans-serif;
+  font-family: 'DM Sans', 'Trebuchet MS', system-ui, sans-serif;
 }
 
 .empty-note {
@@ -530,7 +530,7 @@ td.risk { color: var(--error); font-size: 11px; }
   padding: 10px 12px;
   color: var(--white);
   font-size: 13px;
-  font-family: 'Trebuchet MS', sans-serif;
+  font-family: 'DM Sans', 'Trebuchet MS', system-ui, sans-serif;
 }
 
 .password-card input:focus {
@@ -546,7 +546,7 @@ td.risk { color: var(--error); font-size: 11px; }
   padding: 10px 20px;
   font-size: 13px;
   font-weight: bold;
-  font-family: 'Trebuchet MS', sans-serif;
+  font-family: 'DM Sans', 'Trebuchet MS', system-ui, sans-serif;
   cursor: pointer;
 }
 

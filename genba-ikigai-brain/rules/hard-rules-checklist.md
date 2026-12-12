@@ -1,9 +1,9 @@
 ---
 type: rule
 title: Hard rules checklist (run before delivering anything)
-source: Project instructions (user statement), Oct 2026; FOUNDATION_SPECIFICATIONS_v2.md Absolute Rules; GENBA_IKIGAI_MARKETING_RESOURCES.md §6
+source: Project instructions (user statement), Oct 2026; FOUNDATION_SPECIFICATIONS_v2.md Absolute Rules; GENBA_IKIGAI_MARKETING_RESOURCES.md §6; design system v2 (2026-11-13)
 status: current
-updated: 2026-10-03
+updated: 2026-11-13
 aliases: [quality gate, pre-delivery checklist]
 ---
 
@@ -16,8 +16,8 @@ The one-page gate. Run every line before handing over a slide deck, embed, scrip
 3. Never mention Yokoten Publications.
 4. Never say content was made by AI or by any named tool.
 5. Book purchase link: only https://mybook.to/MarkForkun-GenbaIkigai.
-6. Colours: exact hex codes only. Slides: Georgia plus Trebuchet MS only. Embeds: DM Sans plus Georgia.
-7. Slides: amber top bar, gold corner accent, eyebrow label, flat design, no gradients, no shadows on text.
+6. Colours and fonts come from the design-system v2 tokens only ([[design-system-v2-package]]). Slides: Georgia plus Trebuchet MS. Embeds and all web apps: DM Sans plus Georgia.
+7. Slides: amber top bar, gold corner accent, eyebrow label, flat design, no gradients, no shadows on text. Text on amber fills is deep navy, never white.
 8. Decks: minimum 10 slides, up to 15. Full spoken narration in the slide notes.
 9. Embeds: no html/head/body/DOCTYPE, namespaced CSS, 720px max, 480px breakpoint.
 10. Habit names exactly as listed in the canonical list.

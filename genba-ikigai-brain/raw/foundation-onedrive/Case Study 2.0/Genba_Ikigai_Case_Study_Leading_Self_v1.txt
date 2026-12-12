@@ -1,0 +1,283 @@
+# Source: OneDrive Foundation\Case Study 2.0\Genba_Ikigai_Case_Study_Leading_Self_v1.docx
+# Extracted text digest (original stays in OneDrive)
+
+GENBA IKIGAI – LEADING TO SERVE
+Middle and senior management should complete this case study as an option or as an additional learning exercise beyond the one provided in the programme materials. 
+CASE STUDY: New Product Implementation Process
+Participants: You, the user, and your inner reflective voice. 
+Leading Self: Hansei, Humility, Integrity and Respect
+Based on Genba Ikigai – Leading to Serve and the Kaizen Academy 16 Habits learning programme
+INTRODUCTION
+The problem-Challenge: 
+New Product Implementation (NPI) is taking far longer than the market can reasonably accept.
+Product Management, working closely with Sales, wants customers to receive new products, redesigns and product extensions within six to twelve months. In practice, however, the full New Product Implementation (NPI) process—from the first product specification through design, prototype, testing, approval, industrialization, production readiness and warehouse availability—takes between ten and eighteen months!.
+The consequence is significant. 
+The business responds slowly to market opportunities and customer expectations. It commits substantial engineering, production-engineering, quality, process-engineering and assembly resources long before it earns its first euro from product sales. Long lead times also increase commercial uncertainty, absorb scarce capacity and make it harder to plan people, equipment, suppliers and investment.
+The situation is not simple. 
+It involves multiple functions, competing priorities, limited resources, incomplete information, changing customer requirements and strained relationships.
+It requires more than a single improvement workshop. 
+It requires cadence, clear priorities, fact-based project management, cross-functional communication, disciplined escalation, and leadership capable of addressing difficult truths.
+You have just completed Section One of the Genba Ikigai – Leading to Serve 16 Habits programme: Leading Self. This case study invites you to use four habits—Hansei, Humility, Integrity and Respect—as a personal PDCA cycle for examining how you lead during a difficult cross-functional conflict.
+You may take the role of any one of the three managers:
+• Head of R&D and Design
+• Production Engineering Manager
+• Production Assembly Manager
+Choose the role that feels most familiar, challenging, or relevant to your current work.
+THE BUSINESS SITUATION
+The Head of R&D leads a team of 25 design engineers. The team is overworked and increasingly frustrated. 
+Product Management frequently requests new designs, amendments, and customer-specific changes. 
+Clients change specifications after work has already begun. 
+Engineers feel that they are expected to deliver more projects, faster, with insufficient people and without enough protection from constantly changing priorities.
+R&D believes it is under-resourced—and it may be. But the department has limited evidence to demonstrate its workload, project demand, engineering capacity, queue time, rework caused by changes, or the consequences of project interruptions. It appears that it has no consistently applied visual portfolio view that shows which projects are active, where they are delayed, what is blocking them, how many engineering hours are committed, or what trade-offs would be required to improve lead time.
+Production Engineering has a different experience. Its managers receive designs too late to properly prepare lines, work cells, tooling, equipment changes, process capability studies and production launch arrangements. 
+Process Engineering must establish safe and repeatable methods, define standard work, train operators and team leaders, and validate that the product can be made consistently. They believe R&D releases incomplete designs without sufficient consideration of industrialisation requirements.
+Production Assembly has its own concerns. Assembly managers say they are consulted too late. When products arrive for prototype build or production launch, there are avoidable design-for-assembly problems: difficult access, unclear fitting sequences, unsuitable tolerances, missing information, excessive variation, awkward handling, poor ergonomics and parts that require rework or rejection. Assembly teams experience the muda directly, but feel their knowledge is not used early enough in product and process design.
+Product Management sees the situation differently again. It faces pressure from Sales and customers. It needs to respond quickly to market demand and believes the other functions are too slow, too resistant to change and too focused on internal constraints.
+No one department is entirely wrong. Yet each department is telling a partial story. The organization has slipped into a familiar pattern: departments defend their own pressures, blame the next function in the process, and repeat the same arguments at every review meeting.
+THE RECENT MEETING
+At the monthly NPI review, the conflict escalates.
+Product Management asks why a prototype for a strategically important customer has not been released for testing. The customer expects an answer within days. The R&D lead responds that the specification has changed three times and the design team is already overloaded.
+The Production Engineering Manager replies that the prototype cannot be treated as a production-ready solution because key manufacturing assumptions are still unclear. The Assembly Manager says that this is the same problem raised last month: Assembly was not properly involved, and the prototype will create rework, delays and avoidable waste on the shop floor.
+The R&D lead becomes defensive. “We cannot wait for every department to agree before we design anything. Product Management keeps changing the requirements, and we have only 25 engineers. The real problem is that nobody understands the pressure we are under.”
+The Production Engineering Manager responds: “You are not giving us enough time to do our work properly. We are expected to industrialise incomplete information and somehow make the launch date work.”
+The Assembly Manager adds: “And then we are expected to build what has not been designed for assembly. We see the defects, the awkward work, the rejected parts and the overtime. But nobody listens until the product is already late.”
+The meeting ends with frustration, accusations and no agreed recovery plan. Several actions are noted, but no one is clear about ownership, priorities, timing, decision rights or what will be reviewed before the next meeting.
+The same issues were discussed last month.
+YOUR ROLE
+You are one of the managers in the meeting. Choose your role now:
+My chosen role: _________________________________________________
+Before continuing, pause and write a short description of what you believe happened.
+What did you see as the main problem in the meeting?
+________________________________________________________________
+________________________________________________________________
+________________________________________________________________
+What did you believe the other managers were failing to understand?
+________________________________________________________________
+________________________________________________________________
+________________________________________________________________
+Now meet your Genba Sensei: your reflective inner voice.
+THE GENBA SENSEI
+The Genba Sensei is not another manager in the room. It is your disciplined reflective voice—the part of you that is willing to pause, go to the facts, challenge your assumptions, and ask difficult questions.
+The Genba Sensei has the Lean and Toyota Production System principles, practical PDCA thinking and the 16 Habits close at hand. It does not excuse poor leadership. It does not accept blame without evidence. It does not allow you to confuse your intention with your impact.
+It asks questions so that you can lead better.
+In this case, the Genba Sensei will guide you through a personal PDCA loop:
+• Hansei – Plan: See the current state honestly.
+• Humility – Do: Act in service of the team and the value stream.
+• Integrity – Check: Compare your intention, words and behaviour with what actually happened.
+• Respect – Act: Respond to the learning in a way that builds trust and creates sustainable improvement.
+PART ONE: HANSEI – PLAN
+Hansei is honest self-reflection. It is not self-criticism for its own sake. It is the discipline of seeing current reality clearly before deciding what to do next.
+In PDCA, Hansei belongs to Plan. Before you can improve the next meeting, you need to understand what really happened in the last one—not merely what you intended, hoped or believed should have happened.
+You enter a quiet space after the meeting. Your Genba Sensei speaks.
+GENBA SENSEI: Before we discuss what the other departments did wrong, tell me: what was your own contribution to the outcome of this meeting?
+YOU: I was trying to explain the pressure my team is under. I wanted people to understand that the delays are not simply our fault.
+GENBA SENSEI: That may be true. But what did your behaviour make possible? What did it make more difficult?
+YOU: ___________________________________________________________
+________________________________________________________________
+GENBA SENSEI: Did you arrive with facts that described the current state—project load, engineering capacity, specification changes, queue time, prototype delays, rework, decision delays and resource constraints? Or did you arrive mainly with understandable frustration?
+YOU: ___________________________________________________________
+________________________________________________________________
+GENBA SENSEI: When you heard the concerns from Production Engineering and Assembly, did you become curious about the waste they experience? Or did you immediately prepare your defence?
+YOU: ___________________________________________________________
+________________________________________________________________
+Reflective questions: Hansei
+1. What facts about the NPI process do I know, and what am I assuming? List the evidence I have about lead time, capacity, demand, changes, delays and rework.
+________________________________________________________________
+________________________________________________________________
+2. What pattern in my leadership appeared during the meeting? For example: defending my function, interrupting, explaining too quickly, avoiding ownership, dominating the conversation, withdrawing, or treating opinions as facts.
+________________________________________________________________
+________________________________________________________________
+3. What did I contribute to the communication breakdown, even if other people also contributed?
+________________________________________________________________
+________________________________________________________________
+4. What important truth about my team, my process or my own leadership have I been reluctant to acknowledge?
+________________________________________________________________
+________________________________________________________________
+5. If I went to the Genba and followed one product from customer request to warehouse release, what would I expect to see—and what might surprise me?
+________________________________________________________________
+________________________________________________________________
+Hansei commitment for the next meeting
+Before the next NPI review, I will gather the following facts:
+________________________________________________________________
+________________________________________________________________
+I will reflect on this leadership pattern before entering the room:
+________________________________________________________________
+PART TWO: HUMILITY – DO
+Humility is not making yourself small. It is directing your energy outward. It means serving the work, the customer, the value stream and the people who must perform it.
+In PDCA, Humility belongs to Do. Once Hansei has revealed the real current state, Humility determines how you act. You do not use the next meeting to win an argument or protect your image. You use it to help the group see the work, remove obstacles and develop the capability to solve problems together.
+The Genba Sensei continues.
+GENBA SENSEI: You say your team is overloaded. What would it look like to make that visible so that the organisation can help solve the problem—not merely hear your complaint?
+YOU: I could show the active projects, available engineering capacity, changes, late decisions and the cost of interruptions.
+GENBA SENSEI: Good. Now ask yourself: are you seeking support for the value stream, or proof that your department is right?
+YOU: ___________________________________________________________
+________________________________________________________________
+GENBA SENSEI: If Production Assembly sees waste that R&D cannot see from the design office, what does humility require of you?
+YOU: ___________________________________________________________
+________________________________________________________________
+GENBA SENSEI: If you are the Assembly or Production Engineering Manager, what does humility require when R&D describes genuine overload and frequent specification changes?
+YOU: ___________________________________________________________
+________________________________________________________________
+Reflective questions: Humility
+1. In the next meeting, what questions can I ask before offering my own solution? Write at least three questions that would help the group understand the whole value stream.
+Question 1: ______________________________________________________
+Question 2: ______________________________________________________
+Question 3: ______________________________________________________
+2. Whose knowledge has been underused in this NPI process—for example, operators, team leaders, quality engineers, process engineers, planners, buyers, service teams or customer-facing colleagues? How will I make room for that knowledge?
+________________________________________________________________
+________________________________________________________________
+3. What obstacle can I remove for another department without taking over its responsibility?
+________________________________________________________________
+________________________________________________________________
+4. Where am I over-centralising decisions, information or authority? What can I release so that the team can solve problems closer to the work?
+________________________________________________________________
+________________________________________________________________
+5. What would success look like if I measured it by the effectiveness of the cross-functional team, rather than by whether my own department appears successful?
+________________________________________________________________
+________________________________________________________________
+Humility commitment for the next meeting
+At the start of the next review, I will say or do the following to create a service-oriented discussion:
+________________________________________________________________
+________________________________________________________________
+PART THREE: INTEGRITY – CHECK
+Integrity is the willingness to compare what you say you value with how you actually behave. It is the Check stage of personal PDCA.
+You may say that you value collaboration, early involvement, fact-based decision making and respect for people. Integrity asks whether your behaviour in the last meeting made those things more likely or less likely.
+The Genba Sensei asks you to look carefully at the gap between your values and your actions.
+GENBA SENSEI: You say that cross-functional working matters. Did you invite the other functions into the work early enough for their input to change the outcome?
+YOU: ___________________________________________________________
+________________________________________________________________
+GENBA SENSEI: You say you want facts. Did you bring facts? Did you ask for them? Did you test the claims made in the room, or did you support the claims that suited your position?
+YOU: ___________________________________________________________
+________________________________________________________________
+GENBA SENSEI: You say you want open communication. When someone challenged your function, did you listen to understand, or did you listen only long enough to reply?
+YOU: ___________________________________________________________
+________________________________________________________________
+Reflective questions: Integrity
+1. What did I say I wanted from the meeting, and what did my actual behaviour communicate to others?
+________________________________________________________________
+________________________________________________________________
+2. Did I make commitments in the previous meeting that I did not complete? If so, what stopped me, and did I make the difficulty visible early enough?
+________________________________________________________________
+________________________________________________________________
+3. Where did I present an opinion, assumption or departmental narrative as if it were a verified fact?
+________________________________________________________________
+________________________________________________________________
+4. Did I hold my own function to the same standard that I expected from the other functions? Give one specific example.
+________________________________________________________________
+________________________________________________________________
+5. What will I check after the next meeting to know whether I truly changed my leadership behaviour rather than merely intending to change it?
+________________________________________________________________
+________________________________________________________________
+Integrity commitment for the next meeting
+I will measure my own behaviour using these observable checks:
+• ______________________________________________________________
+• ______________________________________________________________
+• ______________________________________________________________
+PART FOUR: RESPECT – ACT
+Respect is more than politeness. It is a practical commitment to mutual trust, dignity, capability and meaningful participation. It means recognising that people closest to the work hold knowledge that leaders need.
+In PDCA, Respect belongs to Act. Once you have reflected, acted and checked, you must decide what to adjust and how to embed the learning. Sustainable improvement occurs when people trust the purpose, fairness and consistency of the change. Without trust, people may comply while you are present—but the standard will disappear when attention moves elsewhere.
+The Genba Sensei asks the final difficult questions.
+GENBA SENSEI: The other managers may not trust your function. What evidence have they experienced that makes that understandable?
+YOU: ___________________________________________________________
+________________________________________________________________
+GENBA SENSEI: What would it take for Production Engineering and Assembly to believe that their involvement is not a late-stage formality but an essential part of good product development?
+YOU: ___________________________________________________________
+________________________________________________________________
+GENBA SENSEI: What will you do differently after the next meeting so that people see a change in your actions, not just a better statement of intent?
+YOU: ___________________________________________________________
+________________________________________________________________
+Reflective questions: Respect
+1. What concerns, knowledge or needs of the other functions have I not properly recognised? How will I show that I have heard and understood them?
+________________________________________________________________
+________________________________________________________________
+2. What meeting conditions would allow people to challenge each other openly without accusation, humiliation or defensive behaviour?
+________________________________________________________________
+________________________________________________________________
+3. What practical agreement could build trust across R&D, Production Engineering and Assembly? Examples may include earlier design reviews, clear release criteria, shared project milestones, common problem-solving routines, joint Genba walks or a visible escalation process.
+________________________________________________________________
+________________________________________________________________
+4. If I make a mistake or miss a commitment, how will I acknowledge it in a way that strengthens rather than weakens trust?
+________________________________________________________________
+________________________________________________________________
+5. How will I ensure that the people who must live with the process—including operators and team leaders—have a meaningful voice before the product and process are finalised?
+________________________________________________________________
+________________________________________________________________
+Respect commitment for the next meeting
+One action I will take to build mutual trust is:
+________________________________________________________________
+________________________________________________________________
+RE-DESIGNING THE NEXT NPI REVIEW
+The purpose of the next meeting is not to repeat the argument more calmly. It is to establish a different way of seeing and managing the work.
+Use the four habits to prepare a more effective meeting.
+1. Plan with Hansei
+Begin with a shared current-state view. Bring facts rather than functional stories. The group should be able to see:
+• The active NPI project portfolio.
+• Customer need dates and agreed internal milestones.
+• Specification changes and the timing of those changes.
+• Design-engineering capacity, workload and project priorities.
+• Prototype readiness and unresolved technical risks.
+• Production-engineering and process-engineering preparation requirements.
+• Assembly feedback, design-for-assembly concerns, rework and quality risks.
+• Key decisions required, the decision owner and the deadline.
+• The top constraints affecting the total lead time from product concept to warehouse-ready product.
+2. Do with Humility
+Set a meeting expectation that each function is there to help improve the whole value stream. Ask questions before proposing answers. Ensure that each function can explain its constraints, but also identify what it can do to help the next process.
+3. Check with Integrity
+At the end of the meeting, test whether the discussion was based on facts, whether all relevant voices were heard, whether commitments are specific, and whether the group addressed the system rather than assigning blame.
+4. Act with Respect
+Agree a small number of actions, named owners, due dates and a follow-up rhythm. Make the actions visible. Report progress honestly. Acknowledge missed commitments early and use them as learning rather than as ammunition.
+PRACTICAL NEXT-MEETING AGENDA
+Use or adapt the following 60–90 minute agenda.
+1. Reconfirm the shared purpose: reduce NPI lead time while protecting product quality, manufacturability, safety and customer value.
+2. Review the current-state facts: portfolio, milestones, capacity, changes, risks and delays.
+3. Examine one priority product or project at the Genba level: where exactly is time being lost, work being repeated or decisions waiting?
+4. Listen to R&D, Production Engineering, Process Engineering, Assembly, Quality and Product Management in turn. Ask what they need from the preceding process and what they can improve for the next process.
+5. Identify the one or two constraints that most limit the total lead time.
+6. Agree immediate containment actions for the critical prototype or customer commitment.
+7. Agree a short PDCA experiment to improve the process: for example, early cross-functional design review, fixed specification-freeze criteria, visual project board, standard prototype-release checklist or weekly escalation of blocked decisions.
+8. Confirm owners, dates, evidence of completion and the date of the next review.
+9. End with a two-minute leadership check: What did we do today that built trust? What did we do that could damage trust if repeated?
+YOUR PERSONAL PDCA ACTION PLAN
+PLAN — HANSEI
+What have I learned about my current leadership state?
+________________________________________________________________
+________________________________________________________________
+What facts will I obtain before the next meeting?
+________________________________________________________________
+________________________________________________________________
+DO — HUMILITY
+How will I act in service of the whole value stream rather than only my function?
+________________________________________________________________
+________________________________________________________________
+CHECK — INTEGRITY
+How will I assess whether my actions matched my values and commitments?
+________________________________________________________________
+________________________________________________________________
+ACT — RESPECT
+What will I change, standardise or repair to strengthen trust and make improvement sustainable?
+________________________________________________________________
+________________________________________________________________
+FINAL REFLECTION: FOUR KEY LEARNING POINTS
+Write at least four Key Learning Points from this case study. Make them specific to your own leadership practice—not general statements about what other people should do.
+Key Learning Point 1:
+________________________________________________________________
+________________________________________________________________
+Key Learning Point 2:
+________________________________________________________________
+________________________________________________________________
+Key Learning Point 3:
+________________________________________________________________
+________________________________________________________________
+Key Learning Point 4:
+________________________________________________________________
+________________________________________________________________
+Optional additional learning point:
+________________________________________________________________
+________________________________________________________________
+CLOSING THOUGHT
+The NPI lead-time problem will not be solved by one meeting, one department or one tool. It is a cross-functional value-stream problem. But every improvement begins with the quality of leadership brought to the work.
+Hansei helps you see your contribution to the current state. Humility directs you to serve the team and the value stream rather than defend your position. Integrity asks whether your words, commitments and behaviour match. Respect creates the trust through which corrective action becomes sustainable improvement.
+Run this loop again after the next difficult conversation:
+Hansei → Humility → Integrity → Respect → Hansei
+This is not a one-time exercise. It is your Genba Ikigai PDCA reflective inner voice in practice.
+Thank you for participating in this case study for middle and senior management. 
+Mark Forkun September 2026.

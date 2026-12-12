@@ -12,14 +12,14 @@ export default function SceneBlock({ scene, highlightSpeaker }) {
   if (scene.type === 'act') {
     return (
       <div className="flex items-center gap-4 px-2 py-6 mb-4">
-        <div className="flex-1 h-px" style={{ background: 'rgba(255,213,89,0.25)' }} />
+        <div className="flex-1 h-px" style={{ background: 'rgba(245,158,11,0.25)' }} />
         <span
           className="text-xs font-medium tracking-widest uppercase flex-shrink-0"
-          style={{ color: '#FFD559', letterSpacing: '0.12em' }}
+          style={{ color: '#F59E0B', letterSpacing: '0.12em' }}
         >
           {scene.label}
         </span>
-        <div className="flex-1 h-px" style={{ background: 'rgba(255,213,89,0.25)' }} />
+        <div className="flex-1 h-px" style={{ background: 'rgba(245,158,11,0.25)' }} />
       </div>
     );
   }
@@ -61,14 +61,14 @@ export default function SceneBlock({ scene, highlightSpeaker }) {
         className="p-6 rounded-lg border-l-4 mb-4"
         style={
           isYou
-            ? { background: 'rgba(255,213,89,0.10)', borderColor: '#FFD559' }
-            : { background: 'rgba(37,53,69,0.5)', borderColor: 'rgba(74,100,120,0.5)' }
+            ? { background: 'rgba(245,158,11,0.10)', borderColor: '#F59E0B' }
+            : { background: 'rgba(30,41,59,0.5)', borderColor: 'rgba(100,116,139,0.5)' }
         }
       >
         <div className="flex items-center gap-3 mb-2">
           <span
             className="font-semibold"
-            style={{ color: isYou ? '#FFD559' : '#8BA0B2' }}
+            style={{ color: isYou ? '#F59E0B' : '#94A3B8' }}
           >
             {isYou ? `You (${scene.label})` : scene.label}
           </span>

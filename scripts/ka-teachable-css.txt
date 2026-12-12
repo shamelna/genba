@@ -1,0 +1,270 @@
+/* === Kaizen Academy — course pages (light theme) === */
+/* Scope: html.ka-page — tag added by head-snippet script on non-Genba pages. */
+/* Tokens: black #0d0d0d, dark #1a1a1a, charcoal #36414D, grey #8a8a8a,   */
+/*         light #f5f5f0, cream #faf9f4, white #ffffff, border #e5e5e0,  */
+/*         yellow #ffd559, yellow-dark #e6be3e                          */
+
+html.ka-page .blocks-page {
+  font-family: "DM Sans", "Trebuchet MS", system-ui, sans-serif;
+  color: #36414D;
+}
+
+/* --- Display headings in Syne --- */
+html.ka-page .blocks-page h1,
+html.ka-page .blocks-page h2,
+html.ka-page .blocks-page h3,
+html.ka-page .blocks-page .banner__heading-group .header,
+html.ka-page .blocks-page .block__curriculum__title,
+html.ka-page .blocks-page .block__pricing__heading,
+html.ka-page .blocks-page .block__featured-products__heading_text,
+html.ka-page .blocks-page .block__text-wrapper h2,
+html.ka-page .blocks-page .block__text-wrapper h3,
+html.ka-page .blocks-page .block__image-with-text__inner__heading,
+html.ka-page .blocks-page .block__text-with-image-grid__column__heading-text {
+  font-family: "Syne", "DM Sans", system-ui, sans-serif !important;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+html.ka-page .blocks-page-course_sales_page_v2 h1,
+html.ka-page .blocks-page-course_sales_page_v2 h2,
+html.ka-page .blocks-page-course_sales_page_v2 h3,
+html.ka-page .blocks-page-course_sales_page_v2 .block__curriculum__title,
+html.ka-page .blocks-page-course_sales_page_v2 .block__pricing__heading,
+html.ka-page .blocks-page-course_sales_page_v2 .block__featured-products__heading_text,
+html.ka-page .blocks-page-course_sales_page_v2 .block__text-wrapper h2,
+html.ka-page .blocks-page-course_sales_page_v2 .block__text-wrapper h3,
+html.ka-page .blocks-page-course_sales_page_v2 .block__image-with-text__inner__heading,
+html.ka-page .blocks-page-course_sales_page_v2 .block__text-with-image-grid__column__heading-text,
+html.ka-page .blocks-page-course_sales_page_v2 .block__text-with-image-grid__column__heading-text * {
+  color: #0d0d0d !important;
+}
+
+/* --- Hero banner: dark scrim, white text, yellow CTA --- */
+html.ka-page .blocks-page .block.banner .banner__heading-group {
+  background: rgba(13, 13, 13, 0.68);
+  padding: 28px 36px;
+  border-radius: 12px;
+}
+html.ka-page .blocks-page .block.banner .banner__heading-group .header,
+html.ka-page .blocks-page .block.banner .banner__heading-group .header * {
+  color: #ffffff !important;
+  text-shadow: 0 2px 12px rgba(13, 13, 13, 0.8);
+}
+html.ka-page .blocks-page .block.banner .banner__heading-group .subheader,
+html.ka-page .blocks-page .block.banner .banner__heading-group .subheader * {
+  color: #f0f0e8 !important;
+  text-shadow: 0 1px 8px rgba(13, 13, 13, 0.8);
+}
+html.ka-page .blocks-page .block.banner .banner__button {
+  background: #e6be3e;
+  color: #0d0d0d !important;
+  border: none;
+  border-radius: 8px;
+  font-family: "Syne", sans-serif;
+  font-weight: 700;
+}
+html.ka-page .blocks-page .block.banner .banner__button:hover {
+  background: #d4a92f;
+  color: #0d0d0d !important;
+}
+
+/* --- Text sections on cream --- */
+html.ka-page .blocks-page .block.text,
+html.ka-page .blocks-page .block.text .container.block__text {
+  background: #faf9f4;
+}
+html.ka-page .blocks-page .block__text-wrapper p,
+html.ka-page .blocks-page .block__text-wrapper li {
+  color: #36414D !important;
+}
+html.ka-page .blocks-page .block__text-wrapper strong {
+  color: #0d0d0d !important;
+}
+html.ka-page .blocks-page .block__text-wrapper em {
+  color: #36414D !important;
+}
+html.ka-page .blocks-page .block__text-wrapper a {
+  color: #8a6d00;
+}
+
+/* --- Text with Image Grid: white cards --- */
+html.ka-page .blocks-page .block.text_with_image_grid,
+html.ka-page .blocks-page .block__text-with-image-grid {
+  background: #f5f5f0;
+}
+html.ka-page .blocks-page .block__text-with-image-grid .block__column {
+  background: #ffffff;
+  border: 1px solid #e5e5e0;
+  border-radius: 12px;
+  overflow: hidden;
+  padding-bottom: 20px;
+}
+html.ka-page .blocks-page .block__text-with-image-grid__column__body,
+html.ka-page .blocks-page .block__text-with-image-grid__column__body * {
+  color: #36414D !important;
+}
+
+/* --- Image with Text on white --- */
+html.ka-page .blocks-page .block.image_with_text,
+html.ka-page .blocks-page .block.image_with_text .container.block__image-with-text {
+  background: #ffffff;
+}
+html.ka-page .blocks-page .block__image-with-text__image {
+  border-radius: 12px;
+  overflow: hidden;
+}
+html.ka-page .blocks-page .block__image-with-text__text-wrapper p,
+html.ka-page .blocks-page .block__image-with-text__text-wrapper li {
+  color: #36414D !important;
+}
+html.ka-page .blocks-page .block__image-with-text__text-wrapper strong {
+  color: #0d0d0d !important;
+}
+
+/* --- Curriculum: white cards, black text, yellow section accent --- */
+html.ka-page .blocks-page .block__curriculum__section__title,
+html.ka-page .blocks-page .block__curriculum__section__title * {
+  color: #0d0d0d !important;
+  font-weight: 600;
+}
+html.ka-page .blocks-page .block__curriculum__section__title {
+  border-inline-start: 3px solid #ffd559;
+  padding-inline-start: 14px;
+}
+html.ka-page .blocks-page .block__curriculum__section__list__item {
+  border: 1px solid #e5e5e0;
+  border-radius: 8px;
+  margin: 6px 0;
+  background: #ffffff;
+}
+html.ka-page .blocks-page .block__curriculum__section__list__item__lecture-name,
+html.ka-page .blocks-page .block__curriculum__section__list__item__link {
+  color: #0d0d0d;
+}
+html.ka-page .blocks-page .block__curriculum__section__list__item__lecture-icon,
+html.ka-page .blocks-page .block__curriculum__section__list__item__lecture-icon svg {
+  color: #8a8a8a;
+  fill: #8a8a8a;
+}
+html.ka-page .blocks-page .block__curriculum__section__days-to-drip,
+html.ka-page .blocks-page .block__curriculum__section__days-to-drip * {
+  color: #8a8a8a;
+}
+
+/* --- START / PREVIEW / view-all buttons: yellow --- */
+html.ka-page .blocks-page .block__curriculum__section__list__item__button,
+html.ka-page .blocks-page .block__curriculum__view-all-lectures-btn {
+  background: #e6be3e;
+  color: #0d0d0d !important;
+  border: none;
+  border-radius: 8px;
+  font-family: "Syne", "DM Sans", sans-serif;
+  font-weight: 700;
+}
+html.ka-page .blocks-page .block__curriculum__section__list__item__button:hover,
+html.ka-page .blocks-page .block__curriculum__view-all-lectures-btn:hover {
+  background: #d4a92f;
+  color: #0d0d0d !important;
+}
+
+/* --- Pricing: white card, black price, yellow enroll --- */
+html.ka-page .blocks-page .block__pricing__plan {
+  background: #ffffff;
+  border: 1px solid #e5e5e0;
+  border-radius: 14px;
+  padding: 24px;
+}
+html.ka-page .blocks-page .block__pricing__plan__price,
+html.ka-page .blocks-page .block__pricing__plan__price * {
+  color: #0d0d0d;
+  font-family: "Syne", sans-serif;
+  font-weight: 800;
+}
+html.ka-page .blocks-page .block__pricing__plan__name,
+html.ka-page .blocks-page .block__pricing__plan__text,
+html.ka-page .blocks-page .block__pricing__plan__text * {
+  color: #0d0d0d;
+}
+html.ka-page .blocks-page .block__pricing__plan__subtitle {
+  color: #8a8a8a;
+}
+html.ka-page .blocks-page .block__pricing__plan__description__container,
+html.ka-page .blocks-page .block__pricing__plan__description,
+html.ka-page .blocks-page .block__pricing__plan__description p,
+html.ka-page .blocks-page .block__pricing__plan__description li {
+  color: #36414D;
+}
+html.ka-page .blocks-page .block__pricing__plan__description__show-button,
+html.ka-page .blocks-page .block__pricing__plan__description__show-button * {
+  color: #8a6d00;
+}
+html.ka-page .blocks-page .block__pricing__plan__radio__custom-indicator {
+  border-color: #e6be3e;
+}
+html.ka-page .blocks-page input[type="radio"],
+html.ka-page .blocks-page input[type="checkbox"] {
+  accent-color: #e6be3e;
+}
+html.ka-page .blocks-page .block__pricing__button {
+  background: #e6be3e;
+  color: #0d0d0d !important;
+  border: none;
+  border-radius: 8px;
+  font-family: "Syne", "DM Sans", sans-serif;
+  font-weight: 700;
+}
+html.ka-page .blocks-page .block__pricing__button:hover {
+  background: #d4a92f;
+  color: #0d0d0d !important;
+}
+
+/* --- Featured products: white cards --- */
+html.ka-page .blocks-page .featured-product-card {
+  background: #ffffff;
+  border: 1px solid #e5e5e0;
+  border-radius: 12px;
+  overflow: hidden;
+}
+html.ka-page .blocks-page .featured-product-card__content {
+  background: #ffffff;
+}
+html.ka-page .blocks-page .featured-product-card__content__title,
+html.ka-page .blocks-page .featured-product-card__content__title * {
+  color: #0d0d0d;
+}
+html.ka-page .blocks-page .featured-product-card__content__subtitle,
+html.ka-page .blocks-page .featured-product-card__meta__item {
+  color: #8a8a8a;
+}
+html.ka-page .blocks-page .featured-product-card__price {
+  color: #0d0d0d;
+  font-family: "Syne", sans-serif;
+  font-weight: 800;
+}
+
+/* --- Email leads form + video + generic blocks: light --- */
+html.ka-page .blocks-page .block.email_leads_form,
+html.ka-page .blocks-page .block.video,
+html.ka-page .blocks-page .block.image {
+  background: #faf9f4;
+}
+
+/* --- Page chrome on KA course pages: dark footer --- */
+html.ka-page body .footer {
+  background: #0d0d0d;
+}
+html.ka-page body .footer,
+html.ka-page body .footer a,
+html.ka-page body .footer__copyright {
+  color: #8a8a8a;
+}
+html.ka-page body .footer a:hover {
+  color: #ffd559;
+}
+
+/* --- RTL (Arabic courses) --- */
+html.ka-page .blocks-page [dir="rtl"] .block__curriculum__section__title,
+html.ka-page .blocks-page:lang(ar) .block__curriculum__section__title {
+  border-inline-start: 3px solid #ffd559;
+}

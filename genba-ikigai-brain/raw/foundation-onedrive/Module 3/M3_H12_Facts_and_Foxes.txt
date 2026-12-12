@@ -1,0 +1,332 @@
+# Source: OneDrive Foundation\Module 3\M3_H12_Facts_and_Foxes.pptx
+# Extracted text digest (original stays in OneDrive)
+
+--- SLIDE 1 ---
+HABIT 12
+Focusing on Facts
+and Foxes
+The Fox is the root cause.
+The Rabbits are the symptoms chasing you around the floor.
+Pillar 3 — Leading Through Problem-Solving
+Genba Ikigai Foundations  |  Mark Forkun
+The Fox and the Rabbits
+The Fox is the single critical root cause. The Rabbits are the symptoms. Most leaders spend careers hunting Rabbits.
+Facts from the Genba
+Decisions must be made on what is actually happening on the floor — not on opinions formed in meetings.
+The Five Whys
+Asking why five times is the discipline that separates symptom from cause. The first answer is almost never the Fox.
+A3 Thinking
+The A3 is the structured problem-solving method that forces the Fox to be named before countermeasures are planned.
+1
+[NOTES] [direct, floor-based]
+
+Of all the habits in Pillar 3, Habit 12 is the one that reveals the most about how a leader actually thinks under pressure. [pause]
+
+When a problem appears — a quality defect, a delivery failure, a safety incident — the instinct is to identify the cause and fix it. Fast. That instinct is understandable. And it is almost always wrong. [pause]
+
+Because the cause that is most visible, most urgent, and most loudly demanded is almost never the root cause. It is a Rabbit. And a leader who chases Rabbits is a leader who solves the same problems, repeatedly, for their entire career. [pause]
+
+The Fox is the root cause. The one thing that, if genuinely addressed, prevents the Rabbits from appearing. Finding the Fox requires a discipline that most leaders find genuinely difficult — because it requires slowing down at the moment when every instinct says: move fast. [pause]
+
+This session is about that discipline. The facts. The Foxes. And the structured thinking that connects them.
+
+PRONUNCIATION: Genba = GEN-ba. Genchi Genbutsu = GEN-chee GEN-boots-oo.
+--- SLIDE 2 ---
+THE FOX AND THE RABBITS
+Root Cause vs Symptoms — The Fundamental Distinction
+THE FOX — ROOT CAUSE
+The single underlying condition or failure that, if genuinely addressed, prevents the symptoms from recurring. The Fox is usually not obvious, not urgent-feeling, and not what anyone is initially pointing at.
+THE RABBITS — SYMPTOMS
+The visible, fast-moving, urgent-seeming problems that appear on the surface. Each Rabbit feels like a real problem — and technically is. But fixing a Rabbit without finding the Fox guarantees the same Rabbit returns.
+REAL EXAMPLE — A quality defect rate climbing above target:
+Rabbit 1
+The inspector misses defects — retrain the inspector
+Rabbit 2
+The machine is out of calibration — recalibrate
+Rabbit 3
+The supplier material varies — complain to supplier
+Rabbit 4
+The team is tired — add a break
+THE FOX
+The setup procedure was changed three months ago — without updating the standard. No one noticed because the SOP was not on the board.
+GENBA IKIGAI FOUNDATIONS  |  HABIT 12 — FOCUSING ON FACTS AND FOXES
+Mark Forkun
+2
+[NOTES] [direct, building]
+
+A quality defect rate climbing above target. This is a classic Genba scenario — and a classic Rabbit hunt. [pause]
+
+The inspector misses defects — retrain the inspector. The machine is out of calibration — recalibrate. The supplier material varies — complain to the supplier. The team is tired — add a break. [pause]
+
+Each of these is a real problem. Each fix is reasonable. And none of them prevents the defect rate from climbing again next month. [pause]
+
+Because the Fox is elsewhere. The setup procedure was changed three months ago without updating the standard. The team has been running to a procedure that no longer matches the spec — and because the SOP was not on the board and not in the daily conversation, nobody noticed. [pause]
+
+[direct] Fix the inspector. Fix the machine. Fix the supplier. The Fox will still be there, quietly producing Rabbits, until someone asks why five times. [pause]
+
+That is Habit 12. Not the fastest fix — the right fix.
+--- SLIDE 3 ---
+THE RABBIT HUNT — AND WHY LEADERS FALL INTO IT
+Why Symptom-Chasing Feels Like Problem-Solving
+Chasing Rabbits is not irrational. It is the result of several pressures that feel entirely legitimate in the moment:
+01
+Rabbits are visible and urgent
+A defect on the line, a delivery failure, a complaint — these demand immediate attention. The Fox is invisible until you look for it.
+02
+Fixing a Rabbit feels productive
+Each Rabbit fix produces a result. The inspector is retrained. The machine is recalibrated. Something was done. This creates the illusion of progress.
+03
+The Fox takes time to find
+Five Whys analysis, Genba observation, cross-functional investigation — finding the Fox is slower than fixing the Rabbit. Under pressure, slow feels wrong.
+04
+The organisation rewards Rabbit hunters
+Leaders who fix things fast are praised. Leaders who slow down to find root cause are questioned. The culture often works against Habit 12.
+05
+The Fox is often embarrassing
+Root causes frequently point back to a decision, a standard, or a process that management owns. Finding the Fox sometimes means pointing at yourself.
+GENBA IKIGAI FOUNDATIONS  |  HABIT 12 — FOCUSING ON FACTS AND FOXES
+Mark Forkun
+3
+[NOTES] [amused, then direct]
+
+Why do leaders chase Rabbits? Not because they are careless. Because every instinct, every organisational pressure, and every reward system pushes them toward it. [pause]
+
+[amused] Rabbits are visible and urgent. They are right there, on the floor, making noise. The Fox is invisible — sitting quietly in a setup procedure or a standard that nobody has looked at in six months. [pause]
+
+Fixing a Rabbit feels productive. Something was done. The inspector has been retrained. The machine is recalibrated. There is a report to show for it. Finding the Fox produces no immediate visible result — only the absence of future Rabbits, which nobody will notice or credit. [pause]
+
+And the most uncomfortable reason: the Fox is often embarrassing. Root causes frequently point back to a management decision, a process that leadership owns, or a standard that was never properly set. Finding the Fox sometimes means the investigation leads back to the person conducting it. [pause]
+
+[direct] That is why Habit 12 requires the Hansei habit from Module 1. Honest self-examination. Without it, the Fox stays hidden — because nobody looks in the direction it points.
+--- SLIDE 4 ---
+FACTS FROM THE GENBA
+Genchi Genbutsu — Go and See
+A fact gathered at the Genba is worth ten opinions formed in the meeting room. The Fox is almost never found in the data — it is found at the point where the problem actually occurs.
+The leader's job when a problem appears:
+MEETING-ROOM OPINION
+"It must be the supplier — their quality has been declining"
+"The team is not following the procedure correctly"
+"We need a new machine — this one is too old"
+"The inspector is not paying attention"
+GENBA FACT
+The defect first appeared at 14:23 on Tuesday — after a changeover
+The SOP on the board is version 2.1 — the machine was upgraded to require 2.3
+Every defective unit came from workstation 3 — not all stations
+The team member recorded the anomaly but had no escalation path
+The opinions point to people. The facts point to the standard. The Fox is always in the facts.
+GENBA IKIGAI FOUNDATIONS  |  HABIT 12 — FOCUSING ON FACTS AND FOXES
+Mark Forkun
+4
+[NOTES] [direct, purposeful]
+
+Genchi Genbutsu. Go and see. [pause]
+
+Every opinion in the meeting room about why a problem occurred is, at best, a hypothesis. And hypotheses get tested at the Genba — not confirmed in the meeting room. [pause]
+
+Look at the contrast on this slide. The opinions point to people — the supplier, the team, the inspector. They are plausible. They feel true. And they were all formed without going to the floor. [pause]
+
+The facts point to the standard. The defect appeared after a changeover. The SOP on the board is version 2.1, but the machine upgrade requires 2.3. Every defective unit came from one workstation. The team member recorded the anomaly but had no way to escalate it. [pause]
+
+[direct] These facts were available on the floor, on Tuesday at 14:23, before anyone held a meeting about it. But nobody went to see. [pause]
+
+The Fox is always in the facts. And the facts are always at the Genba.
+--- SLIDE 5 ---
+THE FIVE WHYS — FINDING THE FOX
+Ask Why Until the Fox Appears
+The Five Whys is the most important root-cause discipline in lean. It is also the most commonly stopped too early. The first answer is almost never the Fox:
+W1
+Why is the defect rate climbing?
+→ Because defective units are passing inspection.
+W2
+Why are defective units passing inspection?
+→ Because the inspector cannot always detect the defect.
+W3
+Why can't the inspector detect the defect?
+→ Because the detection method is not sensitive enough.
+W4
+Why is the detection method insufficient?
+→ Because the product spec changed but the test was not updated.
+W5
+Why was the test not updated?
+→ Because there is no change control process for spec updates.
+THIS IS THE FOX.
+GENBA IKIGAI FOUNDATIONS  |  HABIT 12 — FOCUSING ON FACTS AND FOXES
+Mark Forkun
+5
+[NOTES] [direct, methodical]
+
+The Five Whys. The most important root-cause discipline in lean — and the one most commonly stopped too early. [pause]
+
+Why is the defect rate climbing? Because defective units are passing inspection. That is the first answer. And it is a Rabbit. The instinct is to stop here and retrain the inspector. [pause]
+
+Why are defective units passing inspection? Because the inspector cannot always detect the defect. Another Rabbit. More sensitive equipment, perhaps. [pause]
+
+Why can't the inspector detect it? Because the detection method is not sensitive enough. Why? Because the product spec changed but the test was not updated. Why? [pause]
+
+Because there is no change control process for spec updates. [pause]
+
+That is the Fox. Not the inspector, not the equipment, not the test. A missing process — a gap in how changes are managed — that silently produces defects every time a spec is updated. Fix this once, and the Rabbits do not return. [pause]
+
+[direct] Most teams stop at Why 2 or Why 3. The Fox lives at Why 4 or Why 5. The discipline is to keep going when the pressure is to stop.
+--- SLIDE 6 ---
+FACT-BASED DECISION MAKING
+The Leader's Standard for Evidence
+"I have seen it. I have measured it. I have asked why five times. Now I know what needs to change."
+See it — go to the point of occurrence
+Do not accept a description of the problem. Go to where the problem occurred, observe the conditions, and see for yourself. The description is always partial.
+Measure it — quantify before concluding
+Impressions are not evidence. 'The defect rate has been high' is an impression. 'The defect rate has been above 4% since Tuesday's changeover at workstation 3' is a fact. The difference is actionable.
+Sequence it — establish the timeline
+When did it start? What changed just before? The sequence of events usually contains the Fox. 'It started after the changeover' is often the beginning of a Five Whys chain.
+Verify it — test the hypothesis at the Genba
+Once a potential cause is identified, test it — at the source, with the actual conditions, not in a meeting room discussion. A confirmed hypothesis becomes a fact. An untested hypothesis remains an opinion.
+GENBA IKIGAI FOUNDATIONS  |  HABIT 12 — FOCUSING ON FACTS AND FOXES
+Mark Forkun
+6
+[NOTES] [direct, precise]
+
+Fact-based decision making is a discipline — not a value. It is a specific set of behaviours that a leader practises every time a problem appears. [pause]
+
+The first behaviour: see it. Do not accept a description. Go to where the problem occurred and observe the conditions with your own eyes. Every description of a problem is a partial account. The Genba is the complete account. [pause]
+
+The second: measure it. "The defect rate has been high" is an impression. "The defect rate has been above 4% since Tuesday's changeover at workstation 3" is a fact. The first creates a conversation. The second creates a Five Whys chain. [pause]
+
+The third: sequence it. When did it start? What changed immediately before? The Fox almost always hides in a change — something that shifted just before the symptoms appeared. The timeline is the map. [pause]
+
+And the fourth: verify it. Once a potential cause is identified — test it. At the source, under the actual conditions. An untested hypothesis is still an opinion. A tested hypothesis becomes a fact. [pause]
+
+[direct] These four behaviours are what separates a leader who finds the Fox from a leader who chases Rabbits.
+--- SLIDE 7 ---
+HABITS 11 AND 12 — THE VERIFICATION SYSTEM
+Numbers and Facts — Two Halves of the Same Discipline
+WHY HABITS 11 AND 12 SHARE AN AMBER ACCENT
+Both habits are fundamentally about honest verification. Habit 11 verifies the current state through data. Habit 12 verifies the root cause through facts gathered at the Genba. Together they close the loop — and make the coaching in Habit 10 precise rather than approximate.
+How they work as a system:
+H11
+Numbers
+The board shows a quality dip at 14:00 Tuesday. Data is current, team-created, honest.
+→
+H10
+Coach
+The leader asks: 'What do you see?' The coaching conversation is precise because the data is real.
+→
+H12
+Facts
+The team investigates at the Genba. Five Whys leads to a missing change control process.
+→
+H10
+Coach
+The leader asks: 'What would you propose to fix this?' The team member owns the countermeasure.
+→
+H11
+Numbers
+The fix is implemented. The board shows the defect rate returning to target. The loop is closed.
+GENBA IKIGAI FOUNDATIONS  |  HABIT 12 — FOCUSING ON FACTS AND FOXES
+Mark Forkun
+7
+[NOTES] [direct, connecting the pillars]
+
+Habits 11 and 12 share an amber accent — and the reason is not aesthetic. They share a colour because they share a purpose: honest verification. [pause]
+
+Habit 11 verifies the current state. What is actually happening on the floor, right now, in numbers the team created and trust. [pause]
+
+Habit 12 verifies the root cause. What is actually causing what is happening — in facts gathered at the Genba, not opinions formed in the meeting room. [pause]
+
+Together, they give the Problem-Solving Coach in Habit 10 the precision it needs. Without Habit 11, the coaching has no real data to work from. Without Habit 12, the coaching solves the wrong problem. [pause]
+
+Look at the flow on this slide. Numbers reveal the problem. The coach asks the first question. Facts identify the Fox. The coach asks the second question. Numbers confirm the fix. [pause]
+
+[direct] That is the integrated system. That is what all four habits in Pillar 3 look like when they work together.
+--- SLIDE 8 ---
+A3 THINKING — STRUCTURED PROBLEM SOLVING
+The Method That Forces the Fox to be Named
+The A3 report is not a document — it is a thinking discipline. Named after the A3 paper size on which it fits, it forces the problem-solver to:
+Name the problem — precisely
+Not 'quality is poor' — 'defect rate at workstation 3 exceeded 4% for 3 consecutive shifts following Tuesday's changeover.'
+Show the current state — in facts
+What is actually happening, measured and observed. No opinions, no interpretations — only what can be seen and quantified at the Genba.
+Identify the root cause — the Fox
+Five Whys chain completed. The Fox is named explicitly — not assumed, not inferred, but stated and verified.
+Propose a countermeasure — owned by the team
+The fix is proposed by the person closest to the work — coached there by the leader using Habit 10.
+Define how success is measured
+What number on the board will confirm the fix has worked? Habit 11 provides the verification. The loop closes with data.
+GENBA IKIGAI FOUNDATIONS  |  HABIT 12 — FOCUSING ON FACTS AND FOXES
+Mark Forkun
+8
+[NOTES] [direct]
+
+The A3 is not a form to fill in. It is a structured thinking discipline that forces the problem-solver — and the coach — to be honest at every step. [pause]
+
+It begins with naming the problem precisely. Not "quality is poor" — that is an impression. "Defect rate at workstation 3 exceeded 4% for three consecutive shifts following Tuesday's changeover" — that is a problem statement that can be investigated. [pause]
+
+It then requires the current state to be shown in facts. Not interpretations. Not impressions. What was measured, what was observed, what was found at the Genba. [pause]
+
+Then — and only then — the root cause is named. The Fox. Explicitly stated, verified, not assumed. The Five Whys chain is shown on the A3. [pause]
+
+The countermeasure is proposed by the team member — coached there by the leader through Habit 10. And the success measure is defined in advance — a number on the board, owned by the team, that will confirm the fix has worked. [pause]
+
+[direct] The A3 is the document form of Habit 12. It is where all four disciplines of Pillar 3 come together on one sheet of paper.
+--- SLIDE 9 ---
+HABIT 12 AND HANSEI
+Honest Examination Leads to the Fox
+CONNECTION TO HABIT 1 — HANSEI (MODULE 1)
+Hansei — honest self-reflection — is the inner discipline that makes Habit 12 possible. Finding the Fox often means following the evidence to an uncomfortable place. Without the inner honesty that Hansei builds, the investigation stops before it gets there.
+Three things the Fox often reveals — and why they require Hansei to face:
+01
+The Fox is often a management decision
+A standard that was never set clearly. A change that was approved without a control process. A target that created perverse incentives. Root causes frequently point at management — and the leader conducting the investigation must be willing to see that.
+02
+The Fox is often a long-standing condition
+It has been there for months or years — silently producing Rabbits that everyone has been chasing. Acknowledging this requires admitting that the problem was not seen earlier. That admission requires Hansei.
+03
+The Fox is often simpler than expected
+After a Five Whys chain, the root cause is often straightforward — a missing standard, an unupdated procedure, an assumption that was never questioned. Simple Foxes are more embarrassing than complex ones. Hansei makes them speakable.
+GENBA IKIGAI FOUNDATIONS  |  HABIT 12 — FOCUSING ON FACTS AND FOXES
+Mark Forkun
+9
+[NOTES] [warmly, then direct]
+
+This connection is one of the most important in the entire course — and one of the least obvious. [pause]
+
+Hansei, from Module 1, is the habit of honest daily self-reflection. It was introduced as a personal leadership discipline — a way of examining the day's decisions and behaviours without ego protection. [pause]
+
+It turns out that Hansei is also the prerequisite for Habit 12. Because finding the Fox — genuinely following the Five Whys until the root cause appears — often leads the investigation to an uncomfortable place. [pause]
+
+A management decision that created the conditions for the problem. A process that was approved without adequate control. An assumption that has never been questioned — by the leader who is now conducting the investigation. [pause]
+
+[direct] A leader who has not built the Hansei habit will stop the Five Whys before it reaches the Fox. Because the Fox is embarrassing. And without the inner discipline to face embarrassment honestly, the investigation unconsciously redirects to a more comfortable Rabbit. [pause]
+
+[warmly] This is why the course is designed in this sequence. Module 1 before Module 3. The inner work before the floor work. Kaizen yourself first.
+--- SLIDE 10 ---
+YOUR PRACTICE — HABIT 12
+What to Do This Week
+01
+Name one Fox on your floor right now
+Think of a recurring problem — one that keeps coming back despite fixes. Apply the Five Whys. Stop only when you reach something you could change that would prevent the problem from recurring. Write it down. That is the Fox.
+02
+Go to the Genba before forming an opinion
+This week, when a problem is reported to you — do not form an opinion until you have been to the floor. Observe the conditions. Measure what you can. Sequence the events. Then ask why.
+03
+Name the Rabbits you have been chasing
+Look back at the last three times you fixed a recurring problem. For each: what did you fix? Has the problem returned? If yes — you fixed a Rabbit. Write down what the Fox might be.
+04
+Try one Five Whys — out loud, with the team
+Choose a current problem and run a Five Whys with the team member closest to it. Ask each why in sequence. Write the chain. Stop only at a cause that, if fixed, would prevent recurrence. This is a Habit 10 and Habit 12 practice simultaneously.
+Kaizen yourself first. Enjoy the journey.
+GENBA IKIGAI FOUNDATIONS  |  HABIT 12 — FOCUSING ON FACTS AND FOXES
+Mark Forkun
+10
+[NOTES] [direct, warmly at the close]
+
+Four practices — all concrete, all this week. [pause]
+
+The first is the most revealing: name one Fox on your floor right now. Every recurring problem has a Fox. Identify the problem, apply the Five Whys honestly, and stop only when you reach something that, if fixed, would prevent recurrence. That is the Fox. Write it down and decide what you will do about it. [pause]
+
+The second changes a daily habit: go to the Genba before forming an opinion. This week, when a problem is reported, resist the instinct to interpret it before you have seen it. Observe, measure, sequence — then ask why. [pause]
+
+The third requires honesty: look back at the last three recurring fixes. Has each problem returned? If yes — you fixed Rabbits. Name what the Fox might be in each case. [pause]
+
+And the fourth combines Habits 10 and 12: run a Five Whys out loud, with the team member closest to a current problem. Ask each why in sequence. Write the chain. Let them lead the investigation — coached by the leader's questions. [pause]
+
+[warmly] The Fox is always there. The question is whether the leader is willing to look in the right direction. Kaizen yourself first. Enjoy the journey.

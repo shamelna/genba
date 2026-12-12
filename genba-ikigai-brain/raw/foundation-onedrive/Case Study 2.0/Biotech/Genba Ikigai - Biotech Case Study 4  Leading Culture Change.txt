@@ -1,0 +1,165 @@
+# Source: OneDrive Foundation\Case Study 2.0\Biotech\Genba Ikigai - Biotech Case Study 4  Leading Culture Change.docx
+# Extracted text digest (original stays in OneDrive)
+
+GENBA IKIGAI – LEADING TO SERVE
+CASE STUDY: ME, MY GENBA IKIGAI PDCA, AND MY REFLECTIVE INNER VOICE
+Global Biotech Manufacturing Series – Case Study 4
+Leading Culture Change: Climbing the Mountain, Engaging Others, Andon and Yokoten
+Based on Genba Ikigai – Leading to Serve and the Kaizen Academy 16 Habits learning programme
+INTRODUCTION
+Six months have passed since the problem-solving review in Case Study 3.
+NVX-214 has been approved for commercial supply from Site Beta. The first patients have received the medicine. Batch release now takes 29 days. Documentation errors have fallen by 70% since the tribe redesigned the buffer preparation and chromatography records. The Launch Recovery Team has been thanked, at the Genba, by name.
+The crisis is over. And that is the new danger.
+Without the pressure of the launch, old habits are returning. The network now wants to repeat the success at other sites and for the next two launches. The question is no longer "Can we solve this problem?" but "Can we change how the whole network works—and keep it changed?"
+This final case study uses the four habits of Section Four, Leading Culture Change, as a PDCA cycle:
+Habit 13: Climbing the Mountain – PDCA and Kaizen
+Habit 14: Engaging Others
+Habit 15: Supporting Others – Andon
+Habit 16: Sharing Best Practices – Yokoten
+This case study is shorter than the first three. It asks you to bring together what you have learned across the whole series.
+HOW TO USE THIS CASE STUDY
+Take the same role you used in the earlier case studies, or choose a new one:
+Head of Global Biotech Manufacturing
+Site Director, Site Alpha (sending site)
+Site Director, Site Beta (receiving site)
+Franchise Operations Director
+Site Quality Director, Site Beta
+Answer the general questions, then only the one Role lens question for your chosen role in each Part.
+LEADING CULTURE CHANGE: THE CHALLENGES THAT TEST EACH HABIT
+THE SITUATION SIX MONTHS LATER
+The Operations leadership team has set two goals for the coming year:
+Launch two new biologics from the network, using "the NVX-214 way".
+Reduce the cost of goods across the biotech network by 12%.
+At the quarterly network review, the stakeholders report on progress.
+The Head of Global Biotech Manufacturing presents a slide titled "Lessons learned from NVX-214". It lists fifteen lessons. A global team has turned them into a new standard operating procedure, to be issued to all sites next month.
+The Site Beta Director reports that the daily stand-ups continue, but two of the four shift team leaders who reached grade 5 have been promoted to other areas. Stand-ups on the night shift are now often skipped.
+The Site Alpha Director says her site does not need Site Beta's new batch record format: "Our records work. We have run this process for years."
+The Site Quality Director reports that Andon calls at Site Beta have fallen by half in two months. She is not sure whether this is good news.
+The Franchise Operations Director asks how the 12% cost reduction will be reached. Nobody can answer. The Head of Global says: "Each site will receive its target next week."
+A MESSAGE FROM THE GENBA
+After the review, the Site Beta production manager forwards a message from a night-shift operator to the Site Beta Director.
+"Last month I stopped a buffer transfer because the reading looked wrong. The new shift manager asked me in front of everyone why I had delayed the batch. It turned out the reading was right and the balance was faulty, but nobody said thank you. Since then, people on our shift wait until the end of the shift to mention problems. We were proud of what we did for the launch. Now it feels like it was a project, not how we work."
+YOUR ROLE
+My chosen role: _________________________________________________
+What do you see as the greatest risk to the culture the tribe built during the NVX-214 recovery?
+What is your own part in that risk?
+THE GENBA SENSEI
+In the first three case studies, the Genba Sensei asked how you lead yourself, your tribe and your problem-solving. Now it asks the hardest question: is the change real, and will it last when the pressure is gone?
+Habit 13: Climbing the Mountain – Plan: Where are we really, and what is the next step?
+Habit 14: Engaging Others – Do: Do people find meaning and purpose in the work every day?
+Habit 15: Andon – Check: Is it safe to ask for help?
+Habit 16: Yokoten – Act: Is learning shared, or held?
+PART ONE: CLIMBING THE MOUNTAIN – PLAN
+"The Four Stages of Business Development."
+Climbing the mountain means PDCA and Kaizen: plan, challenge the norms, check the improvement and standardise it—then look for the next peak. Organisations move through four stages: Reactive, Stabilising, Proactive and Progressive. Many are in stage one or two. Few reach stage three. Do not assume you have arrived. "Progress cannot be generated when we are satisfied with existing situations." (Taiichi Ohno)
+GENBA SENSEI: The launch succeeded. Is the network now Proactive—or has it stabilised one product at one site, while the rest remains Reactive?
+YOU: 
+GENBA SENSEI: A 12% cost target will be sent to each site next week. Is that climbing the mountain, or pointing at the summit without a path?
+YOU: 
+My answer for my role:
+My Climbing the Mountain commitment—the next step up the mountain I will lead:
+PART TWO: ENGAGING OTHERS – DO
+"Member engagement through responsibility, development and member care."
+Engaging others is broader than Mendoumi. It means agreeing and delegating responsibility, developing members through problem-solving and standard work, and caring for them—so that they find meaning and purpose in their work. Senior leaders have one great power: the power of example and habit. If your diary shows regular, agreed time at the Genba, others will follow. If it does not, they will follow that too.
+GENBA SENSEI: During the launch, every member knew why their work mattered: patients were waiting. What connects them to that purpose now?
+YOU: 
+GENBA SENSEI: Two grade 5 team leaders were promoted, and night-shift stand-ups are skipped. Who is developing the next ones?
+YOU: 
+My answer for my role:
+My Engaging Others commitment:
+PART THREE: SUPPORTING OTHERS – ANDON – CHECK
+"Andon – a significant culture change tool in ensuring quality and delivery."
+The purpose of Andon is to protect the patient and the client by keeping built-in quality within the cycle time. Anyone can call the Andon—operator, engineer, manager or director. Calling the Andon does not always mean stopping; it means "I have an issue; can you come and support me?" The response matters as much as the call. It is a tango: one person asks, the other responds quickly, with thanks, and supports without taking the monkey. When people fully understand Andon, psychological safety follows.
+GENBA SENSEI: Andon calls have fallen by half. Have the problems fallen by half—or has the courage to call?
+YOU: 
+GENBA SENSEI: A new shift manager questioned an operator in front of everyone for stopping a batch. What did the whole shift learn from that moment?
+YOU: 
+My answer for my role:
+My Andon commitment:
+PART FOUR: SHARING BEST PRACTICES – YOKOTEN – ACT
+"Go, See, Understand, ask why, Learn, Share wisdom."
+No organisation can maintain and improve its methods unless it shares knowledge and learning. Hoarding knowledge for power, ego or job security is contrary to the spirit of Lean. Yokoten is not issuing an SOP from headquarters; it is people going to see, understanding why a practice works and adapting it with those who will use it. Hoshin Kanri Catch-ball helps: goals are thrown down, ideas are thrown back, until people agree and commit. Many of the best Yokoten lessons begin with an Andon call.
+GENBA SENSEI: Fifteen lessons became a global SOP in a month. How many of the people who will follow it have seen the work at Site Beta?
+YOU: 
+GENBA SENSEI: Site Alpha says, "Our records work." What would Site Alpha learn if its team spent a day at Site Beta's buffer preparation room?
+YOU: 
+My answer for my role:
+My Yokoten commitment:
+WHERE IS MY AREA ON THE MOUNTAIN?
+Place a tick where your own area stands today, and where you want it to be in twelve months.
+YOUR PERSONAL PDCA ACTION PLAN
+PLAN — CLIMBING THE MOUNTAIN
+The next step up the mountain for my area:
+DO — ENGAGING OTHERS
+How I will give members responsibility, development and care:
+CHECK — ANDON
+How I will make it safe to ask for help, and how I will respond:
+ACT — YOKOTEN
+What I will share, with whom and how:
+FINAL REFLECTION: FOUR KEY LEARNING POINTS
+Write at least four Key Learning Points from this case study, specific to your own leadership of culture change.
+Key Learning Point 1:
+Key Learning Point 2:
+Key Learning Point 3:
+Key Learning Point 4:
+SUMMARY: KEY LEARNING FROM THIS CASE STUDY
+Culture change is tested after success, not during a crisis. When the pressure is gone, habits reveal whether the change was real.
+Climbing the mountain means PDCA and Kaizen, step by step. A target without a path is not a plan.
+Engagement grows from responsibility, development and care, and from the example leaders set in their own diaries.
+A falling number of Andon calls may mean falling courage, not falling problems. The response to the call builds or destroys the culture.
+Yokoten spreads learning through going, seeing and understanding—not through issuing documents. Knowledge shared is respect in practice.
+THE WHOLE SERIES: 16 HABITS IN ONE VALUE STREAM
+Use this summary to review your journey through the four case studies.
+Looking back across all four case studies, which habit has changed my leadership the most, and which do I still need to practise?
+NOTES FOR FACILITATORS AND LINE MANAGERS
+In a follow-up conversation as part of the Integrated Employee Development Plan (IEDP):
+Where is your area on the mountain today, and what evidence supports that?
+When did someone last call the Andon to you, and how did you respond?
+What have you shared with another team or site in the last month?
+Which commitments from all four case studies have become habits? Which one will we review together in four weeks?
+CLOSING THOUGHT
+The NVX-214 story began with a meeting where every stakeholder told a partial story. It ends with a network that has learned to see the facts, build a tribe, solve problems and share what it learns. But the story is never finished. There is always another mountain.
+Climbing the mountain keeps you moving through PDCA and Kaizen. Engaging others gives people meaning and purpose in the work. Andon makes it safe to ask for help, so that quality is protected and people grow. Yokoten turns one team's learning into the organisation's wisdom.
+Leading to Serve is the journey from a toxic environment to a trust-based culture of work—one habit, one day and one member at a time.
+Climb the Mountain → Engage Others → Andon → Yokoten → Climb the Mountain
+Go and enjoy your work; cherish and share with others this short and important journey.
+This concludes the Genba Ikigai – Leading to Serve Global Biotech Manufacturing Series.
+Habit and PDCA stage | What the habit asks of a leader | Challenges in this case that test it
+Habit 13: Climbing the Mountain – Plan | Constantly review the current state and move step by step, through PDCA and Kaizen, towards the next possible state | Complacency after success; believing the network is further up the mountain than it is; a cost target imposed without a plan for how to reach it
+Habit 14: Engaging Others – Do | Create opportunities for meaning and purpose through responsibility, development and member care | Leaders returning to reports and meeting rooms; stand-ups being skipped; members no longer connected to the patient; development plans paused to save cost
+Habit 15: Supporting Others – Andon – Check | Make it safe and normal for anyone, at any level, to ask for support—and respond with help, not blame | Andon calls falling because people fear being seen as weak; a new manager who reacts badly to a stopped batch; leaders who never call the Andon themselves
+Habit 16: Sharing Best Practices – Yokoten – Act | Go, see, understand, ask why, learn and share wisdom across the organisation | Site Alpha reluctant to adopt Site Beta's improved records ("not invented here"); a global SOP issued top-down instead of learned; knowledge held as personal power
+Role | Role lens question from the Genba Sensei
+Head of Global Biotech Manufacturing | How will you replace a top-down target with a PDCA path that each site builds with its teams?
+Site Director, Site Alpha | Your site is experienced. Which stage is it really in, and what would challenge its comfort?
+Site Director, Site Beta | What will stop your site sliding back from Proactive to Stabilising now that the pressure is off?
+Franchise Operations Director | How can the franchise help level demand so that sites can climb, not just react?
+Site Quality Director, Site Beta | How will Quality help standardise the gains so that they hold?
+Role | Role lens question from the Genba Sensei
+Head of Global Biotech Manufacturing | What does your diary show about your time at the Genba since the launch?
+Site Director, Site Alpha | How will you give your own members responsibility and development, not only stability?
+Site Director, Site Beta | How will you protect the stand-ups and development plans when the cost programme begins?
+Franchise Operations Director | How could you keep the tribe connected to the patients it serves?
+Site Quality Director, Site Beta | How will Quality give members responsibility for quality at the source?
+Role | Role lens question from the Genba Sensei
+Head of Global Biotech Manufacturing | When did you last call the Andon yourself, to your own leaders?
+Site Director, Site Alpha | How does your site respond when an experienced person asks for help?
+Site Director, Site Beta | How will you standardise the Andon response and coach the new shift manager?
+Franchise Operations Director | Can manufacturing call the Andon to you on demand or supply risk without fear?
+Site Quality Director, Site Beta | How will Quality be the first to thank people who raise a concern?
+Role | Role lens question from the Genba Sensei
+Head of Global Biotech Manufacturing | How will you use Catch-ball, not only a global SOP, to spread the NVX-214 learning?
+Site Director, Site Alpha | What would it take for your site to learn from the site it once taught?
+Site Director, Site Beta | How will your members, not only managers, share what they learned with other sites?
+Franchise Operations Director | What could the franchise learn and share across launches?
+Site Quality Director, Site Beta | How will Quality help turn local improvements into network standards without losing their meaning?
+Stage | What you see at the Genba | Today | In 12 months
+1. Reactive | Firefighting; low credibility with stakeholders; decisions on opinion; problems hidden |  | 
+2. Stabilising | KPIs improving; basic standards and boards in place; still dependent on a few people |  | 
+3. Proactive | Habits embedded in daily management; problems raised early; members solve most problems |  | 
+4. Progressive | Continuous PDCA and Kaizen everywhere; learning shared across the network; people find meaning and purpose |  | 
+Section and case study | Habits | The central lesson
+1. Leading Self – the Launch Readiness Review | Hansei, Humility, Integrity, Respect | See the real current state and your own part in it before blaming others.
+2. Leading the Tribe – the Launch Recovery Team | Visual Management, Building and Leading the Tribe, Mendoumi, Celebrating | A team becomes a tribe through what leaders make visible, how they develop and care for members, and how sincerely they say thank you.
+3. Leading through Problem-Solving – the yield and release problem | Improving Flow, Problem-Solving Coach, Knowing the Numbers, Facts and Foxes | Coach rather than fix, know the numbers, decide on facts and chase one fox at a time.
+4. Leading Culture Change – after the launch | Climbing the Mountain, Engaging Others, Andon, Yokoten | Make the change last: keep climbing, keep people engaged, make it safe to ask for help and share what you learn.

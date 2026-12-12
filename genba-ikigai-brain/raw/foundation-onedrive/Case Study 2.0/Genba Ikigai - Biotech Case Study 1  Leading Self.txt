@@ -1,0 +1,316 @@
+# Source: OneDrive Foundation\Case Study 2.0\Genba Ikigai - Biotech Case Study 1  Leading Self.docx
+# Extracted text digest (original stays in OneDrive)
+
+GENBA IKIGAI – LEADING TO SERVE
+CASE STUDY: ME, MY GENBA IKIGAI PDCA, AND MY REFLECTIVE INNER VOICE
+Global Biotech Manufacturing Series – Case Study 1
+Leading Self: Hansei, Humility, Integrity and Respect
+Based on Genba Ikigai – Leading to Serve and the Kaizen Academy 16 Habits learning programme
+INTRODUCTION
+A new biologic medicine is due to launch in four months. Patients with a rare disease are waiting for it. Regulators have been informed of the supply plan. Country teams have prepared their launches. The commercial franchise has made commitments to the business.
+To supply the launch, the manufacturing process is being transferred from an experienced drug-substance site to a newly expanded site in the company's global biotech network. On paper, the transfer is on track. In reality, two of the first three process performance qualification (PPQ) batches at the receiving site have had significant deviations. The launch date is now at risk, and the people who must solve the problem are no longer talking to each other constructively.
+The situation is not simple. It involves several sites, a global function, Quality, the commercial franchise and the people on the shop floor who run the process every day. It involves regulatory obligations, patient safety, significant investment, reputations and careers. There is no single person who can solve it alone, and there is no single department that is entirely right.
+You have just completed Section One of the Genba Ikigai – Leading to Serve 16 Habits programme: Leading Self. This case study invites you to use four habits—Hansei, Humility, Integrity and Respect—as a personal PDCA cycle for examining how you lead when the pressure is high, the facts are incomplete and every stakeholder is telling a partial story.
+The focus is not on the technical solution to the batch deviations. Technical experts will investigate those. The focus is on you: how you think, how you behave, and how your leadership makes the right technical solution more or less likely.
+HOW TO USE THIS CASE STUDY
+This case study has been written for several senior roles in a global manufacturing network. You may take the role of any one of the following stakeholders:
+Head of Global Biotech Manufacturing, Global Healthcare Operations
+Site Director, Sending Site (Site Alpha – experienced drug-substance site)
+Site Director, Receiving Site (Site Beta – newly expanded biotech site)
+Franchise Operations Director (commercial franchise responsible for the launch and supply to markets)
+Site Quality Director, Receiving Site
+Choose the role that is closest to your current work, or the role you find most difficult to understand. Both choices are valuable.
+The case study can be used in three ways:
+Individually, as part of the online programme, working through the reflective questions in writing.
+In pairs, with two participants taking different roles and comparing their answers after each Part.
+As a cross-functional group, with each participant taking a different role. This is the most powerful option, because participants experience how the same situation looks from another seat.
+Throughout the case study, general questions apply to every role. Where you see "Role lens", answer only the questions for the role you have chosen—although reading the questions for the other roles will help you understand their pressures.
+LEADING SELF: THE CHALLENGES THAT TEST EACH HABIT
+The table below shows how the four Leading Self habits are tested in this case study. Read it before you begin, and return to it at the end.
+THE BUSINESS SITUATION
+The company is a global healthcare business with a network of biotech manufacturing sites in Europe, North America and Asia. Its Global Healthcare Operations organisation manufactures biologic medicines for fertility, oncology, neurology and rare diseases. Some established products are facing biosimilar competition and price pressure. At the same time, the pipeline includes several new biologics that must be launched quickly and reliably.
+To support future growth, the company invested heavily in expanding Site Beta. The expansion included new single-use bioreactor capacity, a new purification suite and additional fill-finish capability. The investment case promised lower cost of goods, more flexible capacity and less dependence on Site Alpha, which is close to full capacity.
+The new medicine, which we will call NVX-214, is a monoclonal antibody for a rare disease. It was developed and first manufactured at Site Alpha, where a small, highly experienced team has run the process for clinical supply for several years. Much of what the team knows about the process is written in batch records and procedures. Some of it is not. It lives in the experience of a few senior operators, process scientists and shift leaders.
+The launch plan requires commercial supply from Site Beta. Site Alpha can only provide limited launch stock before its capacity is needed for other products.
+The current state
+The technology transfer has followed the global standard. Transfer documents were issued, training was completed, engineering runs were carried out and three PPQ batches were scheduled. The global project dashboard shows most milestones as green, because most planned activities have been completed on time.
+However:
+PPQ batch 1 met specifications, but with a lower-than-expected titre.
+PPQ batch 2 had a bioburden excursion during a hold step and is under investigation.
+PPQ batch 3 showed an out-of-trend result for aggregate levels after purification.
+Two single-use bioreactor bags have leaked in the last six weeks. The supplier has been contacted, but the root cause is not yet known.
+Site Beta has been running extended shifts to keep to the schedule. Absenteeism has increased and two experienced operators have resigned.
+Several procedures were translated into the local language late. Operators have been working from a mixture of translated documents and English-language notes.
+The deviation and CAPA backlog at Site Beta has doubled in three months.
+If the investigations cannot be closed and the process shown to be consistent, the regulatory submission for the new site may be delayed. The launch in several countries would then depend on limited stock from Site Alpha.
+THE STAKEHOLDERS
+Each stakeholder carries real pressure. Each is telling a partial story.
+THE LAUNCH READINESS REVIEW
+The weekly Global Launch Readiness Review is held by video call. The Head of Global Biotech Manufacturing chairs the meeting. Around twenty people are connected, including the two Site Directors, the Franchise Operations Director, the Site Quality Director, global Quality, supply planning, regulatory affairs and the technology transfer project manager.
+The project manager presents the dashboard. Most lines are green. The PPQ line is amber.
+The Franchise Operations Director asks directly: "Can someone tell me, clearly, whether we will have commercial supply from Site Beta for the launch? I have country teams preparing for a date that I am no longer confident about."
+The Site Beta Director responds: "We are working around the clock. But we are still discovering things about this process that were not in the transfer package. Every time we ask Site Alpha a question, we wait days for an answer."
+The Site Alpha Director replies: "The process runs well at our site. We have answered every question that was formally raised. With respect, some of these deviations look like execution problems, not process problems."
+The Site Quality Director adds: "Two of three PPQ batches have open investigations. Until we understand the root causes, I cannot support a statement that the process is under control. I raised this risk a month ago."
+The Head of Global Biotech Manufacturing, conscious that an update is due to the Operations leadership team in two days, says: "I need solutions, not positions. Let's take this offline. I want a recovery plan by Friday that protects the launch date."
+The meeting ends. Actions are recorded, but the recovery plan has no clear owner, no agreed facts and no shared definition of what "protecting the launch date" means if the process is not yet consistent.
+The same tensions were visible last month.
+WHAT THE GENBA KNOWS
+Later that evening, a night-shift team leader at Site Beta sends a message to the site's production manager. It is not shared with the review meeting.
+"We keep being told the project is on track. Nobody from the transfer team has been on the night shift. The bag leaks happen when we connect the new transfer lines—we have seen it three times, but only two were recorded as deviations because we fixed the third before QA arrived. The hold step in batch 2 was longer because we were waiting for the purification suite, which was still being cleaned by a team that was two people short. People are tired. Some of the procedures still say one thing in English and another in our language. We want this product to succeed. We just need someone to listen."
+This message contains more useful information about the current state than the dashboard. None of the senior leaders in the review has seen it.
+YOUR ROLE
+You are one of the stakeholders in this situation. Choose your role now:
+My chosen role: _________________________________________________
+Before continuing, pause and write a short description of what you believe happened.
+What did you see as the main problem in the Launch Readiness Review?
+What did you believe the other stakeholders were failing to understand?
+What were you most concerned about protecting—for example, your site, your function, your reputation, the launch date, compliance or patient safety?
+Now meet your Genba Sensei: your reflective inner voice.
+THE GENBA SENSEI
+The Genba Sensei is not another manager on the call. It is your disciplined reflective voice—the part of you that is willing to pause, go to the facts, challenge your assumptions and ask difficult questions.
+The Genba Sensei has the Lean and Toyota Production System principles, practical PDCA thinking and the 16 Habits close at hand. It does not excuse poor leadership. It does not accept blame without evidence. It does not allow you to confuse your intention with your impact. It is equally demanding of a global head, a site director, a franchise director and a quality director, because seniority does not exempt anyone from reflection.
+It asks questions so that you can lead better.
+In this case, the Genba Sensei will guide you through a personal PDCA loop:
+Hansei – Plan: See the current state honestly.
+Humility – Do: Act in service of the patient, the value stream and the people doing the work.
+Integrity – Check: Compare your intention, words and behaviour with what actually happened.
+Respect – Act: Respond to the learning in a way that builds trust and creates sustainable improvement.
+PART ONE: HANSEI – PLAN
+Hansei is honest self-reflection. It is not self-criticism for its own sake. It is the discipline of seeing current reality clearly before deciding what to do next.
+In PDCA, Hansei belongs to Plan. Before you can contribute to a credible recovery plan, you need to understand what is really happening—not what the dashboard says, not what you hoped, and not what your part of the organisation believes.
+You close the video call and sit quietly for a few minutes. Your Genba Sensei speaks.
+GENBA SENSEI: Before we discuss what the other sites and functions did wrong, tell me: what was your own contribution to the outcome of that meeting?
+YOU: I was trying to explain the pressure we are under. I wanted people to understand that this is not simply our fault.
+GENBA SENSEI: That may be true. But what did your behaviour make possible? What did it make more difficult?
+YOU: 
+GENBA SENSEI: The dashboard is mostly green. Two of three PPQ batches have open investigations. A night-shift team leader has information that nobody on the call has heard. What does this tell you about how you see the current state?
+YOU: 
+GENBA SENSEI: When did you last see this process with your own eyes—not on a screen, not in a report, but at the Genba where the work is done?
+YOU: 
+Role lens: Hansei
+Answer the questions for your chosen role.
+Head of Global Biotech Manufacturing
+GENBA SENSEI: You said, "I need solutions, not positions." What did your people hear? Did they hear an invitation to tell you the truth, or an instruction to bring you good news by Friday?
+YOU: 
+GENBA SENSEI: You have told the Operations leadership team that the transfer is on track. How much of what you reported was verified fact, and how much was the absence of bad news?
+YOU: 
+Site Director, Site Alpha (sending site)
+GENBA SENSEI: You said the deviations "look like execution problems". What evidence do you have? What would you find if you asked your own senior operators what they know about this process that is not written down?
+YOU: 
+GENBA SENSEI: When Site Beta says it waits days for answers, is that true? What does your site's response time look like from their side?
+YOU: 
+Site Director, Site Beta (receiving site)
+GENBA SENSEI: You accepted the schedule. When did you first know it was at risk, and when did you make that risk visible to others?
+YOU: 
+GENBA SENSEI: Your team leader's message never reached the review. What in your site's culture—or your own leadership—makes it difficult for that information to travel upwards?
+YOU: 
+Franchise Operations Director
+GENBA SENSEI: You asked for a clear answer. Was the question really about the facts, or about protecting the commitments you have already made to country teams?
+YOU: 
+GENBA SENSEI: How has the pressure from your franchise on the launch date shaped what manufacturing tells you? Have you made it safe for people to tell you the date is wrong?
+YOU: 
+Site Quality Director, Site Beta
+GENBA SENSEI: You said, "I raised this risk a month ago." How was that risk raised, to whom, and with what evidence? Did it help the group to act, or did it mainly protect your position?
+YOU: 
+GENBA SENSEI: How do the other stakeholders experience Quality in these meetings? As a partner in solving the problem, or as the function that says no?
+YOU: 
+Reflective questions: Hansei
+1. What facts about the transfer and the PPQ batches do I actually know, and what am I assuming? List the evidence I have about process performance, deviations, capability, training, capacity, staffing and timing.
+2. What pattern in my leadership appeared during the meeting? For example: defending my site or function, explaining too quickly, taking the conversation "offline", avoiding ownership, dominating, withdrawing, or treating opinions as facts.
+3. What did I contribute to the breakdown in trust, even if others also contributed?
+4. What important truth about my site, my function, my process or my own leadership have I been reluctant to acknowledge?
+5. If I went to the Genba—on the night shift at Site Beta, or with the senior operators at Site Alpha—what would I expect to see, and what might surprise me?
+Hansei commitment
+Before the next Launch Readiness Review, I will gather the following facts:
+Before the next review, I will go to the Genba in this way (where, when, with whom):
+I will reflect on this leadership pattern before joining the call:
+PART TWO: HUMILITY – DO
+Humility is not making yourself small. It is directing your energy outward. It means serving the patient, the value stream and the people who must perform the work.
+In PDCA, Humility belongs to Do. Once Hansei has revealed the real current state, Humility determines how you act. You do not use the next review to win the argument, defend your site or protect your image. You use it to help the group see the work, remove obstacles and build the capability to solve problems together.
+The Genba Sensei continues.
+GENBA SENSEI: Everyone in the meeting says they care about patients. What would it look like if the next review was organised around the patient rather than around each site's position?
+YOU: We would start with what the patient needs—a safe, reliable supply—and then ask what each of us must do to make that possible.
+GENBA SENSEI: Good. Now ask yourself: are you seeking help for the value stream, or proof that your part of the organisation is right?
+YOU: 
+GENBA SENSEI: The people with the most detailed knowledge of this process are not on the call. Some are senior operators at Site Alpha. Some are night-shift team leaders at Site Beta. What does humility require of you?
+YOU: 
+Role lens: Humility
+Head of Global Biotech Manufacturing
+GENBA SENSEI: You are the most senior person in the meeting. When you speak first, others adjust what they say. How could you use your position to ask, listen and remove obstacles rather than to direct?
+YOU: 
+Site Director, Site Alpha (sending site)
+GENBA SENSEI: Your site is experienced and respected. What would it mean to see the success of Site Beta as part of your own success? What could you offer that is not in the transfer package—people, time, tacit knowledge?
+YOU: 
+Site Director, Site Beta (receiving site)
+GENBA SENSEI: Your site is new and under pressure. Humility may mean asking for help openly, even if it feels like admitting weakness. What help do you need, and from whom?
+YOU: 
+Franchise Operations Director
+GENBA SENSEI: You represent the markets and the patients. Humility may mean accepting that you do not fully understand what it takes to make this medicine. What questions could you ask manufacturing and Quality before asking for a date?
+YOU: 
+Site Quality Director, Site Beta
+GENBA SENSEI: Your role is to protect the patient and the licence. Humility may mean helping others understand the risk in terms they can act on, and offering a path forward, not only a stop. What would that look like?
+YOU: 
+Reflective questions: Humility
+1. In the next review, what questions can I ask before offering my own view or solution? Write at least three questions that would help the group understand the whole value stream from Site Alpha to the patient.
+Question 1: ______________________________________________________
+Question 2: ______________________________________________________
+Question 3: ______________________________________________________
+2. Whose knowledge has been underused in this transfer—for example, senior operators, shift leaders, process scientists, QC analysts, engineers, supply planners or the single-use equipment supplier? How will I make room for that knowledge?
+3. What obstacle can I remove for another site or function without taking over its responsibility?
+4. Where am I over-centralising decisions, information or authority? What can I release so that problems are solved closer to the work?
+5. What would success look like if I measured it by the effectiveness of the whole network, rather than by whether my own site, function or franchise looks successful?
+Humility commitment
+At the start of the next review, I will say or do the following to create a service-oriented discussion:
+PART THREE: INTEGRITY – CHECK
+Integrity is the willingness to compare what you say you value with how you actually behave. It is the Check stage of personal PDCA.
+In a regulated industry, everyone says "quality first", "patient safety first" and "we are one network". Integrity asks whether your behaviour in the last meeting made those things more likely or less likely. It also asks whether you hold yourself to the same standard you expect from others.
+The Genba Sensei asks you to look carefully at the gap between your values and your actions.
+GENBA SENSEI: You say quality comes first. In the last meeting, what did you actually prioritise—quality, the date, your reputation or your site?
+YOU: 
+GENBA SENSEI: You say you want facts. Did you bring facts? Did you ask for them? Did you test the claims made on the call, or did you support the claims that suited your position?
+YOU: 
+GENBA SENSEI: You say you want open communication. When someone challenged your site or function, did you listen to understand, or only long enough to reply?
+YOU: 
+Role lens: Integrity
+Head of Global Biotech Manufacturing
+GENBA SENSEI: In two days you will update the Operations leadership team. Will you report what you know, what you do not yet know and what you need—or will you report a recovery plan that has not yet been built on facts?
+YOU: 
+Site Director, Site Alpha (sending site)
+GENBA SENSEI: You expect Site Beta to follow the documented process exactly. Is your own site's process fully documented? Would it pass the test you are applying to Site Beta?
+YOU: 
+Site Director, Site Beta (receiving site)
+GENBA SENSEI: Only two of three bag leaks were recorded as deviations. What does that tell you about the gap between your site's stated values and its daily practice? How will you address it without punishing the people who told the truth?
+YOU: 
+Franchise Operations Director
+GENBA SENSEI: You ask manufacturing for reliable commitments. Are the commitments you have made to country teams and senior management based on verified facts, or on hope?
+YOU: 
+Site Quality Director, Site Beta
+GENBA SENSEI: You say Quality is a partner. Do your words, tone and timing in meetings match that statement? Where have you been right on the facts but ineffective in helping others act on them?
+YOU: 
+Reflective questions: Integrity
+1. What did I say I wanted from the meeting, and what did my actual behaviour communicate to others?
+2. Did I make commitments in previous reviews that I did not complete? If so, what stopped me, and did I make the difficulty visible early enough?
+3. Where did I present an opinion, assumption or site narrative as if it were a verified fact?
+4. Where have I been tempted to report good news upwards before it was true? What was the pressure, and how will I respond differently?
+5. What will I check after the next review to know whether I truly changed my leadership behaviour rather than merely intending to change it?
+Integrity commitment
+I will measure my own behaviour in the next review using these observable checks:
+______________________________________________________________
+______________________________________________________________
+______________________________________________________________
+PART FOUR: RESPECT – ACT
+Respect is more than politeness. It is a practical commitment to mutual trust, dignity, capability and meaningful participation. It means recognising that the people closest to the work hold knowledge that leaders need, and that people at every level deserve to be heard.
+In PDCA, Respect belongs to Act. Once you have reflected, acted and checked, you must decide what to adjust and how to embed the learning. In a global network, sustainable improvement happens only when people trust the purpose, fairness and consistency of the change. Without trust, people comply when senior leaders are watching and the real problems return to the night shift.
+The Genba Sensei asks the final difficult questions.
+GENBA SENSEI: The other stakeholders may not trust you, your site or your function. What have they experienced that makes that understandable?
+YOU: 
+GENBA SENSEI: What would it take for the night-shift team leader at Site Beta to believe that telling the truth is valued, not punished?
+YOU: 
+GENBA SENSEI: What will you do differently after the next review so that people see a change in your actions, not just a better statement of intent?
+YOU: 
+Role lens: Respect
+Head of Global Biotech Manufacturing
+GENBA SENSEI: How could you show the whole network—sites, franchise and Quality—that you value the truth more than the green dashboard? What one visible action would demonstrate it?
+YOU: 
+Site Director, Site Alpha (sending site)
+GENBA SENSEI: How could you show respect to Site Beta's operators and leaders in a way they would recognise—for example, by sending experienced people to work alongside them rather than to inspect them?
+YOU: 
+Site Director, Site Beta (receiving site)
+GENBA SENSEI: Your people are tired and some are leaving. What does respect for them require now—in workload, shift patterns, recognition and involvement in solving the problems?
+YOU: 
+Franchise Operations Director
+GENBA SENSEI: How could you build trust with manufacturing and Quality, so that they bring you problems early rather than late? What would you need to change in how you react to bad news?
+YOU: 
+Site Quality Director, Site Beta
+GENBA SENSEI: How could you build trust with the operators and the site leadership so that deviations are seen as learning opportunities rather than failures to be hidden?
+YOU: 
+Reflective questions: Respect
+1. What concerns, knowledge or needs of the other stakeholders have I not properly recognised? How will I show that I have heard and understood them?
+2. What meeting conditions would allow people to challenge each other openly without accusation, humiliation or defensive behaviour—especially in a large video call?
+3. What practical agreement could build trust between the sites, the franchise and Quality? Examples may include joint Genba walks, a shared "facts first" dashboard, a single cross-site problem-solving team, clear escalation rules, or experienced operators from Site Alpha working shifts at Site Beta.
+4. If I make a mistake or miss a commitment, how will I acknowledge it in a way that strengthens rather than weakens trust?
+5. How will I ensure that operators, team leaders and technical experts have a meaningful voice before decisions about the process and the launch are finalised?
+Respect commitment
+One action I will take to build mutual trust is:
+RE-DESIGNING THE NEXT LAUNCH READINESS REVIEW
+The purpose of the next review is not to repeat the argument more politely. It is to establish a different way of seeing and managing the work across the network.
+Use the four habits to prepare a more effective meeting.
+1. Plan with Hansei
+Begin with a shared, fact-based view of the current state. Replace "green because the activity was completed" with "green because the capability has been proven". The group should be able to see:
+The status of each PPQ batch and each open investigation, with the facts known and not yet known.
+The top process risks and what evidence exists for each one.
+Observations from the Genba at both sites, including the night shift.
+Staffing, training, shift patterns and fatigue at Site Beta.
+Open questions between Site Beta and Site Alpha, with the date raised and the date answered.
+Available launch stock from Site Alpha and the realistic supply scenarios.
+The decisions required, the decision owner and the deadline.
+2. Do with Humility
+Agree at the start that each person is there to serve the patient and the network, not to defend a site or function. Ask questions before proposing answers. Invite the people with first-hand knowledge—operators, shift leaders, process scientists—to speak directly.
+3. Check with Integrity
+At the end of the meeting, test whether the discussion was based on facts, whether all relevant voices were heard, whether commitments are specific, and whether the group addressed the system rather than assigning blame. Agree what will be reported upwards, and make sure it is true.
+4. Act with Respect
+Agree a small number of actions, named owners, due dates and a follow-up rhythm. Make the actions visible to both sites. Report progress honestly. Acknowledge missed commitments early and treat them as learning rather than ammunition.
+PRACTICAL NEXT-MEETING AGENDA
+Use or adapt the following 90-minute agenda.
+1. Reconfirm the shared purpose: a safe, compliant and reliable supply of NVX-214 for patients, from a process that the network understands and can run consistently.
+2. Review the current-state facts: PPQ status, investigations, risks, staffing and supply scenarios.
+3. Hear directly from the Genba: a ten-minute contribution from a Site Beta shift leader and a Site Alpha senior operator on what they see.
+4. Listen to each stakeholder in turn—Site Alpha, Site Beta, Quality, the franchise and the global function. Each answers two questions: "What do I need from the others?" and "What can I do to help the others?"
+5. Identify the one or two constraints that most limit a reliable launch.
+6. Agree immediate containment actions—for example, protecting launch stock from Site Alpha, adjusting shift patterns at Site Beta, or placing experienced Site Alpha staff at Site Beta.
+7. Agree a short PDCA experiment on the most important problem—for example, a joint cross-site team on the single-use transfer line connection, with daily stand-ups at the Genba for two weeks.
+8. Agree what will be reported to senior leadership: what is known, what is not yet known, the options and the decision needed.
+9. Confirm owners, dates, evidence of completion and the date of the next review.
+10. End with a two-minute leadership check: What did we do today that built trust? What did we do that could damage trust if repeated?
+ROLE-TO-ROLE AGREEMENTS
+Complete the table for your chosen role. If you are working in a group, share your answers with the people who took the other roles and agree one commitment with each.
+YOUR PERSONAL PDCA ACTION PLAN
+PLAN — HANSEI
+What have I learned about my current leadership state?
+What facts will I obtain, and where will I go to see the work, before the next review?
+DO — HUMILITY
+How will I act in service of the patient and the whole network rather than only my site, function or franchise?
+CHECK — INTEGRITY
+How will I assess whether my actions matched my values and commitments—including what I report upwards?
+ACT — RESPECT
+What will I change, standardise or repair to strengthen trust and make improvement sustainable across sites?
+FINAL REFLECTION: FOUR KEY LEARNING POINTS
+Write at least four Key Learning Points from this case study. Make them specific to your own leadership practice and your chosen role—not general statements about what other people should do.
+Key Learning Point 1:
+Key Learning Point 2:
+Key Learning Point 3:
+Key Learning Point 4:
+Optional additional learning point:
+NOTES FOR FACILITATORS AND LINE MANAGERS
+When this case study is used as part of an Integrated Employee Development Plan (IEDP), the participant's line manager or facilitator can use the following prompts in a follow-up conversation:
+Which role did you choose, and why? What did you learn by reading the other roles' questions?
+Which of the four habits did you find most difficult to apply, and where does that show up in your real work?
+What is your "green dashboard"—the report or measure in your own area that may be hiding the real current state?
+When will you next go to the Genba, and what will you look for?
+Which one commitment from your Personal PDCA Action Plan will we review together in four weeks, and what evidence will show that it has happened?
+CLOSING THOUGHT
+The NVX-214 launch will not be secured by one meeting, one site or one function. It is a network value-stream problem that crosses sites, functions, cultures and levels of the organisation. But every improvement begins with the quality of leadership each person brings to the work.
+Hansei helps you see the real current state and your own contribution to it. Humility directs you to serve the patient, the network and the people doing the work, rather than defend your position. Integrity asks whether your words, commitments and reports match what is really true. Respect creates the trust through which corrective action becomes sustainable improvement—on the day shift and the night shift, at the sending site and the receiving site.
+Run this loop again after the next difficult conversation:
+Hansei → Humility → Integrity → Respect → Hansei
+This is not a one-time exercise. It is your Genba Ikigai PDCA reflective inner voice in practice.
+In the next case study in this series, the same stakeholders move from leading self to leading the tribe.
+Habit and PDCA stage | What the habit asks of a leader | Challenges in this case that test it
+Hansei – Plan | See the current state honestly, including your own contribution to it | A "green" dashboard that hides real problems; relying on reports instead of going to the Genba; explaining the problem in a way that protects your site, function or franchise; confusing activity completed with capability proven
+Humility – Do | Act in service of the patient, the value stream and the people doing the work | Seniority and expertise that make it hard to listen; the sending site's belief that the receiving site "lacks capability"; the temptation to take over rather than support; operators' knowledge being ignored
+Integrity – Check | Compare what you say you value with what you actually do | Pressure to report good news upwards; saying "quality first" while pushing for the launch date; commitments made in reviews that were not completed; holding other sites to standards you do not meet yourself
+Respect – Act | Build trust, dignity and capability so that improvement lasts | Site rivalry and blame; Quality being seen as the obstacle; fatigue and overtime on night shifts; people complying in front of senior leaders while the real problems remain hidden
+Role | What they are measured on | The story they tell | What they may not be seeing
+Head of Global Biotech Manufacturing | Network output, launch readiness, cost of goods, compliance, return on the Site Beta investment | "I need the sites to work as one network. I have reported to the Operations leadership team that the transfer is on track." | The dashboard measures activity, not capability. People may be telling them what they want to hear.
+Site Director, Site Alpha (sending) | Supply of current products, protecting capacity, quality record | "We transferred a robust process. Site Beta does not yet have the capability to run it." | Much of the process knowledge was never written down. The transfer package may be complete on paper but not in practice.
+Site Director, Site Beta (receiving) | Site start-up, delivery of the investment case, PPQ on time, cost | "We received an incomplete transfer, late support and an impossible schedule. My people are exhausted." | Their site may have accepted the schedule without escalating the risks early enough.
+Franchise Operations Director | Launch dates, supply to markets, forecast accuracy, patient access | "Patients are waiting. Country teams have committed launch dates. Manufacturing keeps moving the goalposts." | Pressure on the date may be encouraging people to hide problems. A delayed but reliable supply may be better than an early but fragile one.
+Site Quality Director, Site Beta | GMP compliance, deviation and CAPA closure, inspection readiness, patient safety | "We cannot release a process we do not understand. If we rush, we risk patient safety and the licence of the site." | Quality is being seen as the obstacle rather than a partner. Their way of communicating may be increasing defensiveness.
+Stakeholder | What I need from them | What I will offer them
+Head of Global Biotech Manufacturing |  | 
+Site Director, Site Alpha |  | 
+Site Director, Site Beta |  | 
+Franchise Operations Director |  | 
+Site Quality Director, Site Beta |  | 
+Operators and team leaders at both sites |  | 

@@ -3,7 +3,7 @@ type: product
 title: Genba Ikigai Foundations (the course)
 source: GENBA_IKIGAI_MARKETING_RESOURCES.md §1-2; FOUNDATION_SPECIFICATIONS_v2.md
 status: current
-updated: 2026-10-03
+updated: 2026-11-03
 aliases: [Genba Ikigai Foundations, the course, Foundations]
 ---
 
@@ -16,5 +16,7 @@ Leadership development course built on 16 habits in four pillars, from Mark Fork
 - This **is taught by** [[mark-forkun]]
 - This **is delivered on** [[teachable]], [[companion-app]]
 - This **contains** [[introduction-module]], [[module-1-leading-self]], [[module-2-leading-the-tribe]], [[module-3-leading-through-problem-solving]], [[module-4-leading-culture-change]]
-- This **is promoted via** [[write-marketing-post]], [[genba-ikigai-assessment]]
+- This **is promoted via** [[write-marketing-post]], [[genba-ikigai-assessment]], [[programme-brochure-doc]]
 - This **is designed by** [[rule-course-design-principles]]
+- This **is built from** [[foundation-onedrive-library]]
+- This **awards** [[course-completion-certificate]]

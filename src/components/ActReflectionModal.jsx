@@ -80,7 +80,7 @@ export default function ActReflectionModal({ actReflection, moduleId, onSave, on
         style={{
           maxWidth: '680px',
           maxHeight: '92vh',
-          background: '#1C2B3A',
+          background: '#0F172A',
           borderRadius: '20px 20px 0 0',
           boxShadow: '0 -8px 40px rgba(0,0,0,0.7)',
         }}
@@ -88,7 +88,7 @@ export default function ActReflectionModal({ actReflection, moduleId, onSave, on
         {/* Header */}
         <div
           className="flex items-center justify-between px-5 py-4 flex-shrink-0"
-          style={{ borderBottom: '1px solid rgba(46,65,86,0.8)' }}
+          style={{ borderBottom: '1px solid rgba(30,41,59,0.8)' }}
         >
           <div className="flex-1 min-w-0">
             <p className="text-gi-white font-medium text-sm leading-tight">
@@ -111,13 +111,13 @@ export default function ActReflectionModal({ actReflection, moduleId, onSave, on
         <div
           className="mx-5 mt-4 px-4 py-3 rounded-gi flex-shrink-0"
           style={{
-            background: 'rgba(255,213,89,0.06)',
-            border: '1px solid rgba(255,213,89,0.15)',
+            background: 'rgba(245,158,11,0.06)',
+            border: '1px solid rgba(245,158,11,0.15)',
           }}
         >
           <p className="text-gi-gold text-xs">
             Answer all {actReflection.questions.length} questions to continue.{' '}
-            <span style={{ color: allAnswered ? '#4AB3A0' : '#F59E0B' }}>
+            <span style={{ color: allAnswered ? '#10B981' : '#F59E0B' }}>
               {answeredCount}/{actReflection.questions.length} answered
             </span>
           </p>

@@ -20,11 +20,11 @@ export default function SenseiDialogue({
         className="rounded-lg p-4 text-sm leading-relaxed max-w-[85%]"
         style={
           isSensei
-            ? { background: '#16222E', color: '#E8EFF5', borderLeft: '3px solid #FFD559' }
-            : { background: 'rgba(74,100,120,0.25)', color: '#8BA0B2', borderRight: '3px solid rgba(74,100,120,0.6)' }
+            ? { background: '#0F172A', color: '#FFFFFF', borderLeft: '3px solid #F59E0B' }
+            : { background: 'rgba(100,116,139,0.25)', color: '#94A3B8', borderRight: '3px solid rgba(100,116,139,0.6)' }
         }
       >
-        <p className="text-xs font-semibold mb-1" style={{ color: isSensei ? '#FFD559' : '#7A9BB0' }}>
+        <p className="text-xs font-semibold mb-1" style={{ color: isSensei ? '#F59E0B' : '#94A3B8' }}>
           {isSensei ? 'Genba Sensei' : 'You'}
         </p>
         {text}
@@ -63,9 +63,9 @@ export default function SenseiDialogue({
             <div key={i} className="flex flex-col">
               <div
                 className="rounded-lg p-4 text-sm leading-relaxed max-w-[85%] self-start"
-                style={{ background: '#16222E', color: '#E8EFF5', borderLeft: '3px solid #FFD559' }}
+                style={{ background: '#0F172A', color: '#FFFFFF', borderLeft: '3px solid #F59E0B' }}
               >
-                <p className="text-xs font-semibold mb-1" style={{ color: '#FFD559' }}>Genba Sensei</p>
+                <p className="text-xs font-semibold mb-1" style={{ color: '#F59E0B' }}>Genba Sensei</p>
                 {item.sensei}
               </div>
               <div className="mt-2 ml-6">

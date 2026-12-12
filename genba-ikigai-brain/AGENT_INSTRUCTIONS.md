@@ -9,4 +9,5 @@ You are working with Ahmed on the Genba Ikigai Foundations course (author Mark F
 5. Run rules/hard-rules-checklist.md before delivering any slide, embed, script, post or email.
 6. Ask Ahmed which module is current; do not assume (projects/project-module-build-status.md is unverified).
 7. When you learn something new, update the node and its Connects to list.
+8. Full text (text/, when present): nodes summarise, text/ is the content. For exact wording, quotes or detail, open the passage the node cites, the source's *-contents.md, or run python scripts/search_text.py . "query". Quote only from text/, cite [[file#^pNNNN]], and keep quotes short. Never quote from a node or from memory.
 ```

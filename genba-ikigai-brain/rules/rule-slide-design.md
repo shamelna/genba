@@ -1,9 +1,9 @@
 ---
 type: rule
 title: Slide design standards (brand anchors and patterns)
-source: FOUNDATION_SPECIFICATIONS_v2.md Slide Design Standards; PI Slide Design section
+source: design-system/components/BrandFrame + brand-book/README.md (v2, 2026-11-13); FOUNDATION_SPECIFICATIONS_v2.md Slide Design Standards; PI Slide Design section
 status: current
-updated: 2026-10-03
+updated: 2026-11-13
 aliases: [amber bar, corner accent, eyebrow label]
 ---
 
@@ -22,7 +22,10 @@ Image placeholders: a rectangle filled #1E293B with amber 1.5pt border and the l
 
 Use generated images for cycles, metaphors, flows, structures. Build in code: tables, comparisons, habit cards, quote blocks, progress indicators.
 
+The canonical implementation of these anchors is the `BrandFrame` component in `design-system/components/` ([[design-system-v2-package]]); measurements above and BrandFrame agree.
+
 ## Connects to
+- This **is defined by** [[design-system-v2-package]] under [[decision-design-system-v2-gold-standard]]
 - This **governs** [[build-a-slide-deck]]
 - This **is paired with** [[rule-color-system]], [[rule-typography]]
 - This **is checked by** [[hard-rules-checklist]]

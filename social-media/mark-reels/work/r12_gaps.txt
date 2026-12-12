@@ -1,0 +1,7 @@
+gap 0.58-1.08 (0.50s) after ' possible.'
+gap 2.22-2.66 (0.44s) after ' introducing,'
+gap 5.92-6.24 (0.32s) after ' manager,'
+gap 8.44-9.32 (0.88s) after ' coach.'
+gap 15.72-16.26 (0.54s) after ' development,'
+gap 17.62-17.94 (0.32s) after ' time,'
+gap 21.96-24.22 (2.26s) after '-development.'

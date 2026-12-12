@@ -1,0 +1,4 @@
+gap 1.58-2.00 (0.42s) after ' inventory,'
+gap 21.94-22.32 (0.38s) after ' people.'
+gap 28.46-29.60 (1.14s) after ' thoughts,'
+gap 33.66-34.10 (0.44s) after ' wolf,'

@@ -110,12 +110,12 @@ const LeftNavigationPanel = () => {
           aria-valuemax={100}
           aria-label={`${MODULE_LABELS[moduleId]} progress`}
         >
-          <div 
-            className="h-full bg-gradient-to-r transition-all duration-300"
+          <div
+            className="h-full transition-all duration-300"
             style={{
               width: `${percent}%`,
-              background: status.status === 'completed' ? 'linear-gradient(to right, #4AB3A0, #FFD559)' :
-                           status.status === 'in-progress' ? 'linear-gradient(to right, #4AB3A0, #4AB3A0)' :
+              background: status.status === 'completed' ? '#FCD34D' :
+                           status.status === 'in-progress' ? '#F59E0B' :
                            'transparent'
             }}
           />

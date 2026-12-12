@@ -1,0 +1,5052 @@
+{
+ "nodes": [
+  {
+   "id": "sixteen-habits",
+   "type": "file",
+   "file": "nodes/concepts/sixteen-habits.md",
+   "x": -160,
+   "y": -45,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "hard-rules-checklist",
+   "type": "file",
+   "file": "rules/hard-rules-checklist.md",
+   "x": 260,
+   "y": -45,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "companion-app",
+   "type": "file",
+   "file": "nodes/tools/companion-app.md",
+   "x": 136,
+   "y": 251,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "genba-ikigai-foundations-course",
+   "type": "file",
+   "file": "nodes/products/genba-ikigai-foundations-course.md",
+   "x": -160,
+   "y": 375,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "write-marketing-post",
+   "type": "file",
+   "file": "workflows/write-marketing-post.md",
+   "x": -456,
+   "y": 251,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "build-a-slide-deck",
+   "type": "file",
+   "file": "workflows/build-a-slide-deck.md",
+   "x": -580,
+   "y": -45,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "design-system-v2-package",
+   "type": "file",
+   "file": "nodes/sources/design-system-v2-package.md",
+   "x": -456,
+   "y": -341,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "foundation-onedrive-library",
+   "type": "file",
+   "file": "nodes/sources/foundation-onedrive-library.md",
+   "x": -160,
+   "y": -465,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "build-a-teachable-embed",
+   "type": "file",
+   "file": "workflows/build-a-teachable-embed.md",
+   "x": 136,
+   "y": -341,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "pdca",
+   "type": "file",
+   "file": "nodes/concepts/pdca.md",
+   "x": 680,
+   "y": -45,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "rule-color-system",
+   "type": "file",
+   "file": "rules/rule-color-system.md",
+   "x": 616,
+   "y": 276,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "habit-01-hansei",
+   "type": "file",
+   "file": "nodes/concepts/habit-01-hansei.md",
+   "x": 433,
+   "y": 548,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "mark-forkun",
+   "type": "file",
+   "file": "nodes/people/mark-forkun.md",
+   "x": 161,
+   "y": 731,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "standard-module-structure",
+   "type": "file",
+   "file": "nodes/concepts/standard-module-structure.md",
+   "x": -160,
+   "y": 795,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "introduction-module",
+   "type": "file",
+   "file": "nodes/series/introduction-module.md",
+   "x": -481,
+   "y": 731,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "sensei-loop-leadership-challenges",
+   "type": "file",
+   "file": "nodes/concepts/sensei-loop-leadership-challenges.md",
+   "x": -753,
+   "y": 548,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "firebase",
+   "type": "file",
+   "file": "nodes/tools/firebase.md",
+   "x": -936,
+   "y": 276,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "build-a-module",
+   "type": "file",
+   "file": "workflows/build-a-module.md",
+   "x": -1000,
+   "y": -45,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "write-narration-script",
+   "type": "file",
+   "file": "workflows/write-narration-script.md",
+   "x": -936,
+   "y": -366,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "assessment-app",
+   "type": "file",
+   "file": "nodes/tools/assessment-app.md",
+   "x": -753,
+   "y": -638,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "brand-and-image-assets",
+   "type": "file",
+   "file": "nodes/assets/brand-and-image-assets.md",
+   "x": -481,
+   "y": -821,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "teachable",
+   "type": "file",
+   "file": "nodes/tools/teachable.md",
+   "x": -160,
+   "y": -885,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "module-1-leading-self",
+   "type": "file",
+   "file": "nodes/series/module-1-leading-self.md",
+   "x": 161,
+   "y": -821,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "pillar-1-leading-self",
+   "type": "file",
+   "file": "nodes/concepts/pillar-1-leading-self.md",
+   "x": 433,
+   "y": -638,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "pillar-2-leading-the-tribe",
+   "type": "file",
+   "file": "nodes/concepts/pillar-2-leading-the-tribe.md",
+   "x": 616,
+   "y": -366,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "pillar-3-leading-through-problem-solving",
+   "type": "file",
+   "file": "nodes/concepts/pillar-3-leading-through-problem-solving.md",
+   "x": 1100,
+   "y": -45,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "pillar-4-leading-organisational-culture-change",
+   "type": "file",
+   "file": "nodes/concepts/pillar-4-leading-organisational-culture-change.md",
+   "x": 1057,
+   "y": 281,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "pdca-and-the-habits",
+   "type": "file",
+   "file": "nodes/concepts/pdca-and-the-habits.md",
+   "x": 931,
+   "y": 584,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "foundation-slide-decks",
+   "type": "file",
+   "file": "nodes/sources/foundation-slide-decks.md",
+   "x": 730,
+   "y": 845,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "progress-dashboard",
+   "type": "file",
+   "file": "nodes/tools/progress-dashboard.md",
+   "x": 470,
+   "y": 1046,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "genba-ikigai-book",
+   "type": "file",
+   "file": "nodes/sources/genba-ikigai-book.md",
+   "x": 166,
+   "y": 1172,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "case-study-arc-sarah-and-kenji",
+   "type": "file",
+   "file": "nodes/concepts/case-study-arc-sarah-and-kenji.md",
+   "x": -160,
+   "y": 1215,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "raw-book-text",
+   "type": "file",
+   "file": "nodes/assets/raw-book-text.md",
+   "x": -486,
+   "y": 1172,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "module-2-leading-the-tribe",
+   "type": "file",
+   "file": "nodes/series/module-2-leading-the-tribe.md",
+   "x": -789,
+   "y": 1046,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "module-3-leading-through-problem-solving",
+   "type": "file",
+   "file": "nodes/series/module-3-leading-through-problem-solving.md",
+   "x": -1050,
+   "y": 845,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "habit-10-problem-solving-coach",
+   "type": "file",
+   "file": "nodes/concepts/habit-10-problem-solving-coach.md",
+   "x": -1251,
+   "y": 584,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "habit-02-humility",
+   "type": "file",
+   "file": "nodes/concepts/habit-02-humility.md",
+   "x": -1377,
+   "y": 281,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "habit-04-respect",
+   "type": "file",
+   "file": "nodes/concepts/habit-04-respect.md",
+   "x": -1420,
+   "y": -45,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "foundation-specifications-v2",
+   "type": "file",
+   "file": "nodes/sources/foundation-specifications-v2.md",
+   "x": -1377,
+   "y": -371,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "project-structure-and-deployment-doc",
+   "type": "file",
+   "file": "nodes/sources/project-structure-and-deployment-doc.md",
+   "x": -1251,
+   "y": -674,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "module-4-leading-culture-change",
+   "type": "file",
+   "file": "nodes/series/module-4-leading-culture-change.md",
+   "x": -1050,
+   "y": -935,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "genba-ikigai-framework",
+   "type": "file",
+   "file": "nodes/concepts/genba-ikigai-framework.md",
+   "x": -790,
+   "y": -1136,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "handle-testimonials",
+   "type": "file",
+   "file": "workflows/handle-testimonials.md",
+   "x": -486,
+   "y": -1262,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "rule-typography",
+   "type": "file",
+   "file": "rules/rule-typography.md",
+   "x": -160,
+   "y": -1305,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "rule-slide-design",
+   "type": "file",
+   "file": "rules/rule-slide-design.md",
+   "x": 166,
+   "y": -1262,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "rule-testimonial-gatekeeping",
+   "type": "file",
+   "file": "rules/rule-testimonial-gatekeeping.md",
+   "x": 470,
+   "y": -1136,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "rule-no-sarah-kenji-in-presentations",
+   "type": "file",
+   "file": "rules/rule-no-sarah-kenji-in-presentations.md",
+   "x": 730,
+   "y": -935,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "deploy-genba-apps",
+   "type": "file",
+   "file": "workflows/deploy-genba-apps.md",
+   "x": 931,
+   "y": -675,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "mark-voice-guide",
+   "type": "file",
+   "file": "rules/mark-voice-guide.md",
+   "x": 1057,
+   "y": -371,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "rule-third-person-mark-forkun",
+   "type": "file",
+   "file": "rules/rule-third-person-mark-forkun.md",
+   "x": 1520,
+   "y": -45,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "course-landing-pages",
+   "type": "file",
+   "file": "nodes/assets/course-landing-pages.md",
+   "x": 1487,
+   "y": 282,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "habit-14-engaging-others",
+   "type": "file",
+   "file": "nodes/concepts/habit-14-engaging-others.md",
+   "x": 1392,
+   "y": 597,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "genba-ikigai-house",
+   "type": "file",
+   "file": "nodes/concepts/genba-ikigai-house.md",
+   "x": 1236,
+   "y": 888,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "quality-touch-points",
+   "type": "file",
+   "file": "nodes/concepts/quality-touch-points.md",
+   "x": 1027,
+   "y": 1142,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "habit-07-mendoumi",
+   "type": "file",
+   "file": "nodes/concepts/habit-07-mendoumi.md",
+   "x": 773,
+   "y": 1351,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "habit-06-building-the-tribe",
+   "type": "file",
+   "file": "nodes/concepts/habit-06-building-the-tribe.md",
+   "x": 482,
+   "y": 1507,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "student-experience-course-companion-doc",
+   "type": "file",
+   "file": "nodes/sources/student-experience-course-companion-doc.md",
+   "x": 167,
+   "y": 1602,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "habit-05-visual-management",
+   "type": "file",
+   "file": "nodes/concepts/habit-05-visual-management.md",
+   "x": -160,
+   "y": 1635,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "habit-13-climbing-the-mountain",
+   "type": "file",
+   "file": "nodes/concepts/habit-13-climbing-the-mountain.md",
+   "x": -487,
+   "y": 1602,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "habit-15-andon",
+   "type": "file",
+   "file": "nodes/concepts/habit-15-andon.md",
+   "x": -802,
+   "y": 1507,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "habit-03-integrity",
+   "type": "file",
+   "file": "nodes/concepts/habit-03-integrity.md",
+   "x": -1093,
+   "y": 1351,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "notion",
+   "type": "file",
+   "file": "nodes/tools/notion.md",
+   "x": -1347,
+   "y": 1142,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "genba-ikigai-assessment",
+   "type": "file",
+   "file": "nodes/products/genba-ikigai-assessment.md",
+   "x": -1556,
+   "y": 888,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "programme-brochure-doc",
+   "type": "file",
+   "file": "nodes/sources/programme-brochure-doc.md",
+   "x": -1712,
+   "y": 597,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "course-completion-certificate",
+   "type": "file",
+   "file": "nodes/assets/course-completion-certificate.md",
+   "x": -1807,
+   "y": 282,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "dmp-and-mjr",
+   "type": "file",
+   "file": "nodes/concepts/dmp-and-mjr.md",
+   "x": -1840,
+   "y": -45,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "habit-08-celebrating",
+   "type": "file",
+   "file": "nodes/concepts/habit-08-celebrating.md",
+   "x": -1807,
+   "y": -372,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "habit-11-knowing-the-numbers",
+   "type": "file",
+   "file": "nodes/concepts/habit-11-knowing-the-numbers.md",
+   "x": -1712,
+   "y": -687,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "habit-09-improving-flow",
+   "type": "file",
+   "file": "nodes/concepts/habit-09-improving-flow.md",
+   "x": -1556,
+   "y": -978,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "rule-canonical-habit-names",
+   "type": "file",
+   "file": "rules/rule-canonical-habit-names.md",
+   "x": -1347,
+   "y": -1232,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "kit",
+   "type": "file",
+   "file": "nodes/tools/kit.md",
+   "x": -1093,
+   "y": -1441,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "ops-pilot-list",
+   "type": "file",
+   "file": "ops/ops-pilot-list.md",
+   "x": -802,
+   "y": -1597,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "ops-design-system-v2-gaps",
+   "type": "file",
+   "file": "ops/ops-design-system-v2-gaps.md",
+   "x": -487,
+   "y": -1692,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "rule-no-yokoten-publications",
+   "type": "file",
+   "file": "rules/rule-no-yokoten-publications.md",
+   "x": -160,
+   "y": -1725,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "rule-no-ai-or-tool-attribution",
+   "type": "file",
+   "file": "rules/rule-no-ai-or-tool-attribution.md",
+   "x": 167,
+   "y": -1692,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "rule-pdca-reference-books",
+   "type": "file",
+   "file": "rules/rule-pdca-reference-books.md",
+   "x": 482,
+   "y": -1597,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "kaizen-academy",
+   "type": "file",
+   "file": "nodes/orgs/kaizen-academy.md",
+   "x": 773,
+   "y": -1441,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "habit-12-facts-and-foxes",
+   "type": "file",
+   "file": "nodes/concepts/habit-12-facts-and-foxes.md",
+   "x": 1027,
+   "y": -1232,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "habit-16-yokoten",
+   "type": "file",
+   "file": "nodes/concepts/habit-16-yokoten.md",
+   "x": 1236,
+   "y": -978,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "rule-teachable-embed",
+   "type": "file",
+   "file": "rules/rule-teachable-embed.md",
+   "x": 1392,
+   "y": -687,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "rule-book-purchase-link",
+   "type": "file",
+   "file": "rules/rule-book-purchase-link.md",
+   "x": 1487,
+   "y": -372,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "decision-casestudy-modal-over-page",
+   "type": "file",
+   "file": "decisions/decision-casestudy-modal-over-page.md",
+   "x": 1940,
+   "y": -45,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "decision-design-system-v2-gold-standard",
+   "type": "file",
+   "file": "decisions/decision-design-system-v2-gold-standard.md",
+   "x": 1914,
+   "y": 283,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "cairn-brand-symbol",
+   "type": "file",
+   "file": "nodes/concepts/cairn-brand-symbol.md",
+   "x": 1837,
+   "y": 603,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "two-wheel-concept",
+   "type": "file",
+   "file": "nodes/concepts/two-wheel-concept.md",
+   "x": 1711,
+   "y": 908,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "ahmed",
+   "type": "file",
+   "file": "nodes/people/ahmed.md",
+   "x": 1538,
+   "y": 1189,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "intro-workbook-doc",
+   "type": "file",
+   "file": "nodes/sources/intro-workbook-doc.md",
+   "x": 1324,
+   "y": 1439,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "testimonials-reference",
+   "type": "file",
+   "file": "nodes/sources/testimonials-reference.md",
+   "x": 1074,
+   "y": 1653,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "write-image-prompt",
+   "type": "file",
+   "file": "workflows/write-image-prompt.md",
+   "x": 793,
+   "y": 1826,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "ops-industrial-associations-database",
+   "type": "file",
+   "file": "ops/ops-industrial-associations-database.md",
+   "x": 488,
+   "y": 1952,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "book-pull-quotes",
+   "type": "file",
+   "file": "nodes/assets/book-pull-quotes.md",
+   "x": 168,
+   "y": 2029,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "sarah-kenji-scripts-doc",
+   "type": "file",
+   "file": "nodes/sources/sarah-kenji-scripts-doc.md",
+   "x": -160,
+   "y": 2055,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "six-foundations-problem-solving-coach",
+   "type": "file",
+   "file": "nodes/concepts/six-foundations-problem-solving-coach.md",
+   "x": -488,
+   "y": 2029,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "event-webinar-16-habits-2026-08-25",
+   "type": "file",
+   "file": "nodes/events/event-webinar-16-habits-2026-08-25.md",
+   "x": -808,
+   "y": 1952,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "consent-pending-pilot-participants",
+   "type": "file",
+   "file": "nodes/people/consent-pending-pilot-participants.md",
+   "x": -1113,
+   "y": 1826,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "jason-neal",
+   "type": "file",
+   "file": "nodes/people/jason-neal.md",
+   "x": -1394,
+   "y": 1653,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "mark-rogovoi",
+   "type": "file",
+   "file": "nodes/people/mark-rogovoi.md",
+   "x": -1644,
+   "y": 1439,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "sergio-damico",
+   "type": "file",
+   "file": "nodes/people/sergio-damico.md",
+   "x": -1858,
+   "y": 1189,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "foundation-full-curriculum-doc",
+   "type": "file",
+   "file": "nodes/sources/foundation-full-curriculum-doc.md",
+   "x": -2031,
+   "y": 908,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "generic-module-template-v2",
+   "type": "file",
+   "file": "nodes/sources/generic-module-template-v2.md",
+   "x": -2157,
+   "y": 603,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "workspace-archive",
+   "type": "file",
+   "file": "nodes/sources/workspace-archive.md",
+   "x": -2234,
+   "y": 283,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "practice-reflection-guide-doc",
+   "type": "file",
+   "file": "nodes/sources/practice-reflection-guide-doc.md",
+   "x": -2260,
+   "y": -45,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "ops-firestore-data-model",
+   "type": "file",
+   "file": "ops/ops-firestore-data-model.md",
+   "x": -2234,
+   "y": -373,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "process-meeting-transcript",
+   "type": "file",
+   "file": "workflows/process-meeting-transcript.md",
+   "x": -2157,
+   "y": -693,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "rule-notion-task-routing",
+   "type": "file",
+   "file": "rules/rule-notion-task-routing.md",
+   "x": -2031,
+   "y": -998,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "ops-links-and-ids",
+   "type": "file",
+   "file": "ops/ops-links-and-ids.md",
+   "x": -1858,
+   "y": -1279,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "project-app-implementation-status",
+   "type": "file",
+   "file": "projects/project-app-implementation-status.md",
+   "x": -1644,
+   "y": -1529,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "rule-slide-count-and-narration",
+   "type": "file",
+   "file": "rules/rule-slide-count-and-narration.md",
+   "x": -1394,
+   "y": -1743,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "write-in-mark-voice",
+   "type": "file",
+   "file": "workflows/write-in-mark-voice.md",
+   "x": -1113,
+   "y": -1916,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "write-quiz-questions",
+   "type": "file",
+   "file": "workflows/write-quiz-questions.md",
+   "x": -808,
+   "y": -2042,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "the-toyota-way-liker",
+   "type": "file",
+   "file": "nodes/sources/the-toyota-way-liker.md",
+   "x": -488,
+   "y": -2119,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "lean-production-simplified-dennis",
+   "type": "file",
+   "file": "nodes/sources/lean-production-simplified-dennis.md",
+   "x": -160,
+   "y": -2145,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "leadership-challenge-content",
+   "type": "file",
+   "file": "nodes/sources/leadership-challenge-content.md",
+   "x": 168,
+   "y": -2119,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "biotech-series-student-reference-doc",
+   "type": "file",
+   "file": "nodes/sources/biotech-series-student-reference-doc.md",
+   "x": 488,
+   "y": -2042,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "webinar-transcript-doc",
+   "type": "file",
+   "file": "nodes/sources/webinar-transcript-doc.md",
+   "x": 793,
+   "y": -1916,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "rule-approval-gates",
+   "type": "file",
+   "file": "rules/rule-approval-gates.md",
+   "x": 1074,
+   "y": -1743,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "biotech-case-studies-20-doc",
+   "type": "file",
+   "file": "nodes/sources/biotech-case-studies-20-doc.md",
+   "x": 1324,
+   "y": -1529,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "request-a-windsurf-prompt",
+   "type": "file",
+   "file": "workflows/request-a-windsurf-prompt.md",
+   "x": 1538,
+   "y": -1279,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "rule-learning-objectives-taxonomy",
+   "type": "file",
+   "file": "rules/rule-learning-objectives-taxonomy.md",
+   "x": 1711,
+   "y": -998,
+   "width": 320,
+   "height": 90
+  },
+  {
+   "id": "marketing-resources-sheet",
+   "type": "file",
+   "file": "nodes/sources/marketing-resources-sheet.md",
+   "x": 1837,
+   "y": -693,
+   "width": 320,
+   "height": 90
+  }
+ ],
+ "edges": [
+  {
+   "id": "e2",
+   "fromNode": "decision-casestudy-modal-over-page",
+   "toNode": "companion-app",
+   "label": "governs"
+  },
+  {
+   "id": "e3",
+   "fromNode": "decision-casestudy-modal-over-page",
+   "toNode": "case-study-arc-sarah-and-kenji",
+   "label": "governs"
+  },
+  {
+   "id": "e4",
+   "fromNode": "decision-casestudy-modal-over-page",
+   "toNode": "student-experience-course-companion-doc",
+   "label": "is documented in"
+  },
+  {
+   "id": "e5",
+   "fromNode": "decision-casestudy-modal-over-page",
+   "toNode": "sensei-loop-leadership-challenges",
+   "label": "is followed by"
+  },
+  {
+   "id": "e6",
+   "fromNode": "decision-design-system-v2-gold-standard",
+   "toNode": "design-system-v2-package",
+   "label": "establishes"
+  },
+  {
+   "id": "e16",
+   "fromNode": "book-pull-quotes",
+   "toNode": "rule-third-person-mark-forkun",
+   "label": "is attributed under"
+  },
+  {
+   "id": "e17",
+   "fromNode": "book-pull-quotes",
+   "toNode": "write-marketing-post",
+   "label": "supports"
+  },
+  {
+   "id": "e18",
+   "fromNode": "book-pull-quotes",
+   "toNode": "build-a-slide-deck",
+   "label": "supports"
+  },
+  {
+   "id": "e19",
+   "fromNode": "book-pull-quotes",
+   "toNode": "genba-ikigai-book",
+   "label": "quotes"
+  },
+  {
+   "id": "e20",
+   "fromNode": "brand-and-image-assets",
+   "toNode": "firebase",
+   "label": "is hosted on"
+  },
+  {
+   "id": "e21",
+   "fromNode": "brand-and-image-assets",
+   "toNode": "companion-app",
+   "label": "is hosted on"
+  },
+  {
+   "id": "e22",
+   "fromNode": "brand-and-image-assets",
+   "toNode": "design-system-v2-package",
+   "label": "is superseded in part by"
+  },
+  {
+   "id": "e23",
+   "fromNode": "brand-and-image-assets",
+   "toNode": "cairn-brand-symbol",
+   "label": "includes"
+  },
+  {
+   "id": "e24",
+   "fromNode": "brand-and-image-assets",
+   "toNode": "rule-no-sarah-kenji-in-presentations",
+   "label": "is restricted by"
+  },
+  {
+   "id": "e26",
+   "fromNode": "brand-and-image-assets",
+   "toNode": "foundation-onedrive-library",
+   "label": "is indexed in"
+  },
+  {
+   "id": "e27",
+   "fromNode": "course-completion-certificate",
+   "toNode": "genba-ikigai-foundations-course",
+   "label": "is awarded by"
+  },
+  {
+   "id": "e28",
+   "fromNode": "course-completion-certificate",
+   "toNode": "foundation-onedrive-library",
+   "label": "is part of"
+  },
+  {
+   "id": "e29",
+   "fromNode": "course-completion-certificate",
+   "toNode": "kaizen-academy",
+   "label": "is co branded by"
+  },
+  {
+   "id": "e31",
+   "fromNode": "course-completion-certificate",
+   "toNode": "mark-forkun",
+   "label": "is signed by"
+  },
+  {
+   "id": "e32",
+   "fromNode": "course-landing-pages",
+   "toNode": "firebase",
+   "label": "is hosted on"
+  },
+  {
+   "id": "e33",
+   "fromNode": "course-landing-pages",
+   "toNode": "genba-ikigai-foundations-course",
+   "label": "promotes"
+  },
+  {
+   "id": "e35",
+   "fromNode": "course-landing-pages",
+   "toNode": "deploy-genba-apps",
+   "label": "is deployed via"
+  },
+  {
+   "id": "e36",
+   "fromNode": "course-landing-pages",
+   "toNode": "project-structure-and-deployment-doc",
+   "label": "is documented in"
+  },
+  {
+   "id": "e37",
+   "fromNode": "raw-book-text",
+   "toNode": "genba-ikigai-book",
+   "label": "holds"
+  },
+  {
+   "id": "e38",
+   "fromNode": "raw-book-text",
+   "toNode": "the-toyota-way-liker",
+   "label": "holds"
+  },
+  {
+   "id": "e39",
+   "fromNode": "raw-book-text",
+   "toNode": "lean-production-simplified-dennis",
+   "label": "holds"
+  },
+  {
+   "id": "e40",
+   "fromNode": "raw-book-text",
+   "toNode": "foundation-specifications-v2",
+   "label": "holds"
+  },
+  {
+   "id": "e42",
+   "fromNode": "cairn-brand-symbol",
+   "toNode": "brand-and-image-assets",
+   "label": "is catalogued in"
+  },
+  {
+   "id": "e43",
+   "fromNode": "cairn-brand-symbol",
+   "toNode": "design-system-v2-package",
+   "label": "is vectorised in"
+  },
+  {
+   "id": "e44",
+   "fromNode": "case-study-arc-sarah-and-kenji",
+   "toNode": "companion-app",
+   "label": "is hosted in"
+  },
+  {
+   "id": "e45",
+   "fromNode": "case-study-arc-sarah-and-kenji",
+   "toNode": "teachable",
+   "label": "is hosted in"
+  },
+  {
+   "id": "e46",
+   "fromNode": "case-study-arc-sarah-and-kenji",
+   "toNode": "sarah-kenji-scripts-doc",
+   "label": "is scripted in"
+  },
+  {
+   "id": "e47",
+   "fromNode": "case-study-arc-sarah-and-kenji",
+   "toNode": "rule-no-sarah-kenji-in-presentations",
+   "label": "is restricted by"
+  },
+  {
+   "id": "e48",
+   "fromNode": "case-study-arc-sarah-and-kenji",
+   "toNode": "introduction-module",
+   "label": "is taught in"
+  },
+  {
+   "id": "e49",
+   "fromNode": "case-study-arc-sarah-and-kenji",
+   "toNode": "module-1-leading-self",
+   "label": "is taught in"
+  },
+  {
+   "id": "e50",
+   "fromNode": "case-study-arc-sarah-and-kenji",
+   "toNode": "module-2-leading-the-tribe",
+   "label": "is taught in"
+  },
+  {
+   "id": "e51",
+   "fromNode": "case-study-arc-sarah-and-kenji",
+   "toNode": "module-3-leading-through-problem-solving",
+   "label": "is taught in"
+  },
+  {
+   "id": "e52",
+   "fromNode": "case-study-arc-sarah-and-kenji",
+   "toNode": "module-4-leading-culture-change",
+   "label": "is taught in"
+  },
+  {
+   "id": "e53",
+   "fromNode": "dmp-and-mjr",
+   "toNode": "two-wheel-concept",
+   "label": "drives"
+  },
+  {
+   "id": "e54",
+   "fromNode": "dmp-and-mjr",
+   "toNode": "habit-10-problem-solving-coach",
+   "label": "is used by"
+  },
+  {
+   "id": "e55",
+   "fromNode": "dmp-and-mjr",
+   "toNode": "habit-14-engaging-others",
+   "label": "is used by"
+  },
+  {
+   "id": "e56",
+   "fromNode": "dmp-and-mjr",
+   "toNode": "habit-05-visual-management",
+   "label": "is used by"
+  },
+  {
+   "id": "e59",
+   "fromNode": "genba-ikigai-framework",
+   "toNode": "sixteen-habits",
+   "label": "is expressed through"
+  },
+  {
+   "id": "e60",
+   "fromNode": "genba-ikigai-framework",
+   "toNode": "genba-ikigai-house",
+   "label": "is expressed through"
+  },
+  {
+   "id": "e61",
+   "fromNode": "genba-ikigai-framework",
+   "toNode": "mark-forkun",
+   "label": "is written by"
+  },
+  {
+   "id": "e62",
+   "fromNode": "genba-ikigai-framework",
+   "toNode": "genba-ikigai-foundations-course",
+   "label": "is source for"
+  },
+  {
+   "id": "e64",
+   "fromNode": "genba-ikigai-framework",
+   "toNode": "quality-touch-points",
+   "label": "depends on"
+  },
+  {
+   "id": "e65",
+   "fromNode": "genba-ikigai-framework",
+   "toNode": "genba-ikigai-book",
+   "label": "is documented in"
+  },
+  {
+   "id": "e66",
+   "fromNode": "genba-ikigai-house",
+   "toNode": "pillar-1-leading-self",
+   "label": "arranges"
+  },
+  {
+   "id": "e67",
+   "fromNode": "genba-ikigai-house",
+   "toNode": "pillar-2-leading-the-tribe",
+   "label": "arranges"
+  },
+  {
+   "id": "e68",
+   "fromNode": "genba-ikigai-house",
+   "toNode": "pillar-3-leading-through-problem-solving",
+   "label": "arranges"
+  },
+  {
+   "id": "e69",
+   "fromNode": "genba-ikigai-house",
+   "toNode": "pillar-4-leading-organisational-culture-change",
+   "label": "arranges"
+  },
+  {
+   "id": "e70",
+   "fromNode": "genba-ikigai-house",
+   "toNode": "rule-color-system",
+   "label": "follows"
+  },
+  {
+   "id": "e71",
+   "fromNode": "habit-01-hansei",
+   "toNode": "pillar-1-leading-self",
+   "label": "belongs to"
+  },
+  {
+   "id": "e72",
+   "fromNode": "habit-01-hansei",
+   "toNode": "sixteen-habits",
+   "label": "is listed in"
+  },
+  {
+   "id": "e73",
+   "fromNode": "habit-01-hansei",
+   "toNode": "habit-02-humility",
+   "label": "feeds"
+  },
+  {
+   "id": "e74",
+   "fromNode": "habit-01-hansei",
+   "toNode": "habit-15-andon",
+   "label": "feeds"
+  },
+  {
+   "id": "e75",
+   "fromNode": "habit-01-hansei",
+   "toNode": "habit-14-engaging-others",
+   "label": "feeds"
+  },
+  {
+   "id": "e76",
+   "fromNode": "habit-01-hansei",
+   "toNode": "pdca-and-the-habits",
+   "label": "completes the loop of"
+  },
+  {
+   "id": "e77",
+   "fromNode": "habit-01-hansei",
+   "toNode": "quality-touch-points",
+   "label": "uses"
+  },
+  {
+   "id": "e78",
+   "fromNode": "habit-02-humility",
+   "toNode": "pillar-1-leading-self",
+   "label": "belongs to"
+  },
+  {
+   "id": "e79",
+   "fromNode": "habit-02-humility",
+   "toNode": "sixteen-habits",
+   "label": "is listed in"
+  },
+  {
+   "id": "e81",
+   "fromNode": "habit-02-humility",
+   "toNode": "habit-01-hansei",
+   "label": "depends on"
+  },
+  {
+   "id": "e82",
+   "fromNode": "habit-02-humility",
+   "toNode": "habit-08-celebrating",
+   "label": "feeds"
+  },
+  {
+   "id": "e83",
+   "fromNode": "habit-03-integrity",
+   "toNode": "pillar-1-leading-self",
+   "label": "belongs to"
+  },
+  {
+   "id": "e84",
+   "fromNode": "habit-03-integrity",
+   "toNode": "sixteen-habits",
+   "label": "is listed in"
+  },
+  {
+   "id": "e85",
+   "fromNode": "habit-03-integrity",
+   "toNode": "quality-touch-points",
+   "label": "uses"
+  },
+  {
+   "id": "e86",
+   "fromNode": "habit-03-integrity",
+   "toNode": "habit-01-hansei",
+   "label": "depends on"
+  },
+  {
+   "id": "e87",
+   "fromNode": "habit-03-integrity",
+   "toNode": "habit-04-respect",
+   "label": "feeds"
+  },
+  {
+   "id": "e88",
+   "fromNode": "habit-04-respect",
+   "toNode": "pillar-1-leading-self",
+   "label": "belongs to"
+  },
+  {
+   "id": "e89",
+   "fromNode": "habit-04-respect",
+   "toNode": "sixteen-habits",
+   "label": "is listed in"
+  },
+  {
+   "id": "e90",
+   "fromNode": "habit-04-respect",
+   "toNode": "habit-01-hansei",
+   "label": "depends on"
+  },
+  {
+   "id": "e91",
+   "fromNode": "habit-04-respect",
+   "toNode": "habit-02-humility",
+   "label": "depends on"
+  },
+  {
+   "id": "e92",
+   "fromNode": "habit-04-respect",
+   "toNode": "habit-03-integrity",
+   "label": "depends on"
+  },
+  {
+   "id": "e93",
+   "fromNode": "habit-04-respect",
+   "toNode": "quality-touch-points",
+   "label": "uses"
+  },
+  {
+   "id": "e94",
+   "fromNode": "habit-04-respect",
+   "toNode": "six-foundations-problem-solving-coach",
+   "label": "relates to"
+  },
+  {
+   "id": "e95",
+   "fromNode": "habit-05-visual-management",
+   "toNode": "pillar-2-leading-the-tribe",
+   "label": "belongs to"
+  },
+  {
+   "id": "e96",
+   "fromNode": "habit-05-visual-management",
+   "toNode": "sixteen-habits",
+   "label": "is listed in"
+  },
+  {
+   "id": "e97",
+   "fromNode": "habit-05-visual-management",
+   "toNode": "dmp-and-mjr",
+   "label": "depends on"
+  },
+  {
+   "id": "e98",
+   "fromNode": "habit-05-visual-management",
+   "toNode": "habit-11-knowing-the-numbers",
+   "label": "feeds"
+  },
+  {
+   "id": "e99",
+   "fromNode": "habit-05-visual-management",
+   "toNode": "habit-07-mendoumi",
+   "label": "feeds"
+  },
+  {
+   "id": "e100",
+   "fromNode": "habit-06-building-the-tribe",
+   "toNode": "pillar-2-leading-the-tribe",
+   "label": "belongs to"
+  },
+  {
+   "id": "e101",
+   "fromNode": "habit-06-building-the-tribe",
+   "toNode": "sixteen-habits",
+   "label": "is listed in"
+  },
+  {
+   "id": "e103",
+   "fromNode": "habit-06-building-the-tribe",
+   "toNode": "two-wheel-concept",
+   "label": "explains"
+  },
+  {
+   "id": "e104",
+   "fromNode": "habit-06-building-the-tribe",
+   "toNode": "habit-07-mendoumi",
+   "label": "feeds"
+  },
+  {
+   "id": "e105",
+   "fromNode": "habit-06-building-the-tribe",
+   "toNode": "habit-14-engaging-others",
+   "label": "feeds"
+  },
+  {
+   "id": "e106",
+   "fromNode": "habit-07-mendoumi",
+   "toNode": "pillar-2-leading-the-tribe",
+   "label": "belongs to"
+  },
+  {
+   "id": "e107",
+   "fromNode": "habit-07-mendoumi",
+   "toNode": "sixteen-habits",
+   "label": "is listed in"
+  },
+  {
+   "id": "e108",
+   "fromNode": "habit-07-mendoumi",
+   "toNode": "habit-01-hansei",
+   "label": "depends on"
+  },
+  {
+   "id": "e109",
+   "fromNode": "habit-07-mendoumi",
+   "toNode": "habit-02-humility",
+   "label": "depends on"
+  },
+  {
+   "id": "e110",
+   "fromNode": "habit-07-mendoumi",
+   "toNode": "habit-14-engaging-others",
+   "label": "feeds"
+  },
+  {
+   "id": "e111",
+   "fromNode": "habit-07-mendoumi",
+   "toNode": "dmp-and-mjr",
+   "label": "uses"
+  },
+  {
+   "id": "e112",
+   "fromNode": "habit-08-celebrating",
+   "toNode": "pillar-2-leading-the-tribe",
+   "label": "belongs to"
+  },
+  {
+   "id": "e113",
+   "fromNode": "habit-08-celebrating",
+   "toNode": "sixteen-habits",
+   "label": "is listed in"
+  },
+  {
+   "id": "e114",
+   "fromNode": "habit-08-celebrating",
+   "toNode": "habit-02-humility",
+   "label": "depends on"
+  },
+  {
+   "id": "e115",
+   "fromNode": "habit-08-celebrating",
+   "toNode": "habit-01-hansei",
+   "label": "depends on"
+  },
+  {
+   "id": "e116",
+   "fromNode": "habit-08-celebrating",
+   "toNode": "quality-touch-points",
+   "label": "uses"
+  },
+  {
+   "id": "e117",
+   "fromNode": "habit-09-improving-flow",
+   "toNode": "pillar-3-leading-through-problem-solving",
+   "label": "belongs to"
+  },
+  {
+   "id": "e118",
+   "fromNode": "habit-09-improving-flow",
+   "toNode": "sixteen-habits",
+   "label": "is listed in"
+  },
+  {
+   "id": "e119",
+   "fromNode": "habit-09-improving-flow",
+   "toNode": "habit-01-hansei",
+   "label": "depends on"
+  },
+  {
+   "id": "e120",
+   "fromNode": "habit-09-improving-flow",
+   "toNode": "habit-02-humility",
+   "label": "depends on"
+  },
+  {
+   "id": "e122",
+   "fromNode": "habit-09-improving-flow",
+   "toNode": "habit-10-problem-solving-coach",
+   "label": "feeds"
+  },
+  {
+   "id": "e123",
+   "fromNode": "habit-10-problem-solving-coach",
+   "toNode": "pillar-3-leading-through-problem-solving",
+   "label": "belongs to"
+  },
+  {
+   "id": "e124",
+   "fromNode": "habit-10-problem-solving-coach",
+   "toNode": "sixteen-habits",
+   "label": "is listed in"
+  },
+  {
+   "id": "e125",
+   "fromNode": "habit-10-problem-solving-coach",
+   "toNode": "two-wheel-concept",
+   "label": "explains"
+  },
+  {
+   "id": "e126",
+   "fromNode": "habit-10-problem-solving-coach",
+   "toNode": "six-foundations-problem-solving-coach",
+   "label": "explains"
+  },
+  {
+   "id": "e127",
+   "fromNode": "habit-10-problem-solving-coach",
+   "toNode": "dmp-and-mjr",
+   "label": "uses"
+  },
+  {
+   "id": "e128",
+   "fromNode": "habit-10-problem-solving-coach",
+   "toNode": "habit-15-andon",
+   "label": "depends on"
+  },
+  {
+   "id": "e129",
+   "fromNode": "habit-11-knowing-the-numbers",
+   "toNode": "pillar-3-leading-through-problem-solving",
+   "label": "belongs to"
+  },
+  {
+   "id": "e130",
+   "fromNode": "habit-11-knowing-the-numbers",
+   "toNode": "sixteen-habits",
+   "label": "is listed in"
+  },
+  {
+   "id": "e131",
+   "fromNode": "habit-11-knowing-the-numbers",
+   "toNode": "habit-05-visual-management",
+   "label": "depends on"
+  },
+  {
+   "id": "e132",
+   "fromNode": "habit-11-knowing-the-numbers",
+   "toNode": "habit-12-facts-and-foxes",
+   "label": "feeds"
+  },
+  {
+   "id": "e133",
+   "fromNode": "habit-12-facts-and-foxes",
+   "toNode": "pillar-3-leading-through-problem-solving",
+   "label": "belongs to"
+  },
+  {
+   "id": "e134",
+   "fromNode": "habit-12-facts-and-foxes",
+   "toNode": "sixteen-habits",
+   "label": "is listed in"
+  },
+  {
+   "id": "e135",
+   "fromNode": "habit-12-facts-and-foxes",
+   "toNode": "habit-11-knowing-the-numbers",
+   "label": "depends on"
+  },
+  {
+   "id": "e136",
+   "fromNode": "habit-12-facts-and-foxes",
+   "toNode": "habit-10-problem-solving-coach",
+   "label": "feeds"
+  },
+  {
+   "id": "e137",
+   "fromNode": "habit-13-climbing-the-mountain",
+   "toNode": "pillar-4-leading-organisational-culture-change",
+   "label": "belongs to"
+  },
+  {
+   "id": "e138",
+   "fromNode": "habit-13-climbing-the-mountain",
+   "toNode": "sixteen-habits",
+   "label": "is listed in"
+  },
+  {
+   "id": "e140",
+   "fromNode": "habit-13-climbing-the-mountain",
+   "toNode": "pdca",
+   "label": "explains"
+  },
+  {
+   "id": "e141",
+   "fromNode": "habit-13-climbing-the-mountain",
+   "toNode": "habit-01-hansei",
+   "label": "depends on"
+  },
+  {
+   "id": "e142",
+   "fromNode": "habit-14-engaging-others",
+   "toNode": "pillar-4-leading-organisational-culture-change",
+   "label": "belongs to"
+  },
+  {
+   "id": "e143",
+   "fromNode": "habit-14-engaging-others",
+   "toNode": "sixteen-habits",
+   "label": "is listed in"
+  },
+  {
+   "id": "e144",
+   "fromNode": "habit-14-engaging-others",
+   "toNode": "habit-07-mendoumi",
+   "label": "depends on"
+  },
+  {
+   "id": "e145",
+   "fromNode": "habit-14-engaging-others",
+   "toNode": "habit-06-building-the-tribe",
+   "label": "depends on"
+  },
+  {
+   "id": "e146",
+   "fromNode": "habit-14-engaging-others",
+   "toNode": "dmp-and-mjr",
+   "label": "uses"
+  },
+  {
+   "id": "e147",
+   "fromNode": "habit-15-andon",
+   "toNode": "pillar-4-leading-organisational-culture-change",
+   "label": "belongs to"
+  },
+  {
+   "id": "e148",
+   "fromNode": "habit-15-andon",
+   "toNode": "sixteen-habits",
+   "label": "is listed in"
+  },
+  {
+   "id": "e149",
+   "fromNode": "habit-15-andon",
+   "toNode": "habit-01-hansei",
+   "label": "depends on"
+  },
+  {
+   "id": "e150",
+   "fromNode": "habit-15-andon",
+   "toNode": "habit-04-respect",
+   "label": "depends on"
+  },
+  {
+   "id": "e151",
+   "fromNode": "habit-15-andon",
+   "toNode": "habit-10-problem-solving-coach",
+   "label": "feeds"
+  },
+  {
+   "id": "e152",
+   "fromNode": "habit-16-yokoten",
+   "toNode": "pillar-4-leading-organisational-culture-change",
+   "label": "belongs to"
+  },
+  {
+   "id": "e153",
+   "fromNode": "habit-16-yokoten",
+   "toNode": "sixteen-habits",
+   "label": "is listed in"
+  },
+  {
+   "id": "e154",
+   "fromNode": "habit-16-yokoten",
+   "toNode": "habit-04-respect",
+   "label": "depends on"
+  },
+  {
+   "id": "e155",
+   "fromNode": "habit-16-yokoten",
+   "toNode": "pdca-and-the-habits",
+   "label": "completes"
+  },
+  {
+   "id": "e162",
+   "fromNode": "pdca-and-the-habits",
+   "toNode": "pdca",
+   "label": "applies"
+  },
+  {
+   "id": "e163",
+   "fromNode": "pdca-and-the-habits",
+   "toNode": "habit-01-hansei",
+   "label": "links"
+  },
+  {
+   "id": "e164",
+   "fromNode": "pdca-and-the-habits",
+   "toNode": "habit-05-visual-management",
+   "label": "links"
+  },
+  {
+   "id": "e165",
+   "fromNode": "pdca-and-the-habits",
+   "toNode": "habit-11-knowing-the-numbers",
+   "label": "links"
+  },
+  {
+   "id": "e166",
+   "fromNode": "pdca-and-the-habits",
+   "toNode": "habit-12-facts-and-foxes",
+   "label": "links"
+  },
+  {
+   "id": "e167",
+   "fromNode": "pdca-and-the-habits",
+   "toNode": "habit-13-climbing-the-mountain",
+   "label": "links"
+  },
+  {
+   "id": "e168",
+   "fromNode": "pdca-and-the-habits",
+   "toNode": "habit-15-andon",
+   "label": "links"
+  },
+  {
+   "id": "e169",
+   "fromNode": "pdca-and-the-habits",
+   "toNode": "habit-16-yokoten",
+   "label": "links"
+  },
+  {
+   "id": "e170",
+   "fromNode": "pdca-and-the-habits",
+   "toNode": "rule-pdca-reference-books",
+   "label": "is governed by"
+  },
+  {
+   "id": "e171",
+   "fromNode": "pdca",
+   "toNode": "pdca-and-the-habits",
+   "label": "is applied to habits in"
+  },
+  {
+   "id": "e172",
+   "fromNode": "pdca",
+   "toNode": "introduction-module",
+   "label": "is taught in"
+  },
+  {
+   "id": "e173",
+   "fromNode": "pdca",
+   "toNode": "module-1-leading-self",
+   "label": "is taught in"
+  },
+  {
+   "id": "e174",
+   "fromNode": "pdca",
+   "toNode": "module-2-leading-the-tribe",
+   "label": "is taught in"
+  },
+  {
+   "id": "e175",
+   "fromNode": "pdca",
+   "toNode": "module-3-leading-through-problem-solving",
+   "label": "is taught in"
+  },
+  {
+   "id": "e176",
+   "fromNode": "pdca",
+   "toNode": "module-4-leading-culture-change",
+   "label": "is taught in"
+  },
+  {
+   "id": "e177",
+   "fromNode": "pdca",
+   "toNode": "habit-13-climbing-the-mountain",
+   "label": "is deepened by"
+  },
+  {
+   "id": "e178",
+   "fromNode": "pdca",
+   "toNode": "habit-01-hansei",
+   "label": "is deepened by"
+  },
+  {
+   "id": "e179",
+   "fromNode": "pdca",
+   "toNode": "rule-pdca-reference-books",
+   "label": "is governed by"
+  },
+  {
+   "id": "e180",
+   "fromNode": "pillar-1-leading-self",
+   "toNode": "habit-01-hansei",
+   "label": "contains"
+  },
+  {
+   "id": "e181",
+   "fromNode": "pillar-1-leading-self",
+   "toNode": "habit-02-humility",
+   "label": "contains"
+  },
+  {
+   "id": "e182",
+   "fromNode": "pillar-1-leading-self",
+   "toNode": "habit-03-integrity",
+   "label": "contains"
+  },
+  {
+   "id": "e183",
+   "fromNode": "pillar-1-leading-self",
+   "toNode": "habit-04-respect",
+   "label": "contains"
+  },
+  {
+   "id": "e184",
+   "fromNode": "pillar-1-leading-self",
+   "toNode": "module-1-leading-self",
+   "label": "is taught in"
+  },
+  {
+   "id": "e185",
+   "fromNode": "pillar-1-leading-self",
+   "toNode": "genba-ikigai-house",
+   "label": "is part of"
+  },
+  {
+   "id": "e186",
+   "fromNode": "pillar-1-leading-self",
+   "toNode": "sixteen-habits",
+   "label": "is part of"
+  },
+  {
+   "id": "e187",
+   "fromNode": "pillar-2-leading-the-tribe",
+   "toNode": "habit-05-visual-management",
+   "label": "contains"
+  },
+  {
+   "id": "e188",
+   "fromNode": "pillar-2-leading-the-tribe",
+   "toNode": "habit-06-building-the-tribe",
+   "label": "contains"
+  },
+  {
+   "id": "e189",
+   "fromNode": "pillar-2-leading-the-tribe",
+   "toNode": "habit-07-mendoumi",
+   "label": "contains"
+  },
+  {
+   "id": "e190",
+   "fromNode": "pillar-2-leading-the-tribe",
+   "toNode": "habit-08-celebrating",
+   "label": "contains"
+  },
+  {
+   "id": "e191",
+   "fromNode": "pillar-2-leading-the-tribe",
+   "toNode": "module-2-leading-the-tribe",
+   "label": "is taught in"
+  },
+  {
+   "id": "e192",
+   "fromNode": "pillar-2-leading-the-tribe",
+   "toNode": "genba-ikigai-house",
+   "label": "is part of"
+  },
+  {
+   "id": "e193",
+   "fromNode": "pillar-2-leading-the-tribe",
+   "toNode": "sixteen-habits",
+   "label": "is part of"
+  },
+  {
+   "id": "e194",
+   "fromNode": "pillar-3-leading-through-problem-solving",
+   "toNode": "habit-09-improving-flow",
+   "label": "contains"
+  },
+  {
+   "id": "e195",
+   "fromNode": "pillar-3-leading-through-problem-solving",
+   "toNode": "habit-10-problem-solving-coach",
+   "label": "contains"
+  },
+  {
+   "id": "e196",
+   "fromNode": "pillar-3-leading-through-problem-solving",
+   "toNode": "habit-11-knowing-the-numbers",
+   "label": "contains"
+  },
+  {
+   "id": "e197",
+   "fromNode": "pillar-3-leading-through-problem-solving",
+   "toNode": "habit-12-facts-and-foxes",
+   "label": "contains"
+  },
+  {
+   "id": "e198",
+   "fromNode": "pillar-3-leading-through-problem-solving",
+   "toNode": "module-3-leading-through-problem-solving",
+   "label": "is taught in"
+  },
+  {
+   "id": "e199",
+   "fromNode": "pillar-3-leading-through-problem-solving",
+   "toNode": "genba-ikigai-house",
+   "label": "is part of"
+  },
+  {
+   "id": "e200",
+   "fromNode": "pillar-3-leading-through-problem-solving",
+   "toNode": "sixteen-habits",
+   "label": "is part of"
+  },
+  {
+   "id": "e201",
+   "fromNode": "pillar-4-leading-organisational-culture-change",
+   "toNode": "habit-13-climbing-the-mountain",
+   "label": "contains"
+  },
+  {
+   "id": "e202",
+   "fromNode": "pillar-4-leading-organisational-culture-change",
+   "toNode": "habit-14-engaging-others",
+   "label": "contains"
+  },
+  {
+   "id": "e203",
+   "fromNode": "pillar-4-leading-organisational-culture-change",
+   "toNode": "habit-15-andon",
+   "label": "contains"
+  },
+  {
+   "id": "e204",
+   "fromNode": "pillar-4-leading-organisational-culture-change",
+   "toNode": "habit-16-yokoten",
+   "label": "contains"
+  },
+  {
+   "id": "e205",
+   "fromNode": "pillar-4-leading-organisational-culture-change",
+   "toNode": "module-4-leading-culture-change",
+   "label": "is taught in"
+  },
+  {
+   "id": "e206",
+   "fromNode": "pillar-4-leading-organisational-culture-change",
+   "toNode": "genba-ikigai-house",
+   "label": "is part of"
+  },
+  {
+   "id": "e207",
+   "fromNode": "pillar-4-leading-organisational-culture-change",
+   "toNode": "sixteen-habits",
+   "label": "is part of"
+  },
+  {
+   "id": "e208",
+   "fromNode": "quality-touch-points",
+   "toNode": "habit-03-integrity",
+   "label": "is used by"
+  },
+  {
+   "id": "e209",
+   "fromNode": "quality-touch-points",
+   "toNode": "habit-04-respect",
+   "label": "is used by"
+  },
+  {
+   "id": "e210",
+   "fromNode": "quality-touch-points",
+   "toNode": "habit-08-celebrating",
+   "label": "is used by"
+  },
+  {
+   "id": "e211",
+   "fromNode": "quality-touch-points",
+   "toNode": "habit-01-hansei",
+   "label": "is used by"
+  },
+  {
+   "id": "e212",
+   "fromNode": "quality-touch-points",
+   "toNode": "genba-ikigai-framework",
+   "label": "is part of"
+  },
+  {
+   "id": "e213",
+   "fromNode": "sensei-loop-leadership-challenges",
+   "toNode": "companion-app",
+   "label": "is hosted in"
+  },
+  {
+   "id": "e215",
+   "fromNode": "sensei-loop-leadership-challenges",
+   "toNode": "pdca",
+   "label": "is based on"
+  },
+  {
+   "id": "e216",
+   "fromNode": "sensei-loop-leadership-challenges",
+   "toNode": "habit-01-hansei",
+   "label": "is based on"
+  },
+  {
+   "id": "e217",
+   "fromNode": "sensei-loop-leadership-challenges",
+   "toNode": "habit-02-humility",
+   "label": "is based on"
+  },
+  {
+   "id": "e218",
+   "fromNode": "sensei-loop-leadership-challenges",
+   "toNode": "habit-03-integrity",
+   "label": "is based on"
+  },
+  {
+   "id": "e219",
+   "fromNode": "sensei-loop-leadership-challenges",
+   "toNode": "habit-04-respect",
+   "label": "is based on"
+  },
+  {
+   "id": "e220",
+   "fromNode": "sensei-loop-leadership-challenges",
+   "toNode": "mark-forkun",
+   "label": "is written by"
+  },
+  {
+   "id": "e221",
+   "fromNode": "sensei-loop-leadership-challenges",
+   "toNode": "leadership-challenge-content",
+   "label": "is documented in"
+  },
+  {
+   "id": "e222",
+   "fromNode": "sensei-loop-leadership-challenges",
+   "toNode": "biotech-series-student-reference-doc",
+   "label": "is documented in"
+  },
+  {
+   "id": "e223",
+   "fromNode": "sensei-loop-leadership-challenges",
+   "toNode": "decision-casestudy-modal-over-page",
+   "label": "follows"
+  },
+  {
+   "id": "e224",
+   "fromNode": "six-foundations-problem-solving-coach",
+   "toNode": "habit-10-problem-solving-coach",
+   "label": "is part of"
+  },
+  {
+   "id": "e226",
+   "fromNode": "six-foundations-problem-solving-coach",
+   "toNode": "quality-touch-points",
+   "label": "uses"
+  },
+  {
+   "id": "e227",
+   "fromNode": "sixteen-habits",
+   "toNode": "pillar-1-leading-self",
+   "label": "groups"
+  },
+  {
+   "id": "e228",
+   "fromNode": "sixteen-habits",
+   "toNode": "pillar-2-leading-the-tribe",
+   "label": "groups"
+  },
+  {
+   "id": "e229",
+   "fromNode": "sixteen-habits",
+   "toNode": "pillar-3-leading-through-problem-solving",
+   "label": "groups"
+  },
+  {
+   "id": "e230",
+   "fromNode": "sixteen-habits",
+   "toNode": "pillar-4-leading-organisational-culture-change",
+   "label": "groups"
+  },
+  {
+   "id": "e231",
+   "fromNode": "sixteen-habits",
+   "toNode": "habit-01-hansei",
+   "label": "contains"
+  },
+  {
+   "id": "e232",
+   "fromNode": "sixteen-habits",
+   "toNode": "habit-02-humility",
+   "label": "contains"
+  },
+  {
+   "id": "e233",
+   "fromNode": "sixteen-habits",
+   "toNode": "habit-03-integrity",
+   "label": "contains"
+  },
+  {
+   "id": "e234",
+   "fromNode": "sixteen-habits",
+   "toNode": "habit-04-respect",
+   "label": "contains"
+  },
+  {
+   "id": "e235",
+   "fromNode": "sixteen-habits",
+   "toNode": "habit-05-visual-management",
+   "label": "contains"
+  },
+  {
+   "id": "e236",
+   "fromNode": "sixteen-habits",
+   "toNode": "habit-06-building-the-tribe",
+   "label": "contains"
+  },
+  {
+   "id": "e237",
+   "fromNode": "sixteen-habits",
+   "toNode": "habit-07-mendoumi",
+   "label": "contains"
+  },
+  {
+   "id": "e238",
+   "fromNode": "sixteen-habits",
+   "toNode": "habit-08-celebrating",
+   "label": "contains"
+  },
+  {
+   "id": "e239",
+   "fromNode": "sixteen-habits",
+   "toNode": "habit-09-improving-flow",
+   "label": "contains"
+  },
+  {
+   "id": "e240",
+   "fromNode": "sixteen-habits",
+   "toNode": "habit-10-problem-solving-coach",
+   "label": "contains"
+  },
+  {
+   "id": "e241",
+   "fromNode": "sixteen-habits",
+   "toNode": "habit-11-knowing-the-numbers",
+   "label": "contains"
+  },
+  {
+   "id": "e242",
+   "fromNode": "sixteen-habits",
+   "toNode": "habit-12-facts-and-foxes",
+   "label": "contains"
+  },
+  {
+   "id": "e243",
+   "fromNode": "sixteen-habits",
+   "toNode": "habit-13-climbing-the-mountain",
+   "label": "contains"
+  },
+  {
+   "id": "e244",
+   "fromNode": "sixteen-habits",
+   "toNode": "habit-14-engaging-others",
+   "label": "contains"
+  },
+  {
+   "id": "e245",
+   "fromNode": "sixteen-habits",
+   "toNode": "habit-15-andon",
+   "label": "contains"
+  },
+  {
+   "id": "e246",
+   "fromNode": "sixteen-habits",
+   "toNode": "habit-16-yokoten",
+   "label": "contains"
+  },
+  {
+   "id": "e247",
+   "fromNode": "sixteen-habits",
+   "toNode": "rule-canonical-habit-names",
+   "label": "is governed by"
+  },
+  {
+   "id": "e248",
+   "fromNode": "sixteen-habits",
+   "toNode": "genba-ikigai-house",
+   "label": "is expressed through"
+  },
+  {
+   "id": "e249",
+   "fromNode": "standard-module-structure",
+   "toNode": "build-a-module",
+   "label": "is followed by"
+  },
+  {
+   "id": "e250",
+   "fromNode": "standard-module-structure",
+   "toNode": "module-1-leading-self",
+   "label": "organises"
+  },
+  {
+   "id": "e251",
+   "fromNode": "standard-module-structure",
+   "toNode": "module-2-leading-the-tribe",
+   "label": "organises"
+  },
+  {
+   "id": "e252",
+   "fromNode": "standard-module-structure",
+   "toNode": "module-3-leading-through-problem-solving",
+   "label": "organises"
+  },
+  {
+   "id": "e253",
+   "fromNode": "standard-module-structure",
+   "toNode": "module-4-leading-culture-change",
+   "label": "organises"
+  },
+  {
+   "id": "e254",
+   "fromNode": "standard-module-structure",
+   "toNode": "teachable",
+   "label": "is hosted on"
+  },
+  {
+   "id": "e257",
+   "fromNode": "two-wheel-concept",
+   "toNode": "habit-10-problem-solving-coach",
+   "label": "is explained in"
+  },
+  {
+   "id": "e258",
+   "fromNode": "two-wheel-concept",
+   "toNode": "habit-06-building-the-tribe",
+   "label": "is explained in"
+  },
+  {
+   "id": "e259",
+   "fromNode": "two-wheel-concept",
+   "toNode": "dmp-and-mjr",
+   "label": "is driven by"
+  },
+  {
+   "id": "e260",
+   "fromNode": "event-webinar-16-habits-2026-08-25",
+   "toNode": "genba-ikigai-foundations-course",
+   "label": "promoted"
+  },
+  {
+   "id": "e261",
+   "fromNode": "event-webinar-16-habits-2026-08-25",
+   "toNode": "kit",
+   "label": "is fed into"
+  },
+  {
+   "id": "e262",
+   "fromNode": "event-webinar-16-habits-2026-08-25",
+   "toNode": "notion",
+   "label": "is fed into"
+  },
+  {
+   "id": "e263",
+   "fromNode": "event-webinar-16-habits-2026-08-25",
+   "toNode": "webinar-transcript-doc",
+   "label": "is recorded in"
+  },
+  {
+   "id": "e264",
+   "fromNode": "kaizen-academy",
+   "toNode": "mark-forkun",
+   "label": "partners with"
+  },
+  {
+   "id": "e265",
+   "fromNode": "kaizen-academy",
+   "toNode": "write-marketing-post",
+   "label": "publishes"
+  },
+  {
+   "id": "e266",
+   "fromNode": "kaizen-academy",
+   "toNode": "standard-module-structure",
+   "label": "supplies"
+  },
+  {
+   "id": "e267",
+   "fromNode": "kaizen-academy",
+   "toNode": "ahmed",
+   "label": "is run by"
+  },
+  {
+   "id": "e270",
+   "fromNode": "ahmed",
+   "toNode": "kaizen-academy",
+   "label": "runs"
+  },
+  {
+   "id": "e271",
+   "fromNode": "ahmed",
+   "toNode": "genba-ikigai-foundations-course",
+   "label": "produces"
+  },
+  {
+   "id": "e272",
+   "fromNode": "ahmed",
+   "toNode": "mark-forkun",
+   "label": "works with"
+  },
+  {
+   "id": "e273",
+   "fromNode": "ahmed",
+   "toNode": "rule-approval-gates",
+   "label": "approves at"
+  },
+  {
+   "id": "e274",
+   "fromNode": "consent-pending-pilot-participants",
+   "toNode": "rule-testimonial-gatekeeping",
+   "label": "are governed by"
+  },
+  {
+   "id": "e275",
+   "fromNode": "consent-pending-pilot-participants",
+   "toNode": "handle-testimonials",
+   "label": "feed"
+  },
+  {
+   "id": "e276",
+   "fromNode": "consent-pending-pilot-participants",
+   "toNode": "ops-pilot-list",
+   "label": "are listed in"
+  },
+  {
+   "id": "e277",
+   "fromNode": "jason-neal",
+   "toNode": "rule-testimonial-gatekeeping",
+   "label": "is approved by"
+  },
+  {
+   "id": "e278",
+   "fromNode": "jason-neal",
+   "toNode": "handle-testimonials",
+   "label": "is used in"
+  },
+  {
+   "id": "e279",
+   "fromNode": "mark-forkun",
+   "toNode": "genba-ikigai-book",
+   "label": "wrote"
+  },
+  {
+   "id": "e280",
+   "fromNode": "mark-forkun",
+   "toNode": "genba-ikigai-framework",
+   "label": "wrote"
+  },
+  {
+   "id": "e282",
+   "fromNode": "mark-forkun",
+   "toNode": "kaizen-academy",
+   "label": "partners with"
+  },
+  {
+   "id": "e283",
+   "fromNode": "mark-forkun",
+   "toNode": "mark-voice-guide",
+   "label": "is voiced by"
+  },
+  {
+   "id": "e284",
+   "fromNode": "mark-forkun",
+   "toNode": "introduction-module",
+   "label": "records"
+  },
+  {
+   "id": "e285",
+   "fromNode": "mark-forkun",
+   "toNode": "ahmed",
+   "label": "works with"
+  },
+  {
+   "id": "e286",
+   "fromNode": "mark-rogovoi",
+   "toNode": "rule-testimonial-gatekeeping",
+   "label": "is approved by"
+  },
+  {
+   "id": "e287",
+   "fromNode": "mark-rogovoi",
+   "toNode": "handle-testimonials",
+   "label": "is used in"
+  },
+  {
+   "id": "e288",
+   "fromNode": "sergio-damico",
+   "toNode": "rule-testimonial-gatekeeping",
+   "label": "is approved by"
+  },
+  {
+   "id": "e289",
+   "fromNode": "sergio-damico",
+   "toNode": "handle-testimonials",
+   "label": "is used in"
+  },
+  {
+   "id": "e290",
+   "fromNode": "genba-ikigai-assessment",
+   "toNode": "genba-ikigai-foundations-course",
+   "label": "feeds"
+  },
+  {
+   "id": "e291",
+   "fromNode": "genba-ikigai-assessment",
+   "toNode": "companion-app",
+   "label": "runs on"
+  },
+  {
+   "id": "e292",
+   "fromNode": "genba-ikigai-assessment",
+   "toNode": "assessment-app",
+   "label": "is implemented by"
+  },
+  {
+   "id": "e293",
+   "fromNode": "genba-ikigai-assessment",
+   "toNode": "kit",
+   "label": "feeds"
+  },
+  {
+   "id": "e294",
+   "fromNode": "genba-ikigai-assessment",
+   "toNode": "notion",
+   "label": "feeds"
+  },
+  {
+   "id": "e295",
+   "fromNode": "genba-ikigai-foundations-course",
+   "toNode": "genba-ikigai-book",
+   "label": "is based on"
+  },
+  {
+   "id": "e296",
+   "fromNode": "genba-ikigai-foundations-course",
+   "toNode": "mark-forkun",
+   "label": "is taught by"
+  },
+  {
+   "id": "e297",
+   "fromNode": "genba-ikigai-foundations-course",
+   "toNode": "teachable",
+   "label": "is delivered on"
+  },
+  {
+   "id": "e298",
+   "fromNode": "genba-ikigai-foundations-course",
+   "toNode": "companion-app",
+   "label": "is delivered on"
+  },
+  {
+   "id": "e299",
+   "fromNode": "genba-ikigai-foundations-course",
+   "toNode": "introduction-module",
+   "label": "contains"
+  },
+  {
+   "id": "e300",
+   "fromNode": "genba-ikigai-foundations-course",
+   "toNode": "module-1-leading-self",
+   "label": "contains"
+  },
+  {
+   "id": "e301",
+   "fromNode": "genba-ikigai-foundations-course",
+   "toNode": "module-2-leading-the-tribe",
+   "label": "contains"
+  },
+  {
+   "id": "e302",
+   "fromNode": "genba-ikigai-foundations-course",
+   "toNode": "module-3-leading-through-problem-solving",
+   "label": "contains"
+  },
+  {
+   "id": "e303",
+   "fromNode": "genba-ikigai-foundations-course",
+   "toNode": "module-4-leading-culture-change",
+   "label": "contains"
+  },
+  {
+   "id": "e304",
+   "fromNode": "genba-ikigai-foundations-course",
+   "toNode": "write-marketing-post",
+   "label": "is promoted via"
+  },
+  {
+   "id": "e305",
+   "fromNode": "genba-ikigai-foundations-course",
+   "toNode": "genba-ikigai-assessment",
+   "label": "is promoted via"
+  },
+  {
+   "id": "e306",
+   "fromNode": "genba-ikigai-foundations-course",
+   "toNode": "programme-brochure-doc",
+   "label": "is promoted via"
+  },
+  {
+   "id": "e308",
+   "fromNode": "genba-ikigai-foundations-course",
+   "toNode": "foundation-onedrive-library",
+   "label": "is built from"
+  },
+  {
+   "id": "e309",
+   "fromNode": "genba-ikigai-foundations-course",
+   "toNode": "course-completion-certificate",
+   "label": "awards"
+  },
+  {
+   "id": "e312",
+   "fromNode": "introduction-module",
+   "toNode": "module-1-leading-self",
+   "label": "is the precedent for"
+  },
+  {
+   "id": "e313",
+   "fromNode": "introduction-module",
+   "toNode": "pdca",
+   "label": "teaches"
+  },
+  {
+   "id": "e314",
+   "fromNode": "introduction-module",
+   "toNode": "genba-ikigai-framework",
+   "label": "teaches"
+  },
+  {
+   "id": "e315",
+   "fromNode": "introduction-module",
+   "toNode": "standard-module-structure",
+   "label": "follows"
+  },
+  {
+   "id": "e316",
+   "fromNode": "introduction-module",
+   "toNode": "case-study-arc-sarah-and-kenji",
+   "label": "tells"
+  },
+  {
+   "id": "e317",
+   "fromNode": "introduction-module",
+   "toNode": "foundation-full-curriculum-doc",
+   "label": "is documented in"
+  },
+  {
+   "id": "e318",
+   "fromNode": "introduction-module",
+   "toNode": "intro-workbook-doc",
+   "label": "is documented in"
+  },
+  {
+   "id": "e319",
+   "fromNode": "introduction-module",
+   "toNode": "foundation-slide-decks",
+   "label": "is documented in"
+  },
+  {
+   "id": "e320",
+   "fromNode": "introduction-module",
+   "toNode": "sarah-kenji-scripts-doc",
+   "label": "uses"
+  },
+  {
+   "id": "e321",
+   "fromNode": "module-1-leading-self",
+   "toNode": "pillar-1-leading-self",
+   "label": "teaches"
+  },
+  {
+   "id": "e322",
+   "fromNode": "module-1-leading-self",
+   "toNode": "introduction-module",
+   "label": "builds on"
+  },
+  {
+   "id": "e323",
+   "fromNode": "module-1-leading-self",
+   "toNode": "standard-module-structure",
+   "label": "follows"
+  },
+  {
+   "id": "e324",
+   "fromNode": "module-1-leading-self",
+   "toNode": "pdca",
+   "label": "applies"
+  },
+  {
+   "id": "e325",
+   "fromNode": "module-1-leading-self",
+   "toNode": "foundation-slide-decks",
+   "label": "is documented in"
+  },
+  {
+   "id": "e326",
+   "fromNode": "module-2-leading-the-tribe",
+   "toNode": "pillar-2-leading-the-tribe",
+   "label": "teaches"
+  },
+  {
+   "id": "e327",
+   "fromNode": "module-2-leading-the-tribe",
+   "toNode": "module-1-leading-self",
+   "label": "builds on"
+  },
+  {
+   "id": "e328",
+   "fromNode": "module-2-leading-the-tribe",
+   "toNode": "standard-module-structure",
+   "label": "follows"
+  },
+  {
+   "id": "e329",
+   "fromNode": "module-2-leading-the-tribe",
+   "toNode": "pdca",
+   "label": "applies"
+  },
+  {
+   "id": "e330",
+   "fromNode": "module-2-leading-the-tribe",
+   "toNode": "foundation-slide-decks",
+   "label": "is documented in"
+  },
+  {
+   "id": "e331",
+   "fromNode": "module-3-leading-through-problem-solving",
+   "toNode": "pillar-3-leading-through-problem-solving",
+   "label": "teaches"
+  },
+  {
+   "id": "e332",
+   "fromNode": "module-3-leading-through-problem-solving",
+   "toNode": "module-2-leading-the-tribe",
+   "label": "builds on"
+  },
+  {
+   "id": "e333",
+   "fromNode": "module-3-leading-through-problem-solving",
+   "toNode": "standard-module-structure",
+   "label": "follows"
+  },
+  {
+   "id": "e334",
+   "fromNode": "module-3-leading-through-problem-solving",
+   "toNode": "pdca",
+   "label": "applies"
+  },
+  {
+   "id": "e335",
+   "fromNode": "module-3-leading-through-problem-solving",
+   "toNode": "foundation-slide-decks",
+   "label": "is documented in"
+  },
+  {
+   "id": "e336",
+   "fromNode": "module-4-leading-culture-change",
+   "toNode": "pillar-4-leading-organisational-culture-change",
+   "label": "teaches"
+  },
+  {
+   "id": "e337",
+   "fromNode": "module-4-leading-culture-change",
+   "toNode": "module-3-leading-through-problem-solving",
+   "label": "builds on"
+  },
+  {
+   "id": "e338",
+   "fromNode": "module-4-leading-culture-change",
+   "toNode": "standard-module-structure",
+   "label": "follows"
+  },
+  {
+   "id": "e339",
+   "fromNode": "module-4-leading-culture-change",
+   "toNode": "pdca",
+   "label": "applies"
+  },
+  {
+   "id": "e340",
+   "fromNode": "module-4-leading-culture-change",
+   "toNode": "foundation-slide-decks",
+   "label": "is documented in"
+  },
+  {
+   "id": "e341",
+   "fromNode": "biotech-case-studies-20-doc",
+   "toNode": "sensei-loop-leadership-challenges",
+   "label": "is source for"
+  },
+  {
+   "id": "e342",
+   "fromNode": "biotech-case-studies-20-doc",
+   "toNode": "biotech-series-student-reference-doc",
+   "label": "is source for"
+  },
+  {
+   "id": "e343",
+   "fromNode": "biotech-case-studies-20-doc",
+   "toNode": "foundation-onedrive-library",
+   "label": "is part of"
+  },
+  {
+   "id": "e344",
+   "fromNode": "biotech-series-student-reference-doc",
+   "toNode": "sensei-loop-leadership-challenges",
+   "label": "is source for"
+  },
+  {
+   "id": "e345",
+   "fromNode": "biotech-series-student-reference-doc",
+   "toNode": "companion-app",
+   "label": "is hosted in"
+  },
+  {
+   "id": "e346",
+   "fromNode": "biotech-series-student-reference-doc",
+   "toNode": "biotech-case-studies-20-doc",
+   "label": "is derived from"
+  },
+  {
+   "id": "e350",
+   "fromNode": "design-system-v2-package",
+   "toNode": "foundation-specifications-v2",
+   "label": "supersedes"
+  },
+  {
+   "id": "e351",
+   "fromNode": "design-system-v2-package",
+   "toNode": "decision-design-system-v2-gold-standard",
+   "label": "is governed by"
+  },
+  {
+   "id": "e352",
+   "fromNode": "design-system-v2-package",
+   "toNode": "rule-color-system",
+   "label": "governs"
+  },
+  {
+   "id": "e353",
+   "fromNode": "design-system-v2-package",
+   "toNode": "rule-typography",
+   "label": "governs"
+  },
+  {
+   "id": "e354",
+   "fromNode": "design-system-v2-package",
+   "toNode": "rule-slide-design",
+   "label": "governs"
+  },
+  {
+   "id": "e355",
+   "fromNode": "design-system-v2-package",
+   "toNode": "brand-and-image-assets",
+   "label": "governs"
+  },
+  {
+   "id": "e356",
+   "fromNode": "design-system-v2-package",
+   "toNode": "cairn-brand-symbol",
+   "label": "governs"
+  },
+  {
+   "id": "e357",
+   "fromNode": "design-system-v2-package",
+   "toNode": "ops-design-system-v2-gaps",
+   "label": "tracks gaps in"
+  },
+  {
+   "id": "e358",
+   "fromNode": "design-system-v2-package",
+   "toNode": "companion-app",
+   "label": "is applied by"
+  },
+  {
+   "id": "e359",
+   "fromNode": "design-system-v2-package",
+   "toNode": "progress-dashboard",
+   "label": "is applied by"
+  },
+  {
+   "id": "e360",
+   "fromNode": "design-system-v2-package",
+   "toNode": "assessment-app",
+   "label": "is applied by"
+  },
+  {
+   "id": "e361",
+   "fromNode": "design-system-v2-package",
+   "toNode": "course-landing-pages",
+   "label": "is applied by"
+  },
+  {
+   "id": "e362",
+   "fromNode": "design-system-v2-package",
+   "toNode": "teachable",
+   "label": "is applied by"
+  },
+  {
+   "id": "e366",
+   "fromNode": "foundation-full-curriculum-doc",
+   "toNode": "standard-module-structure",
+   "label": "is source for"
+  },
+  {
+   "id": "e367",
+   "fromNode": "foundation-full-curriculum-doc",
+   "toNode": "introduction-module",
+   "label": "is source for"
+  },
+  {
+   "id": "e368",
+   "fromNode": "foundation-full-curriculum-doc",
+   "toNode": "foundation-onedrive-library",
+   "label": "is part of"
+  },
+  {
+   "id": "e369",
+   "fromNode": "foundation-full-curriculum-doc",
+   "toNode": "genba-ikigai-foundations-course",
+   "label": "describes"
+  },
+  {
+   "id": "e370",
+   "fromNode": "foundation-onedrive-library",
+   "toNode": "genba-ikigai-foundations-course",
+   "label": "is source for"
+  },
+  {
+   "id": "e371",
+   "fromNode": "foundation-onedrive-library",
+   "toNode": "foundation-slide-decks",
+   "label": "contains"
+  },
+  {
+   "id": "e372",
+   "fromNode": "foundation-onedrive-library",
+   "toNode": "intro-workbook-doc",
+   "label": "contains"
+  },
+  {
+   "id": "e373",
+   "fromNode": "foundation-onedrive-library",
+   "toNode": "sarah-kenji-scripts-doc",
+   "label": "contains"
+  },
+  {
+   "id": "e374",
+   "fromNode": "foundation-onedrive-library",
+   "toNode": "biotech-case-studies-20-doc",
+   "label": "contains"
+  },
+  {
+   "id": "e375",
+   "fromNode": "foundation-onedrive-library",
+   "toNode": "webinar-transcript-doc",
+   "label": "contains"
+  },
+  {
+   "id": "e376",
+   "fromNode": "foundation-onedrive-library",
+   "toNode": "programme-brochure-doc",
+   "label": "contains"
+  },
+  {
+   "id": "e377",
+   "fromNode": "foundation-onedrive-library",
+   "toNode": "foundation-full-curriculum-doc",
+   "label": "contains"
+  },
+  {
+   "id": "e378",
+   "fromNode": "foundation-onedrive-library",
+   "toNode": "brand-and-image-assets",
+   "label": "indexes"
+  },
+  {
+   "id": "e379",
+   "fromNode": "foundation-onedrive-library",
+   "toNode": "course-completion-certificate",
+   "label": "contains"
+  },
+  {
+   "id": "e380",
+   "fromNode": "foundation-slide-decks",
+   "toNode": "foundation-onedrive-library",
+   "label": "is part of"
+  },
+  {
+   "id": "e381",
+   "fromNode": "foundation-slide-decks",
+   "toNode": "build-a-slide-deck",
+   "label": "is source for"
+  },
+  {
+   "id": "e382",
+   "fromNode": "foundation-slide-decks",
+   "toNode": "write-narration-script",
+   "label": "is source for"
+  },
+  {
+   "id": "e383",
+   "fromNode": "foundation-slide-decks",
+   "toNode": "introduction-module",
+   "label": "feeds"
+  },
+  {
+   "id": "e384",
+   "fromNode": "foundation-slide-decks",
+   "toNode": "module-1-leading-self",
+   "label": "feeds"
+  },
+  {
+   "id": "e385",
+   "fromNode": "foundation-slide-decks",
+   "toNode": "module-2-leading-the-tribe",
+   "label": "feeds"
+  },
+  {
+   "id": "e386",
+   "fromNode": "foundation-slide-decks",
+   "toNode": "module-3-leading-through-problem-solving",
+   "label": "feeds"
+  },
+  {
+   "id": "e387",
+   "fromNode": "foundation-slide-decks",
+   "toNode": "module-4-leading-culture-change",
+   "label": "feeds"
+  },
+  {
+   "id": "e388",
+   "fromNode": "foundation-slide-decks",
+   "toNode": "rule-slide-design",
+   "label": "follows"
+  },
+  {
+   "id": "e389",
+   "fromNode": "foundation-specifications-v2",
+   "toNode": "rule-color-system",
+   "label": "is source for"
+  },
+  {
+   "id": "e390",
+   "fromNode": "foundation-specifications-v2",
+   "toNode": "rule-typography",
+   "label": "is source for"
+  },
+  {
+   "id": "e391",
+   "fromNode": "foundation-specifications-v2",
+   "toNode": "rule-slide-design",
+   "label": "is source for"
+  },
+  {
+   "id": "e392",
+   "fromNode": "foundation-specifications-v2",
+   "toNode": "standard-module-structure",
+   "label": "is source for"
+  },
+  {
+   "id": "e393",
+   "fromNode": "foundation-specifications-v2",
+   "toNode": "write-narration-script",
+   "label": "is source for"
+  },
+  {
+   "id": "e394",
+   "fromNode": "foundation-specifications-v2",
+   "toNode": "companion-app",
+   "label": "is source for"
+  },
+  {
+   "id": "e395",
+   "fromNode": "foundation-specifications-v2",
+   "toNode": "generic-module-template-v2",
+   "label": "is paired with"
+  },
+  {
+   "id": "e396",
+   "fromNode": "foundation-specifications-v2",
+   "toNode": "raw-book-text",
+   "label": "is held in"
+  },
+  {
+   "id": "e397",
+   "fromNode": "genba-ikigai-book",
+   "toNode": "mark-forkun",
+   "label": "is written by"
+  },
+  {
+   "id": "e398",
+   "fromNode": "genba-ikigai-book",
+   "toNode": "genba-ikigai-framework",
+   "label": "is source for"
+  },
+  {
+   "id": "e399",
+   "fromNode": "genba-ikigai-book",
+   "toNode": "sixteen-habits",
+   "label": "is source for"
+  },
+  {
+   "id": "e400",
+   "fromNode": "genba-ikigai-book",
+   "toNode": "genba-ikigai-foundations-course",
+   "label": "is source for"
+  },
+  {
+   "id": "e402",
+   "fromNode": "genba-ikigai-book",
+   "toNode": "raw-book-text",
+   "label": "is searched in"
+  },
+  {
+   "id": "e403",
+   "fromNode": "generic-module-template-v2",
+   "toNode": "build-a-module",
+   "label": "is source for"
+  },
+  {
+   "id": "e404",
+   "fromNode": "generic-module-template-v2",
+   "toNode": "request-a-windsurf-prompt",
+   "label": "is source for"
+  },
+  {
+   "id": "e405",
+   "fromNode": "generic-module-template-v2",
+   "toNode": "standard-module-structure",
+   "label": "is source for"
+  },
+  {
+   "id": "e406",
+   "fromNode": "generic-module-template-v2",
+   "toNode": "foundation-specifications-v2",
+   "label": "is paired with"
+  },
+  {
+   "id": "e407",
+   "fromNode": "intro-workbook-doc",
+   "toNode": "introduction-module",
+   "label": "is part of"
+  },
+  {
+   "id": "e408",
+   "fromNode": "intro-workbook-doc",
+   "toNode": "foundation-onedrive-library",
+   "label": "is part of"
+  },
+  {
+   "id": "e409",
+   "fromNode": "intro-workbook-doc",
+   "toNode": "companion-app",
+   "label": "points learners to"
+  },
+  {
+   "id": "e410",
+   "fromNode": "intro-workbook-doc",
+   "toNode": "genba-ikigai-framework",
+   "label": "teaches"
+  },
+  {
+   "id": "e411",
+   "fromNode": "intro-workbook-doc",
+   "toNode": "sixteen-habits",
+   "label": "teaches"
+  },
+  {
+   "id": "e412",
+   "fromNode": "leadership-challenge-content",
+   "toNode": "sensei-loop-leadership-challenges",
+   "label": "is source for"
+  },
+  {
+   "id": "e413",
+   "fromNode": "leadership-challenge-content",
+   "toNode": "mark-forkun",
+   "label": "is written by"
+  },
+  {
+   "id": "e414",
+   "fromNode": "leadership-challenge-content",
+   "toNode": "workspace-archive",
+   "label": "is stored in"
+  },
+  {
+   "id": "e415",
+   "fromNode": "lean-production-simplified-dennis",
+   "toNode": "pdca",
+   "label": "is source for"
+  },
+  {
+   "id": "e416",
+   "fromNode": "lean-production-simplified-dennis",
+   "toNode": "pdca-and-the-habits",
+   "label": "is source for"
+  },
+  {
+   "id": "e417",
+   "fromNode": "lean-production-simplified-dennis",
+   "toNode": "rule-pdca-reference-books",
+   "label": "is governed by"
+  },
+  {
+   "id": "e418",
+   "fromNode": "lean-production-simplified-dennis",
+   "toNode": "raw-book-text",
+   "label": "is held in"
+  },
+  {
+   "id": "e421",
+   "fromNode": "marketing-resources-sheet",
+   "toNode": "write-marketing-post",
+   "label": "is source for"
+  },
+  {
+   "id": "e422",
+   "fromNode": "marketing-resources-sheet",
+   "toNode": "handle-testimonials",
+   "label": "is source for"
+  },
+  {
+   "id": "e423",
+   "fromNode": "marketing-resources-sheet",
+   "toNode": "book-pull-quotes",
+   "label": "is source for"
+  },
+  {
+   "id": "e424",
+   "fromNode": "marketing-resources-sheet",
+   "toNode": "raw-book-text",
+   "label": "is held in"
+  },
+  {
+   "id": "e425",
+   "fromNode": "practice-reflection-guide-doc",
+   "toNode": "companion-app",
+   "label": "is source for"
+  },
+  {
+   "id": "e426",
+   "fromNode": "practice-reflection-guide-doc",
+   "toNode": "pillar-1-leading-self",
+   "label": "documents"
+  },
+  {
+   "id": "e427",
+   "fromNode": "practice-reflection-guide-doc",
+   "toNode": "pillar-2-leading-the-tribe",
+   "label": "documents"
+  },
+  {
+   "id": "e428",
+   "fromNode": "practice-reflection-guide-doc",
+   "toNode": "pillar-3-leading-through-problem-solving",
+   "label": "documents"
+  },
+  {
+   "id": "e429",
+   "fromNode": "practice-reflection-guide-doc",
+   "toNode": "pillar-4-leading-organisational-culture-change",
+   "label": "documents"
+  },
+  {
+   "id": "e430",
+   "fromNode": "programme-brochure-doc",
+   "toNode": "genba-ikigai-foundations-course",
+   "label": "promotes"
+  },
+  {
+   "id": "e431",
+   "fromNode": "programme-brochure-doc",
+   "toNode": "genba-ikigai-assessment",
+   "label": "promotes"
+  },
+  {
+   "id": "e432",
+   "fromNode": "programme-brochure-doc",
+   "toNode": "foundation-onedrive-library",
+   "label": "is part of"
+  },
+  {
+   "id": "e433",
+   "fromNode": "programme-brochure-doc",
+   "toNode": "write-marketing-post",
+   "label": "feeds"
+  },
+  {
+   "id": "e434",
+   "fromNode": "programme-brochure-doc",
+   "toNode": "jason-neal",
+   "label": "uses"
+  },
+  {
+   "id": "e435",
+   "fromNode": "programme-brochure-doc",
+   "toNode": "mark-rogovoi",
+   "label": "uses"
+  },
+  {
+   "id": "e436",
+   "fromNode": "programme-brochure-doc",
+   "toNode": "sergio-damico",
+   "label": "uses"
+  },
+  {
+   "id": "e437",
+   "fromNode": "programme-brochure-doc",
+   "toNode": "course-completion-certificate",
+   "label": "describes"
+  },
+  {
+   "id": "e438",
+   "fromNode": "project-structure-and-deployment-doc",
+   "toNode": "deploy-genba-apps",
+   "label": "is source for"
+  },
+  {
+   "id": "e439",
+   "fromNode": "project-structure-and-deployment-doc",
+   "toNode": "companion-app",
+   "label": "is source for"
+  },
+  {
+   "id": "e440",
+   "fromNode": "project-structure-and-deployment-doc",
+   "toNode": "assessment-app",
+   "label": "is source for"
+  },
+  {
+   "id": "e441",
+   "fromNode": "project-structure-and-deployment-doc",
+   "toNode": "course-landing-pages",
+   "label": "is source for"
+  },
+  {
+   "id": "e442",
+   "fromNode": "project-structure-and-deployment-doc",
+   "toNode": "progress-dashboard",
+   "label": "is source for"
+  },
+  {
+   "id": "e443",
+   "fromNode": "project-structure-and-deployment-doc",
+   "toNode": "workspace-archive",
+   "label": "supersedes"
+  },
+  {
+   "id": "e444",
+   "fromNode": "sarah-kenji-scripts-doc",
+   "toNode": "case-study-arc-sarah-and-kenji",
+   "label": "is source for"
+  },
+  {
+   "id": "e445",
+   "fromNode": "sarah-kenji-scripts-doc",
+   "toNode": "foundation-onedrive-library",
+   "label": "is part of"
+  },
+  {
+   "id": "e446",
+   "fromNode": "sarah-kenji-scripts-doc",
+   "toNode": "rule-no-sarah-kenji-in-presentations",
+   "label": "is restricted by"
+  },
+  {
+   "id": "e447",
+   "fromNode": "student-experience-course-companion-doc",
+   "toNode": "companion-app",
+   "label": "is source for"
+  },
+  {
+   "id": "e448",
+   "fromNode": "student-experience-course-companion-doc",
+   "toNode": "sensei-loop-leadership-challenges",
+   "label": "is source for"
+  },
+  {
+   "id": "e449",
+   "fromNode": "student-experience-course-companion-doc",
+   "toNode": "decision-casestudy-modal-over-page",
+   "label": "is source for"
+  },
+  {
+   "id": "e450",
+   "fromNode": "student-experience-course-companion-doc",
+   "toNode": "ops-firestore-data-model",
+   "label": "is source for"
+  },
+  {
+   "id": "e451",
+   "fromNode": "student-experience-course-companion-doc",
+   "toNode": "workspace-archive",
+   "label": "is stored in"
+  },
+  {
+   "id": "e456",
+   "fromNode": "testimonials-reference",
+   "toNode": "handle-testimonials",
+   "label": "is source for"
+  },
+  {
+   "id": "e457",
+   "fromNode": "testimonials-reference",
+   "toNode": "mark-rogovoi",
+   "label": "is source for"
+  },
+  {
+   "id": "e458",
+   "fromNode": "testimonials-reference",
+   "toNode": "sergio-damico",
+   "label": "is source for"
+  },
+  {
+   "id": "e459",
+   "fromNode": "testimonials-reference",
+   "toNode": "jason-neal",
+   "label": "is source for"
+  },
+  {
+   "id": "e460",
+   "fromNode": "testimonials-reference",
+   "toNode": "consent-pending-pilot-participants",
+   "label": "is source for"
+  },
+  {
+   "id": "e461",
+   "fromNode": "testimonials-reference",
+   "toNode": "raw-book-text",
+   "label": "is held in"
+  },
+  {
+   "id": "e462",
+   "fromNode": "the-toyota-way-liker",
+   "toNode": "pdca",
+   "label": "is source for"
+  },
+  {
+   "id": "e463",
+   "fromNode": "the-toyota-way-liker",
+   "toNode": "pdca-and-the-habits",
+   "label": "is source for"
+  },
+  {
+   "id": "e464",
+   "fromNode": "the-toyota-way-liker",
+   "toNode": "rule-pdca-reference-books",
+   "label": "is governed by"
+  },
+  {
+   "id": "e465",
+   "fromNode": "the-toyota-way-liker",
+   "toNode": "raw-book-text",
+   "label": "is held in"
+  },
+  {
+   "id": "e466",
+   "fromNode": "webinar-transcript-doc",
+   "toNode": "event-webinar-16-habits-2026-08-25",
+   "label": "records"
+  },
+  {
+   "id": "e467",
+   "fromNode": "webinar-transcript-doc",
+   "toNode": "foundation-onedrive-library",
+   "label": "is part of"
+  },
+  {
+   "id": "e468",
+   "fromNode": "webinar-transcript-doc",
+   "toNode": "genba-ikigai-foundations-course",
+   "label": "promotes"
+  },
+  {
+   "id": "e469",
+   "fromNode": "workspace-archive",
+   "toNode": "project-structure-and-deployment-doc",
+   "label": "is superseded by"
+  },
+  {
+   "id": "e470",
+   "fromNode": "workspace-archive",
+   "toNode": "student-experience-course-companion-doc",
+   "label": "stores"
+  },
+  {
+   "id": "e471",
+   "fromNode": "workspace-archive",
+   "toNode": "leadership-challenge-content",
+   "label": "stores"
+  },
+  {
+   "id": "e472",
+   "fromNode": "assessment-app",
+   "toNode": "genba-ikigai-assessment",
+   "label": "implements"
+  },
+  {
+   "id": "e473",
+   "fromNode": "assessment-app",
+   "toNode": "firebase",
+   "label": "runs on"
+  },
+  {
+   "id": "e474",
+   "fromNode": "assessment-app",
+   "toNode": "kit",
+   "label": "feeds"
+  },
+  {
+   "id": "e475",
+   "fromNode": "assessment-app",
+   "toNode": "notion",
+   "label": "feeds"
+  },
+  {
+   "id": "e476",
+   "fromNode": "assessment-app",
+   "toNode": "deploy-genba-apps",
+   "label": "is deployed via"
+  },
+  {
+   "id": "e477",
+   "fromNode": "assessment-app",
+   "toNode": "project-structure-and-deployment-doc",
+   "label": "is documented in"
+  },
+  {
+   "id": "e480",
+   "fromNode": "companion-app",
+   "toNode": "case-study-arc-sarah-and-kenji",
+   "label": "hosts"
+  },
+  {
+   "id": "e481",
+   "fromNode": "companion-app",
+   "toNode": "genba-ikigai-assessment",
+   "label": "hosts"
+  },
+  {
+   "id": "e482",
+   "fromNode": "companion-app",
+   "toNode": "sensei-loop-leadership-challenges",
+   "label": "hosts"
+  },
+  {
+   "id": "e483",
+   "fromNode": "companion-app",
+   "toNode": "firebase",
+   "label": "runs on"
+  },
+  {
+   "id": "e484",
+   "fromNode": "companion-app",
+   "toNode": "request-a-windsurf-prompt",
+   "label": "is changed through"
+  },
+  {
+   "id": "e485",
+   "fromNode": "companion-app",
+   "toNode": "deploy-genba-apps",
+   "label": "is deployed via"
+  },
+  {
+   "id": "e486",
+   "fromNode": "companion-app",
+   "toNode": "genba-ikigai-foundations-course",
+   "label": "is accompanied by"
+  },
+  {
+   "id": "e487",
+   "fromNode": "companion-app",
+   "toNode": "progress-dashboard",
+   "label": "is tracked by"
+  },
+  {
+   "id": "e488",
+   "fromNode": "companion-app",
+   "toNode": "student-experience-course-companion-doc",
+   "label": "is documented in"
+  },
+  {
+   "id": "e489",
+   "fromNode": "companion-app",
+   "toNode": "project-structure-and-deployment-doc",
+   "label": "is documented in"
+  },
+  {
+   "id": "e490",
+   "fromNode": "companion-app",
+   "toNode": "practice-reflection-guide-doc",
+   "label": "is documented in"
+  },
+  {
+   "id": "e491",
+   "fromNode": "companion-app",
+   "toNode": "decision-casestudy-modal-over-page",
+   "label": "is governed by"
+  },
+  {
+   "id": "e495",
+   "fromNode": "firebase",
+   "toNode": "brand-and-image-assets",
+   "label": "stores"
+  },
+  {
+   "id": "e496",
+   "fromNode": "firebase",
+   "toNode": "companion-app",
+   "label": "supports"
+  },
+  {
+   "id": "e497",
+   "fromNode": "firebase",
+   "toNode": "assessment-app",
+   "label": "supports"
+  },
+  {
+   "id": "e498",
+   "fromNode": "firebase",
+   "toNode": "progress-dashboard",
+   "label": "supports"
+  },
+  {
+   "id": "e499",
+   "fromNode": "firebase",
+   "toNode": "course-landing-pages",
+   "label": "supports"
+  },
+  {
+   "id": "e500",
+   "fromNode": "firebase",
+   "toNode": "deploy-genba-apps",
+   "label": "is deployed via"
+  },
+  {
+   "id": "e504",
+   "fromNode": "kit",
+   "toNode": "write-marketing-post",
+   "label": "receives"
+  },
+  {
+   "id": "e506",
+   "fromNode": "kit",
+   "toNode": "assessment-app",
+   "label": "is fed by"
+  },
+  {
+   "id": "e512",
+   "fromNode": "notion",
+   "toNode": "process-meeting-transcript",
+   "label": "stores"
+  },
+  {
+   "id": "e513",
+   "fromNode": "notion",
+   "toNode": "rule-notion-task-routing",
+   "label": "is driven by"
+  },
+  {
+   "id": "e516",
+   "fromNode": "progress-dashboard",
+   "toNode": "teachable",
+   "label": "reads from"
+  },
+  {
+   "id": "e517",
+   "fromNode": "progress-dashboard",
+   "toNode": "firebase",
+   "label": "runs on"
+  },
+  {
+   "id": "e518",
+   "fromNode": "progress-dashboard",
+   "toNode": "companion-app",
+   "label": "tracks"
+  },
+  {
+   "id": "e519",
+   "fromNode": "progress-dashboard",
+   "toNode": "genba-ikigai-assessment",
+   "label": "tracks"
+  },
+  {
+   "id": "e520",
+   "fromNode": "progress-dashboard",
+   "toNode": "deploy-genba-apps",
+   "label": "is deployed via"
+  },
+  {
+   "id": "e521",
+   "fromNode": "progress-dashboard",
+   "toNode": "project-structure-and-deployment-doc",
+   "label": "is documented in"
+  },
+  {
+   "id": "e525",
+   "fromNode": "teachable",
+   "toNode": "genba-ikigai-foundations-course",
+   "label": "hosts"
+  },
+  {
+   "id": "e526",
+   "fromNode": "teachable",
+   "toNode": "standard-module-structure",
+   "label": "hosts"
+  },
+  {
+   "id": "e527",
+   "fromNode": "teachable",
+   "toNode": "build-a-teachable-embed",
+   "label": "receives"
+  },
+  {
+   "id": "e528",
+   "fromNode": "teachable",
+   "toNode": "firebase",
+   "label": "feeds"
+  },
+  {
+   "id": "e529",
+   "fromNode": "teachable",
+   "toNode": "progress-dashboard",
+   "label": "feeds"
+  },
+  {
+   "id": "e530",
+   "fromNode": "teachable",
+   "toNode": "companion-app",
+   "label": "gates"
+  },
+  {
+   "id": "e532",
+   "fromNode": "ops-design-system-v2-gaps",
+   "toNode": "design-system-v2-package",
+   "label": "tracks adoption of"
+  },
+  {
+   "id": "e533",
+   "fromNode": "ops-design-system-v2-gaps",
+   "toNode": "decision-design-system-v2-gold-standard",
+   "label": "tracks adoption of"
+  },
+  {
+   "id": "e534",
+   "fromNode": "ops-design-system-v2-gaps",
+   "toNode": "companion-app",
+   "label": "affects"
+  },
+  {
+   "id": "e535",
+   "fromNode": "ops-design-system-v2-gaps",
+   "toNode": "progress-dashboard",
+   "label": "affects"
+  },
+  {
+   "id": "e536",
+   "fromNode": "ops-design-system-v2-gaps",
+   "toNode": "assessment-app",
+   "label": "affects"
+  },
+  {
+   "id": "e537",
+   "fromNode": "ops-design-system-v2-gaps",
+   "toNode": "course-landing-pages",
+   "label": "affects"
+  },
+  {
+   "id": "e538",
+   "fromNode": "ops-design-system-v2-gaps",
+   "toNode": "firebase",
+   "label": "affects"
+  },
+  {
+   "id": "e539",
+   "fromNode": "ops-design-system-v2-gaps",
+   "toNode": "teachable",
+   "label": "affects"
+  },
+  {
+   "id": "e540",
+   "fromNode": "ops-firestore-data-model",
+   "toNode": "companion-app",
+   "label": "supports"
+  },
+  {
+   "id": "e541",
+   "fromNode": "ops-firestore-data-model",
+   "toNode": "progress-dashboard",
+   "label": "supports"
+  },
+  {
+   "id": "e542",
+   "fromNode": "ops-firestore-data-model",
+   "toNode": "assessment-app",
+   "label": "supports"
+  },
+  {
+   "id": "e543",
+   "fromNode": "ops-firestore-data-model",
+   "toNode": "firebase",
+   "label": "is governed by"
+  },
+  {
+   "id": "e544",
+   "fromNode": "ops-firestore-data-model",
+   "toNode": "student-experience-course-companion-doc",
+   "label": "is documented in"
+  },
+  {
+   "id": "e545",
+   "fromNode": "ops-industrial-associations-database",
+   "toNode": "genba-ikigai-foundations-course",
+   "label": "promotes"
+  },
+  {
+   "id": "e547",
+   "fromNode": "ops-industrial-associations-database",
+   "toNode": "ahmed",
+   "label": "is run by"
+  },
+  {
+   "id": "e548",
+   "fromNode": "ops-industrial-associations-database",
+   "toNode": "mark-forkun",
+   "label": "is run by"
+  },
+  {
+   "id": "e549",
+   "fromNode": "ops-industrial-associations-database",
+   "toNode": "kaizen-academy",
+   "label": "is run by"
+  },
+  {
+   "id": "e550",
+   "fromNode": "ops-industrial-associations-database",
+   "toNode": "foundation-onedrive-library",
+   "label": "is part of"
+  },
+  {
+   "id": "e551",
+   "fromNode": "ops-industrial-associations-database",
+   "toNode": "ops-links-and-ids",
+   "label": "uses"
+  },
+  {
+   "id": "e552",
+   "fromNode": "ops-links-and-ids",
+   "toNode": "write-marketing-post",
+   "label": "supports"
+  },
+  {
+   "id": "e553",
+   "fromNode": "ops-links-and-ids",
+   "toNode": "process-meeting-transcript",
+   "label": "supports"
+  },
+  {
+   "id": "e554",
+   "fromNode": "ops-links-and-ids",
+   "toNode": "teachable",
+   "label": "is used by"
+  },
+  {
+   "id": "e555",
+   "fromNode": "ops-links-and-ids",
+   "toNode": "firebase",
+   "label": "is used by"
+  },
+  {
+   "id": "e556",
+   "fromNode": "ops-links-and-ids",
+   "toNode": "notion",
+   "label": "is used by"
+  },
+  {
+   "id": "e557",
+   "fromNode": "ops-pilot-list",
+   "toNode": "jason-neal",
+   "label": "includes"
+  },
+  {
+   "id": "e558",
+   "fromNode": "ops-pilot-list",
+   "toNode": "mark-rogovoi",
+   "label": "includes"
+  },
+  {
+   "id": "e559",
+   "fromNode": "ops-pilot-list",
+   "toNode": "sergio-damico",
+   "label": "includes"
+  },
+  {
+   "id": "e560",
+   "fromNode": "ops-pilot-list",
+   "toNode": "consent-pending-pilot-participants",
+   "label": "includes"
+  },
+  {
+   "id": "e561",
+   "fromNode": "ops-pilot-list",
+   "toNode": "mark-forkun",
+   "label": "includes"
+  },
+  {
+   "id": "e563",
+   "fromNode": "ops-pilot-list",
+   "toNode": "course-completion-certificate",
+   "label": "relates to"
+  },
+  {
+   "id": "e564",
+   "fromNode": "ops-pilot-list",
+   "toNode": "foundation-onedrive-library",
+   "label": "is part of"
+  },
+  {
+   "id": "e565",
+   "fromNode": "project-app-implementation-status",
+   "toNode": "companion-app",
+   "label": "tracks"
+  },
+  {
+   "id": "e566",
+   "fromNode": "project-app-implementation-status",
+   "toNode": "assessment-app",
+   "label": "tracks"
+  },
+  {
+   "id": "e567",
+   "fromNode": "project-app-implementation-status",
+   "toNode": "progress-dashboard",
+   "label": "tracks"
+  },
+  {
+   "id": "e568",
+   "fromNode": "project-app-implementation-status",
+   "toNode": "course-landing-pages",
+   "label": "tracks"
+  },
+  {
+   "id": "e569",
+   "fromNode": "project-app-implementation-status",
+   "toNode": "project-structure-and-deployment-doc",
+   "label": "is documented in"
+  },
+  {
+   "id": "e570",
+   "fromNode": "project-app-implementation-status",
+   "toNode": "student-experience-course-companion-doc",
+   "label": "is documented in"
+  },
+  {
+   "id": "e578",
+   "fromNode": "hard-rules-checklist",
+   "toNode": "build-a-module",
+   "label": "governs"
+  },
+  {
+   "id": "e579",
+   "fromNode": "hard-rules-checklist",
+   "toNode": "build-a-slide-deck",
+   "label": "governs"
+  },
+  {
+   "id": "e580",
+   "fromNode": "hard-rules-checklist",
+   "toNode": "build-a-teachable-embed",
+   "label": "governs"
+  },
+  {
+   "id": "e581",
+   "fromNode": "hard-rules-checklist",
+   "toNode": "write-narration-script",
+   "label": "governs"
+  },
+  {
+   "id": "e582",
+   "fromNode": "hard-rules-checklist",
+   "toNode": "process-meeting-transcript",
+   "label": "governs"
+  },
+  {
+   "id": "e583",
+   "fromNode": "hard-rules-checklist",
+   "toNode": "write-marketing-post",
+   "label": "governs"
+  },
+  {
+   "id": "e584",
+   "fromNode": "hard-rules-checklist",
+   "toNode": "rule-third-person-mark-forkun",
+   "label": "is checked against"
+  },
+  {
+   "id": "e585",
+   "fromNode": "hard-rules-checklist",
+   "toNode": "rule-no-sarah-kenji-in-presentations",
+   "label": "is checked against"
+  },
+  {
+   "id": "e586",
+   "fromNode": "hard-rules-checklist",
+   "toNode": "rule-no-yokoten-publications",
+   "label": "is checked against"
+  },
+  {
+   "id": "e587",
+   "fromNode": "hard-rules-checklist",
+   "toNode": "rule-no-ai-or-tool-attribution",
+   "label": "is checked against"
+  },
+  {
+   "id": "e588",
+   "fromNode": "hard-rules-checklist",
+   "toNode": "rule-book-purchase-link",
+   "label": "is checked against"
+  },
+  {
+   "id": "e589",
+   "fromNode": "hard-rules-checklist",
+   "toNode": "rule-color-system",
+   "label": "is checked against"
+  },
+  {
+   "id": "e590",
+   "fromNode": "hard-rules-checklist",
+   "toNode": "rule-typography",
+   "label": "is checked against"
+  },
+  {
+   "id": "e591",
+   "fromNode": "hard-rules-checklist",
+   "toNode": "rule-slide-design",
+   "label": "is checked against"
+  },
+  {
+   "id": "e592",
+   "fromNode": "hard-rules-checklist",
+   "toNode": "rule-slide-count-and-narration",
+   "label": "is checked against"
+  },
+  {
+   "id": "e593",
+   "fromNode": "hard-rules-checklist",
+   "toNode": "rule-teachable-embed",
+   "label": "is checked against"
+  },
+  {
+   "id": "e594",
+   "fromNode": "hard-rules-checklist",
+   "toNode": "rule-canonical-habit-names",
+   "label": "is checked against"
+  },
+  {
+   "id": "e595",
+   "fromNode": "hard-rules-checklist",
+   "toNode": "rule-testimonial-gatekeeping",
+   "label": "is checked against"
+  },
+  {
+   "id": "e597",
+   "fromNode": "hard-rules-checklist",
+   "toNode": "rule-approval-gates",
+   "label": "is checked against"
+  },
+  {
+   "id": "e598",
+   "fromNode": "hard-rules-checklist",
+   "toNode": "rule-pdca-reference-books",
+   "label": "is checked against"
+  },
+  {
+   "id": "e599",
+   "fromNode": "hard-rules-checklist",
+   "toNode": "rule-notion-task-routing",
+   "label": "is checked against"
+  },
+  {
+   "id": "e600",
+   "fromNode": "mark-voice-guide",
+   "toNode": "write-in-mark-voice",
+   "label": "governs"
+  },
+  {
+   "id": "e601",
+   "fromNode": "mark-voice-guide",
+   "toNode": "write-narration-script",
+   "label": "governs"
+  },
+  {
+   "id": "e602",
+   "fromNode": "mark-voice-guide",
+   "toNode": "write-quiz-questions",
+   "label": "governs"
+  },
+  {
+   "id": "e603",
+   "fromNode": "mark-voice-guide",
+   "toNode": "build-a-teachable-embed",
+   "label": "governs"
+  },
+  {
+   "id": "e604",
+   "fromNode": "mark-voice-guide",
+   "toNode": "mark-forkun",
+   "label": "applies to"
+  },
+  {
+   "id": "e605",
+   "fromNode": "mark-voice-guide",
+   "toNode": "hard-rules-checklist",
+   "label": "is checked by"
+  },
+  {
+   "id": "e606",
+   "fromNode": "rule-approval-gates",
+   "toNode": "build-a-module",
+   "label": "governs"
+  },
+  {
+   "id": "e607",
+   "fromNode": "rule-approval-gates",
+   "toNode": "hard-rules-checklist",
+   "label": "is checked by"
+  },
+  {
+   "id": "e608",
+   "fromNode": "rule-book-purchase-link",
+   "toNode": "write-marketing-post",
+   "label": "governs"
+  },
+  {
+   "id": "e609",
+   "fromNode": "rule-book-purchase-link",
+   "toNode": "build-a-teachable-embed",
+   "label": "governs"
+  },
+  {
+   "id": "e610",
+   "fromNode": "rule-book-purchase-link",
+   "toNode": "genba-ikigai-book",
+   "label": "points to"
+  },
+  {
+   "id": "e611",
+   "fromNode": "rule-book-purchase-link",
+   "toNode": "hard-rules-checklist",
+   "label": "is checked by"
+  },
+  {
+   "id": "e612",
+   "fromNode": "rule-canonical-habit-names",
+   "toNode": "build-a-module",
+   "label": "governs"
+  },
+  {
+   "id": "e613",
+   "fromNode": "rule-canonical-habit-names",
+   "toNode": "build-a-slide-deck",
+   "label": "governs"
+  },
+  {
+   "id": "e614",
+   "fromNode": "rule-canonical-habit-names",
+   "toNode": "build-a-teachable-embed",
+   "label": "governs"
+  },
+  {
+   "id": "e615",
+   "fromNode": "rule-canonical-habit-names",
+   "toNode": "write-quiz-questions",
+   "label": "governs"
+  },
+  {
+   "id": "e616",
+   "fromNode": "rule-canonical-habit-names",
+   "toNode": "sixteen-habits",
+   "label": "points to"
+  },
+  {
+   "id": "e617",
+   "fromNode": "rule-canonical-habit-names",
+   "toNode": "hard-rules-checklist",
+   "label": "is checked by"
+  },
+  {
+   "id": "e618",
+   "fromNode": "rule-color-system",
+   "toNode": "design-system-v2-package",
+   "label": "is defined by"
+  },
+  {
+   "id": "e619",
+   "fromNode": "rule-color-system",
+   "toNode": "decision-design-system-v2-gold-standard",
+   "label": "is defined by"
+  },
+  {
+   "id": "e620",
+   "fromNode": "rule-color-system",
+   "toNode": "build-a-slide-deck",
+   "label": "governs"
+  },
+  {
+   "id": "e621",
+   "fromNode": "rule-color-system",
+   "toNode": "build-a-teachable-embed",
+   "label": "governs"
+  },
+  {
+   "id": "e622",
+   "fromNode": "rule-color-system",
+   "toNode": "write-image-prompt",
+   "label": "governs"
+  },
+  {
+   "id": "e623",
+   "fromNode": "rule-color-system",
+   "toNode": "rule-typography",
+   "label": "is paired with"
+  },
+  {
+   "id": "e624",
+   "fromNode": "rule-color-system",
+   "toNode": "rule-slide-design",
+   "label": "is paired with"
+  },
+  {
+   "id": "e625",
+   "fromNode": "rule-color-system",
+   "toNode": "hard-rules-checklist",
+   "label": "is checked by"
+  },
+  {
+   "id": "e627",
+   "fromNode": "rule-color-system",
+   "toNode": "foundation-specifications-v2",
+   "label": "supersedes the colour parts of"
+  },
+  {
+   "id": "e631",
+   "fromNode": "rule-learning-objectives-taxonomy",
+   "toNode": "hard-rules-checklist",
+   "label": "is checked by"
+  },
+  {
+   "id": "e633",
+   "fromNode": "rule-no-ai-or-tool-attribution",
+   "toNode": "build-a-slide-deck",
+   "label": "governs"
+  },
+  {
+   "id": "e634",
+   "fromNode": "rule-no-ai-or-tool-attribution",
+   "toNode": "build-a-teachable-embed",
+   "label": "governs"
+  },
+  {
+   "id": "e635",
+   "fromNode": "rule-no-ai-or-tool-attribution",
+   "toNode": "write-narration-script",
+   "label": "governs"
+  },
+  {
+   "id": "e636",
+   "fromNode": "rule-no-ai-or-tool-attribution",
+   "toNode": "write-marketing-post",
+   "label": "governs"
+  },
+  {
+   "id": "e637",
+   "fromNode": "rule-no-ai-or-tool-attribution",
+   "toNode": "hard-rules-checklist",
+   "label": "is checked by"
+  },
+  {
+   "id": "e640",
+   "fromNode": "rule-no-sarah-kenji-in-presentations",
+   "toNode": "build-a-slide-deck",
+   "label": "governs"
+  },
+  {
+   "id": "e641",
+   "fromNode": "rule-no-sarah-kenji-in-presentations",
+   "toNode": "write-narration-script",
+   "label": "governs"
+  },
+  {
+   "id": "e642",
+   "fromNode": "rule-no-sarah-kenji-in-presentations",
+   "toNode": "write-marketing-post",
+   "label": "governs"
+  },
+  {
+   "id": "e643",
+   "fromNode": "rule-no-sarah-kenji-in-presentations",
+   "toNode": "case-study-arc-sarah-and-kenji",
+   "label": "protects"
+  },
+  {
+   "id": "e644",
+   "fromNode": "rule-no-sarah-kenji-in-presentations",
+   "toNode": "hard-rules-checklist",
+   "label": "is checked by"
+  },
+  {
+   "id": "e645",
+   "fromNode": "rule-no-yokoten-publications",
+   "toNode": "build-a-slide-deck",
+   "label": "governs"
+  },
+  {
+   "id": "e646",
+   "fromNode": "rule-no-yokoten-publications",
+   "toNode": "build-a-teachable-embed",
+   "label": "governs"
+  },
+  {
+   "id": "e647",
+   "fromNode": "rule-no-yokoten-publications",
+   "toNode": "write-marketing-post",
+   "label": "governs"
+  },
+  {
+   "id": "e648",
+   "fromNode": "rule-no-yokoten-publications",
+   "toNode": "habit-16-yokoten",
+   "label": "is distinct from"
+  },
+  {
+   "id": "e649",
+   "fromNode": "rule-no-yokoten-publications",
+   "toNode": "hard-rules-checklist",
+   "label": "is checked by"
+  },
+  {
+   "id": "e650",
+   "fromNode": "rule-notion-task-routing",
+   "toNode": "process-meeting-transcript",
+   "label": "governs"
+  },
+  {
+   "id": "e651",
+   "fromNode": "rule-notion-task-routing",
+   "toNode": "hard-rules-checklist",
+   "label": "is checked by"
+  },
+  {
+   "id": "e652",
+   "fromNode": "rule-notion-task-routing",
+   "toNode": "notion",
+   "label": "uses"
+  },
+  {
+   "id": "e653",
+   "fromNode": "rule-pdca-reference-books",
+   "toNode": "pdca-and-the-habits",
+   "label": "governs"
+  },
+  {
+   "id": "e654",
+   "fromNode": "rule-pdca-reference-books",
+   "toNode": "hard-rules-checklist",
+   "label": "is checked by"
+  },
+  {
+   "id": "e655",
+   "fromNode": "rule-slide-count-and-narration",
+   "toNode": "build-a-slide-deck",
+   "label": "governs"
+  },
+  {
+   "id": "e656",
+   "fromNode": "rule-slide-count-and-narration",
+   "toNode": "write-narration-script",
+   "label": "governs"
+  },
+  {
+   "id": "e657",
+   "fromNode": "rule-slide-count-and-narration",
+   "toNode": "hard-rules-checklist",
+   "label": "is checked by"
+  },
+  {
+   "id": "e658",
+   "fromNode": "rule-slide-design",
+   "toNode": "design-system-v2-package",
+   "label": "is defined by"
+  },
+  {
+   "id": "e659",
+   "fromNode": "rule-slide-design",
+   "toNode": "decision-design-system-v2-gold-standard",
+   "label": "is defined by"
+  },
+  {
+   "id": "e660",
+   "fromNode": "rule-slide-design",
+   "toNode": "build-a-slide-deck",
+   "label": "governs"
+  },
+  {
+   "id": "e661",
+   "fromNode": "rule-slide-design",
+   "toNode": "rule-color-system",
+   "label": "is paired with"
+  },
+  {
+   "id": "e662",
+   "fromNode": "rule-slide-design",
+   "toNode": "rule-typography",
+   "label": "is paired with"
+  },
+  {
+   "id": "e663",
+   "fromNode": "rule-slide-design",
+   "toNode": "hard-rules-checklist",
+   "label": "is checked by"
+  },
+  {
+   "id": "e664",
+   "fromNode": "rule-teachable-embed",
+   "toNode": "build-a-teachable-embed",
+   "label": "governs"
+  },
+  {
+   "id": "e665",
+   "fromNode": "rule-teachable-embed",
+   "toNode": "rule-color-system",
+   "label": "is paired with"
+  },
+  {
+   "id": "e666",
+   "fromNode": "rule-teachable-embed",
+   "toNode": "rule-typography",
+   "label": "is paired with"
+  },
+  {
+   "id": "e667",
+   "fromNode": "rule-teachable-embed",
+   "toNode": "hard-rules-checklist",
+   "label": "is checked by"
+  },
+  {
+   "id": "e668",
+   "fromNode": "rule-testimonial-gatekeeping",
+   "toNode": "handle-testimonials",
+   "label": "governs"
+  },
+  {
+   "id": "e669",
+   "fromNode": "rule-testimonial-gatekeeping",
+   "toNode": "write-marketing-post",
+   "label": "governs"
+  },
+  {
+   "id": "e670",
+   "fromNode": "rule-testimonial-gatekeeping",
+   "toNode": "hard-rules-checklist",
+   "label": "is checked by"
+  },
+  {
+   "id": "e672",
+   "fromNode": "rule-third-person-mark-forkun",
+   "toNode": "mark-voice-guide",
+   "label": "governs"
+  },
+  {
+   "id": "e673",
+   "fromNode": "rule-third-person-mark-forkun",
+   "toNode": "write-in-mark-voice",
+   "label": "governs"
+  },
+  {
+   "id": "e674",
+   "fromNode": "rule-third-person-mark-forkun",
+   "toNode": "write-narration-script",
+   "label": "governs"
+  },
+  {
+   "id": "e675",
+   "fromNode": "rule-third-person-mark-forkun",
+   "toNode": "write-marketing-post",
+   "label": "governs"
+  },
+  {
+   "id": "e676",
+   "fromNode": "rule-third-person-mark-forkun",
+   "toNode": "mark-forkun",
+   "label": "applies to"
+  },
+  {
+   "id": "e677",
+   "fromNode": "rule-third-person-mark-forkun",
+   "toNode": "hard-rules-checklist",
+   "label": "is checked by"
+  },
+  {
+   "id": "e678",
+   "fromNode": "rule-typography",
+   "toNode": "design-system-v2-package",
+   "label": "is defined by"
+  },
+  {
+   "id": "e679",
+   "fromNode": "rule-typography",
+   "toNode": "decision-design-system-v2-gold-standard",
+   "label": "is defined by"
+  },
+  {
+   "id": "e680",
+   "fromNode": "rule-typography",
+   "toNode": "build-a-slide-deck",
+   "label": "governs"
+  },
+  {
+   "id": "e681",
+   "fromNode": "rule-typography",
+   "toNode": "build-a-teachable-embed",
+   "label": "governs"
+  },
+  {
+   "id": "e682",
+   "fromNode": "rule-typography",
+   "toNode": "rule-color-system",
+   "label": "is paired with"
+  },
+  {
+   "id": "e683",
+   "fromNode": "rule-typography",
+   "toNode": "hard-rules-checklist",
+   "label": "is checked by"
+  },
+  {
+   "id": "e684",
+   "fromNode": "build-a-module",
+   "toNode": "rule-approval-gates",
+   "label": "follows"
+  },
+  {
+   "id": "e686",
+   "fromNode": "build-a-module",
+   "toNode": "standard-module-structure",
+   "label": "follows"
+  },
+  {
+   "id": "e687",
+   "fromNode": "build-a-module",
+   "toNode": "generic-module-template-v2",
+   "label": "reads"
+  },
+  {
+   "id": "e688",
+   "fromNode": "build-a-module",
+   "toNode": "sixteen-habits",
+   "label": "reads"
+  },
+  {
+   "id": "e689",
+   "fromNode": "build-a-module",
+   "toNode": "module-1-leading-self",
+   "label": "produces"
+  },
+  {
+   "id": "e690",
+   "fromNode": "build-a-module",
+   "toNode": "module-2-leading-the-tribe",
+   "label": "produces"
+  },
+  {
+   "id": "e691",
+   "fromNode": "build-a-module",
+   "toNode": "module-3-leading-through-problem-solving",
+   "label": "produces"
+  },
+  {
+   "id": "e692",
+   "fromNode": "build-a-module",
+   "toNode": "module-4-leading-culture-change",
+   "label": "produces"
+  },
+  {
+   "id": "e693",
+   "fromNode": "build-a-slide-deck",
+   "toNode": "rule-slide-design",
+   "label": "follows"
+  },
+  {
+   "id": "e694",
+   "fromNode": "build-a-slide-deck",
+   "toNode": "rule-slide-count-and-narration",
+   "label": "follows"
+  },
+  {
+   "id": "e695",
+   "fromNode": "build-a-slide-deck",
+   "toNode": "rule-no-sarah-kenji-in-presentations",
+   "label": "follows"
+  },
+  {
+   "id": "e696",
+   "fromNode": "build-a-slide-deck",
+   "toNode": "rule-no-yokoten-publications",
+   "label": "follows"
+  },
+  {
+   "id": "e697",
+   "fromNode": "build-a-slide-deck",
+   "toNode": "rule-no-ai-or-tool-attribution",
+   "label": "follows"
+  },
+  {
+   "id": "e699",
+   "fromNode": "build-a-slide-deck",
+   "toNode": "write-image-prompt",
+   "label": "uses"
+  },
+  {
+   "id": "e700",
+   "fromNode": "build-a-slide-deck",
+   "toNode": "write-narration-script",
+   "label": "uses"
+  },
+  {
+   "id": "e701",
+   "fromNode": "build-a-slide-deck",
+   "toNode": "sixteen-habits",
+   "label": "reads"
+  },
+  {
+   "id": "e702",
+   "fromNode": "build-a-slide-deck",
+   "toNode": "book-pull-quotes",
+   "label": "reads"
+  },
+  {
+   "id": "e703",
+   "fromNode": "build-a-teachable-embed",
+   "toNode": "rule-teachable-embed",
+   "label": "follows"
+  },
+  {
+   "id": "e704",
+   "fromNode": "build-a-teachable-embed",
+   "toNode": "rule-color-system",
+   "label": "follows"
+  },
+  {
+   "id": "e705",
+   "fromNode": "build-a-teachable-embed",
+   "toNode": "rule-typography",
+   "label": "follows"
+  },
+  {
+   "id": "e706",
+   "fromNode": "build-a-teachable-embed",
+   "toNode": "rule-no-yokoten-publications",
+   "label": "follows"
+  },
+  {
+   "id": "e707",
+   "fromNode": "build-a-teachable-embed",
+   "toNode": "rule-no-ai-or-tool-attribution",
+   "label": "follows"
+  },
+  {
+   "id": "e708",
+   "fromNode": "build-a-teachable-embed",
+   "toNode": "rule-book-purchase-link",
+   "label": "follows"
+  },
+  {
+   "id": "e709",
+   "fromNode": "build-a-teachable-embed",
+   "toNode": "mark-voice-guide",
+   "label": "follows"
+  },
+  {
+   "id": "e712",
+   "fromNode": "build-a-teachable-embed",
+   "toNode": "teachable",
+   "label": "publishes to"
+  },
+  {
+   "id": "e713",
+   "fromNode": "deploy-genba-apps",
+   "toNode": "companion-app",
+   "label": "deploys"
+  },
+  {
+   "id": "e714",
+   "fromNode": "deploy-genba-apps",
+   "toNode": "assessment-app",
+   "label": "deploys"
+  },
+  {
+   "id": "e715",
+   "fromNode": "deploy-genba-apps",
+   "toNode": "course-landing-pages",
+   "label": "deploys"
+  },
+  {
+   "id": "e716",
+   "fromNode": "deploy-genba-apps",
+   "toNode": "progress-dashboard",
+   "label": "deploys"
+  },
+  {
+   "id": "e717",
+   "fromNode": "deploy-genba-apps",
+   "toNode": "firebase",
+   "label": "targets"
+  },
+  {
+   "id": "e718",
+   "fromNode": "deploy-genba-apps",
+   "toNode": "project-structure-and-deployment-doc",
+   "label": "is documented in"
+  },
+  {
+   "id": "e719",
+   "fromNode": "handle-testimonials",
+   "toNode": "rule-testimonial-gatekeeping",
+   "label": "follows"
+  },
+  {
+   "id": "e720",
+   "fromNode": "handle-testimonials",
+   "toNode": "mark-rogovoi",
+   "label": "uses"
+  },
+  {
+   "id": "e721",
+   "fromNode": "handle-testimonials",
+   "toNode": "sergio-damico",
+   "label": "uses"
+  },
+  {
+   "id": "e722",
+   "fromNode": "handle-testimonials",
+   "toNode": "jason-neal",
+   "label": "uses"
+  },
+  {
+   "id": "e723",
+   "fromNode": "handle-testimonials",
+   "toNode": "consent-pending-pilot-participants",
+   "label": "uses"
+  },
+  {
+   "id": "e724",
+   "fromNode": "handle-testimonials",
+   "toNode": "testimonials-reference",
+   "label": "reads"
+  },
+  {
+   "id": "e725",
+   "fromNode": "process-meeting-transcript",
+   "toNode": "rule-notion-task-routing",
+   "label": "follows"
+  },
+  {
+   "id": "e726",
+   "fromNode": "process-meeting-transcript",
+   "toNode": "notion",
+   "label": "writes to"
+  },
+  {
+   "id": "e727",
+   "fromNode": "request-a-windsurf-prompt",
+   "toNode": "companion-app",
+   "label": "changes"
+  },
+  {
+   "id": "e729",
+   "fromNode": "request-a-windsurf-prompt",
+   "toNode": "build-a-module",
+   "label": "pauses"
+  },
+  {
+   "id": "e730",
+   "fromNode": "write-image-prompt",
+   "toNode": "rule-color-system",
+   "label": "follows"
+  },
+  {
+   "id": "e731",
+   "fromNode": "write-image-prompt",
+   "toNode": "rule-slide-design",
+   "label": "follows"
+  },
+  {
+   "id": "e733",
+   "fromNode": "write-image-prompt",
+   "toNode": "cairn-brand-symbol",
+   "label": "references"
+  },
+  {
+   "id": "e734",
+   "fromNode": "write-in-mark-voice",
+   "toNode": "mark-voice-guide",
+   "label": "follows"
+  },
+  {
+   "id": "e735",
+   "fromNode": "write-in-mark-voice",
+   "toNode": "rule-third-person-mark-forkun",
+   "label": "follows"
+  },
+  {
+   "id": "e736",
+   "fromNode": "write-in-mark-voice",
+   "toNode": "write-narration-script",
+   "label": "serves"
+  },
+  {
+   "id": "e737",
+   "fromNode": "write-in-mark-voice",
+   "toNode": "write-marketing-post",
+   "label": "serves"
+  },
+  {
+   "id": "e740",
+   "fromNode": "write-marketing-post",
+   "toNode": "rule-third-person-mark-forkun",
+   "label": "follows"
+  },
+  {
+   "id": "e741",
+   "fromNode": "write-marketing-post",
+   "toNode": "rule-no-sarah-kenji-in-presentations",
+   "label": "follows"
+  },
+  {
+   "id": "e742",
+   "fromNode": "write-marketing-post",
+   "toNode": "rule-no-yokoten-publications",
+   "label": "follows"
+  },
+  {
+   "id": "e743",
+   "fromNode": "write-marketing-post",
+   "toNode": "rule-no-ai-or-tool-attribution",
+   "label": "follows"
+  },
+  {
+   "id": "e744",
+   "fromNode": "write-marketing-post",
+   "toNode": "rule-book-purchase-link",
+   "label": "follows"
+  },
+  {
+   "id": "e746",
+   "fromNode": "write-marketing-post",
+   "toNode": "rule-testimonial-gatekeeping",
+   "label": "follows"
+  },
+  {
+   "id": "e747",
+   "fromNode": "write-marketing-post",
+   "toNode": "marketing-resources-sheet",
+   "label": "reads"
+  },
+  {
+   "id": "e748",
+   "fromNode": "write-marketing-post",
+   "toNode": "sixteen-habits",
+   "label": "reads"
+  },
+  {
+   "id": "e749",
+   "fromNode": "write-marketing-post",
+   "toNode": "kit",
+   "label": "publishes to"
+  },
+  {
+   "id": "e750",
+   "fromNode": "write-narration-script",
+   "toNode": "rule-slide-count-and-narration",
+   "label": "follows"
+  },
+  {
+   "id": "e751",
+   "fromNode": "write-narration-script",
+   "toNode": "mark-voice-guide",
+   "label": "follows"
+  },
+  {
+   "id": "e752",
+   "fromNode": "write-narration-script",
+   "toNode": "rule-third-person-mark-forkun",
+   "label": "follows"
+  },
+  {
+   "id": "e753",
+   "fromNode": "write-narration-script",
+   "toNode": "rule-no-sarah-kenji-in-presentations",
+   "label": "follows"
+  },
+  {
+   "id": "e755",
+   "fromNode": "write-narration-script",
+   "toNode": "build-a-slide-deck",
+   "label": "feeds"
+  },
+  {
+   "id": "e756",
+   "fromNode": "write-quiz-questions",
+   "toNode": "rule-canonical-habit-names",
+   "label": "follows"
+  },
+  {
+   "id": "e757",
+   "fromNode": "write-quiz-questions",
+   "toNode": "mark-voice-guide",
+   "label": "follows"
+  },
+  {
+   "id": "e758",
+   "fromNode": "write-quiz-questions",
+   "toNode": "build-a-module",
+   "label": "is step of"
+  },
+  {
+   "id": "e759",
+   "fromNode": "write-quiz-questions",
+   "toNode": "teachable",
+   "label": "is built in"
+  }
+ ]
+}

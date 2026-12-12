@@ -3,7 +3,7 @@ type: series
 title: Introduction Module
 source: FOUNDATION_SPECIFICATIONS_v2.md Introduction Module Record; GENERIC_MODULE_TEMPLATE_v2 Module Content Reference; FIREBASE_IMAGE_LINKS
 status: current
-updated: 2026-10-03
+updated: 2026-11-03
 aliases: [Intro module, Introduction]
 ---
 
@@ -18,3 +18,5 @@ Decisions: PDCA first, reflections in the app, baselines saved for end-of-course
 - This **teaches** [[pdca]], [[genba-ikigai-framework]]
 - This **follows** [[standard-module-structure]]
 - This **tells** [[case-study-arc-sarah-and-kenji]]
+- This **is documented in** [[foundation-full-curriculum-doc]], [[intro-workbook-doc]], [[foundation-slide-decks]]
+- This **uses** [[sarah-kenji-scripts-doc]]

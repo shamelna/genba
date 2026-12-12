@@ -41,7 +41,7 @@ export default function SarahAvatar({ size = 80 }) {
       {/* Subtle inner ring */}
       <circle cx={r} cy={r} r={r - size * 0.05} fill="none" stroke="rgba(255,255,255,0.15)" strokeWidth={size * 0.025} />
       {/* Chevron shape */}
-      <path d={chevronPath} fill="#1C2B3A" />
+      <path d={chevronPath} fill="#0F172A" />
     </svg>
   );
 }

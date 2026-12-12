@@ -112,7 +112,7 @@ export default function DailyPracticeCard() {
 
   if (loading || !practice) return null;
 
-  const habitColor = habitColors[practice.habitId] || '#FFD559';
+  const habitColor = habitColors[practice.habitId] || '#F59E0B';
   const habitIcon = habitIcons[practice.habitId] || '✦';
   const cycleLabel = practice.cycle <= 1 ? 'Foundation' : `Cycle ${practice.cycle}`;
 
@@ -122,13 +122,13 @@ export default function DailyPracticeCard() {
       <div
         className="rounded-gi p-4 mb-4"
         style={{
-          background: 'rgba(74,179,160,0.08)',
-          border: '1px solid rgba(74,179,160,0.25)',
+          background: 'rgba(16,185,129,0.08)',
+          border: '1px solid rgba(16,185,129,0.25)',
         }}
       >
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <span className="text-lg" style={{ color: '#4AB3A0' }}>✓</span>
+            <span className="text-lg" style={{ color: '#10B981' }}>✓</span>
             <div>
               <p className="text-gi-white text-sm font-medium">Practice complete</p>
               <p className="text-gi-mist text-xs">{practice.habitName}</p>
@@ -151,11 +151,11 @@ export default function DailyPracticeCard() {
       <div
         className="rounded-gi p-4 mb-4 flex items-center gap-3"
         style={{
-          background: 'rgba(74,179,160,0.08)',
-          border: '1px solid rgba(74,179,160,0.25)',
+          background: 'rgba(16,185,129,0.08)',
+          border: '1px solid rgba(16,185,129,0.25)',
         }}
       >
-        <span className="text-lg" style={{ color: '#4AB3A0' }}>✓</span>
+        <span className="text-lg" style={{ color: '#10B981' }}>✓</span>
         <p className="text-gi-white text-sm">{savedMsg}</p>
       </div>
     );
@@ -167,7 +167,7 @@ export default function DailyPracticeCard() {
       <div
         className="rounded-gi mb-4 overflow-hidden"
         style={{
-          background: '#1C2B3A',
+          background: '#0F172A',
           border: `1px solid ${habitColor}22`,
           borderLeft: `3px solid ${habitColor}`,
         }}
@@ -216,7 +216,7 @@ export default function DailyPracticeCard() {
               className="flex-1 text-xs py-2 rounded-gi font-medium transition-all hover:opacity-80 disabled:opacity-40"
               style={{
                 background: habitColor,
-                color: '#0e1c28',
+                color: '#0F172A',
               }}
             >
               {saving ? 'Saving…' : 'Mark Complete'}
@@ -232,7 +232,7 @@ export default function DailyPracticeCard() {
     <div
       className="rounded-gi mb-4 overflow-hidden"
       style={{
-        background: '#1C2B3A',
+        background: '#0F172A',
         border: `1px solid ${habitColor}22`,
         borderLeft: `3px solid ${habitColor}`,
       }}
@@ -240,7 +240,7 @@ export default function DailyPracticeCard() {
       {/* Header */}
       <div
         className="px-4 pt-4 pb-3"
-        style={{ borderBottom: '1px solid rgba(46,65,86,0.5)' }}
+        style={{ borderBottom: '1px solid rgba(30,41,59,0.5)' }}
       >
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-2">
@@ -283,7 +283,7 @@ export default function DailyPracticeCard() {
           className="rounded-gi p-4 mb-3"
           style={{
             background: 'rgba(14,28,40,0.6)',
-            border: '1px solid rgba(74,100,120,0.3)',
+            border: '1px solid rgba(100,116,139,0.3)',
           }}
         >
           <p className="text-gi-horizon text-xs uppercase tracking-widest mb-2">Practice Prompt</p>
@@ -312,14 +312,14 @@ export default function DailyPracticeCard() {
                 onClick={handleSaveJournal}
                 disabled={!reflectionText.trim() || saving}
                 className="flex-1 text-xs py-2.5 rounded-gi font-semibold transition-all disabled:opacity-40"
-                style={{ background: '#FFD559', color: '#0e1c28' }}
+                style={{ background: '#F59E0B', color: '#0F172A' }}
               >
                 {saving ? 'Saving…' : 'Save to Journal'}
               </button>
               <button
                 onClick={() => setShowJournalInput(false)}
                 className="text-xs px-4 py-2.5 rounded-gi text-gi-horizon hover:text-gi-white transition-colors"
-                style={{ border: '1px solid rgba(74,100,120,0.4)' }}
+                style={{ border: '1px solid rgba(100,116,139,0.4)' }}
               >
                 Cancel
               </button>
@@ -345,7 +345,7 @@ export default function DailyPracticeCard() {
               onClick={handleMarkComplete}
               disabled={saving}
               className="w-full text-sm py-3 rounded-gi font-semibold transition-all hover:opacity-80 disabled:opacity-40"
-              style={{ background: habitColor, color: '#0e1c28' }}
+              style={{ background: habitColor, color: '#0F172A' }}
             >
               {saving ? 'Saving…' : 'Mark Complete'}
             </button>

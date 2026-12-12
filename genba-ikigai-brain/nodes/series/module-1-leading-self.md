@@ -16,3 +16,4 @@ Habits 1-4 (Hansei, Humility, Integrity, Respect). Case study Chapter 2, The Mir
 - This **builds on** [[introduction-module]]
 - This **follows** [[standard-module-structure]]
 - This **applies** [[pdca]]
+- This **is documented in** [[foundation-slide-decks]]

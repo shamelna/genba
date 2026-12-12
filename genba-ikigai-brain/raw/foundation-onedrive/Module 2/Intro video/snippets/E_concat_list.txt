@@ -1,0 +1,5 @@
+# Source: OneDrive Foundation\Module 2\Intro video\snippets\E_concat_list.txt
+# Extracted text digest (original stays in OneDrive)
+
+file 'E1_habit8_celebrating_00-09_to_00-51.mp4'
+file 'E2_habit8_celebrating_01-14_to_01-37.mp4'

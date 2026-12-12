@@ -1,0 +1,174 @@
+[   0.24 -    8.64] Hello, welcome back to the course, and today I'd like to talk about section 3, Leading
+[   8.64 -   16.04] Through Problem Solving, from the book, Gamba Ikigai Leading to Serve.
+[  16.04 -   17.28] There are four habits.
+[  17.28 -   20.44] The first habit, the habit of improving flow.
+[  20.44 -   24.12] Now I'm not going to be focusing on flow in terms of process, and I want to be
+[  24.12 -   30.52] talking about flow in terms of the way we engage people, the way we increase their
+[  30.52 -   36.08] self-reliance, and the way we develop them to become better problem solvers.
+[  36.08 -   43.56] So all these things can be measured under SPQDC, which are my favourite KPIs
+[  43.56 -   51.48] in that order, safety people, quality delivery, and cost, and so let's have a
+[  51.48 -   56.60] look to see what the habit of improving flow, habit 9, is about.
+[  56.60 -   64.48] One of the sections I cover here is mudha, but not from a process perspective, but from
+[  64.48 -   65.88] a behavioural perspective.
+[  65.88 -   71.36] For example, I take transport, and I say that sending someone on errands when they
+[  71.36 -   77.32] could have accomplished the task in one visit, or how the meeting online is a prime
+[  77.32 -   86.84] example, or requesting presentations, reports, and analysis that require excessive movement
+[  86.84 -   90.76] in terms of being able to prepare that information.
+[  90.76 -   96.36] Here that's why I recommend the A3 reporting method and the D4 as a very useful way of
+[  96.36 -  100.92] reporting because you don't have to actually prepare anything, it's actually prepared
+[ 100.92 -  104.08] for you during your problem solving process.
+[ 104.08 -  105.68] The next one is inventory.
+[ 105.68 -  110.80] No one talks about reducing inventory, but no one talks about reducing inventory in terms
+[ 110.80 -  113.64] of what we keep in our hearts and our minds.
+[ 113.64 -  121.08] As a warehouse filled with malevolence and mediocrity and uncertainty and bad feelings
+[ 121.08 -  128.84] and resentment, it's towards ourselves and also towards other people, so reduce
+[ 128.84 -  132.68] that warehouse of inventory which you have towards yourself and other people.
+[ 132.68 -  137.32] If you have any negative thoughts, that means you're feeding the bad wolf, this is not going
+[ 137.32 -  142.52] in the right direction, feed the positive wolf, the one that's going to bring us results.
+[ 142.52 -  151.76] Motion, one of the mudha, non-value added, I talk about again, motion, this is
+[ 151.76 -  156.84] about pulling people away from their work because suddenly the boss needs to talk to
+[ 156.84 -  159.12] them and I go into detail.
+[ 159.12 -  165.36] Waiting is another one, I very often heard managers say, well, manager, director, well,
+[ 165.36 -  170.28] in my position they can wait for me, I'm going to be late or you know, they just
+[ 170.28 -  177.24] expect that, but if somebody was late for them, they would absolutely be very unhappy
+[ 177.24 -  184.40] about that situation, so waiting is something people do in order to meet their direction
+[ 184.40 -  192.04] is another issue here, again, not overproduction of product, but overproduction of presentations
+[ 192.04 -  200.12] and reports, for example, visual management, A3, D4, Kanban system from a visual perspective,
+[ 200.12 -  206.72] these are fantastic tools that we can use to limit the amount of overproduction and
+[ 206.72 -  209.60] present just that which is needed.
+[ 209.60 -  216.32] So another one is overprocessing, very often I see at meetings, we have too many people
+[ 216.32 -  226.04] in the meetings, the meetings take too long, discussing an agenda which sometimes is not
+[ 226.04 -  232.68] very well prepared, it's not well balanced and then revisiting an issue unnecessarily
+[ 232.68 -  236.56] and then actually not doing anything about it afterwards.
+[ 236.56 -  243.56] So another one is defects, what kind of defects are we talking about here in terms of behavior?
+[ 243.56 -  248.80] Quite simple, defects as failure of management to provide reliable and timely information
+[ 248.80 -  256.52] and honest, honest with integrity information to people, people have a right to know.
+[ 256.52 -  260.04] So that is a short intro into the...
+[ 260.04 -  265.20] Hello, welcome back to section three and now I just want to say a few words about
+[ 265.24 -  275.08] Habit 10, the habit of being a problem-solving coach, Habit 10 is, in my view, perhaps one
+[ 275.08 -  279.56] of the most important competencies any leader should have.
+[ 279.56 -  288.44] If you're a team leader, a group leader, a hand show or hand show, a manager or director,
+[ 288.44 -  298.69] if you are not able to be a problem-solving coach for others, I would question whether
+[ 298.69 -  302.13] we really have the right person on the team.
+[ 302.13 -  308.45] Here we go, treat problems as opportunities to coach and develop others into becoming
+[ 308.45 -  316.29] independent and develop others into becoming independent problem solvers.
+[ 316.29 -  323.01] Yeah, so problems are opportunities but it doesn't mean that you send somebody off
+[ 323.01 -  325.97] and say that's a problem, it's an opportunity, isn't it?
+[ 325.97 -  336.25] Well, go off and solve that problem yourself, I think you have to judge whether you just
+[ 336.25 -  343.13] need to give that person some emotional support or some direction or whether you need
+[ 343.13 -  349.69] to do some PDCA on a regular cycle during the problem-solving process or whether it's
+[ 349.69 -  359.69] something that you have to take from that individual and take ownership of the problem.
+[ 359.69 -  365.21] Now if, so there is something I'd like to talk about here, it's called you should
+[ 365.21 -  372.13] not take the monkey off the shoulders of a person facing the challenge or the problem.
+[ 372.13 -  376.85] So once again, whether they have to go off and do it themselves, whether you are going
+[ 376.85 -  381.29] to support them or whether you're going to take that on away from them, you're going
+[ 381.29 -  387.29] to take the monkey on your shoulders, it is an opportunity to say what can I do to
+[ 387.29 -  394.17] improve my skills as a coach, as a leader that is able to coach to develop other people,
+[ 394.17 -  397.89] to develop these people during this process.
+[ 397.89 -  407.17] Very often I find that, I mentioned the two wheels that I feel is the framework behind
+[ 407.17 -  413.85] the Toyota house that actually makes the Toyota house work and I go into detail, there
+[ 413.85 -  422.13] are only two books around on the planet right now, this is 2026, that actually describe
+[ 422.13 -  429.65] the two wheels as the Toyota model for thinking and behaving in order to make the Toyota
+[ 429.65 -  436.37] house or the lean way come into existence.
+[ 436.37 -  441.01] Another quote here from the book, there is a permanent relationship between the needs
+[ 441.01 -  443.65] of the business and the needs of the employees.
+[ 443.65 -  448.21] You have to meet both, you can't put one aside and say well when we have profits,
+[ 448.21 -  455.65] when we satisfied our customers will supply the needs of our employees.
+[ 455.65 -  461.33] One of the things I heard from the CEO of the Toyota plant when I joined, it was my
+[ 461.33 -  467.69] first day, he said to me this, to solve problems in the company we must provide our
+[ 467.69 -  474.69] employees with the tools, however for them to use the tools effectively we must
+[ 474.69 -  479.09] first create an environment in which they want to be able to use them.
+[ 479.09 -  485.65] So your ability, your skills, your tough skills, your behavioral skills, your habits
+[ 485.65 -  490.45] in being a problem solving coach here are absolutely important.
+[ 490.45 -  500.73] So every opportunity is for us to be better at fishing and also an opportunity, a problem
+[ 500.73 -  505.37] is an opportunity, it's an opportunity to teach others how to fish, the next time there
+[ 505.37 -  509.57] is a problem, the next time they're hungry they'll be more self-reliant in being able
+[ 509.57 -  515.41] to problem solve and of course we'll be leveraging the gift, the talent and the time
+[ 515.41 -  521.29] that these people have been given to be able to develop themselves.
+[ 521.29 -  526.93] So to finish off, the higher you are in the organization, the more responsible you
+[ 526.93 -  534.41] are for supporting the development of others, provide organizational direction, provide
+[ 534.41 -  541.49] the resources and personal support for engagement, self-reliance and problem solving.
+[ 541.49 -  548.69] I hope you enjoy this habit as you go through the material with Kaizen Academy and thank
+[ 548.69 -  550.09] you for listening.
+[ 550.09 -  560.70] Hello, welcome to habit number 11, the habit of knowing the numbers or as I write here
+[ 560.70 -  566.52] transparency through numbers.
+[ 566.52 -  572.12] Very often people key in information about how many pieces they made, how many rejects
+[ 572.12 -  576.92] there were, how many phone calls they made, how many deliveries they made and they
+[ 576.92 -  583.24] enter it into the system, into the computer, through the keyboard and press enter and you
+[ 583.24 -  584.44] know what happens at that point?
+[ 584.44 -  586.52] They completely forget about what they did.
+[ 586.52 -  593.28] So depending on where we are and what kind of business environment we're working
+[ 593.28 -  603.60] in, I'm a great one for actually registering things on a whiteboard with a marker pen.
+[ 603.60 -  619.24] I think that has a very important impact on then being able to actually see what we
+[ 619.24 -  620.80] have done.
+[ 620.80 -  624.70] It has more of a human touch to it as well.
+[ 624.70 -  630.68] One of my sente said to me, Mark-san, we allow suppliers, customers and competitors
+[ 630.68 -  633.32] to come into our factories.
+[ 633.32 -  640.16] They will observe many things and be really impressed and they will understand little
+[ 640.16 -  649.58] and miss what they really truly need to see and much of what TPS effectively resides
+[ 649.58 -  654.92] in the hearts and minds of each person in thinking and how they see and how they
+[ 654.92 -  658.20] work and how they behave.
+[ 658.20 -  665.12] So knowing the number, of course we have to base our decisions, our discussions, our
+[ 665.12 -  670.76] meetings, our problem-solving activities, our root cause analysis based on facts.
+[ 670.76 -  675.64] We don't have a right to have an opinion, opinions we can have afterwards when we're
+[ 675.64 -  681.84] sitting down having a drink, but we have to base them on facts.
+[ 681.84 -  686.72] So knowing the numbers is very important that we are talking about facts and not conjecture
+[ 686.72 -  695.04] or opinion or emotions and I go through is infinite because of their hearts and minds
+[ 695.04 -  701.24] and I do feel that very often we come to this glass ceiling in many organizations that
+[ 701.24 -  704.80] people are happy with the result, they're happy with their pay, they're happy with
+[ 704.80 -  707.92] the perks they get with the job and it becomes this ceiling.
+[ 707.92 -  710.84] When I was at Toyota there was never this ceiling.
+[ 710.84 -  716.80] It was always congratulations, celebration, what did we learn and what could we do better.
+[ 716.80 -  723.60] So a lot of you need to see the figures on your desk or computer but share the figures,
+[ 723.60 -  724.92] share the figures with people.
+[ 724.92 -  730.48] There is this cultural issue that people, that management don't like to share certain
+[ 730.48 -  732.52] information with employees.
+[ 732.52 -  737.04] Well maybe your assumptions are wrong and maybe we will show more respect and more
+[ 737.04 -  743.40] engagement if we did show more of the figures and numbers that they actually generate.
+[ 743.40 -  747.84] And finally earn the right to automate your numbers.
+[ 747.84 -  755.88] So first manage to run the business through visualization, through knowing the numbers,
+[ 755.88 -  761.24] through being problem-solving people, through developing others through problem-solving.
+[ 761.24 -  766.24] Hello and welcome back to section three and now we're going to be talking about habit
+[ 766.24 -  772.88] number 12 and this is the habit of focusing on facts and foxes.
+[ 772.88 -  777.60] And I start off by saying leaders cannot have opinions.
+[ 777.60 -  781.12] You say well what does that mean, I'm sure I can have an opinion.
+[ 781.12 -  786.48] Well habit 12, the habit of focusing on facts and foxes follows directly from habit
+[ 786.48 -  789.40] 11, the habit of knowing the numbers.
+[ 789.40 -  795.28] And so basically the point I'm trying to make here is try to set yourself a principle
+[ 795.32 -  800.16] to say that all your discussions and all the decisions that you make are going to be based
+[ 800.16 -  802.28] on facts.
+[ 802.28 -  808.72] And listen very quickly to the Macbeth effect, I'm not sure how many of you remember or
+[ 808.72 -  814.96] have read Shakespeare's Macbeth syndrome which I refer to, but basically Macbeth listened
+[ 814.96 -  822.32] to three uninspiring individuals and ended up killing his cousin and became king which
+[ 822.36 -  825.68] he later regretted and then committed suicide.
+[ 825.68 -  831.04] So a little bit like running a business and making decisions, listening to your production
+[ 831.04 -  836.56] manager or director, listening to the sales director and listening to the planning officer
+[ 836.56 -  841.24] and everyone pulling in their own direction and nothing is based on fact and in the
+[ 841.24 -  845.32] end you say right this is my decision and it wasn't based on fact.
+[ 845.32 -  851.04] You have to take away that the majority of results stem from a minority of causes
+[ 851.04 -  855.44] while the minority of results arise from most causes.
+[ 855.44 -  861.24] So that's something we talk about and then I talk about rabbits as well so here we are
+[ 861.24 -  863.12] we're talking about Macbeth.
+[ 863.12 -  866.32] Your approach should be to fix one problem at a time.
+[ 866.32 -  871.52] There will always be plenty of rabbits to chase later that are saying come on play
+[ 871.52 -  875.20] with me, play with me, come and chase me, come and chase me, oh I think I'll deal
+[ 875.20 -  876.84] with that problem and that problem.
+[ 876.84 -  879.92] No, no, no focus on one fox at a time.
+[ 879.92 -  885.60] Maybe your boss won't be very happy with that because you're too focused on just one
+[ 885.60 -  893.72] or two tasks or one or two projects but I'm sure many of you are suffering from an
+[ 893.72 -  898.32] overload of work which is trying to do too many things at the same time and not doing
+[ 898.32 -  899.68] anything properly.
+[ 899.68 -  904.32] The taking on too many rabbits and treating them as foxes will lead to exhaustion and
+[ 904.32 -  907.04] frustration without chasing anything.
+[ 907.04 -  912.60] To make sure that you're suffering from an overload of work which is trying to do too
+[ 912.60 -  915.68] many things at the same time and not doing anything properly.
+[ 915.68 -  920.32] The taking on too many rabbits and treating them as foxes will lead to exhaustion and
+[ 920.32 -  923.04] frustration without chasing anything.
+[ 923.04 -  930.28] To make sure that you release your dogs on the one fox and once you've caught that fox
+[ 930.28 -  936.08] that root cause and eliminated that problem you can then focus onto the choose the next
+[ 936.12 -  940.56] rabbit then send them off and treat them as a fox and chase them.
+[ 940.56 -  948.04] At the end of this habit I've got a parable about the master craftsman and the worn
+[ 948.04 -  949.04] tools.
+[ 949.04 -  953.92] I think it's a very nice touching end to this series.
+[ 953.92 -  956.88] So that's the end of section three.
+[ 956.88 -  958.92] I hope you've enjoyed it.

@@ -1,0 +1,110 @@
+# Source: OneDrive Foundation\Module 3\Section 3 Habits 9 to 12\M3_Intro_Extract.bat
+# Extracted text digest (original stays in OneDrive)
+
+@echo off
+echo ================================================
+echo  Genba Ikigai - Module 3 Intro Video Extractor
+echo ================================================
+echo.
+
+set INPUT=final_output.mp4
+
+echo [1/22] Checking input file...
+if not exist "%INPUT%" (
+    echo ERROR: %INPUT% not found in current directory.
+    pause
+    exit /b 1
+)
+
+echo [2/22] Extracting snippets...
+echo.
+
+REM ── HABIT 9 ──────────────────────────────────────────────────────────────
+echo Habit 9 - Opening and SPQDC...
+ffmpeg -y -i %INPUT% -ss 00:00:06 -to 00:01:01 -c copy h9_01_opening.mp4
+echo Habit 9 - SPQDC and flow concept...
+ffmpeg -y -i %INPUT% -ss 00:01:01 -to 00:01:50 -c copy h9_02_spqdc.mp4
+echo Habit 9 - TIMWOOD behavioural part 1...
+ffmpeg -y -i %INPUT% -ss 00:01:52 -to 00:03:12 -c copy h9_03_timwood_1.mp4
+echo Habit 9 - TIMWOOD behavioural part 2...
+ffmpeg -y -i %INPUT% -ss 00:03:14 -to 00:04:30 -c copy h9_04_timwood_2.mp4
+
+REM ── HABIT 10 ─────────────────────────────────────────────────────────────
+echo Habit 10 - Opening, most important competency...
+ffmpeg -y -i %INPUT% -ss 00:04:57 -to 00:05:47 -c copy h10_01_opening.mp4
+echo Habit 10 - Treat problems as coaching opportunities...
+ffmpeg -y -i %INPUT% -ss 00:05:43 -to 00:07:12 -c copy h10_02_coach_opportunity.mp4
+echo Habit 10 - Two Wheels concept...
+ffmpeg -y -i %INPUT% -ss 00:07:35 -to 00:08:37 -c copy h10_03_two_wheels.mp4
+echo Habit 10 - Toyota CEO first day quote...
+ffmpeg -y -i %INPUT% -ss 00:08:37 -to 00:09:06 -c copy h10_04_toyota_ceo_quote.mp4
+echo Habit 10 - Teach a man to fish...
+ffmpeg -y -i %INPUT% -ss 00:10:29 -to 00:11:28 -c copy h10_05_teach_to_fish.mp4
+
+REM ── HABIT 11 ─────────────────────────────────────────────────────────────
+echo Habit 11 - Opening, transparency through numbers...
+ffmpeg -y -i %INPUT% -ss 00:11:55 -to 00:12:50 -c copy h11_01_opening.mp4
+echo Habit 11 - Whiteboard vs keyboard, human touch...
+ffmpeg -y -i %INPUT% -ss 00:12:42 -to 00:13:07 -c copy h11_02_whiteboard.mp4
+echo Habit 11 - Sensei quote, visitors miss what matters...
+ffmpeg -y -i %INPUT% -ss 00:13:07 -to 00:13:37 -c copy h11_03_sensei_quote.mp4
+echo Habit 11 - Base decisions on facts not opinion...
+ffmpeg -y -i %INPUT% -ss 00:13:37 -to 00:14:08 -c copy h11_04_facts_not_opinion.mp4
+echo Habit 11 - Investment in people is infinite...
+ffmpeg -y -i %INPUT% -ss 00:15:42 -to 00:16:10 -c copy h11_05_investment_people.mp4
+echo Habit 11 - Share numbers with your people...
+ffmpeg -y -i %INPUT% -ss 00:16:24 -to 00:17:07 -c copy h11_06_share_numbers.mp4
+
+REM ── HABIT 12 ─────────────────────────────────────────────────────────────
+echo Habit 12 - Opening, leaders cannot have opinions...
+ffmpeg -y -i %INPUT% -ss 00:17:50 -to 00:18:32 -c copy h12_01_opening.mp4
+echo Habit 12 - Macbeth Effect...
+ffmpeg -y -i %INPUT% -ss 00:19:18 -to 00:20:01 -c copy h12_02_macbeth.mp4
+echo Habit 12 - Pareto, majority of results from minority of causes...
+ffmpeg -y -i %INPUT% -ss 00:20:08 -to 00:20:25 -c copy h12_03_pareto.mp4
+echo Habit 12 - Fox and Rabbits, fix one at a time...
+ffmpeg -y -i %INPUT% -ss 00:20:35 -to 00:21:20 -c copy h12_04_fox_rabbits.mp4
+echo Habit 12 - Overload, taking on too many rabbits...
+ffmpeg -y -i %INPUT% -ss 00:21:04 -to 00:21:55 -c copy h12_05_overload.mp4
+
+echo.
+echo [3/22] All snippets extracted. Building concat list...
+
+REM ── CONCAT LIST ──────────────────────────────────────────────────────────
+(
+echo file 'h9_01_opening.mp4'
+echo file 'h9_02_spqdc.mp4'
+echo file 'h9_03_timwood_1.mp4'
+echo file 'h9_04_timwood_2.mp4'
+echo file 'h10_01_opening.mp4'
+echo file 'h10_02_coach_opportunity.mp4'
+echo file 'h10_03_two_wheels.mp4'
+echo file 'h10_04_toyota_ceo_quote.mp4'
+echo file 'h10_05_teach_to_fish.mp4'
+echo file 'h11_01_opening.mp4'
+echo file 'h11_02_whiteboard.mp4'
+echo file 'h11_03_sensei_quote.mp4'
+echo file 'h11_04_facts_not_opinion.mp4'
+echo file 'h11_05_investment_people.mp4'
+echo file 'h11_06_share_numbers.mp4'
+echo file 'h12_01_opening.mp4'
+echo file 'h12_02_macbeth.mp4'
+echo file 'h12_03_pareto.mp4'
+echo file 'h12_04_fox_rabbits.mp4'
+echo file 'h12_05_overload.mp4'
+) > snippets.txt
+
+echo [4/22] Concatenating into final intro video...
+ffmpeg -y -f concat -safe 0 -i snippets.txt -c copy M3_Intro_Draft.mp4
+
+echo.
+echo ================================================
+if exist M3_Intro_Draft.mp4 (
+    echo  SUCCESS: M3_Intro_Draft.mp4 created.
+) else (
+    echo  ERROR: Output file was not created.
+    echo  Check ffmpeg is installed and in your PATH.
+)
+echo ================================================
+echo.
+pause

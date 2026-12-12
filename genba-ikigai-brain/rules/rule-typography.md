@@ -1,21 +1,30 @@
 ---
 type: rule
 title: Typography rules
-source: FOUNDATION_SPECIFICATIONS_v2.md Typography; TEACHABLE_EMBED_SYSTEM; PI
+source: design-system/tokens/tokens.json + brand-book/README.md (v2, 2026-11-13); FOUNDATION_SPECIFICATIONS_v2.md Typography; TEACHABLE_EMBED_SYSTEM; PI
 status: current
-updated: 2026-10-03
-aliases: [fonts, Georgia, Trebuchet MS, DM Sans]
+updated: 2026-11-13
+aliases: [fonts, Georgia, Trebuchet MS, DM Sans, Cairo]
 ---
 
 # Typography rules
 
-**Slides (PPTX):** Georgia for display and headlines (bold, 28-34pt titles, 22-26pt section heads, 60-90pt PDCA letters, italic 14-16pt quotes). Trebuchet MS for body (13-15pt), eyebrow labels (bold, uppercase, charSpacing 4, 9-10pt) and captions (10-11pt). No other fonts. Never Inter, Roboto, Arial, Calibri, Helvetica.
+One typeface map per medium. Never Inter, Roboto, Arial, Calibri or Helvetica anywhere.
 
-**Teachable embeds:** DM Sans body (weights 300-600, loaded from Google Fonts) plus Georgia for quotes and large display. Embed scale: section label 10-11px uppercase; card heading 13px; body 12-13px; large display 24-32px Georgia.
+**Georgia (`display`)** — headlines, titles, pull quotes in every medium: `display-xl` 56px, `display` 32px, `title` 24px, `quote` 20px italic, `pdca-letter` 96px.
 
-**DM Sans never appears in slides.** Georgia and Trebuchet MS never appear in embeds except Georgia for quotes.
+**Slides, video, print (`slides`)** — Trebuchet MS body: `slide-body` 19px (14pt), `slide-eyebrow` 12px bold uppercase 0.15em tracking in `accent-ink`, `slide-caption` 14px. Slide titles stay Georgia: `slide-title` 43px (32pt), `slide-section` 32px (24pt).
+
+**Teachable embeds and every web app (`ui`)** — DM Sans from Google Fonts: `heading` 18px, `body` 16px, `body-sm` 14px, `label` 11px uppercase 0.12em in `accent-ink`, `button` 15px, `embed-card-heading` 13px, `embed-body` 12-13px. This covers the companion app, progress dashboard and assessment app — the companion app currently runs Inter and the dashboard Trebuchet MS; both are migration gaps ([[ops-design-system-v2-gaps]]).
+
+**Arabic (`arabic`)** — Cairo for Arabic captions and video subtitles: `arabic-body` 17px.
+
+Cross-medium bans: DM Sans never appears in slides. Trebuchet MS never appears in embeds or apps. Georgia appears in embeds only for quotes and large display (24-32px).
+
+Eyebrows and labels are uppercase with wide tracking in `accent-ink`.
 
 ## Connects to
+- This **is defined by** [[design-system-v2-package]] under [[decision-design-system-v2-gold-standard]]
 - This **governs** [[build-a-slide-deck]], [[build-a-teachable-embed]]
 - This **is paired with** [[rule-color-system]]
 - This **is checked by** [[hard-rules-checklist]]

@@ -48,7 +48,7 @@ export default function ReflectionPanel({ questions, onSave, onBack }) {
         </h2>
         <p className="text-gi-horizon text-sm mt-1">
           Answer all {questions.length} questions to complete this chapter.{' '}
-          <span style={{ color: answeredCount === questions.length ? '#4AB3A0' : '#F59E0B' }}>
+          <span style={{ color: answeredCount === questions.length ? '#10B981' : '#F59E0B' }}>
             {answeredCount}/{questions.length} answered
           </span>
         </p>

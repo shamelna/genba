@@ -1,0 +1,797 @@
+# Source: OneDrive Foundation\genba_ikigai_foundations_brochure.html
+# Extracted text digest (original stays in OneDrive)
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Genba Ikigai Foundations — Programme Brochure</title>
+<style>
+  /* ============================================================
+     GENBA IKIGAI FOUNDATIONS — PROGRAMME BROCHURE
+     Print-ready A4. Open in a browser → Print → Save as PDF.
+     Print settings: A4, Portrait, Margins NONE,
+     "Background graphics" ON.
+     ============================================================ */
+
+  :root{
+    --deep:#0F172A;
+    --slate:#1E293B;
+    --light-line:#334155;
+    --amber:#F59E0B;
+    --gold:#FCD34D;
+    --white:#FFFFFF;
+    --gray:#94A3B8;
+    --muted:#64748B;
+    --green:#10B981;
+    --blue:#3B82F6;
+    --paper:#FFFFFF;
+    --paper-alt:#F6F7F9;
+    --ink:#0F172A;
+    --ink-soft:#475569;
+    --rule:#E2E8F0;
+  }
+
+  @page{ size:A4 portrait; margin:0; }
+
+  *{ box-sizing:border-box; margin:0; padding:0; }
+
+  html,body{
+    background:#8A8F98;
+    font-family:"Trebuchet MS","Lucida Grande",sans-serif;
+    color:var(--ink);
+    -webkit-font-smoothing:antialiased;
+  }
+
+  .page{
+    position:relative;
+    width:210mm;
+    height:297mm;
+    margin:0 auto 8mm;
+    background:var(--paper);
+    overflow:hidden;
+    page-break-after:always;
+    break-after:page;
+    -webkit-print-color-adjust:exact;
+    print-color-adjust:exact;
+  }
+  .page:last-child{ page-break-after:auto; break-after:auto; margin-bottom:0; }
+
+  .page.dark{ background:var(--deep); color:var(--white); }
+  .page.alt{ background:var(--paper-alt); }
+
+  /* --- Brand anchors: amber top bar + gold corner accent --- */
+  .bar{
+    position:absolute; top:0; left:0;
+    width:100%; height:2.6mm;
+    background:var(--amber);
+  }
+  .corner{
+    position:absolute; top:0; right:0;
+    width:34mm; height:2.2mm;
+    background:var(--gold);
+  }
+  .corner-v{
+    position:absolute; top:2.6mm; right:0;
+    width:2.2mm; height:18mm;
+    background:var(--gold);
+  }
+
+  .inner{
+    position:absolute;
+    top:20mm; left:18mm; right:18mm; bottom:18mm;
+  }
+
+  .eyebrow{
+    font-family:"Trebuchet MS",sans-serif;
+    font-size:8.5pt; font-weight:bold;
+    letter-spacing:.34em; text-transform:uppercase;
+    color:var(--amber);
+    margin-bottom:5mm;
+  }
+  .dark .eyebrow{ color:var(--gold); }
+
+  h1,h2,h3,h4{ font-family:Georgia,"Times New Roman",serif; font-weight:bold; }
+
+  h1{ font-size:30pt; line-height:1.15; letter-spacing:-.01em; }
+  h2{ font-size:22pt; line-height:1.2; margin-bottom:5mm; }
+  h3{ font-size:13.5pt; line-height:1.25; margin-bottom:2.5mm; }
+
+  p{ font-size:10.5pt; line-height:1.62; color:var(--ink-soft); }
+  .dark p{ color:#CBD5E1; }
+  p + p{ margin-top:3.2mm; }
+
+  .lead{ font-size:12pt; line-height:1.58; color:var(--ink); }
+  .dark .lead{ color:#E2E8F0; }
+
+  .rule{ height:1px; background:var(--rule); margin:6mm 0; }
+  .dark .rule{ background:var(--light-line); }
+
+  .pgnum{
+    position:absolute; bottom:9mm; right:18mm;
+    font-size:8pt; letter-spacing:.18em; color:var(--muted);
+  }
+  .pgfoot{
+    position:absolute; bottom:9mm; left:18mm;
+    font-size:8pt; letter-spacing:.16em; text-transform:uppercase; color:var(--muted);
+  }
+
+  /* ================= COVER ================= */
+  .cover-wrap{
+    position:absolute; top:0; left:0; right:0; bottom:0;
+    display:flex; flex-direction:column;
+  }
+  .cover-top{ padding:26mm 18mm 0; }
+  .cover-logo{ height:15mm; margin-bottom:16mm; }
+  .cover-title{
+    font-size:40pt; line-height:1.08; color:var(--white);
+    letter-spacing:-.015em;
+  }
+  .cover-title .gold{ color:var(--gold); display:block; }
+  .cover-sub{
+    margin-top:7mm; font-size:13pt; line-height:1.5;
+    color:#CBD5E1; max-width:130mm;
+  }
+  .cover-kicker{
+    margin-top:9mm; font-size:10pt; letter-spacing:.06em;
+    color:var(--amber); font-weight:bold;
+  }
+  .cover-image{
+    flex:1; margin-top:12mm;
+    background-size:cover; background-position:center;
+    border-top:2.2mm solid var(--amber);
+    position:relative;
+  }
+  .cover-foot{
+    background:var(--slate);
+    padding:7mm 18mm;
+    display:flex; align-items:center; justify-content:space-between;
+  }
+  .cover-foot .marks{ display:flex; align-items:center; gap:9mm; }
+  .cover-foot img{ height:11mm; }
+  .cover-foot img.round{ height:12mm; }
+  .cover-foot .url{
+    font-size:9pt; color:var(--gold); letter-spacing:.04em;
+  }
+
+  /* ================= LAYOUT HELPERS ================= */
+  .two-col{ display:flex; gap:10mm; }
+  .col{ flex:1; }
+
+  .pullquote{
+    border-left:1.6mm solid var(--amber);
+    padding:1mm 0 1mm 7mm;
+    margin:7mm 0;
+  }
+  .pullquote .q{
+    font-family:Georgia,serif; font-style:italic;
+    font-size:15pt; line-height:1.42; color:var(--ink);
+  }
+  .dark .pullquote .q{ color:var(--white); }
+  .pullquote .attr{
+    margin-top:3mm; font-size:9pt; letter-spacing:.14em;
+    text-transform:uppercase; color:var(--muted);
+  }
+
+  .statgrid{ display:flex; gap:5mm; margin:7mm 0; }
+  .stat{
+    flex:1; background:var(--slate); color:var(--white);
+    padding:6mm 5mm; border-top:1.4mm solid var(--amber);
+  }
+  .stat .n{
+    font-family:Georgia,serif; font-size:26pt; line-height:1;
+    color:var(--gold);
+  }
+  .stat .l{
+    margin-top:3mm; font-size:8.5pt; line-height:1.4;
+    letter-spacing:.08em; text-transform:uppercase; color:#CBD5E1;
+  }
+
+  /* ================= PILLAR CARDS ================= */
+  .pillars{ display:grid; grid-template-columns:1fr 1fr; gap:6mm; margin-top:7mm; }
+  .pillar{
+    background:var(--paper); border:1px solid var(--rule);
+    border-top:1.6mm solid var(--amber);
+    padding:6mm 6mm 6.5mm;
+    display:flex; flex-direction:column;
+  }
+  .pillar.p2{ border-top-color:var(--gold); }
+  .pillar.p3{ border-top-color:var(--green); }
+  .pillar.p4{ border-top-color:var(--blue); }
+  .pillar .icon{
+    width:20mm; height:20mm; object-fit:cover;
+    margin-bottom:4mm; border:1px solid var(--rule);
+  }
+  .pillar .num{
+    font-size:8pt; letter-spacing:.24em; text-transform:uppercase;
+    color:var(--muted); margin-bottom:2mm;
+  }
+  .pillar h3{ font-size:13pt; margin-bottom:2.5mm; }
+  .pillar p{ font-size:9.5pt; line-height:1.5; }
+
+  /* ================= HABIT TABLE ================= */
+  .habitblock{ margin-bottom:7mm; }
+  .habitblock .head{
+    display:flex; align-items:baseline; gap:4mm;
+    padding-bottom:2.5mm; margin-bottom:3.5mm;
+    border-bottom:1.2mm solid var(--amber);
+  }
+  .habitblock.b2 .head{ border-bottom-color:var(--gold); }
+  .habitblock.b3 .head{ border-bottom-color:var(--green); }
+  .habitblock.b4 .head{ border-bottom-color:var(--blue); }
+  .habitblock .head h3{ margin:0; font-size:14pt; }
+  .habitblock .head .tag{
+    font-size:8pt; letter-spacing:.2em; text-transform:uppercase;
+    color:var(--muted);
+  }
+  table.habits{ width:100%; border-collapse:collapse; }
+  table.habits td{
+    padding:2.6mm 0; vertical-align:top;
+    border-bottom:1px solid var(--rule);
+    font-size:9.6pt; line-height:1.5; color:var(--ink-soft);
+  }
+  table.habits tr:last-child td{ border-bottom:none; }
+  table.habits td.n{
+    width:9mm; font-family:Georgia,serif; font-weight:bold;
+    color:var(--amber); font-size:11pt;
+  }
+  table.habits td.h{
+    width:48mm; font-weight:bold; color:var(--ink);
+  }
+
+  /* ================= MODULE STRIP ================= */
+  .modules{ margin-top:6mm; }
+  .mod{
+    display:flex; gap:6mm; align-items:flex-start;
+    padding:4.2mm 0; border-bottom:1px solid var(--rule);
+  }
+  .mod:last-child{ border-bottom:none; }
+  .mod .k{
+    width:34mm; flex-shrink:0;
+    font-size:8.5pt; letter-spacing:.16em; text-transform:uppercase;
+    font-weight:bold; color:var(--amber); padding-top:.8mm;
+  }
+  .mod .v{ flex:1; }
+  .mod .v strong{ display:block; font-family:Georgia,serif; font-size:11.5pt; color:var(--ink); margin-bottom:1.2mm; }
+  .mod .v span{ font-size:9.6pt; line-height:1.5; color:var(--ink-soft); }
+
+  /* ================= FEATURE LIST ================= */
+  ul.feat{ list-style:none; margin-top:5mm; }
+  ul.feat li{
+    position:relative; padding-left:7mm; margin-bottom:3.6mm;
+    font-size:10pt; line-height:1.55; color:var(--ink-soft);
+  }
+  ul.feat li::before{
+    content:""; position:absolute; left:0; top:2.1mm;
+    width:3mm; height:3mm; background:var(--amber);
+  }
+  ul.feat li strong{ color:var(--ink); }
+  .dark ul.feat li{ color:#CBD5E1; }
+  .dark ul.feat li strong{ color:var(--white); }
+  .dark ul.feat li::before{ background:var(--gold); }
+
+  /* ================= TESTIMONIALS ================= */
+  .tcard{
+    background:var(--paper); border:1px solid var(--rule);
+    border-left:1.6mm solid var(--amber);
+    padding:6mm; margin-bottom:5mm;
+  }
+  .tcard .q{
+    font-family:Georgia,serif; font-style:italic;
+    font-size:11.5pt; line-height:1.5; color:var(--ink);
+  }
+  .tcard .who{ display:flex; align-items:center; gap:4mm; margin-top:5mm; }
+  .tcard .who img{
+    width:14mm; height:14mm; border-radius:50%; object-fit:cover;
+    filter:grayscale(100%);
+  }
+  .tcard .who .nm{ font-size:10.5pt; font-weight:bold; color:var(--ink); }
+  .tcard .who .rl{ font-size:8.6pt; line-height:1.4; color:var(--muted); margin-top:.8mm; }
+
+  /* ================= CTA / LINKS ================= */
+  .linkrow{
+    display:flex; gap:6mm; align-items:flex-start;
+    padding:4.6mm 0; border-bottom:1px solid var(--light-line);
+  }
+  .linkrow:last-child{ border-bottom:none; }
+  .linkrow .lab{
+    width:46mm; flex-shrink:0;
+    font-size:9pt; font-weight:bold; letter-spacing:.1em;
+    text-transform:uppercase; color:var(--gold); padding-top:.6mm;
+  }
+  .linkrow .val{ flex:1; }
+  .linkrow .val .u{
+    font-size:9.6pt; color:var(--white); word-break:break-all; line-height:1.45;
+  }
+  .linkrow .val .d{ font-size:8.8pt; color:var(--gray); margin-top:1.2mm; line-height:1.45; }
+
+  .ctabox{
+    background:var(--amber); color:var(--deep);
+    padding:7mm; margin-top:7mm;
+  }
+  .ctabox h3{ font-size:15pt; color:var(--deep); margin-bottom:2.5mm; }
+  .ctabox p{ font-size:10pt; color:#3B2606; line-height:1.55; }
+
+  .imgband{
+    width:100%; height:52mm; object-fit:cover;
+    display:block; margin:6mm 0;
+    border-top:1.2mm solid var(--amber);
+  }
+
+  /* ================= PRODUCT SCREENSHOTS ================= */
+  .shot{
+    border:1px solid var(--rule);
+    background:var(--deep);
+    display:block;
+  }
+  /* Teachable lesson view — sidebar cropped out via right-aligned fill */
+  .shot-lms{
+    width:90mm; height:77mm;
+    background-image:url('https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2FScreenshot_6-9-2026_72338_academy.continuousimprovement.education.jpeg?alt=media&token=ead7b971-74ad-41a9-90c8-777dac549366');
+    background-size:auto 100%;
+    background-position:right center;
+    background-repeat:no-repeat;
+  }
+  .shotcap{
+    font-size:8.8pt; line-height:1.5; color:var(--ink-soft);
+    margin-top:3mm;
+  }
+  .shotcap strong{ color:var(--ink); display:block; margin-bottom:1mm;
+    font-family:Georgia,serif; font-size:10.5pt; }
+  .shotrow{ display:flex; gap:8mm; align-items:flex-start; }
+
+  .bookrow{ display:flex; gap:9mm; align-items:flex-start; margin-top:6mm; }
+  .bookrow img.cover{ width:42mm; box-shadow:none; border:1px solid var(--rule); }
+  .portrait{ width:44mm; height:44mm; object-fit:cover; border:1px solid var(--rule); }
+
+  .back-inner{ position:absolute; top:22mm; left:18mm; right:18mm; bottom:22mm; display:flex; flex-direction:column; }
+  .back-foot{ margin-top:auto; }
+
+  @media print{
+    html,body{ background:#fff; }
+    .page{ margin:0; box-shadow:none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ PAGE 1 — COVER ============ -->
+<div class="page dark">
+  <div class="bar"></div><div class="corner"></div><div class="corner-v"></div>
+  <div class="cover-wrap">
+    <div class="cover-top">
+      <img class="cover-logo" src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2Flogo.png?alt=media&token=e6517a97-7236-4e1d-b6c7-663f6acac850" alt="Genba Ikigai">
+      <div class="eyebrow">Leadership Development Programme</div>
+      <div class="cover-title">Genba Ikigai<span class="gold">Foundations</span></div>
+      <div class="cover-sub">Sixteen leadership habits that change how a leader behaves on the floor — not another set of Lean tools.</div>
+      <div class="cover-kicker">Based on the book <em>Genba Ikigai — Leading to Serve</em> by Mark Forkun</div>
+    </div>
+    <div class="cover-image" style="background-image:url('https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2FLeader_walking_production_floor_202606012344.jpeg?alt=media&token=a2b9725d-a1d8-4c26-9a4d-c0c518be2787');"></div>
+    <div class="cover-foot">
+      <div class="marks">
+        <img class="round" src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Default%2Flogo_round.png?alt=media&token=5da7babb-b626-4f31-83b6-2075fa0be3bf" alt="Kaizen Academy">
+        <img src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2Flean%20leadership%20insititute%20logo.png?alt=media&token=2509daa5-c2ea-4b4f-910f-3cff95518090" alt="Lean Leadership Way Institute">
+      </div>
+      <div class="url">genba.kaizenacademy.education/course</div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ PAGE 2 — THE PROBLEM ============ -->
+<div class="page">
+  <div class="bar"></div><div class="corner"></div><div class="corner-v"></div>
+  <div class="inner">
+    <div class="eyebrow">The Problem</div>
+    <h2>The tools landed.<br>The behaviour didn't change.</h2>
+
+    <p class="lead">Most operations organisations have already invested in Lean. Kanban boards went up. 5S audits ran. Standard work was written. The tools were installed properly.</p>
+
+    <p>Then, six months later, the floor looks the same. The supervisor still solves every problem personally. The senior operator stopped raising ideas and nobody noticed. Improvement happens when the improvement team is in the building, and stops when they leave.</p>
+
+    <p>The gap is not knowledge. Leaders are not failing because they don't understand Lean tools. They fail because nobody ever taught them which habit to run when the tool doesn't apply — the quality escape at 2am, the difficult conversation, the team member who has quietly checked out.</p>
+
+    <div class="pullquote">
+      <div class="q">“Organizational success starts with you, your habits, and your behaviors.”</div>
+      <div class="attr">Mark Forkun · Genba Ikigai — Leading to Serve</div>
+    </div>
+
+    <p>Genba Ikigai Foundations works on that layer. It is a self-paced leadership development programme built around sixteen daily habits, organised into four pillars, drawn from four and a half decades of shop-floor coaching.</p>
+
+    <p><strong>Genba</strong> is the real place — where the work is actually done. <strong>Ikigai</strong> is a reason for being. In this programme, ikigai is not an abstract idea to be discovered. It is built, deliberately, one habit at a time — like stacking stones into a cairn that holds.</p>
+
+    <div class="statgrid">
+      <div class="stat"><div class="n">16</div><div class="l">Leadership habits</div></div>
+      <div class="stat"><div class="n">4</div><div class="l">Pillars &amp; modules</div></div>
+      <div class="stat"><div class="n">45+</div><div class="l">Years of practice</div></div>
+      <div class="stat"><div class="n">140+</div><div class="l">Organisations</div></div>
+    </div>
+  </div>
+  <div class="pgfoot">Genba Ikigai Foundations</div>
+  <div class="pgnum">02</div>
+</div>
+
+<!-- ============ PAGE 3 — MARK FORKUN ============ -->
+<div class="page alt">
+  <div class="bar"></div><div class="corner"></div><div class="corner-v"></div>
+  <div class="inner">
+    <div class="eyebrow">The Author</div>
+    <h2>Mark Forkun</h2>
+
+    <div class="bookrow">
+      <img class="portrait" src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2FMark%20Forkun%20square.png?alt=media&token=1edc2e63-5658-44b7-a6ab-e31f0fc6f9c4" alt="Mark Forkun">
+      <div style="flex:1">
+        <p class="lead" style="margin-top:0">Lean-TPS Sensei and Genba Coach. More than forty-five years of practice across over one hundred and forty organisations. Author of <em>Genba Ikigai — Leading to Serve</em>.</p>
+        <p>Mark trained in the Toyota Production System tradition and has spent his career on factory floors rather than in classrooms. He wrote the book because he kept watching the same failure repeat: organisations buying tools when what they needed was leaders who behaved differently.</p>
+      </div>
+    </div>
+
+    <div class="rule"></div>
+
+    <h3>Why the book became a course</h3>
+    <p>A book is read once. A habit needs repetition, feedback, and a reason to come back tomorrow. The programme takes the sixteen habits and turns them into something a leader practises rather than something they finish.</p>
+
+    <div class="pullquote">
+      <div class="q">“When we work, we do not just make, we become.”</div>
+      <div class="attr">Opening epigraph · Genba Ikigai — Leading to Serve</div>
+    </div>
+
+    <div class="bookrow">
+      <img class="cover" src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2F7%20BOOK%20COVER%203-4%20portrait.jpg?alt=media&token=7b521a93-dd29-4167-acaa-38af4f482413" alt="Genba Ikigai — Leading to Serve">
+      <div style="flex:1">
+        <h3>The source material</h3>
+        <p><em>Genba Ikigai — Leading to Serve</em> sets out the full sixteen-habit framework, with the reasoning and the shop-floor evidence behind each one. Participants are encouraged to read it alongside the programme.</p>
+        <p style="margin-top:4mm"><strong style="color:#0F172A">Available at:</strong><br>
+        <span style="font-size:10pt;color:#B45309;word-break:break-all">mybook.to/MarkForkun-GenbaIkigai</span></p>
+      </div>
+    </div>
+  </div>
+  <div class="pgfoot">Genba Ikigai Foundations</div>
+  <div class="pgnum">03</div>
+</div>
+
+<!-- ============ PAGE 4 — FOUR PILLARS ============ -->
+<div class="page">
+  <div class="bar"></div><div class="corner"></div><div class="corner-v"></div>
+  <div class="inner">
+    <div class="eyebrow">The Framework</div>
+    <h2>Four pillars.<br>Sixteen habits.</h2>
+    <p class="lead">The programme moves outward in deliberate order — from the leader, to their team, to how they solve problems, to the culture they leave behind. Each pillar becomes one module.</p>
+
+    <div class="pillars">
+      <div class="pillar p1">
+        <img class="icon" src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2FICON_1_Leading_Self_Symbol_202606012344.jpeg?alt=media&token=725adf5b-b451-43f6-995c-3d0c3fad9a4a" alt="">
+        <div class="num">Pillar One</div>
+        <h3>Leading Self</h3>
+        <p>Before a leader can change anything around them, they have to be honest about themselves. Reflection, humility, integrity, and respect.</p>
+      </div>
+      <div class="pillar p2">
+        <img class="icon" src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2FTwo_silhouettes_connected_by_lines_202606012345.jpeg?alt=media&token=dd258668-955f-46bc-9ce7-257f48b1f011" alt="">
+        <div class="num">Pillar Two</div>
+        <h3>Leading the Tribe</h3>
+        <p>Teams do not become tribes by accident. Shared visible information, genuine care, deliberate development, and recognition that is earned and specific.</p>
+      </div>
+      <div class="pillar p3">
+        <img class="icon" src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2FLeading_Through_Problem-Solving_%E2%80%A6_202606012345.jpeg?alt=media&token=bf35dc91-d795-4461-8d86-6a5fea6e5f4a" alt="">
+        <div class="num">Pillar Three</div>
+        <h3>Leading Through<br>Problem-Solving</h3>
+        <p>Every problem is a chance to develop someone. Flow, coaching, honest numbers, and the discipline to chase the real issue rather than the noise.</p>
+      </div>
+      <div class="pillar p4">
+        <img class="icon" src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2FSymbol_of_growth_roots_pyramid_202606012345.jpeg?alt=media&token=7159f6d6-7393-4aac-aff8-d94c52ea41ef" alt="">
+        <div class="num">Pillar Four</div>
+        <h3>Leading Organisational Culture Change</h3>
+        <p>Improvement as a permanent direction rather than a project. PDCA, engagement, supporting people who raise problems, and spreading what works.</p>
+      </div>
+    </div>
+
+    <div class="pullquote" style="margin-top:8mm">
+      <div class="q">“The basic unit of an organization is the individual.”</div>
+      <div class="attr">Mark Forkun</div>
+    </div>
+  </div>
+  <div class="pgfoot">Genba Ikigai Foundations</div>
+  <div class="pgnum">04</div>
+</div>
+
+<!-- ============ PAGE 5 — HABITS 1–8 ============ -->
+<div class="page alt">
+  <div class="bar"></div><div class="corner"></div><div class="corner-v"></div>
+  <div class="inner">
+    <div class="eyebrow">The Sixteen Habits · Part One</div>
+    <h2 style="margin-bottom:7mm">Leading Self &amp; Leading the Tribe</h2>
+
+    <div class="habitblock b1">
+      <div class="head"><h3>Leading Self</h3><span class="tag">Module One · Habits 1–4</span></div>
+      <table class="habits">
+        <tr><td class="n">01</td><td class="h">Hansei — Self-Reflection</td><td>Daily honest self-examination. Not self-criticism — self-awareness with direction. Without it there is no learning and no kaizen.</td></tr>
+        <tr><td class="n">02</td><td class="h">Humility &amp; Gratitude</td><td>Invert the pyramid. The higher a leader sits, the more responsible they are for serving the people below them.</td></tr>
+        <tr><td class="n">03</td><td class="h">Integrity</td><td>Alignment between stated values and daily actions. Authority is built through the quality of what a leader does, not what they announce.</td></tr>
+        <tr><td class="n">04</td><td class="h">Respect &amp; Mutual Trust</td><td>Valuing people's time, ideas, and contributions. Without trust an organisation gets compliance, never commitment.</td></tr>
+      </table>
+    </div>
+
+    <div class="habitblock b2">
+      <div class="head"><h3>Leading the Tribe</h3><span class="tag">Module Two · Habits 5–8</span></div>
+      <table class="habits">
+        <tr><td class="n">05</td><td class="h">Visual Management</td><td>If it is not on the board, it does not exist. Clear, visually shared daily information drives both engagement and performance.</td></tr>
+        <tr><td class="n">06</td><td class="h">Building &amp; Leading the Tribe</td><td>Grounded in Monozukuri, Hitozukuri and Kotozukuri — making things, making people, making meaning.</td></tr>
+        <tr><td class="n">07</td><td class="h">Mendoumi — Caring for Others</td><td>Genuine daily care through presence, attention, and honest feedback. Raising member self-worth as they work and develop.</td></tr>
+        <tr><td class="n">08</td><td class="h">Celebrating</td><td>Gratitude expressed publicly and specifically. A regular leadership practice, not an annual event.</td></tr>
+      </table>
+    </div>
+
+    <div class="pullquote" style="margin-top:4mm">
+      <div class="q">“Improve the organisational culture by inverting the organisational pyramid.”</div>
+      <div class="attr">Mark Forkun · on Humility</div>
+    </div>
+  </div>
+  <div class="pgfoot">Genba Ikigai Foundations</div>
+  <div class="pgnum">05</div>
+</div>
+
+<!-- ============ PAGE 6 — HABITS 9–16 ============ -->
+<div class="page alt">
+  <div class="bar"></div><div class="corner"></div><div class="corner-v"></div>
+  <div class="inner">
+    <div class="eyebrow">The Sixteen Habits · Part Two</div>
+    <h2 style="margin-bottom:7mm">Problem-Solving &amp; Culture Change</h2>
+
+    <div class="habitblock b3">
+      <div class="head"><h3>Leading Through Problem-Solving</h3><span class="tag">Module Three · Habits 9–12</span></div>
+      <table class="habits">
+        <tr><td class="n">09</td><td class="h">Improving Flow</td><td>Eliminating waste, waiting, and overburden — from order through delivery, and from onboarding through outplacement.</td></tr>
+        <tr><td class="n">10</td><td class="h">Being a Problem-Solving Coach</td><td>Treat every problem as an opportunity to develop independent problem solvers. Always growing both results and people.</td></tr>
+        <tr><td class="n">11</td><td class="h">Knowing the Numbers</td><td>If you can quantify it, you can manage it. Data created by the people doing the work creates ownership of the work.</td></tr>
+        <tr><td class="n">12</td><td class="h">Focusing on Facts and Foxes</td><td>Decisions built on facts. Chase the Fox — the critical issue — rather than the Rabbits that are easier to catch.</td></tr>
+      </table>
+    </div>
+
+    <div class="habitblock b4">
+      <div class="head"><h3>Leading Organisational Culture Change</h3><span class="tag">Module Four · Habits 13–16</span></div>
+      <table class="habits">
+        <tr><td class="n">13</td><td class="h">Climbing the Mountain — PDCA</td><td>Continuous improvement as a permanent direction, not a project. Review the current state and move incrementally toward the possible one.</td></tr>
+        <tr><td class="n">14</td><td class="h">Engaging Others</td><td>Creating meaning and purpose at work through responsibility, development, and genuine member care.</td></tr>
+        <tr><td class="n">15</td><td class="h">Andon — Supporting Others</td><td>A team that raises problems is healthier than one that appears problem-free. A significant culture change tool for quality and delivery.</td></tr>
+        <tr><td class="n">16</td><td class="h">Yokoten — Sharing Best Practice</td><td>Go, see, understand, ask why, learn, share wisdom. The real measure of a leader is the capability they leave behind.</td></tr>
+      </table>
+    </div>
+
+    <div class="pullquote" style="margin-top:4mm">
+      <div class="q">“Treat problems as opportunities to coach and develop others into becoming independent problem solvers.”</div>
+      <div class="attr">Mark Forkun · on Problem-Solving Coaching</div>
+    </div>
+  </div>
+  <div class="pgfoot">Genba Ikigai Foundations</div>
+  <div class="pgnum">06</div>
+</div>
+
+<!-- ============ PAGE 7 — HOW IT WORKS ============ -->
+<div class="page">
+  <div class="bar"></div><div class="corner"></div><div class="corner-v"></div>
+  <div class="inner">
+    <div class="eyebrow">How It Works</div>
+    <h2>Five modules.<br>Practised, not watched.</h2>
+    <p class="lead">The programme is self-paced and delivered online. Lessons are short. Every module closes a complete idea rather than a book chapter, and nothing moves forward until the learner has done something with it.</p>
+
+    <div class="modules">
+      <div class="mod"><div class="k">Introduction</div><div class="v"><strong>Orientation &amp; Baseline</strong><span>What Genba Ikigai is, the PDCA improvement cycle, the companion app, and a baseline self-assessment across all four pillars.</span></div></div>
+      <div class="mod"><div class="k">Module One</div><div class="v"><strong>Leading Self</strong><span>Hansei, Humility &amp; Gratitude, Integrity, Respect &amp; Mutual Trust.</span></div></div>
+      <div class="mod"><div class="k">Module Two</div><div class="v"><strong>Leading the Tribe</strong><span>Visual Management, Building &amp; Leading the Tribe, Mendoumi, Celebrating.</span></div></div>
+      <div class="mod"><div class="k">Module Three</div><div class="v"><strong>Leading Through Problem-Solving</strong><span>Improving Flow, Problem-Solving Coaching, Knowing the Numbers, Facts and Foxes.</span></div></div>
+      <div class="mod"><div class="k">Module Four</div><div class="v"><strong>Leading Culture Change</strong><span>Climbing the Mountain (PDCA), Engaging Others, Andon, Yokoten — closing with a repeat of the baseline assessment.</span></div></div>
+    </div>
+
+    <div class="rule"></div>
+
+    <h3>Inside every module</h3>
+    <ul class="feat">
+      <li><strong>A direct introduction from Mark Forkun</strong>, with the learning objectives for that pillar.</li>
+      <li><strong>A narrated presentation for each habit</strong> — the concept, why it matters, and what it looks like on the floor.</li>
+      <li><strong>PDCA integration</strong> — how Plan-Do-Check-Act applies specifically to the four habits in that module.</li>
+      <li><strong>A chapter of a running case study</strong> following a production manager and her genba coach through a full transformation arc across the programme.</li>
+      <li><strong>Practice and reflection exercises</strong> completed in the companion app, so learning is applied rather than only read.</li>
+      <li><strong>A downloadable workbook</strong> and a knowledge check before moving on.</li>
+    </ul>
+  </div>
+  <div class="pgfoot">Genba Ikigai Foundations</div>
+  <div class="pgnum">07</div>
+</div>
+
+<!-- ============ PAGE 8 — INSIDE THE EXPERIENCE ============ -->
+<div class="page alt">
+  <div class="bar"></div><div class="corner"></div><div class="corner-v"></div>
+  <div class="inner">
+    <div class="eyebrow">Inside the Experience</div>
+    <h2>What a learner actually<br>sits down to.</h2>
+    <p class="lead">Three things carry the programme: the lessons themselves, a companion app that holds the practice, and a certificate that records what was completed.</p>
+
+    <div class="shotrow" style="margin-top:8mm">
+      <div style="width:90mm">
+        <div class="shot shot-lms"></div>
+        <div class="shotcap">
+          <strong>The lessons</strong>
+          Every lesson opens with Mark Forkun on camera, followed by clear objectives, guided practice, and a knowledge check before the learner moves on.
+        </div>
+      </div>
+      <div style="flex:1">
+        <img class="shot" style="width:100%;height:auto" src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2FScreenshot_6-9-2026_72828_genba.kaizenacademy.education.jpeg?alt=media&token=4d6382d1-2c00-49ee-a6e6-fc586172163e" alt="Genba Ikigai Companion learning dashboard">
+        <div class="shotcap">
+          <strong>The companion app</strong>
+          Module progress, a private reflection journal, and a live score across all sixteen habits and four pillars.
+        </div>
+      </div>
+    </div>
+
+    <div class="rule" style="margin:8mm 0 7mm"></div>
+
+    <div class="shotrow">
+      <div style="width:104mm">
+        <img class="shot" style="width:100%;height:auto" src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2FScreenshot_6-9-2026_73412_.jpeg?alt=media&token=76ecb4e8-a07d-4418-8ca9-28b64f73fb16" alt="Certificate of completion">
+      </div>
+      <div style="flex:1;padding-top:2mm">
+        <h3>The certificate</h3>
+        <p style="font-size:9.6pt">Awarded on completion of all four modules and the final assessment. Co-branded by Kaizen Academy and the Lean Leadership Way Institute, signed by Mark Forkun, and carrying a unique verification code.</p>
+        <p style="font-size:9.6pt">It records something specific — the sixteen habits across all four pillars — rather than attendance.</p>
+      </div>
+    </div>
+  </div>
+  <div class="pgfoot">Genba Ikigai Foundations</div>
+  <div class="pgnum">08</div>
+</div>
+
+<!-- ============ PAGE 9 — WHAT MAKES IT DIFFERENT ============ -->
+<div class="page dark">
+  <div class="bar"></div><div class="corner"></div><div class="corner-v"></div>
+  <div class="inner">
+    <div class="eyebrow">Why This One Is Different</div>
+    <h2 style="color:#fff">Four things most<br>leadership training<br>doesn't do.</h2>
+
+    <ul class="feat" style="margin-top:8mm">
+      <li><strong>Behaviour, not tools.</strong> The unit of change is the leader's daily habit. Tools sit downstream of that, and stop working when the habit isn't there.</li>
+      <li><strong>Practised, not consumed.</strong> Reflection and application are built into the flow of every module and captured in the companion app. A learner cannot passively watch their way through it.</li>
+      <li><strong>Written by a practitioner.</strong> Forty-five years of shop-floor coaching across more than one hundred and forty organisations — not a repackaged framework.</li>
+      <li><strong>Measurable start and end.</strong> Learners assess themselves across all four pillars at the beginning and again at the end. The organisation can see movement, not just attendance.</li>
+    </ul>
+
+    <div class="rule"></div>
+
+    <h3 style="color:#FCD34D">What every learner keeps</h3>
+    <p>A companion app holding their reflections, journal, and assessment history. The downloadable workbooks from every module. And a certificate of completion, co-branded by Kaizen Academy and the Lean Leadership Way Institute.</p>
+
+    <div class="rule"></div>
+
+    <h3 style="color:#FCD34D">The free starting point</h3>
+    <p>The Genba Ikigai Leadership Assessment scores a leader across all sixteen habits and four pillars. It costs nothing, takes a few minutes, and is the simplest way for an organisation to see where its leaders actually stand today &mdash; before committing to anything.</p>
+
+    <div class="pullquote" style="margin-top:9mm">
+      <div class="q">&ldquo;Leading to Serve realizes the Ikigai concept through the sixteen habits &mdash; transitioning from a toxic environment to a trust-based culture of work.&rdquo;</div>
+      <div class="attr">Mark Forkun &middot; Genba Ikigai &mdash; Leading to Serve</div>
+    </div>
+  </div>
+  <div class="pgfoot" style="color:#64748B">Genba Ikigai Foundations</div>
+  <div class="pgnum">09</div>
+</div>
+
+<!-- ============ PAGE 10 — WHO IT'S FOR + PROOF ============ -->
+<div class="page alt">
+  <div class="bar"></div><div class="corner"></div><div class="corner-v"></div>
+  <div class="inner">
+    <div class="eyebrow">Who It Is For</div>
+    <h2>Leaders in the place<br>where the work happens.</h2>
+
+    <div class="two-col" style="margin-top:6mm">
+      <div class="col">
+        <h3>Built for</h3>
+        <p style="font-size:9.8pt">Line leaders, supervisors, team leaders and shift managers in production, logistics and operations. Middle managers responsible for both people and performance. Continuous improvement and operational excellence leads who need behaviour to hold after a tool rollout.</p>
+      </div>
+      <div class="col">
+        <h3>Not built for</h3>
+        <p style="font-size:9.8pt">Anyone seeking a certification in Lean tools or Six Sigma belts. Purely strategic audiences with no direct team responsibility. Organisations wanting a one-off motivational session with no practice component.</p>
+      </div>
+    </div>
+
+    <div class="rule"></div>
+
+    <div class="eyebrow" style="margin-bottom:4mm">What Participants Say</div>
+
+    <div class="tcard">
+      <div class="q">“Most Lean training teaches tools. Then the leader goes back to the floor and behaves exactly the same way. Tools don't change behavior. Habits do. I don't say this often about training content: this one changed how I think about the leader's job, not just the leader's toolkit.”</div>
+      <div class="who">
+        <img src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2FMark%20Rogovi.jpeg?alt=media&token=ef3cbbb1-d25e-46b1-a0ff-9d1264033e4d" alt="Mark Rogovoi">
+        <div><div class="nm">Mark Rogovoi, MBA</div><div class="rl">Senior Quality Manager · OpEx &amp; QMS Transformation<br>ISO 9001 · Lean Six Sigma GB</div></div>
+      </div>
+    </div>
+
+    <div class="tcard">
+      <div class="q">“I never had the chance to work at Toyota and learn directly from a Sensei. But Mark Forkun, a Toyota sensei with over 45 years of experience, is the next best thing. Through his book and course, you can build the leadership skills to better serve yourself and the people around you.”</div>
+      <div class="who">
+        <img src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2FSergio.jpeg?alt=media&token=976f7fcf-2600-46f4-88e2-29cf6262b34b" alt="Sergio D'Amico">
+        <div><div class="nm">Sergio D'Amico</div><div class="rl">Programme participant</div></div>
+      </div>
+    </div>
+
+    <div class="tcard">
+      <div class="q">“I really enjoyed it and learned a great deal.”</div>
+      <div class="who">
+        <img src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2FJason%20Neal.jpeg?alt=media&token=c43f5fb3-07d2-4b36-a75e-7f79e41b38ec" alt="Jason Neal">
+        <div><div class="nm">Jason Neal</div><div class="rl">Lean / Ops Leader · GE Aerospace<br>Author of <em>Accidentally Aligned</em></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="pgfoot">Genba Ikigai Foundations</div>
+  <div class="pgnum">10</div>
+</div>
+
+<!-- ============ PAGE 11 — FOR ORGANISATIONS ============ -->
+<div class="page">
+  <div class="bar"></div><div class="corner"></div><div class="corner-v"></div>
+  <div class="inner">
+    <div class="eyebrow">For Organisations</div>
+    <h2>Bringing the programme<br>to your leaders.</h2>
+
+    <p class="lead">Genba Ikigai Foundations is delivered to teams as well as individuals. Cohort pricing, scope, and any onsite coaching component are shaped around the organisation rather than sold from a rate card.</p>
+
+    <div class="rule"></div>
+
+    <h3>How it starts</h3>
+    <ul class="feat">
+      <li><strong>Have your leaders take the free assessment.</strong> Three minutes each, no commitment. You get an honest picture of where leadership behaviour sits today across all four pillars.</li>
+      <li><strong>Complete the corporate discovery form.</strong> A short set of questions covering team size, sector, and what previous development has and hasn't achieved.</li>
+      <li><strong>Scoping conversation with Mark Forkun.</strong> He reviews the picture, discusses what would actually move, and confirms the shape and cost of the engagement.</li>
+    </ul>
+
+    <div class="rule"></div>
+
+    <h3>What can be included at cohort scale</h3>
+    <p>Larger cohorts can add live coaching with Mark Forkun, and onsite Genba coaching days where he works with your leaders in the place the work happens. These are scoped and confirmed during the discovery conversation.</p>
+
+    <img class="imgband" src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2F6%20leader%20in%20genba.jpeg?alt=media&token=3ed23f40-47f7-47cf-a7fc-bade5b9a06cd" alt="Leader in the genba">
+
+    <div class="ctabox">
+      <h3>Start with the assessment.</h3>
+      <p>It costs nothing, it takes minutes, and it turns a general conversation about leadership into a specific one about your leaders. <strong>genba.kaizenacademy.education/assessment</strong></p>
+    </div>
+  </div>
+  <div class="pgfoot">Genba Ikigai Foundations</div>
+  <div class="pgnum">11</div>
+</div>
+
+<!-- ============ PAGE 12 — BACK COVER / LINKS ============ -->
+<div class="page dark">
+  <div class="bar"></div><div class="corner"></div><div class="corner-v"></div>
+  <div class="back-inner">
+    <div class="eyebrow">Next Steps</div>
+    <h2 style="color:#fff;margin-bottom:7mm">Everything you need,<br>in one place.</h2>
+
+    <div class="linkrow">
+      <div class="lab">Programme &amp; enrolment</div>
+      <div class="val"><div class="u">genba.kaizenacademy.education/course/</div><div class="d">Full course outline, modules, and enrolment.</div></div>
+    </div>
+    <div class="linkrow">
+      <div class="lab">Free assessment</div>
+      <div class="val"><div class="u">genba.kaizenacademy.education/assessment/</div><div class="d">Score yourself or your leaders across all sixteen habits.</div></div>
+    </div>
+    <div class="linkrow">
+      <div class="lab">Webinar replay</div>
+      <div class="val"><div class="u">youtu.be/UY_2X2y_FWw</div><div class="d">“The 16 Habits of Lean Leaders” — Mark Forkun presents the framework in full.</div></div>
+    </div>
+
+    <div class="back-foot">
+      <div class="rule"></div>
+      <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:10mm">
+        <div>
+          <img src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2Flogo.png?alt=media&token=e6517a97-7236-4e1d-b6c7-663f6acac850" alt="Genba Ikigai" style="height:13mm;margin-bottom:5mm;display:block">
+          <p style="font-size:9pt;color:#94A3B8;line-height:1.6">Kaizen Academy<br>Central Park Ave, Craigieburn VIC 3064, Australia<br>In partnership with the Lean Leadership Way Institute</p>
+        </div>
+        <div style="display:flex;align-items:center;gap:8mm">
+          <img src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Default%2Flogo_round.png?alt=media&token=5da7babb-b626-4f31-83b6-2075fa0be3bf" alt="Kaizen Academy" style="height:15mm">
+          <img src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2Flean%20leadership%20insititute%20logo.png?alt=media&token=2509daa5-c2ea-4b4f-910f-3cff95518090" alt="Lean Leadership Way Institute" style="height:13mm">
+        </div>
+      </div>
+      <p style="margin-top:7mm;font-family:Georgia,serif;font-style:italic;font-size:12pt;color:#FCD34D">Kaizen yourself first. Enjoy the journey.</p>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

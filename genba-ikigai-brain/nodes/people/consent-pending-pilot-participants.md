@@ -3,7 +3,7 @@ type: person
 title: Pilot participants awaiting consent
 source: GENBA_IKIGAI_TESTIMONIALS_REFERENCE.md §4-6
 status: current
-updated: 2026-10-03
+updated: 2026-11-03
 aliases: [Antonio, Olaf, Mohamed Mousa, consent pending]
 ---
 
@@ -14,3 +14,4 @@ Dr. Antonio Kreß (also a warm B2B lead, multi-site company, possible India proj
 ## Connects to
 - This **are governed by** [[rule-testimonial-gatekeeping]]
 - This **feed** [[handle-testimonials]]
+- This **are listed in** [[ops-pilot-list]]

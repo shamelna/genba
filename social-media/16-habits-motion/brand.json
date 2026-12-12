@@ -1,0 +1,37 @@
+{
+  "brand": "Genba Ikigai",
+  "guidelineSource": "design-system/ (v2, 2026-11-13 — gold standard) + design-system/logo/svg/genba-ikigai-mark-on-dark.svg",
+  "palette": {
+    "bg": "#0F172A",
+    "panel": "#1E293B",
+    "hero": "#F59E0B",
+    "accent": "#FCD34D",
+    "accentSoft": "#94A3B8",
+    "text": "#FFFFFF",
+    "dim": "#94A3B8"
+  },
+  "anchors": "amber top bar + gold L-shaped corner accents + amber uppercase eyebrow labels; flat vector only (no gradients/drop shadows in illustration)",
+  "fonts": {
+    "display": "Georgia",
+    "body": "Trebuchet MS",
+    "arabic": "Cairo",
+    "ttf": { "bold": "C:/Windows/Fonts/trebucbd.ttf", "regular": "C:/Windows/Fonts/trebuc.ttf" }
+  },
+  "logo": "design-system/logo/svg/genba-ikigai-mark-on-dark.svg (traced vector, white stones + amber capstone — canonical for video/decks)",
+  "mascot": "",
+  "footer": "Genba Ikigai — Leading to Serve",
+  "lowerThird": "Mark Forkun — Genba Ikigai",
+  "outro": "Genba Ikigai · Leading to Serve",
+  "cta": "Scan to enrol — genba.kaizenacademy.education/course",
+  "shop": "https://genba.kaizenacademy.education/course/",
+  "voice": { "en": "en-AU-WilliamNeural" },
+  "hashtags": "#GenbaIkigai #LeanLeadership #KaizenAcademy #16Habits",
+  "rtl": false,
+  "modules": {},
+  "doNot": [
+    "no emoji as icons",
+    "no whoosh/swish/riser SFX",
+    "never compress TTS pace",
+    "QR must decode: genba.kaizenacademy.education/course/"
+  ]
+}

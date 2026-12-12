@@ -1,0 +1,1173 @@
+# Source: OneDrive Foundation\Genba Ikigai Webinar transcript (1).docx
+# Extracted text digest (original stays in OneDrive)
+
+00:00:08.344 --> 00:00:09.144
+KAIZEN ACADEMY
+So, if one...
+00:00:11.704 --> 00:00:15.064
+KAIZEN ACADEMY
+Thank you so much for joining our meeting today.
+00:00:17.624 --> 00:00:21.064
+Mark Forkun
+Yes, hello. Welcome. Very excited.
+00:00:20.904 --> 00:00:21.304
+KAIZEN ACADEMY
+And.
+00:00:25.944 --> 00:00:30.184
+KAIZEN ACADEMY
+So, we did a few minutes until others join, and then we'll start right away.
+00:00:31.384 --> 00:00:31.864
+Mark Forkun
+Okay.
+00:00:49.624 --> 00:00:52.664
+KAIZEN ACADEMY
+Well again, hello everyone and thank you for joining us.
+00:00:54.184 --> 00:01:03.864
+KAIZEN ACADEMY
+I know it's a busy week for a lot of us, and so we really appreciate you taking the time to be with us today.
+00:01:11.144 --> 00:01:13.384
+KAIZEN ACADEMY
+Can we do an audio check? Can you hear me alright?
+00:01:14.984 --> 00:01:18.584
+Mark Forkun
+I can hear you. Yeah, fine. I hope everyone can hear me.
+00:01:22.984 --> 00:01:24.024
+KAIZEN ACADEMY
+OK, good.
+00:01:27.224 --> 00:01:30.264
+Mark Forkun
+I can see lots of yellow thumbs going up.
+00:01:32.464 --> 00:01:38.024
+Mark Forkun
+which is hopefully a good sign. It may mean something in a different language, culture.
+00:01:53.464 --> 00:01:59.944
+KAIZEN ACADEMY
+So, my name is Ahmed Radwan, and you may be familiar with me in our previous webinars.
+00:02:02.024 --> 00:02:06.264
+KAIZEN ACADEMY
+I work alongside Mark on the Gamba Epic Guide program.
+00:02:07.824 --> 00:02:13.144
+KAIZEN ACADEMY
+Through Kaizen Academy, and tonight the two of us are going to walk you.
+00:02:14.504 --> 00:02:18.664
+KAIZEN ACADEMY
+through something Mark spent more than four decades building towards.
+00:02:21.624 --> 00:02:26.024
+KAIZEN ACADEMY
+The right decision is called the team Habits of Lean Leaders.
+00:02:28.264 --> 00:02:29.064
+KAIZEN ACADEMY
+Again, but...
+00:02:30.264 --> 00:02:31.944
+KAIZEN ACADEMY
+I can go in preview.
+00:02:32.824 --> 00:02:37.064
+KAIZEN ACADEMY
+We are calling it a preview because we that's what we are covering tonight.
+00:02:38.384 --> 00:02:45.304
+KAIZEN ACADEMY
+And that's the framework underneath Mark's book, Gimba API leading to serve.
+00:02:46.664 --> 00:02:50.104
+KAIZEN ACADEMY
+And that's the course we've built for it.
+00:02:52.344 --> 00:03:00.744
+KAIZEN ACADEMY
+It's A genuine look at the 16 Habits that Mark has found across more than 140 organizations.
+00:03:02.024 --> 00:03:08.424
+KAIZEN ACADEMY
+separate the leaders whose Lean and continuous improvement work actually lasts.
+00:03:09.584 --> 00:03:12.424
+KAIZEN ACADEMY
+From the leaders whose initiatives quietly fade.
+00:03:13.704 --> 00:03:14.904
+KAIZEN ACADEMY
+Within a year or two.
+00:03:16.344 --> 00:03:21.624
+KAIZEN ACADEMY
+Over the next hour, we will be going through a few foundational models first.
+00:03:22.704 --> 00:03:25.944
+KAIZEN ACADEMY
+and then how organizations actually develop.
+00:03:27.144 --> 00:03:33.064
+KAIZEN ACADEMY
+But 3D drives a system like Joe does underneath all of the tools.
+00:03:34.024 --> 00:03:39.704
+KAIZEN ACADEMY
+and a way of thinking about leadership that might turn a few assumptions offside that.
+00:03:41.384 --> 00:03:49.144
+KAIZEN ACADEMY
+Then we will spend the bulk of our time on that team Habits themselves grouped into four pillars.
+00:03:51.384 --> 00:04:00.504
+KAIZEN ACADEMY
+We've got like you enabled in near the end. However, feel free to leave your questions in the chat as we go along.
+00:04:01.584 --> 00:04:09.704
+KAIZEN ACADEMY
+And please stick around at the very end because we have got a couple of offers, special offers open only to people who joined us today.
+00:04:16.824 --> 00:04:18.544
+KAIZEN ACADEMY
+O, before we dive into the content.
+00:04:19.255 --> 00:04:23.215
+KAIZEN ACADEMY
+do a quick introduction for your posts today.
+00:04:24.295 --> 00:04:27.775
+KAIZEN ACADEMY
+So you know whom you are spending the next hour with.
+00:04:28.975 --> 00:04:32.575
+KAIZEN ACADEMY
+Mark, why you don't start and tell everyone about yourself?
+00:04:33.855 --> 00:04:53.455
+Mark Forkun
+Okay, hello everyone. I'm really excited to be on this webinar with Ahmed and all you people that have joined. Extremely excited and I think that's probably the excitement and the joy of working together is something that we should all try and aim for.
+00:04:53.895 --> 00:05:14.615
+Mark Forkun
+Yeah, my background is qualified as an engineer, then went into financial accounting and reporting and auditing, ended up in working in production and running a number of companies. I had the honour of working at Toyota.
+00:05:15.455 --> 00:05:34.935
+Mark Forkun
+where I was leading the world class leadership development programme with four team leaders, group leaders and section managers, and to a lesser extent, the directors of the company. And after my time there, I went off and set up my own organisation and started to
+00:05:35.375 --> 00:05:53.615
+Mark Forkun
+do basically what I saw and heard at Toyota in lots of different companies and over sort of plodding through the 140 odd organisations that I've worked in, in a cross section of industries, you know,
+00:05:54.015 --> 00:06:09.615
+Mark Forkun
+mainly production, logistics, some hospitals, some service industries, a very wide cross-section of operations. I was always trying to understand what works best for the people that I actually engage with. And
+00:06:10.975 --> 00:06:29.375
+Mark Forkun
+Really, I started to write the book in my head when I was first introduced into Toyota because I saw something, I felt something which I'd never seen before and I've never seen since. And what I think the conclusion I came to is that what I saw was, it was the behaviours
+00:06:29.695 --> 00:06:50.095
+Mark Forkun
+that tuned the machines that run the factory. It was the behaviours of the people. It wasn't so much the tools and the processes. So the 16 Habits was a book that came to life. I tried to reduce it from 16 Habits to, I don't know, 12, 14, 10, 9, 8, but it just wasn't possible. Every time the 16 Habits came coming back,
+00:06:50.495 --> 00:07:09.855
+Mark Forkun
+But one of the things I wanted to impress on you just right at the beginning here is that this is not a soft, cuddly approach. You know, if you read the book, you do the course online or face to face at your in your at your premises, this is not this is not a soft, cuddly approach. This is
+00:07:10.175 --> 00:07:29.055
+Mark Forkun
+really route driven by processes, PDCA approach, scientific approach, neuroscience, and some spiritual guidance for those who are open to that angle. So yeah, it's really about
+00:07:29.135 --> 00:07:49.175
+Mark Forkun
+achieving the business goals, but looking at it from a behavioural perspective. Yeah. And of course, there's one of the habits which I have within the book, Gemba Ikigai Leading to Serve, which is called Mendomi. And there is a third book coming out in September all about Mendomi. It's going to be called Gemba Ikigai Mendomi.
+00:07:49.535 --> 00:07:50.015
+Mark Forkun
+So...
+00:07:51.615 --> 00:07:57.695
+Mark Forkun
+Yeah, I think that's a quick introduction about myself. So shall I move on?
+00:07:58.815 --> 00:08:01.615
+Mark Forkun
+Yeah, yep, yeah, okay.
+00:08:00.655 --> 00:08:01.735
+KAIZEN ACADEMY
+So, uh...
+00:08:03.855 --> 00:08:22.215
+KAIZEN ACADEMY
+A little bit about myself. My name is Ahmed Radwan. I'm the founder of Kaizen Academy and I'm honored to be a co-founder of Kaizen Made Easy on LinkedIn. I've been in the Kaizen world for more than 20 years. In Kaizen Academy, we provide high-quality
+00:08:22.575 --> 00:08:36.735
+KAIZEN ACADEMY
+continuous improvement courses and programs. And we are collaborating with, we're ordered to be collaborating with Mark in developing and offering the Game by Kigai program. It's one-of-a-kind program.
+00:08:37.935 --> 00:08:38.975
+KAIZEN ACADEMY
+So, over a few more.
+00:08:39.455 --> 00:08:45.735
+Mark Forkun
+Thank you very much. Okay, so yeah, just a quick introduction. So the
+00:08:47.455 --> 00:09:11.455
+Mark Forkun
+Before we go into the 16 Habits, what we'd like to do with you is to focus on three concepts, 3 concepts, the four stages concept, the two wheels concept and the inverted pyramid. And I think that is absolutely the right place to start before we go into some of the elements of the 16 Habits. Obviously we won't be going through
+00:09:11.655 --> 00:09:31.375
+Mark Forkun
+each habit because we just haven't simply got the time for that. But that's obviously well written up in the book and it's incredibly well described in the in the in the course programme. So, yeah, so I just dive through into the say into the first concept.
+00:09:32.015 --> 00:09:33.535
+Mark Forkun
+So the foundational model.
+00:09:34.495 --> 00:09:41.455
+Mark Forkun
+Now, yes, I think you have a question for me here regarding this one.
+00:09:42.575 --> 00:10:03.655
+KAIZEN ACADEMY
+Yeah absolutely yes. So I would like you to describe for us why do we need to understand something about the first stages of an organization before we even do anything or before we start the proposal for applying or engaging in an initial initiative like what why these four stages are important.
+00:09:55.815 --> 00:09:56.095
+Mark Forkun
+Yes.
+00:10:04.335 --> 00:10:06.735
+Mark Forkun
+Okay, fine. So thank you for the question.
+00:10:08.175 --> 00:10:27.975
+Mark Forkun
+So when I go into an organization, I don't conduct a formal due diligence or audit. I don't, I've done a couple of them, but I really find that it's not something that I need to do. What I do, though, is I produce, I create what's like an unofficial audit.
+00:10:28.055 --> 00:10:30.175
+Mark Forkun
+What I do is I look, I listen to the people.
+00:10:31.215 --> 00:10:49.935
+Mark Forkun
+at all levels of the organisation. I see and try to understand what is their strategy and where are they and what are they struggling with. I go to the shop floor, I go to the place where the people work, to the gemba, and I try to understand who's communicating with them, what are their frustrations, what are their bottlenecks in terms of
+00:10:50.175 --> 00:11:11.295
+Mark Forkun
+communication in terms of process. I look at the KPIs, the business results, and I do a lot of looking and seeing and hearing. And based on that, you know, that looking at those things, I go through, I analyze the organization from 4 stages. And this is something I learned
+00:11:11.575 --> 00:11:27.775
+Mark Forkun
+whilst from my Gemba Sensei coach from Toyota, one of the senior executives, and this is one of the things they do, is they look at suppliers particularly, and this is something I was also involved in, you look at suppliers from 4 stages. So you've got the reactive
+00:11:28.855 --> 00:11:47.455
+Mark Forkun
+We have something called the reactive stage, which is basically these four stages have about 50 or 60 questions. If you want to do it, you know, sort of scientifically, there is about 50, 60 questions that you check off. One of the things you could actually ask the organization to do the same to see if the...
+00:11:47.775 --> 00:12:07.375
+Mark Forkun
+if they need to get some sort of 360 clarity feedback from this. The first stage, reactive, is basically, is this organization surviving day-to-day? Is it? It's probably unstable in many areas and they're really not achieving the results. The next one is stable. A stable organization is the stage two.
+00:11:47.855 --> 00:11:47.975
+KAIZEN ACADEMY
+The.
+00:12:07.575 --> 00:12:28.815
+Mark Forkun
+And this is an organization that basically has some control of some of the some of the basic levers of the organization. There's no real momentum and they have to invest a tremendous amount of effort to achieve some sort of results. So they're achieving them, but at great cost. The proactive stage, the third stage,
+00:12:30.015 --> 00:12:50.935
+Mark Forkun
+is where they actually anticipate problems before they actually happen. And they actually achieve the goals with some effort, but not too much effort. They're actually achieving the goals. Now, this is the surprising thing. This is the surprising thing. A lot of the TPS, the Toyota Production System, which many people call Lean,
+00:12:51.215 --> 00:13:10.895
+Mark Forkun
+but I'll try and call it Lean TPS from now on for this webinar, actually kicks in at the third stage, reactive and stable, which is where 85 to 90% of companies that I have seen are at the reactive and stable stages are saying we do Lean.
+00:13:11.015 --> 00:13:30.415
+Mark Forkun
+They do not do Lean. What they do is they do housekeeping. They are trying to clean things up. So the third stage is the TPS stage. That's when the tools start kicking in. Now, about 1% of organizations actually achieve, even in the automotive industry, which I know very well,
+00:13:30.815 --> 00:13:49.855
+Mark Forkun
+achieve the progressive stage, and we can say that they get a, you know, a gold star for each of the 10, 15 questions that are in this sort of audit or due diligence. The progressive stages, they achieve the results, they continuously improve,
+00:13:50.135 --> 00:14:08.495
+Mark Forkun
+They are continuously improving the results. They have a very healthy organizational culture and they are planning well ahead. That's very important. So that's, I think, all I wanted to say about the four stages. It's very well written up and described in the book.
+00:14:09.455 --> 00:14:28.175
+Mark Forkun
+and also in the online course programme. So I'll go on to the next one. We'll have some questions in a minute. So I'll go on to the next one, the two wheels. Now, the two wheels, this is an incredibly powerful concept. It only came to light about four or five years ago, I think just after
+00:14:28.455 --> 00:14:47.295
+Mark Forkun
+COVID. And this is something I learned directly from one of the senior executives at Toyota. And he told me this. He said, when I was shown this in Japan, Japan, I understood it as an engineer within about 5 minutes. Yeah, the two wheels
+00:14:47.535 --> 00:15:08.815
+Mark Forkun
+fixed by an axle. You've got the business progress wheel. So there you have the KPIs and you have people development, that's problem solving, that's engagement, that's self-reliance, that's the competency matrix and all the rest of it. He said, I understood the principle. Then he said something else. He said, it took me 20 years as an engineer, a process driven
+00:15:09.375 --> 00:15:29.215
+Mark Forkun
+With my process driven brain, it took me 20 years to actually understand that it's how this actually works. So when you see the TPS house, when you see people talking about TPS, one of the things that's always been missing is what's behind it are the two wheels. And a lot of organizations say when we get the business results,
+00:15:29.455 --> 00:15:49.335
+Mark Forkun
+will start developing the people. And that is absolutely wrong. One of the things that Toyota Apps does all the time, and this is the message really to get across with the two wheels, is that if you get, and this applies to anything in life, you know, the only way you can learn to ride a bicycle is to get on it and fall off.
+00:15:49.615 --> 00:16:05.135
+Mark Forkun
+And we've all done that. Yeah? It's the only way you can do it is you can go on courses and do online courses for you, send your kids on an online course how to ride a bike. What's the first thing they're going to do? They're going to fall off the bike. And it's the same with Toyota. They develop people
+00:16:06.575 --> 00:16:14.015
+Mark Forkun
+In a in a in a framework which allows them to develop, solve problems, and make mistakes.
+00:16:15.375 --> 00:16:33.775
+Mark Forkun
+And from that, that is how you develop the business. And the two wheels, the direction in which the two wheels are going is the strategy. So I'll be going in the right direction regarding the strategy. And the speed of the two wheels will be the same. Yes, if you have one wheel spinning,
+00:16:33.855 --> 00:16:53.615
+Mark Forkun
+too fast if we've got too much training. So this two-wheel concept isn't going to go straight. So we need to go straight and we need to go at the right speed, not too fast, not too slow. That's about so we achieve the business results through developing the people on problem solving. And that's why section 3 talks about problem solving.
+00:16:54.775 --> 00:17:14.695
+Mark Forkun
+And I think that's about all we have time for regarding that one. So if you don't mind, Ahmed, I'll go on to the next slide. Yeah. And finally, this is the challenge that we all have. Every single person that has ever walked this earth has a problem with this, because this
+00:17:15.135 --> 00:17:34.735
+Mark Forkun
+This inverted pyramid is saying, look, the higher you are in the organization, the more you are responsible for the success of the people. Now, one of the things I learned many, many, many, many years ago when I was doing my MBA was that leadership
+00:17:35.295 --> 00:17:53.935
+Mark Forkun
+agrees and sets the direction of the organization, right? So we've got the strategy and so on. Next, they need to provide the resources so that you can actually achieve that strategy. But the third thing they need to do is they need to support and coach the people. And that requires a great deal of humility.
+00:17:54.335 --> 00:18:14.175
+Mark Forkun
+to develop and coach the people. And that's some of the one of the things that we don't have. We have this situation where we have the traditional pyramid that the higher we are up in the organisation, the more we have authority, the more we have experience, the more we are distant from the people that are actually on the ground floor at the GEMB creating the results.
+00:18:14.375 --> 00:18:18.655
+Mark Forkun
+So, all I want to say on this one is that these...
+00:18:19.855 --> 00:18:40.735
+Mark Forkun
+It's about serving, not commanding. So the higher you climb, the more your job is to serve, not command. And that takes real humility. And the book starts off with humility as one of the habits. OK, so I think that's about it for now. And we I don't know if we have some questions. I leave it over to you now.
+00:18:41.535 --> 00:18:42.015
+Mark Forkun
+I quit.
+00:18:42.735 --> 00:18:55.695
+KAIZEN ACADEMY
+Yeah, we have a we have two questions in the chat. The first is, and for others, feel free to leave your questions as we go along. So, the first question from is asking,
+00:18:57.615 --> 00:19:06.655
+KAIZEN ACADEMY
+is it what is TPS stage like what do you refer to as a TPS stage in the four stages moment?
+00:19:10.015 --> 00:19:31.295
+Mark Forkun
+So it's the third, so it's TPS starts at the third stage. So you have the, you know, you have a number of principles, you have a number of tools, you have a number of concepts, which, you know, from PDCA, Kaizen, visual management, taking out non-value added activities.
+00:19:12.495 --> 00:19:12.655
+KAIZEN ACADEMY
+Yeah.
+00:19:26.975 --> 00:19:27.135
+KAIZEN ACADEMY
+Yeah.
+00:19:31.415 --> 00:19:50.255
+Mark Forkun
+That starts at the third stage. That's when TPS actually kicks in. So that's all I can say at this moment, because I understand there's so little time. It's very well written up in the book. So, you know, and the course, so please go there. But that's when TPS, everything before,
+00:19:36.735 --> 00:19:37.135
+KAIZEN ACADEMY
+I see.
+00:19:50.415 --> 00:19:55.335
+Mark Forkun
+is just housekeeping. It's just housekeeping. It's just putting things in order.
+00:19:58.815 --> 00:20:03.175
+KAIZEN ACADEMY
+Thank you, Mark. We can move on and we'll have some time for other questions as well.
+00:20:03.695 --> 00:20:04.175
+Mark Forkun
+Okay.
+00:20:06.335 --> 00:20:22.975
+KAIZEN ACADEMY
+So the book, as I read it, is divided into four sections, and each section covers 4 Habits. Given the limited time that we've got tonight, I want
+00:20:23.895 --> 00:20:43.455
+KAIZEN ACADEMY
+I want to flag for people with us today, the 80 plus persons attending live now. I want to flag that the course that we're going to provide at the end of this webinar goes into real depth, every single one of these Habits into great details.
+00:20:44.095 --> 00:20:49.455
+KAIZEN ACADEMY
+But for now, let's hear your brief overview of the four sections, Mark.
+00:20:50.175 --> 00:21:11.695
+Mark Forkun
+Okay, thank you very much, Ahmed. So keep the three concepts in mind as we go through the four stages. So the three concepts were the four stages of developing an organization or a team. I forgot to mention teams, so organization or team, you can develop it or a business unit or a group of companies.
+00:21:12.095 --> 00:21:31.855
+Mark Forkun
+The second one is the two wheel concept. That's incredibly powerful because it really tells you what Toyota system is all about and how they think and work in a simple diagram and the inverted pyramid, which is saying, look, if you want to start with anything, you've got to realise that the higher you are in the organisation, the more you have to be out there
+00:21:23.055 --> 00:21:23.295
+KAIZEN ACADEMY
+Yeah.
+00:21:32.055 --> 00:21:39.535
+Mark Forkun
+helping the people, serving the people. So those things are really key. So I'm going to dive straight into the first section.
+00:21:40.495 --> 00:21:41.295
+KAIZEN ACADEMY
+Yeah, sure. Bye.
+00:21:40.815 --> 00:21:42.575
+Mark Forkun
+So the first section, sorry.
+00:21:43.775 --> 00:21:44.655
+KAIZEN ACADEMY
+Yes, please go ahead.
+00:21:44.175 --> 00:21:44.415
+Mark Forkun
+Yeah.
+00:21:46.855 --> 00:22:02.095
+Mark Forkun
+So the first section that we have in the programme in the book is we have four habits. We've got hand save, self-reflection, humility and gratitude, respect and mutual trust, and integrity. Now look at it this way.
+00:22:05.415 --> 00:22:15.135
+Mark Forkun
+The hot, the hot, when you become a team leader, a group leader, a hand say, a manager, a director, a CEO, a chief operating officer, whatever, peep.
+00:22:16.495 --> 00:22:22.015
+Mark Forkun
+Look, people, employees, look to you for a good example.
+00:22:22.975 --> 00:22:24.975
+Mark Forkun
+You are the guiding light.
+00:22:25.935 --> 00:22:45.615
+Mark Forkun
+right? You define the organizational culture, not HR or anyone else. You define the organizational culture, the way you answer questions, the way you ask questions, the way you deal with problems. People are looking to you.
+00:22:45.855 --> 00:23:03.935
+Mark Forkun
+And it is human nature to be able to follow the example of the leader. Whether the leader has good habits or not, is to follow the leader. You define the culture. And this is really key. So one of the things you could, I'd like you to ask yourself is, am I a good example to others?
+00:23:04.975 --> 00:23:07.535
+Mark Forkun
+Would you follow yourself?
+00:23:08.895 --> 00:23:26.975
+Mark Forkun
+Right. Would you follow yourself if you had someone with your characteristics, habits and behaviors as a boss? Yeah. Would you would you want to lead? Would you want to follow someone that has an identity similar to yours? So
+00:23:28.575 --> 00:23:45.615
+Mark Forkun
+Leading self is where it all starts. Okay, we want to change the world, we want to change the company, we want to change other people. Let's start with the biggest challenge. The biggest problem in any organization is let's start with leading self, where everything begins. So Hansei is about honest self-reflection. Yeah.
+00:23:48.095 --> 00:24:07.975
+Mark Forkun
+Without honest self-reflection, we really can't go any further. You can't really Kaizen and improve anything if you don't have some Hansei, right? So why not start with Kaizen yourself in the 1st place? Yeah. So Hansei is perhaps the most underestimated habit. And it doesn't matter which country you live in. It doesn't matter
+00:24:08.215 --> 00:24:28.175
+Mark Forkun
+What is your religion? What is your history? You know, starting with yourself is the most biggest challenge because we all see problems in other people in other organizations. But one of the things they kept drilling into at Toyota is quite simply this. If anything ever goes wrong, whether it's a process or a behavior, the first thing you need to do
+00:24:28.575 --> 00:24:48.815
+Mark Forkun
+is to ask yourself the question, what did I do or I didn't do or I said or I didn't say or I could say or I should have said or I will say or I will do in the future so as to admit this kind of thing that has happened, which I have been directly or indirectly responsible for. So Hans say, I think everyone that has read the book so far
+00:24:50.575 --> 00:24:52.495
+Mark Forkun
+and done the course. I said that has been the...
+00:24:53.855 --> 00:25:12.895
+Mark Forkun
+The biggest impact on them has been the handshake, because that really takes you down into who you really are. OK, and ask some serious questions. So Kaizen yourself first, and then everything else moves on from there. I think that's the only one I want to concentrate on now, because respect, mutual trust, integrity, and so on.
+00:25:13.375 --> 00:25:32.335
+Mark Forkun
+are separate from Hansi, but they're an integral part. They're separate in terms of things that we need to focus on. But without the humility, it's no, you know, you know, I've heard people say, well, I respect him. And I would say, no, you didn't respect him. Actually, you were very rude.
+00:25:32.615 --> 00:25:49.775
+Mark Forkun
+And you say, well, there's no humility there. There's no self-reflection. So Hansay is very important. So I think that's about all I wanted to say on that one. So that's the first section. So once we've started to work on ourselves, and obviously this is a journey, a never-ending journey, the next thing is to start
+00:25:51.215 --> 00:25:58.815
+Mark Forkun
+Over to you, Ahmed. I think you'd like me to talk about leading the tribe. Yeah.
+00:25:56.335 --> 00:25:56.895
+KAIZEN ACADEMY
+Yeah, yeah.
+00:25:58.655 --> 00:26:02.895
+KAIZEN ACADEMY
+Yes, yes, yes, in the organization of culture change, yeah.
+00:26:00.495 --> 00:26:01.375
+Mark Forkun
+Yeah, so...
+00:26:03.495 --> 00:26:22.655
+Mark Forkun
+So before we put the world to right, before we fix the company, before we fix all the people that need fixing, so we continue every single day to work on ourselves. And we all know that we have this tendency to wobble off to the left. You know, we have this limp, so we have to keep going, coming back and trying to improve ourselves. So
+00:26:23.135 --> 00:26:43.615
+Mark Forkun
+So the four habits here is leading the tribe. Now, I don't talk about a team. I talk about a tribe deliberately, because this implies something deeper than a reporting structure. It's a tribe. And we have 4 habits here. So managing through visualization. And I think a lot of people have
+00:26:43.655 --> 00:27:06.375
+Mark Forkun
+probably read about visualization. Now, one of the things I do when I walk into a marketing office, an HR office, a COO office, a production facility, a logistics plant, I want to see the visualization that the people are actually filling in. And it's something that, again, I learned at Toyota. It's called the 180 second rule.
+00:27:07.135 --> 00:27:07.615
+Mark Forkun
+Um...
+00:27:08.775 --> 00:27:28.335
+Mark Forkun
+And if I do not know what is going on within 180 seconds, then I know that the organization also doesn't know what's happening there. The computer may know and the system may know, but not the people that actually run the business, right? So 180, so a lot of information on Gemba, the habit of
+00:27:19.415 --> 00:27:20.095
+KAIZEN ACADEMY
+We should go.
+00:27:28.575 --> 00:27:51.735
+Mark Forkun
+visualizing, right? So there's a habit we need to develop. The second one is an incredibly powerful habit called Mendomi, or sometimes written without you, I think. My third book, which comes out in September, will be just about Mendomi. And this is about caring, genuinely caring for your tribe, caring for your people, not
+00:27:29.295 --> 00:27:29.535
+KAIZEN ACADEMY
+Bing.
+00:27:47.935 --> 00:27:48.095
+KAIZEN ACADEMY
+Yeah.
+00:27:52.175 --> 00:28:10.255
+Mark Forkun
+managing from a distance. And there are two elements to this. One is that you see that somebody needs some help. And the other thing is that you actually do something about it. And I must tell you this, Mendomi is so powerful that when I left Toyota, I was finishing work for Toyota,
+00:28:10.895 --> 00:28:30.255
+Mark Forkun
+I was asked not to mention Mendomi and everyone else that were left, this is going back a few years now, they said, don't talk about Mendomi because it's one of our biggest secrets that nobody writes anything about. And for years, when I was Googling or trying to find a book about it, there was nothing available. So again,
+00:28:30.895 --> 00:28:49.135
+Mark Forkun
+This is something that is a habit that if you don't practice it, it's just, you're not going to deliver the results. Another one is celebrating. Learn to celebrate. We all complain. We all expect. We all want to push results. But you know something, I'll tell you this as a fact.
+00:28:49.695 --> 00:28:54.655
+Mark Forkun
+At Toyota, we celebrated every day. Okay, we weren't having rave parties.
+00:28:55.855 --> 00:29:14.255
+Mark Forkun
+whatever you want to call them. But we celebrate it every day because it's a gift and a joy to work. And that is fundamentally one of the concepts, which is so important. Work is a gift and it should be a joy. And we should celebrate even when things go wrong, you can always pat somebody on the back.
+00:29:14.735 --> 00:29:34.815
+Mark Forkun
+or say, look, you really did try, it didn't work, but don't worry, we'll work on this together. You see, and there are different ways of celebrating. Obviously, it could be a pizza, a coffee, a cake, a night, an evening out with the team. But celebrating is, there are so many things that we should celebrate. And I really encourage you to celebrate because life is too short.
+00:29:34.975 --> 00:29:55.295
+Mark Forkun
+and celebration is very important. Building and developing your tribe is, I go into some technical stuff called Monozaruki, which is the craft of making things, then there's something called Hitozaruki, which is developing others, and there's Kotozaruki making things. But fundamentally, it goes back to
+00:29:55.775 --> 00:30:07.295
+Mark Forkun
+The 3 KPIs that I had when I joined, I had three KPIs from my boss. And he said, you have 4,600 people to look after, and you've got 3 KPIs. Build engagement.
+00:30:08.255 --> 00:30:29.575
+Mark Forkun
+build self-reliance and build problem solving. Those are the three things I had to focus on and I was measured on them every six months and I had to deliver. The team had to deliver, obviously with me. So the call line is we have to, we should look at our position in terms of leading the tribe in terms of
+00:30:29.695 --> 00:30:40.495
+Mark Forkun
+as serving them unconditionally. All right, I think that is the key message here. Okay, that's about it from that one. Right, what do we have, a few minutes? No.
+00:30:38.735 --> 00:30:39.055
+KAIZEN ACADEMY
+Yeah.
+00:30:41.615 --> 00:31:01.535
+KAIZEN ACADEMY
+So, Mark, there's a question, a couple of questions. I'll pick one of them now. So, question from Julia, which asks, many Lean and transformation approaches assume that resistance come from fear, uncertainty, or lack of understanding.
+00:31:02.015 --> 00:31:21.295
+KAIZEN ACADEMY
+But what's your advice when the resistance is deliberate and driven by personal interests? So how do successful lean leaders respond when individuals act and actually work against transparency or agree involvement and change driven by
+00:31:21.375 --> 00:31:22.535
+KAIZEN ACADEMY
+Politics, for example.
+00:31:23.135 --> 00:31:30.095
+Mark Forkun
+Yeah, Julia, yeah, was that Julia? Thank you very much for the question. Fantastic question. With difficulty,
+00:31:33.855 --> 00:31:53.375
+Mark Forkun
+With difficulty. If you have a strategy which says we want to be a bigger organisation, make more profit, whatever, and you have internal politics, you have a toxic environment, you are not going to arrive with your sailing boat, with your crew at the port that you've destination that you have
+00:31:53.455 --> 00:32:01.535
+Mark Forkun
+decided on if you have a political toxic environment. And now the question you have to ask yourself is this.
+00:32:03.375 --> 00:32:22.335
+Mark Forkun
+Everyone's job gets them down sometimes for various reasons. One of them is politics, toxic environment. We don't have the right self-development. But one thing is, you've got to remember this. Everyone's job gets them down sometimes. But if your job gets you down all the time,
+00:32:23.775 --> 00:32:24.415
+Mark Forkun
+Get out.
+00:32:25.535 --> 00:32:44.255
+Mark Forkun
+Leave. It's not for you. Now, going back more to the question of what do you do? I come across this situation sometimes. And out of 146 companies, I left three organizations because they were toxic. It doesn't matter what you said to people. It doesn't matter what credentials you had.
+00:32:38.655 --> 00:32:38.775
+KAIZEN ACADEMY
+Play.
+00:32:44.375 --> 00:33:03.935
+Mark Forkun
+They knew better and they wanted to play their game. Their sandpit, and I just said, it's your sandpit, you want to play in it, they walk out. Now, one more thing, because this is such a good question. Thank you for this question. I think a lot of people have a problem with this. Remember that in every organisation, you have what are called busy bees.
+00:32:58.455 --> 00:32:58.615
+KAIZEN ACADEMY
+This.
+00:33:04.055 --> 00:33:18.655
+Mark Forkun
+These are people that really work really hard. They collect the nectar, the honey, all right? They make the honey. Then you have the ants, and this is the army of workers that are just there. They work hard, they keep their head down, you know, and that's all they do. Then you have what I call...
+00:33:19.895 --> 00:33:40.255
+Mark Forkun
+The goats, you've got to kick them sometimes, because if you don't kick them every time, they sort of slow down, like, you know, the sort of rabbit or the goat that's run on batteries. If the battery goes down too late, you've got to recharge the batteries. They need a bit of a kick. But then also in the organization, you also have another two types of people. You have people that are snakes.
+00:33:40.495 --> 00:34:01.375
+Mark Forkun
+And these are all people, snakes. These are people that slither around. They will smile, but when your back is turned, they will hiss and they will talk behind your back. And the 4th and the 5th, and these are the most dangerous, and I've come across quite a few of these, is you have some people that have what are called vampire characteristics.
+00:34:01.735 --> 00:34:22.895
+Mark Forkun
+They take out all the energy out of the room. They are not there for good purposes. They will destroy the organization. They need to be identified and they need to be removed. In my book, I talk about all these five areas. And I have had to go to the supervisory board. I've had to go to the investors. I've had to go to the CEO. And I've had to say,
+00:34:23.175 --> 00:34:35.935
+Mark Forkun
+Unless you remove this person, this company will not progress. And there are some astounding case studies that I give on that subject. Thank you very much for that question. I think we should move on. Yeah?
+00:34:35.855 --> 00:34:37.695
+KAIZEN ACADEMY
+Yeah, go ahead. Go ahead, Mark. Yeah.
+00:34:37.055 --> 00:34:57.615
+Mark Forkun
+Okay, so I'm going to have to keep this one short. So, yeah, okay, so leading through problem solving is the third section. And what you will learn here is things that no one has ever written about, or maybe very few people. You will learn about facts and what we mean by facts. You will learn about foxes.
+00:34:45.935 --> 00:34:46.095
+KAIZEN ACADEMY
+Yeah.
+00:34:58.175 --> 00:35:19.215
+Mark Forkun
+And you will learn about fish and Pareto and the D4 method and the A3 method. And you will learn about the Macbeth, you know, from Shakespeare, the Macbeth principle. You will talk about, you will learn about monkeys and dead horses and Gemba and Gensi Gunbutsu, which has never been written up in the way I have had it described to me.
+00:35:19.375 --> 00:35:34.655
+Mark Forkun
+by senior executives from Toyota. And this all goes to developing people through problem solving, going back to going back to the two wheels which we talked about. So it's the longest section. There's a lot of
+00:35:22.415 --> 00:35:22.575
+KAIZEN ACADEMY
+Yeah.
+00:35:35.615 --> 00:35:39.535
+Mark Forkun
+practical examples in there, there are case studies in there.
+00:35:40.935 --> 00:35:44.815
+Mark Forkun
+There's some background noise. I hope it's not disturbing anybody. It's not from me.
+00:35:47.215 --> 00:36:02.575
+Mark Forkun
+And so this is a very big section, but what it does, it brings in section one and two. So that's what I want to, and it certainly demonstrates how the two wheels work. Okay, shall I move on?
+00:36:00.655 --> 00:36:00.775
+KAIZEN ACADEMY
+Team.
+00:36:03.695 --> 00:36:04.495
+KAIZEN ACADEMY
+Yeah, please.
+00:36:05.535 --> 00:36:23.815
+Mark Forkun
+Okay, the next one is the final section, leading organizational culture. Now look at it this way. If we're working on ourselves, we're constantly doing our hand say, we're working on to improve the way we think and behave, then we branch out and we work to develop
+00:36:11.135 --> 00:36:11.375
+KAIZEN ACADEMY
+Oh.
+00:36:13.615 --> 00:36:14.015
+KAIZEN ACADEMY
+Oh.
+00:36:24.415 --> 00:36:45.655
+Mark Forkun
+the tribe that we have. And then if you add on to that, our ability to engage and develop others in problem solving, which I briefly went into just a minute ago, we are now ready to expand and take on the world. So this is the organizational culture.
+00:36:44.415 --> 00:36:44.735
+KAIZEN ACADEMY
+It.
+00:36:45.975 --> 00:37:05.295
+Mark Forkun
+So this is the four Habits here is really talking about how you as this person who is constantly working on yourself as a good example to others, you're building the individuals in the organization through the tribe methodology.
+00:37:05.775 --> 00:37:18.095
+Mark Forkun
+and you are helping them to turn the two wheels by developing them through problem solving and supporting them. Now you can, there are four more habits which are
+00:37:19.895 --> 00:37:38.895
+Mark Forkun
+which we need to practice in order to influence even a larger group of people. And the one I want to focus on just now, because I know we don't have much time, is Andon. Now, please, please, please take this on board. There is so much written
+00:37:38.975 --> 00:37:57.455
+Mark Forkun
+and so many posts and so many lectures and presentations on Andon. I was sitting with the ex-CEO of Toyota Plants one evening over a dinner, and he said to me, Mark, do you know what Andon is? And of course,
+00:37:57.775 --> 00:38:19.295
+Mark Forkun
+I tried to make a good impression and I said, yeah, it's the Andon cord that people pull in order, if there's a problem online, you know, they pull the cord, the line is the line signal, there is a problem. If there's a bigger issue, you pull the line a little bit harder and line stops and then the problem is solved. And he said, yeah, that's actually the mechanical side of it.
+00:38:06.415 --> 00:38:06.575
+KAIZEN ACADEMY
+What?
+00:38:10.975 --> 00:38:11.775
+KAIZEN ACADEMY
+You, you.
+00:38:19.535 --> 00:38:24.255
+Mark Forkun
+He said this, Andon is a cultural state of mind.
+00:38:24.895 --> 00:38:25.055
+KAIZEN ACADEMY
+Yeah.
+00:38:26.175 --> 00:38:40.815
+Mark Forkun
+Forget the cord, the button, the light. That is important. Andon is a cultural state of mind. Anyone in the organization, from the CEO, right down to...
+00:38:42.895 --> 00:39:00.655
+Mark Forkun
+The people on the shop floor, the people cleaning, the people making the meals in the factories, anyone can call the Andon because they feel psychologically safe to say, look, I have, this is almost a definition of Andon.
+00:39:01.055 --> 00:39:19.655
+Mark Forkun
+And on, when Andon is pulled, it's a signal to say, look, please come and help me because there is something happening in my process, according to my standard work, that if it's not fixed or looked at as soon as possible, it will impact.
+00:39:19.735 --> 00:39:41.455
+Mark Forkun
+impact the quality and as a result, have an influence on the cycle time. That is what Andon is. And the response from the direct line supervisor is to come over with a smile and some flowers and an apple and say, hello, thank you for calling the Andon. How can I help you?
+00:39:41.775 --> 00:39:59.935
+Mark Forkun
+Okay, we can miss the flowers and the apple, but what I'm trying to say, it has to be seen as a positive thing. So and on is a cultural state of mind. Okay, the rest of it, engaging others and Yokoten, well, I welcome you to the course and the book, and it's pretty well written up there. So
+00:40:00.495 --> 00:40:09.295
+Mark Forkun
+I think we need to move on to the next slide. Is that right?
+00:40:10.975 --> 00:40:17.855
+Mark Forkun
+Or am I? Do we have some questions now, or do we do we move on to the next slide, Ahmed? How do you see it?
+00:40:26.015 --> 00:40:26.575
+Mark Forkun
+Hello?
+00:40:28.975 --> 00:40:32.975
+KAIZEN ACADEMY
+Yeah, sorry. Can you hear me more?
+00:40:34.295 --> 00:40:40.255
+Mark Forkun
+Yeah, I've completed the 4th section briefly. I just talked about Andon more than anything else.
+00:40:34.575 --> 00:40:34.975
+KAIZEN ACADEMY
+Can you?
+00:40:37.055 --> 00:40:51.455
+KAIZEN ACADEMY
+Yeah, yeah, yeah, yeah, yeah. I was, yeah, I was saying we'll pick one of the questions, and sorry, I was on mute. So, there is, there's one question came across, which is,
+00:40:53.935 --> 00:41:11.975
+KAIZEN ACADEMY
+Sometimes that companies would try to kind of force, lean, or push it, which sometimes to the departments without much of reflections, which sometimes people would start to think that.
+00:41:13.215 --> 00:41:34.575
+KAIZEN ACADEMY
+It's not good for them. It creates friction between departments. They don't understand the reason behind it. And then people has fear to mention any kind of feedback. So the leadership could believe that's the right thing to do, but they are not giving themselves an opportunity to do reflection and listen to the teams.
+00:41:35.295 --> 00:41:40.575
+KAIZEN ACADEMY
+So, as a department leader in such an organization, what should I do?
+00:41:41.695 --> 00:41:49.215
+Mark Forkun
+Okay, what are we trying to force? I wasn't here at the beginning. What are we trying to force? The strategy, the Habits, the concept.
+00:41:47.535 --> 00:41:50.415
+KAIZEN ACADEMY
+The Lean tools and methods.
+00:41:51.295 --> 00:41:54.815
+Mark Forkun
+Aha, okay, yeah, um, first well, um...
+00:41:56.095 --> 00:42:16.975
+Mark Forkun
+It's a little bit like Hoshin Kaneri and Catch Ball and Nemawashi. So sorry, I have to mention this. Before you start anything, if you tell somebody we're going to do Lean, what are people going to go and say? They're going to go, okay, I'm employed by the organization. Okay, let's do Lean and see what happens.
+00:42:17.575 --> 00:42:37.695
+Mark Forkun
+If you've got 1000 people in the organization in that situation, you're going to have 2000 opinions about whether this is a good thing or not. Now, if you want to get people on board, you need to practice something which Deming talks about, which I talk about as one of the habits, you need to prepare the soil.
+00:42:37.975 --> 00:42:57.215
+Mark Forkun
+You need to talk about Nema Washi. You need to prepare people. You need to talk to them. And that's where Nema Washi and the catch ball, in other words, to and fro information from horizontally and vertically to agree on what should be done when. Top management do not have the answers. They may
+00:42:57.375 --> 00:43:17.455
+Mark Forkun
+have some ideas, but if you want buy-in and engagement, you have to talk to people lower down. You know this in your private life. If you agree something, the whole family is going to be against you because you agreed something, because everyone had a different view about what should happen. But if you, if you discuss that with them,
+00:43:17.575 --> 00:43:39.935
+Mark Forkun
+with the idea about what you would like to achieve and what are the benefits, features and advantages and what they could, how they can participate in this and have some utilization from it, you're going to get a much better response. It's all about communication. It's all about respecting the people, respecting the other human being. None of us like to be told what to do.
+00:43:40.135 --> 00:44:00.895
+Mark Forkun
+But if we agree, this is one of the things, again, sorry, one of the things that we do is that we teach how to give and receive feedback and how to delegate. Toyota has five stages of delegation. Very few people know about this. The first stage is called agree the task with your
+00:44:01.135 --> 00:44:24.495
+Mark Forkun
+Member, agree the task. Don't give the task, agree it. Can you see the difference? One word, agree. Yeah. So they, I think that's just a quick reply on that one. Yeah. So you need to agree tasks. Yes, management often get it wrong. They say, yeah, we're going to do, we're going to do Lean and everyone has to do Lean and that's it. So
+00:44:24.735 --> 00:44:43.295
+Mark Forkun
+When I'm in that kind of situation and I go into an organisation, one of the things I do during the audit in my head is I start to talk to people at all different levels within the organisation to try and understand what has been told by them and what are they thinking.
+00:44:43.695 --> 00:45:02.895
+Mark Forkun
+One, you know, half the people will be thinking, we don't need Lean. Second, another group of people will be thinking, oh, this guy's been brought into, if we do Lean, we're going to be mean. We're going to lose our jobs. And, you know, and you've got all this rubbish. You've got this mudder, right?
+00:45:04.015 --> 00:45:24.495
+Mark Forkun
+So what we need to do is to start to think about where is the waste, the non-value added in our behaviors before looking at processes. And I will say this quite openly, is if you focus on the behavioral side, most of the processes will actually sort themselves out. Because most people, and I heard this from my CEO executives,
+00:45:25.135 --> 00:45:45.455
+Mark Forkun
+Most people come to an organization to do a good piece of work and to go home satisfied, right? And what does management and leadership do, consciously or unconsciously, is they work in a way so that people are unhappy about the work they do,
+00:45:45.575 --> 00:46:05.295
+Mark Forkun
+and are unhappy when they leave their work. So there is a lot to be said for working with all levels of management in able. That's why I wrote this book about the Habits, because I realized that if you take these on board, you are guaranteed results. And it always happened. And that's why I read it, because I needed to clear my own mind
+00:46:05.615 --> 00:46:27.535
+Mark Forkun
+to say, why are we getting results from country to country, from, it doesn't matter what industry we're in, we're getting the results. And it wasn't me. It was just something I had this gift that I picked up from gift and what I picked up from Toyota and it worked and it works. And that's why I'm so excited about this because this really works. It's all about people. You know,
+00:46:27.895 --> 00:46:38.575
+Mark Forkun
+Toyota say, first we develop people and then we build cars. Here it is. This is it. It's in the program. It's in the book. Okay. I do like to talk.
+00:46:39.615 --> 00:46:48.215
+KAIZEN ACADEMY
+No, that's very insightful, Mark, and I think we all like the energy that comes out of you. Yeah.
+00:46:48.095 --> 00:47:09.375
+Mark Forkun
+Thank you very much. Well, that's another thing. That's another thing. I mean, again, I write this in the book. I mean, I've seen so many managers and CEOs come to a meeting and go, right, okay, today we're going to be talking about, and I say, at the end of the meeting, I say, listen, if you're going to run a meeting like this, I would have fallen asleep, right? Unless you're going to give me something, a joint to smoke or something so that I can feel happy and
+00:46:49.775 --> 00:46:50.095
+KAIZEN ACADEMY
+Yeah.
+00:47:09.575 --> 00:47:29.615
+Mark Forkun
+you know, look at you in a nice, positive way. Listen, you know, one thing is we all talk about these pre-shift meetings, you know, the 6:00 meeting, the 2:00 in the afternoon meeting and everything. And everyone focuses on the KPIs, you know, the goals. And you know what, Tota says something else.
+00:47:29.815 --> 00:47:49.855
+Mark Forkun
+They say the way you run that meeting with your energy or lack of energy, the way you greet the people with your eyes, the way you use all these muscles that you've been given, and the way you conduct yourself is going to define how the next 8 hours works. The numbers on the screen and on the whiteboard
+00:47:50.015 --> 00:48:11.375
+Mark Forkun
+will deliver themselves. So again, this is another thing that we come out with from this programme and course and the stuff I've done and the stuff I learned at Toyota is the way you run the meeting with your energy and empathy and engagement is going to fire people up. Maybe not everybody, but it's going to fire. If you're going to go in with a dull, miserable face and complaining,
+00:48:11.495 --> 00:48:16.295
+Mark Forkun
+Hey, you expect people to deliver results? No way. Yeah? Thanks for that comment.
+00:48:17.615 --> 00:48:18.495
+Mark Forkun
+Ahmed, thank you.
+00:48:20.255 --> 00:48:23.855
+KAIZEN ACADEMY
+Yeah, we can move on to the next slide, Mark.
+00:48:25.615 --> 00:48:45.175
+KAIZEN ACADEMY
+So that's so far what we covered out of the four model framework. So we have 4 sections, 16 Habits. We have more depth in each than an hour allows.
+00:48:45.255 --> 00:48:48.495
+KAIZEN ACADEMY
+But if tonight resonated, here is how you can go further.
+00:48:50.975 --> 00:48:51.535
+Mark Forkun
+Yes.
+00:48:52.615 --> 00:48:52.895
+Mark Forkun
+Oh.
+00:48:52.655 --> 00:48:54.735
+KAIZEN ACADEMY
+So, go ahead, Mark.
+00:48:55.375 --> 00:48:56.175
+Mark Forkun
+Yeah, I mean.
+00:48:57.695 --> 00:48:59.215
+Mark Forkun
+I, I mean, I, I, I think...
+00:49:00.255 --> 00:49:24.415
+Mark Forkun
+There's a lot of good books out there on TPS and Lean, and I'm not knocking anybody and the material. But there are more books arriving now on bookshelves which talk about the behavioural side. And all we have done with this programme, which is incredibly well written, I could have never done it without Ahmed. It's incredibly developed. I mean, every single person that has gone through the programme has said that they have, you know,
+00:49:24.695 --> 00:49:44.335
+Mark Forkun
+really senior people in corporations said, I have learned so much. And that was really touching. I never thought that they would say that. So the book and the program are reflections of themselves. And I think the way forward is to is to is to pick up the book, go on the course, and develop yourself.
+00:49:44.535 --> 00:49:44.975
+Mark Forkun
+There's.
+00:49:46.135 --> 00:50:04.855
+Mark Forkun
+This is a new era for us, right? If we want to compete and be successful as individuals, as teams, as organizations, we need to be focused on the four stages in order to be successful and deliver business excellence. Everyone knows the tools.
+00:50:05.135 --> 00:50:23.615
+Mark Forkun
+Everyone has AI. Everyone has the ERP systems and the electronic screens. It doesn't deliver. We still have a place for humanity at work. So that's what I would suggest. Yeah. And I thank everybody for giving up their time. I think I'll go to the next slide, if I may.
+00:50:24.255 --> 00:50:42.175
+KAIZEN ACADEMY
+Yeah, before we wrap up, there's something specific for tonight's attendees, so everyone with us today. Mark is offering something he doesn't usually offer, and I don't want anyone who stayed this long to miss it. So if you go to the next slide,
+00:50:42.895 --> 00:50:43.615
+KAIZEN ACADEMY
+Mark.
+00:50:46.815 --> 00:51:04.495
+KAIZEN ACADEMY
+So before we close this session out and before we take more questions, I want to cover two things, or two offerings from Marco, one for individuals and one for organizations, both open specifically to people who have joined us tonight.
+00:51:05.375 --> 00:51:20.095
+KAIZEN ACADEMY
+So if you are here as an individual and this resonates with you, here is what's available. So you have here a short form. You can scan it as a QR code or you can click the link in the chat.
+00:51:21.775 --> 00:51:40.895
+KAIZEN ACADEMY
+And within 24 hours of tonight's session, and we'll send you an exclusive link that looks in tonight's price. So we have the course standard price for 999 US dollars plus plus that, but only for attendees of today.
+00:51:41.295 --> 00:52:05.215
+KAIZEN ACADEMY
+are offering it for $469 for individuals. And you will have, you can enroll directly or you can have seven days to claim it from today. So there is no pressure to decide on the spot. And also as a personal gesture from Mark, the first three people to actually complete
+00:52:05.255 --> 00:52:24.815
+KAIZEN ACADEMY
+their enrollment will each receive a copy of the book, personally signed and sent directly to your doorsteps. So if you enroll in the course, out of the first three, you will be given a book signed by Mark, delivered to your doorsteps.
+00:52:25.215 --> 00:52:38.815
+KAIZEN ACADEMY
+And if you're here representing an organization and thinking about bringing your team through this, this offers skills with group size. So if you bring five or more people.
+00:52:41.055 --> 00:53:03.695
+KAIZEN ACADEMY
+through the course. Mark will run one free 90 minute coaching session with your team and on any topic of you choose relevant to the program. And if you bring 20 or more participants, Mark will come on site for a day and a half.
+00:53:04.175 --> 00:53:22.495
+KAIZEN ACADEMY
+at your factory and for Gamba coaching, completely free of charge, apart from the travel and accommodation expenses. And you would only need to cover for the, as we said, like the travel expenses. If that's something worth exploring,
+00:53:22.655 --> 00:53:41.335
+KAIZEN ACADEMY
+Also fill out the same form, but choose that you're acting on behalf of an organization or you're looking forward to implementing this or enrolling your team members or parts of your organizations throughout this program. So just fill out the same form or set up a proper conversation.
+00:53:41.455 --> 00:54:00.575
+KAIZEN ACADEMY
+live session with your organization, one-to-one with Mark about what you're trying to achieve. And one last thing, shortly after tonight's session wraps up, you will get an e-mail with the recording and also with the slides and all of the offer details again in writing and also...
+00:54:01.535 --> 00:54:25.175
+KAIZEN ACADEMY
+with a short feedback survey, we need to have you also complete that as well. So thank you all so much for being here tonight until this moment. And it has meant a lot of us, for me, myself, and also for Mark, I believe. And I've learned a lot through this session.
+00:54:25.255 --> 00:54:44.175
+KAIZEN ACADEMY
+Mark, thank you so much for sharing this, and thank you for such an energy. So, we are allowing, we're allowing some more time, some a few more minutes for your questions, either about what you've learned today or about...
+00:54:44.295 --> 00:54:50.815
+KAIZEN ACADEMY
+The program and what it has to offer for you. So come up with your questions and Mark.
+00:54:52.175 --> 00:55:08.895
+KAIZEN ACADEMY
+We'll be happy to answer your questions. I'll pick one of the questions as of now, but just raise your hand or leave leave the leave that leave a comment with your with your questions.
+00:55:09.695 --> 00:55:10.015
+KAIZEN ACADEMY
+Um...
+00:55:13.615 --> 00:55:13.935
+KAIZEN ACADEMY
+Yeah.
+00:55:13.935 --> 00:55:25.695
+Mark Forkun
+Yeah, we've got a, we have a few minutes. We said we'd go over time. We've got 5 minutes, but we can go over another. We can go over 5 minutes if anybody wants to. I mean, let's talk. I mean, Yokoten, sharing. Let's go, yeah.
+00:55:23.215 --> 00:55:23.775
+KAIZEN ACADEMY
+Yeah, yeah.
+00:55:25.375 --> 00:55:38.575
+KAIZEN ACADEMY
+Yeah, yeah, good. So, as you say, your a question that came from SSK asks, is your is horizontal deployment?
+00:55:40.615 --> 00:55:42.095
+Mark Forkun
+No, Yokatan is...
+00:55:44.255 --> 00:56:03.255
+Mark Forkun
+Yokoten means sharing best practices. And so what it just means that, OK, the principle of Yokoten is to share horizontally and vertically information which you possess, which can help to develop other
+00:56:03.535 --> 00:56:23.855
+Mark Forkun
+other people within the organization or within your life so that they don't make the same mistakes, just as you would like to learn from other people. So it's horizontal and vertical sharing of information, of best practices. It's not the best definition from Japanese,
+00:56:24.655 --> 00:56:44.415
+Mark Forkun
+kanji, but that's pretty much the way most people understand it. And it just basically means what is your, when we talk about the habits, it's habit number 16 and it's also one of the things we're doing right now is we are sharing, okay, we have also another goal, but
+00:56:44.615 --> 00:57:03.575
+Mark Forkun
+There is, we're sharing what we hope to be current best practices so that we can improve, you know, what you do in your work and in your life. Okay. I mean, one of the things that Toyota teaches everybody is that you have been given a lot of
+00:57:03.855 --> 00:57:23.135
+Mark Forkun
+wisdom and discernment free from a lot of people, not just to do your job, and therefore share this when you leave the organization. And that's one of the great things. If you talk to anybody that's a Gemba Sensei coach, whether they've worked for Toyota or not, they are willing to
+00:57:23.535 --> 00:57:36.815
+Mark Forkun
+share that information because it's one of the things that you leave behind is to share what is best practice. I hope that the name was Sgt. or something. I hope that answers your question.
+00:57:34.975 --> 00:57:35.255
+KAIZEN ACADEMY
+Yeah.
+00:57:37.455 --> 00:57:38.855
+KAIZEN ACADEMY
+Yeah, yeah. Um...
+00:57:41.935 --> 00:57:57.215
+KAIZEN ACADEMY
+There is a comment, maybe more than a question, from Tomika Zaru. I also like your energy, Mark, and agree with your approach 100%. I'm going to get your book and learn from it. Thank you for being willing to share your knowledge and experience.
+00:57:58.175 --> 00:58:04.655
+Mark Forkun
+Thank you. That's really kind. It's nice to hear some feedback. It's good to have feedback. People forget we're also human.
+00:58:05.375 --> 00:58:06.415
+KAIZEN ACADEMY
+Yeah, yeah, yeah.
+00:58:07.135 --> 00:58:07.695
+Mark Forkun
+Thank you.
+00:58:07.695 --> 00:58:08.015
+KAIZEN ACADEMY
+Um...
+00:58:09.775 --> 00:58:13.135
+KAIZEN ACADEMY
+So another question that came from.
+00:58:16.975 --> 00:58:35.855
+KAIZEN ACADEMY
+Let me check the name. So I forgot the name, but yeah, from Sema, Muslim, I'm guessing from Turkey. So asking.
+00:58:36.055 --> 00:58:51.375
+KAIZEN ACADEMY
+whether this book is only valuable for managers or what would you recommend for people in other areas of life approach of life to approach your book so that they can benefit from it if they are not managers themselves.
+00:58:52.655 --> 00:59:05.855
+Mark Forkun
+I think everyone is a manager of themselves. Everyone is a leader in some way. This, I mean, the, I mean, this book could be written, has been read actually, and been developed, has been...
+00:59:10.415 --> 00:59:28.135
+Mark Forkun
+delivered online as well as in person to anywhere from team leader, group leader, handshake, right up to CEO, right? I mean, it's for anyone, right? It's for anyone. And also, what is very important,
+00:59:28.455 --> 00:59:47.535
+Mark Forkun
+It's A fundamental building block for HR that want to build development programs, that want where you want to prepare people for the next stage of succession within the company. You know, somebody's like a supervisor and they're going to become a manager or something.
+00:59:47.815 --> 01:00:06.735
+Mark Forkun
+So this book is like a fundamental building block. It's the cornerstone for developmental material. And for, you know, it's not the only one, but it's used for that as well. So I would recommend it to anybody that basically wants to improve their performance, yeah, as an individual to start with. Yeah.
+01:00:08.335 --> 01:00:18.415
+KAIZEN ACADEMY
+Yeah, you have also a comment from Ashfar. Thank you, Mark. A valuable learning experience today and appreciate these coaching sessions.
+01:00:18.935 --> 01:00:19.455
+Mark Forkun
+Thank you.
+01:00:21.215 --> 01:00:22.975
+KAIZEN ACADEMY
+I think a question from...
+01:00:24.055 --> 01:00:45.255
+KAIZEN ACADEMY
+Arja, so what behavior should I apply when working in a trading organization who have strong focus on daily P&L and monthly close figures? Mainly focused working on yesterday or today's targets. How can you motivate colleagues to join working in a continuous improvement program?
+01:00:46.095 --> 01:00:57.935
+KAIZEN ACADEMY
+beyond just attending a first meeting and after that's been the little in really implementing any of it with the argument over you have no time, there are other priorities.
+01:00:59.215 --> 01:01:03.055
+Mark Forkun
+What was the industry? What was the, there was something you said at the beginning, if I could ask.
+01:01:02.415 --> 01:01:04.255
+KAIZEN ACADEMY
+Trade trading organization.
+01:01:04.335 --> 01:01:06.495
+Mark Forkun
+Trading, trading. Okay.
+01:01:08.815 --> 01:01:11.215
+Mark Forkun
+Excellent question. Thank you very much. Right.
+01:01:14.255 --> 01:01:15.615
+Mark Forkun
+What happens if you...
+01:01:17.295 --> 01:01:36.575
+Mark Forkun
+You know what the, again, it's in the book, it's in the course. It's flogging a horse. If you never give a horse a rest or a pat or a carrot or time to have a drink, what happens to the horse? It becomes, it lies down and it dies, doesn't it? So human beings need
+01:01:36.975 --> 01:01:57.855
+Mark Forkun
+time out. You need time to discuss. You need time to do something called one point lesson. Again, I go into this in the book and the course. One of the one of the things about one point lesson is taking 5 minutes out and saying, or 10 minutes out with your team and saying, hey guys, how do you think of this today when? What could have we improved?
+01:01:58.295 --> 01:02:02.055
+Mark Forkun
+what things could have, where are our successes and...
+01:02:03.175 --> 01:02:09.535
+Mark Forkun
+and celebrate with individuals. You need to celebrate. Of course, you know, if the...
+01:02:10.975 --> 01:02:18.895
+Mark Forkun
+The book starts with a quote which says, work, work is for man, not.
+01:02:20.615 --> 01:02:39.535
+Mark Forkun
+If I got this right, work is for man, not man for work, right? Do if you feel that you are a slave to constant numbers and figures and PNL and it's and it's just every day you're in, you're like this little hamster, you know that.
+01:02:39.615 --> 01:02:58.735
+Mark Forkun
+kids, children have in a cage, you know, all the time turning the wheel until they, until you were exhausted. You need time out to share knowledge, to appreciate people, to celebrate, not once a year, but like every day or, you know, to give them support.
+01:02:59.495 --> 01:03:18.815
+Mark Forkun
+encouragement. Life is not just about figures and numbers. That's a short existence to nowhere. At the end of the day, you know, by the way, I'll tell you something. At Toyota, if you set the target and there were ambitious targets, you had to deliver. But you know what was important?
+01:03:19.455 --> 01:03:37.975
+Mark Forkun
+The goal is one thing, but maybe this will help you. I forgot the name of the person. And this applies to everything. This is one of the things about the book. It's the journey to the goal that we have set that is important, not just the goal itself, right?
+01:03:38.575 --> 01:03:43.695
+Mark Forkun
+It's not about running people over, exhausting them.
+01:03:44.975 --> 01:04:03.055
+Mark Forkun
+just so that you can achieve your results. The journey towards the goal is just as important as the goal itself. Okay, so that's why the Mendomi, the Yokoten, the concept of Andon, the inverted pyramid, it's all about working together
+01:04:04.135 --> 01:04:23.695
+Mark Forkun
+during the journey. Now, I love to quote my experiences on sailing a, sometimes I'm a crew member, sometimes I'm a captain of a small sailing yacht. You have a team of people. We have to sail from one place to another. During the way, we have to change the sails.
+01:04:23.895 --> 01:04:43.615
+Mark Forkun
+The weather changes, other things happen, the currents change. You know, if that journey is full of stress and it's just about reaching the target and it's the same, the next day, the next day, the next day, then nobody's going to enjoy the journey. And it's just about sailing from A to B to C to D. But if we enjoy the journey together, if we celebrate together, if we
+01:04:44.415 --> 01:05:02.575
+Mark Forkun
+really look after each other in terms of physical safety, psychological safety, and nurture each other another. And we say that this is, work is a gift and it's a joy that we should try and find from it.
+01:05:02.775 --> 01:05:25.695
+Mark Forkun
+then it's going to be far more, then when you come off that boat and you go home, you still are a human being that can give the best of yourself to your family, right? So, you know, I don't know how extreme your situation is, but life is not just about figures and numbers and yesterday's figure. I know FMCG.
+01:05:27.695 --> 01:05:50.495
+Mark Forkun
+Fast moving consumer goods is very much like that. And how many people survive that? Yeah. And in what condition? Yeah. Don't become a victim of the person you could be. Right. Because somebody else decided that they wanted you to become something else, which you will actually become if you're just full of figures and numbers. It's the journey
+01:05:50.615 --> 01:06:09.815
+Mark Forkun
+It's important. It's just as just as important as the goal. The goal has to be reached. And it was the same at Toyota. We have to enjoy the journey and go together. It's a journey. And so that's a quick long answer that to that question. Yeah. So we we're over. We've we're over 4. We said we'd.
+01:06:09.935 --> 01:06:24.415
+Mark Forkun
+run for a couple of more minutes. I see that some people are still hanging on. Thank you very much. I'm happy to answer one or two more questions if people are not, perhaps they've fallen asleep, you know. Have you fallen asleep? They've all fallen asleep. Nobody's replying.
+01:06:10.375 --> 01:06:10.655
+KAIZEN ACADEMY
+Yeah.
+01:06:14.495 --> 01:06:14.975
+KAIZEN ACADEMY
+Yeah.
+01:06:16.175 --> 01:06:16.495
+KAIZEN ACADEMY
+Yeah.
+01:06:20.695 --> 01:06:20.815
+KAIZEN ACADEMY
+Yeah.
+01:06:27.695 --> 01:06:43.135
+KAIZEN ACADEMY
+So yeah, if you wish, we can continue for, as you said, for one or two questions more. We had a couple, but yeah, we have about 42 people alive now with us. So yeah.
+01:06:35.255 --> 01:06:37.455
+Mark Forkun
+So, there's two people alive.
+01:06:41.855 --> 01:06:53.615
+Mark Forkun
+Yeah, is it 39 have gone to sleep or making a coffee? Yeah, I'm joking. Sorry, I'm always joking. That's another thing. You've got to joke. You've got to make life fun. Thank you. Smiley.
+01:06:46.415 --> 01:07:09.695
+KAIZEN ACADEMY
+Yeah, maybe. Or maybe they had the heavy meal, had the heavy meal of education today. Yeah. So there is a question from Michael Burthus, if I pronounce it right. So what is the link between this approach with the 16 Habits of
+01:07:10.575 --> 01:07:17.135
+KAIZEN ACADEMY
+And, and the Harada Method, also dedicated to personal development.
+01:07:19.615 --> 01:07:40.295
+Mark Forkun
+Yeah, the Harada method was quite popular actually about a couple of years ago. I skimmed through that method. To be honest, I don't know enough to be able to give you a qualified answer. If you, if the Harada method is about the behavioural side,
+01:07:40.895 --> 01:08:00.975
+Mark Forkun
+of things. I remember very little about it now. And I think it partly is. I think there's a scaffolding approach to it. You know, it has a system and a process and it has a certain behavioural approach. Then there could be some similarities. What I would say is,
+01:08:01.375 --> 01:08:20.975
+Mark Forkun
+The 16 habits that you have here, these are life skills. That's it. So it doesn't matter if you're a Six Sigma guru, black belt, or you're a Harada method, or you are, you know, you know, it doesn't matter. If you're, by the way, if you're a human being, these are habits that
+01:08:21.375 --> 01:08:22.575
+Mark Forkun
+You know, it is.
+01:08:25.055 --> 01:08:42.975
+Mark Forkun
+that when you look at them and you study them, you say, this is, this is, this is, this is what a human being should be anyway. You know, it doesn't have to be called Lean TPS. It doesn't have to be related to a business environment. I have put it into a business context.
+01:08:43.055 --> 01:09:03.135
+Mark Forkun
+context, yeah. Most of the habits, most of the habits are based from wisdom. So again, it doesn't matter on your culture, your religion, your experience, they're based on human human virtues. Yeah. So yeah, let's have another question before we said we'd go for about 10, 11 minutes.
+01:09:03.375 --> 01:09:07.455
+Mark Forkun
+So we still have one or two. If there are some people, of course, I don't want to.
+01:09:03.695 --> 01:09:04.095
+KAIZEN ACADEMY
+Yeah.
+01:09:07.535 --> 01:09:22.575
+KAIZEN ACADEMY
+Yeah, yeah, yeah. Tony Roberts is saying still awake here and giving a smile emoji. And then, as I say, he's mentioning great stuff. Thank you for all of your insights and very thought-provoking.
+01:09:25.535 --> 01:09:26.135
+KAIZEN ACADEMY
+And.
+01:09:29.055 --> 01:09:42.015
+KAIZEN ACADEMY
+Another question, let's end up with this. So where in your opinion is the boundary between Lean as a philosophy of continuous improvement and Lean as a tool for increasing employee productivity?
+01:09:43.215 --> 01:09:53.775
+Mark Forkun
+No, there is no line. There's no barrier. It's one and the same thing. Thank you for that question. That's a brilliant question. I, you know, this is this is why I need time to explore.
+01:09:55.215 --> 01:10:05.055
+Mark Forkun
+If I have understood the question correctly, many organisations, this is what they do. They say today you're going to go on training in terms of effective communication.
+01:10:06.255 --> 01:10:11.375
+Mark Forkun
+or feedback, or how to deal with inappropriate behavior, or...
+01:10:12.535 --> 01:10:30.175
+Mark Forkun
+And then they say, here, you're going to go on a course to do problem solving or Kaizen or visual management or, you know, one of the other 180 tools that we have in TPS. It's like, Toyota never do that. It's like, no.
+01:10:31.015 --> 01:10:33.615
+Mark Forkun
+Okay, what they do is they put the two together.
+01:10:34.775 --> 01:10:37.295
+Mark Forkun
+They say, "We're in a business."
+01:10:38.295 --> 01:10:49.935
+Mark Forkun
+We have some goals, we have to take a journey together within certain values and principles, and we have to use those values and principles to achieve the goal. So...
+01:10:51.055 --> 01:10:52.975
+Mark Forkun
+Here, we're going to be talking about.
+01:10:55.975 --> 01:11:17.935
+Mark Forkun
+how you can better communicate with your team and get them to find meaning and purpose in their job. You can't give people motivation. You can't give people meaning. They have to find it yourself. So these are the habits and the principles you use. But the reason why we use them is because if you nurture the individual,
+01:11:18.495 --> 01:11:33.295
+Mark Forkun
+If you develop the individual through these soft behavioural skills, you will have better business results. So the KPI improves the PDCA, the SMED, you know, the changeover, we take out the waste and so on. People
+01:11:34.495 --> 01:11:41.615
+Mark Forkun
+Will take on board continuous improvement, like fresh water from a from a...
+01:11:42.695 --> 01:12:01.135
+Mark Forkun
+fountain if you give them meaning and if you give them the environment where they can grow. And that's something we are really bad at doing. Okay, so the two and what Toyota does, it does the two things together. It joins them together. I hope that answers your question probably.
+01:12:02.335 --> 01:12:03.055
+Mark Forkun
+Lucky, maybe.
+01:12:04.415 --> 01:12:12.575
+KAIZEN ACADEMY
+Yeah, yeah, thank you so much, Mark, for sharing all of, sharing all of this, and so to...
+01:12:14.735 --> 01:12:16.015
+KAIZEN ACADEMY
+To end up to.
+01:12:14.975 --> 01:12:23.455
+Mark Forkun
+Can I just say one thing, which I want to say? So, I mean, for the people that are left, and thank you very much for hanging around. That's great.
+01:12:17.455 --> 01:12:18.255
+KAIZEN ACADEMY
+Yeah, go ahead.
+01:12:25.535 --> 01:12:45.135
+Mark Forkun
+I wrote the book and it took me about 7 to 8 years to actually from putting, you know, writing the first notes to actually getting it published. And I think I went through about 25, 30 versions before I actually said this is, this can now be, you know, published. And
+01:12:46.495 --> 01:13:07.215
+Mark Forkun
+I put the effort into the book. There wasn't AI or anything like that involved in it. I just wrote it, you know. So from my experiences, and it was a terribly long and painful process, but I needed to do it. Now, what Ahmed has done with Kaizen Academy
+01:13:07.535 --> 01:13:28.015
+Mark Forkun
+is, and I didn't ask him to do this, he just did it. They have put together this amazing online platform programme. And when Ahmed asked me if I would make a contribution, put some videos together, some comments and so on, which I did with great pleasure,
+01:13:28.415 --> 01:13:30.575
+Mark Forkun
+And I went through the program. I was...
+01:13:32.975 --> 01:13:52.175
+Mark Forkun
+I was just so impressed by the amount of work that's gone into that programme. It's so detailed. You know, it goes through a case study. It goes through PDCA at the end of each habit. There is so much, I lose the words to describe it.
+01:13:52.495 --> 01:14:11.135
+Mark Forkun
+But there is, it's so, it goes into so much depth for, I don't think I have, and I've done a few online programs, I've attended a few online courses, I have never come across anything that's so deep as this. And the people that have read the book and done the course,
+01:14:12.535 --> 01:14:34.655
+Mark Forkun
+because there are people that have done the course that haven't read the book or have scanned the book or have read snippets of the book, have said that it made a profound impact on them. And these are people from all walks of life in different sizes of organisation. So really, this is an amazing thing. That's really, I would just say, from my personal perspective, you know, the book is the book.
+01:14:34.935 --> 01:14:57.215
+Mark Forkun
+OK, it has its, you know, I'm quite proud of it. But the online course is phenomenal, just something I've never come across. It really goes into so much depth. You know, I'm learning, say, I'm learning when I do the course. That's the truth. Yeah, I'm learning when I do the course. I think I'm learning more about the Habits than I did when I actually wrote the book.
+01:14:57.615 --> 01:15:13.935
+Mark Forkun
+So thank you very much, Ahmed, for all the work you've done on that. I really, really appreciate it. I don't know if there are any more questions. I can see the people hanging around. I'm not sure what the culture is, whether we should just finish, but it's up to you. I'm still, you know, I can, you know.
+01:15:04.415 --> 01:15:05.215
+KAIZEN ACADEMY
+Yeah, yeah, yeah.
+01:15:07.855 --> 01:15:08.975
+KAIZEN ACADEMY
+Yeah, it.
+01:15:11.095 --> 01:15:11.455
+KAIZEN ACADEMY
+And.
+01:15:12.855 --> 01:15:13.095
+KAIZEN ACADEMY
+Yeah.
+01:15:16.095 --> 01:15:35.055
+KAIZEN ACADEMY
+Yeah, we have got like many thank you messages for you, Mark. So people are really inspired with what you've shared so far with us. So for anyone who is keen to understand more about the course contents and what it covers,
+01:15:22.015 --> 01:15:22.815
+Mark Forkun
+Good and.
+01:15:35.455 --> 01:15:55.655
+KAIZEN ACADEMY
+I've shared with you here a link in the chat. And also you can scan the QR code for the special offer to access it. But basically the program covers all of the Habits, each of the Habits in details. It has introduction videos by Mark.
+01:15:56.575 --> 01:16:14.575
+KAIZEN ACADEMY
+We have case studies inside the course to guide you through close to real life examples. We also have a companion app that you can do reflections, have a self-assessment in yourself.
+01:16:14.975 --> 01:16:33.535
+KAIZEN ACADEMY
+In all of the Habits, you also have lay books and templates, and we finally you finally get a certificate of completion signed and signed by Mark, and as Mark covered, we have people coming from different backgrounds.
+01:16:33.975 --> 01:16:54.655
+KAIZEN ACADEMY
+taking this course and also it is made to be suitable for the different levels of your organization. So it's not really only for managers or not for frontline only. So it's for all. We're going to share after this meeting within
+01:16:54.775 --> 01:17:14.655
+KAIZEN ACADEMY
+24 hours also this link to access the course offer, and also we'll give you more information about the book, more information about the course, and we'll also share with you the recording of this session as well, and you will be able to find it as well on.
+01:17:15.775 --> 01:17:33.615
+KAIZEN ACADEMY
+Kaizen Academy YouTube channel within one or two days. Thank you all for joining us today and thank you, Mark, for spending that time with the participants and looking forward to learn.
+01:17:34.095 --> 01:17:35.135
+KAIZEN ACADEMY
+More and more from you.
+01:17:36.495 --> 01:17:52.455
+Mark Forkun
+Thank you very much. I really enjoyed it. It was great fun. And I know there are some really great people out there that I sort of read their comments sometimes or I've read their books. And I really appreciate, you know, I'm not saying I have the
+01:17:54.255 --> 01:17:54.735
+Mark Forkun
+And.
+01:17:56.255 --> 01:18:02.895
+Mark Forkun
+The solution to all continuous improvement initiatives, but I just...
+01:18:04.055 --> 01:18:22.575
+Mark Forkun
+wanted to share with you something I learned and the program we put together. And we can all learn from each other. I don't have exclusive knowledge yet. But so really, really appreciate everybody that's joined. And I hope you've also
+01:18:18.095 --> 01:18:18.415
+KAIZEN ACADEMY
+Yeah.
+01:18:24.535 --> 01:18:41.695
+Mark Forkun
+enjoyed the time that we spent together and look forward to any feedback. And if anybody does join the course, then there's the book offer and of course, there's the online, which comes free.
+01:18:42.095 --> 01:18:58.335
+Mark Forkun
+for the organisations if they want to join. And also, there's the free visit as well, you know, for if, so I think that's a no-brainer. I mean, that's a no-brainer. So I really, you know, please do take that opportunity. So thank you very much. Great. Okay.
+01:18:49.135 --> 01:18:49.855
+KAIZEN ACADEMY
+Yeah, yeah.
+01:18:53.935 --> 01:18:54.255
+KAIZEN ACADEMY
+Yeah.
+01:18:56.735 --> 01:18:58.175
+KAIZEN ACADEMY
+Good. Thank you all.
+01:18:59.055 --> 01:19:01.215
+KAIZEN ACADEMY
+We'll see you all in the next webinar.
+01:19:02.775 --> 01:19:03.775
+KAIZEN ACADEMY
+Take care, bye.

@@ -5,6 +5,7 @@ const { resolveCohort } = require('./cohort')
 // Set via:
 //   firebase functions:config:set teachable.api_key="<<TEACHABLE_API_KEY>>"
 const TEACHABLE_API_KEY =
+  process.env.TEACHABLE_API_KEY ||
   (functions.config().teachable && functions.config().teachable.api_key) ||
   '<<TEACHABLE_API_KEY>>'
 
@@ -392,8 +393,7 @@ exports.nightlyTeachableSync = functions
     const courseCount = await runSync(db)
     // Wait for Firestore writes to propagate before aggregation
     await new Promise(resolve => setTimeout(resolve, 5000))
-    await aggregateOverviewData(db)
-    await aggregateCohortStats(db)
+    await runAggregations(db)
     console.log(`Nightly sync complete: ${courseCount} courses`)
   })
 
@@ -423,8 +423,7 @@ exports.manualSync = functions
     const db = admin.firestore()
     const courseCount = await runSync(db)
     await new Promise(resolve => setTimeout(resolve, 5000))
-    await aggregateOverviewData(db)
-    await aggregateCohortStats(db)
+    await runAggregations(db)
     res.status(200).json({ success: true, coursesSynced: courseCount })
   } catch (error) {
     console.error('Manual sync failed:', error)
@@ -564,11 +563,9 @@ async function reconcileEnrollment(db, course, enrollment, userMap, progressEven
 
 // ─── Aggregation: overview ────────────────────────────────────────────────────
 
-async function aggregateOverviewData(db) {
+async function aggregateOverviewData(db, enrollments = null) {
   try {
-    const enrollmentsSnap = await db.collection('enrollments').get()
-    const rawEnrollments = enrollmentsSnap.docs.map(d => ({ id: d.id, ...d.data() }))
-    const enrollments = dedupeByUserId(rawEnrollments)
+    enrollments ??= await loadEnrollments(db)
 
     // Genba Ikigai Foundations only (courseId 2959484) — used for at-risk, completions, pillars
     const giEnrollments = enrollments.filter(e => String(e.courseId) === '2959484')
@@ -725,7 +722,7 @@ async function aggregateOverviewData(db) {
     }
 
     console.log('Overview data aggregated successfully')
-    await aggregateCourseData(db)
+    await aggregateCourseData(db, enrollments)
   } catch (error) {
     console.error('Error in aggregateOverviewData:', error)
     throw error
@@ -749,13 +746,24 @@ function dedupeByUserId(arr) {
   return Array.from(byUser.values())
 }
 
+// Fetch + dedupe the enrollments collection once so the three aggregations
+// below can share a single snapshot instead of each re-reading it.
+async function loadEnrollments(db) {
+  const snap = await db.collection('enrollments').get()
+  return dedupeByUserId(snap.docs.map(d => ({ id: d.id, ...d.data() })))
+}
+
+async function runAggregations(db) {
+  const enrollments = await loadEnrollments(db)
+  await aggregateOverviewData(db, enrollments)
+  await aggregateCohortStats(db, enrollments)
+}
+
 // ─── Aggregation: cohort stats ────────────────────────────────────────────────
 
-async function aggregateCohortStats(db) {
+async function aggregateCohortStats(db, enrollments = null) {
   try {
-    const enrollmentsSnap = await db.collection('enrollments').get()
-    const rawEnrollments = enrollmentsSnap.docs.map(d => ({ id: d.id, ...d.data() }))
-    const enrollments = dedupeByUserId(rawEnrollments)
+    enrollments ??= await loadEnrollments(db)
 
     const cohortsSnap = await db.collection('cohorts').get()
     const cohorts = cohortsSnap.docs.map(d => ({ id: d.id, ...d.data() }))
@@ -890,11 +898,9 @@ async function aggregateCohortStats(db) {
 
 // ─── Aggregation: course data ─────────────────────────────────────────────────
 
-async function aggregateCourseData(db) {
+async function aggregateCourseData(db, enrollments = null) {
   try {
-    const enrollmentsSnap = await db.collection('enrollments').get()
-    const rawEnrollments = enrollmentsSnap.docs.map(d => ({ id: d.id, ...d.data() }))
-    const enrollments = dedupeByUserId(rawEnrollments)
+    enrollments ??= await loadEnrollments(db)
 
     console.log(`Processing ${enrollments.length} enrollments for course aggregation`)
 
@@ -1114,7 +1120,7 @@ exports.refreshDashboardStats = functions
   res.set('Access-Control-Allow-Headers', 'Content-Type, Authorization')
   if (req.method === 'OPTIONS') { res.status(204).send(''); return }
 
-  const secret = functions.config().refresh?.secret
+  const secret = process.env.REFRESH_SECRET
   if (secret) {
     const auth = req.headers.authorization || ''
     const token = auth.startsWith('Bearer ') ? auth.split(' ')[1] : ''
@@ -1129,8 +1135,7 @@ exports.refreshDashboardStats = functions
 
   try {
     const db = admin.firestore()
-    await aggregateOverviewData(db)
-    await aggregateCohortStats(db)
+    await runAggregations(db)
     res.status(200).json({ success: true, message: 'Dashboard stats refreshed' })
   } catch (error) {
     console.error('refreshDashboardStats error:', error)
@@ -1154,7 +1159,7 @@ exports.diagnoseStudent = functions
   res.set('Access-Control-Allow-Headers', 'Content-Type, Authorization')
   if (req.method === 'OPTIONS') { res.status(204).send(''); return }
 
-  const secret = functions.config().refresh?.secret
+  const secret = process.env.REFRESH_SECRET
   if (secret) {
     const auth = req.headers.authorization || ''
     const token = auth.startsWith('Bearer ') ? auth.split(' ')[1] : ''
@@ -1243,7 +1248,7 @@ exports.repairAllUserLinks = functions
   res.set('Access-Control-Allow-Headers', 'Content-Type, Authorization')
   if (req.method === 'OPTIONS') { res.status(204).send(''); return }
 
-  const secret = functions.config().refresh?.secret
+  const secret = process.env.REFRESH_SECRET
   if (secret) {
     const auth = req.headers.authorization || ''
     const token = auth.startsWith('Bearer ') ? auth.split(' ')[1] : ''
@@ -1381,7 +1386,7 @@ exports.listAssessments = functions
   res.set('Access-Control-Allow-Headers', 'Content-Type, Authorization')
   if (req.method === 'OPTIONS') { res.status(204).send(''); return }
 
-  const secret = functions.config().refresh?.secret
+  const secret = process.env.REFRESH_SECRET
   if (secret) {
     const auth = req.headers.authorization || ''
     const token = auth.startsWith('Bearer ') ? auth.split(' ')[1] : ''

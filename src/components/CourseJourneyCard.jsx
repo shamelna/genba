@@ -29,8 +29,8 @@ function StartPrompt() {
     <div
       className="rounded-gi mb-6 overflow-hidden"
       style={{
-        background: 'linear-gradient(135deg, #1a2a38 0%, #253545 100%)',
-        border: '1px solid rgba(255,213,89,0.2)',
+        background: '#1E293B',
+        border: '1px solid rgba(245,158,11,0.2)',
       }}
     >
       <div className="p-6">
@@ -76,8 +76,8 @@ export default function CourseJourneyCard({ onboardingComplete, hero = false }) 
     <div
       className="rounded-gi mb-6 overflow-hidden"
       style={{
-        background: 'linear-gradient(160deg, #1a2a38 0%, #1e3040 60%, #253545 100%)',
-        border: '1px solid rgba(255,213,89,0.18)',
+        background: '#1E293B',
+        border: '1px solid rgba(245,158,11,0.18)',
         boxShadow: '0 8px 32px rgba(0,0,0,0.35)',
       }}
     >
@@ -111,10 +111,10 @@ export default function CourseJourneyCard({ onboardingComplete, hero = false }) 
                   <span>{MODULE_LABELS[id]}</span>
                 </div>
                 {isCurrent && isStarted && (
-                  <div className="w-full mt-1 h-0.5 rounded-full overflow-hidden" style={{ background: 'rgba(255,213,89,0.2)' }}>
+                  <div className="w-full mt-1 h-0.5 rounded-full overflow-hidden" style={{ background: 'rgba(245,158,11,0.2)' }}>
                     <div
                       className="h-full rounded-full"
-                      style={{ width: '40%', background: '#FFD559', opacity: 0.7 }}
+                      style={{ width: '40%', background: '#F59E0B', opacity: 0.7 }}
                     />
                   </div>
                 )}
@@ -155,13 +155,13 @@ export default function CourseJourneyCard({ onboardingComplete, hero = false }) 
             <div className="flex -space-x-2">
               <div
                 className="w-7 h-7 rounded-full flex items-center justify-center text-xs font-bold border-2 border-gi-deep"
-                style={{ background: '#F59E0B', color: '#1C2B3A' }}
+                style={{ background: '#F59E0B', color: '#0F172A' }}
               >
                 S
               </div>
               <div
                 className="w-7 h-7 rounded-full flex items-center justify-center text-xs font-bold border-2 border-gi-deep"
-                style={{ background: '#0F6E56', color: '#FFD559' }}
+                style={{ background: '#065F46', color: '#F59E0B' }}
               >
                 K
               </div>

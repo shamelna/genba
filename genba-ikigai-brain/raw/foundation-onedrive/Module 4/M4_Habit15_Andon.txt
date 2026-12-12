@@ -1,0 +1,203 @@
+# Source: OneDrive Foundation\Module 4\M4_Habit15_Andon.pptx
+# Extracted text digest (original stays in OneDrive)
+
+--- SLIDE 1 ---
+MODULE 4 — LEADING ORGANISATIONAL CULTURE CHANGE — HABIT 15
+Andon
+Supporting Others
+A team that raises problems openly is healthier
+than one that appears problem-free.
+Mark Forkun  |  Genba Ikigai Foundations
+[NOTES] NARRATION — Slide 1: Title — Andon — Supporting Others
+
+Habit 15 is Andon — Supporting Others. The word Andon comes from Japanese and refers to a paper lantern — and in manufacturing contexts, it describes the signal light or cord that alerts a team to a problem on the production line.
+
+But Mark's use of Andon in this programme goes far beyond the physical signal. He uses it to describe a cultural behaviour — the act of raising a problem openly, in real time, so that it can be addressed before it grows. And he uses it to describe the leader's response to that act — the behaviour that either reinforces or destroys the willingness to raise problems in the future.
+
+In Toyota's production system, pulling the Andon is not just permitted — it is required. The expectation is that anyone who sees a defect or a deviation will signal it immediately. Production stops. The problem is addressed. Production resumes. The system is built on the assumption that early problem-raising, even at the cost of short-term disruption, produces better long-term quality than allowing problems to pass undetected.
+
+Most organisations do not operate this way. In most organisations, raising a problem is a risk. It might mean exposing incompetence — your own or your team's. It might mean creating extra work. It might mean delivering news that the person above you does not want to hear. And if, historically, raising problems has led to any of these consequences, people stop raising them. They find workarounds. They manage the symptoms. They absorb the cost quietly.
+
+The Andon habit is about building an organisation where none of this applies. Where raising a problem is the expected, valued, and safe act. Where the signal — whether it is a physical cord or a conversation with a manager — is welcomed, responded to well, and followed up on.
+
+This lesson is about how to build that culture. And it begins, as all culture change begins, with the leader's response.
+--- SLIDE 2 ---
+HABIT 15 — ANDON — SUPPORTING OTHERS
+Andon — Beyond the Cord
+The physical signal and the cultural behaviour are not the same thing.
+The physical Andon
+In a lean production environment, an Andon is a visual or auditory signal that alerts the team and leadership that a problem has occurred and production should pause until it is resolved. Toyota's production system makes pulling the Andon not just permitted but required.
+The cultural Andon — what Mark means
+The cultural Andon is a permission system. It signals: in this organisation, raising a problem is expected and safe. The person who raises it is doing the right thing. The response they receive determines whether they will do it again.
+Purpose: protect quality and the client
+The Andon exists to protect the client from defects, delays, and failures. Every Andon call that is answered quickly and well protects a real client from a real problem.
+[NOTES] NARRATION — Slide 2: Andon — Beyond the Cord
+
+The physical Andon is straightforward: a signal is raised, the problem is flagged, the line stops, the issue is addressed. It is a quality-protection mechanism, and it is effective precisely because it makes stopping the line — acknowledging that something is wrong — the correct and expected response.
+
+The cultural Andon is more complex, because it depends on something the physical mechanism does not require: trust.
+
+When a team member raises a problem — whether formally, through a defined signal, or informally, through a conversation with their manager — they are doing something that requires courage. They are saying: something is wrong here, and I am bringing it to your attention. In a healthy culture, that act is straightforward. In a culture where problem-raising has historically been met with blame, dismissal, or increased scrutiny, that act is genuinely risky. And people make rational decisions about risk.
+
+This is why Mark insists that the cultural Andon is a permission system. The signal it sends is not just about the specific problem being raised. It is about the broader culture: in this team, in this organisation, raising a problem is safe. It is expected. It is the right thing to do.
+
+That permission is not granted by policy. It is not established by a values statement on a wall. It is granted and renewed — or withheld and revoked — by the leader's response to each Andon call, every time.
+
+And the purpose of this entire system — the reason it matters beyond the immediate problem being resolved — is the client. Every problem that is raised and resolved quickly is a problem that does not reach the client. Every Andon call that is answered well protects the quality of the product or service that the client receives. Andon is not an internal management tool. It is, ultimately, a client protection mechanism.
+--- SLIDE 3 ---
+HABIT 15 — ANDON — SUPPORTING OTHERS
+Andon as a Cultural Permission System
+What the Andon call is really saying — and what the response must signal back.
+When someone raises a problem, they are saying three things:
+1
+I see a problem
+I am paying attention. I understand the standard. I recognise the deviation.
+2
+I trust this culture
+I believe that raising this will be met with support, not blame. I have that trust because of how problems have been handled before.
+3
+I am taking responsibility
+I am not waiting for someone else to notice. I am bringing this forward because I believe it is my job to do so.
+"The leader's response must confirm all three — or destroy them."
+[NOTES] NARRATION — Slide 3: Andon as a Cultural Permission System
+
+When someone raises a problem — pulls the Andon, flags an issue, has a difficult conversation with their manager — they are communicating three things simultaneously. Understanding all three is essential for a leader who wants to respond in a way that builds rather than damages the culture.
+
+The first thing they are saying is: I see a problem. I am paying attention to this process, this standard, this outcome. I understand what should be happening, and I have noticed that something is not right. This is valuable information. The organisation's ability to improve depends on people who notice deviations and pay attention to them. Every person on this team who is paying attention at this level is a quality sensor in the system.
+
+The second thing they are saying is: I trust this culture. I believe — based on what I have seen happen when problems are raised here — that this is safe to bring forward. This trust is not given unconditionally or permanently. It is calibrated, continuously, against the evidence of how problem-raising has been handled in the past. And it can be withdrawn quickly. One bad response — one instance of blame, dismissal, or punishment — can revoke the trust that took months to build.
+
+The third thing they are saying is: I am taking responsibility. I am not passing this to someone else. I am not hoping someone else notices. I am bringing it forward because I believe it is my job to do so. This is precisely the ownership that Habit 14 — Engaging Others — is trying to build. The person who raises an Andon is demonstrating all three pillars of engagement: they are taking responsibility, they are contributing to the organisation's quality system, and they are trusting the culture enough to be honest.
+
+Mark's summary of this slide is direct: the leader's response to the Andon must confirm all three of these messages — or it will destroy them.
+--- SLIDE 4 ---
+HABIT 15 — ANDON — SUPPORTING OTHERS
+How to Respond to an Andon Call
+The leader's response is the most powerful culture signal available. Mark is specific about what it requires.
+Go — be present
+The first signal is physical: go to the problem. Not 'I'll look at the report later.' Presence is the first act of respect.
+Acknowledge
+Recognise the act of raising the problem. 'Thank you for flagging this.' This teaches others that raising problems is valued.
+Ask, do not solve
+'What do you think is happening?' The leader who immediately solves deprives the team member of the development opportunity — and signals that their role is to wait for answers.
+Support, not take over
+Guide the person through problem-solving. Ensure they have what they need. Remove obstacles above their authority. The problem stays with them.
+Follow up
+Return to check on progress. The follow-up signals that the leader's interest was genuine, not performative.
+[NOTES] NARRATION — Slide 4: How to Respond to an Andon Call
+
+Mark is specific about what a good Andon response looks like, and the specificity matters because the response is the most powerful culture signal available to the leader. It is observed not just by the person who raised the Andon, but by everyone else on the team who is watching what happens next.
+
+The first element of the response is presence. Go to the problem. Not later. Not via a report or a second-hand account. Go. The act of physically going to the problem tells the person who raised it: what you flagged matters enough for me to come and see it. That message is felt.
+
+The second element is acknowledgement. Before anything else — before investigation, before problem-solving, before any assessment of what went wrong — acknowledge the act of raising the issue. Thank them for bringing it forward. This is not politeness. It is culture reinforcement. Every time a leader acknowledges a problem-raiser before turning to the problem itself, they are investing in the next Andon call from that person, and from everyone who is watching.
+
+The third element — and this is the hardest — is asking rather than solving. The question 'what do you think is happening here?' keeps the problem with the person who raised it. It turns the Andon response into a coaching moment. It signals: I trust your capability to work through this. The leader who immediately solves the problem — who diagnoses it quickly and implements the fix — gets a faster outcome today and a less capable team tomorrow.
+
+The fourth element is support without takeover. The leader's role in the Andon response is to remove obstacles that are above the person's authority to remove — to provide resources, to escalate where necessary, to protect them from pressures that would prevent resolution. The problem itself remains with them.
+
+And the fifth element is follow-up. Return and check. The follow-up closes the loop, demonstrates that the leader's interest was genuine rather than performative, and reinforces the accountability that makes the Andon system credible.
+--- SLIDE 5 ---
+HABIT 15 — ANDON — SUPPORTING OTHERS
+When Andon Is Punished — The Cultural Cost
+The downstream consequences of a culture that suppresses problem-raising.
+The pattern Mark observed most consistently in Stage 1 organisations:
+A team member raises a problem. The leader responds with blame or dismissal. Word spreads. Within weeks, the same floor operates in silence. Problems accumulate. Quality degrades. The crisis that eventually surfaces is ten times the size it would have been.
+Problems go underground
+Unraised problems do not disappear. They grow. The organisation loses its early warning system.
+Trust erodes across the team
+Every observer of a bad Andon response learns the same lesson: raising problems is unsafe. That lesson spreads faster than any policy.
+Quality degrades invisibly
+Defects that were previously caught early now reach the client. The organisation's reputation begins to suffer.
+Engagement collapses
+A team that cannot raise problems has lost the ability to influence its own environment. Disengagement follows as a rational response to powerlessness.
+[NOTES] NARRATION — Slide 5: When Andon Is Punished — The Cultural Cost
+
+Mark describes this pattern in precise terms because he has observed it so consistently — and because the consequences are so far-reaching and so difficult to reverse once they have taken hold.
+
+The sequence begins with a single incident. A team member raises a problem. The leader responds badly — with blame, with public criticism, with the implicit or explicit message that raising this was the wrong thing to do. The team member is not fired. The world does not end. But every person who witnessed that interaction has updated their model of what happens when you raise problems here.
+
+Within weeks, the floor goes quiet. Problems that used to surface in conversations begin to surface later, larger, and more expensively. The deviations that used to be flagged at the earliest stage are now being absorbed, worked around, and managed quietly — until they can no longer be managed and become crises.
+
+The organisation has not become a safer or more stable environment. It has become a more opaque one. The problems have not gone away. They have gone underground. And underground problems are far more expensive than surface problems, because they compound unseen until the point of failure.
+
+The four costs on this slide describe the progression. Problems going underground leads directly to quality degrading invisibly — defects that were previously caught early now reach the client, not because quality standards have changed, but because the early warning system has been disabled. Trust eroding across the team means that every interaction between leader and team now has a subtext — people are performing safety rather than actually being safe, and the distinction is visible to anyone who knows what to look for. And engagement collapsing is the natural endpoint — because a team that cannot raise problems has lost the ability to influence its own environment. Disengagement, in that context, is not a failure of character. It is a rational response to powerlessness.
+
+This is why the Andon response is not a soft skill. It is one of the highest-leverage leadership behaviours available. Get it right, consistently, and the culture builds. Get it wrong, once, publicly, and the rebuilding takes months.
+--- SLIDE 6 ---
+HABIT 15 — ANDON — SUPPORTING OTHERS
+Responding Without Ego
+The Andon response is where Habit 2 — Humility — is most visibly tested.
+The ego response
+The leader arrives, quickly diagnoses the problem, and resolves it. The team is impressed. The leader feels useful. The problem is solved. And the team member has learned nothing, owned nothing, and will wait for the leader to appear again next time.
+The humble response
+The leader arrives, acknowledges the problem, and asks: 'What do you think is happening here?' They stay present. They ask questions. They support. The problem takes longer to resolve. The team member owns the solution. Next time, they will be faster — and they will not need the leader.
+"The Andon response that feeds the leader's ego is a failed Andon response."
+[NOTES] NARRATION — Slide 6: Responding Without Ego
+
+This slide addresses what Mark considers the most common failure mode in Andon response — and it is one that is often invisible, because it looks like good leadership.
+
+The ego response: the leader arrives, quickly assesses the problem, and resolves it. In thirty minutes, the situation is back under control. The team is impressed. The leader feels useful and capable. The problem has been solved. And from the outside, this looks like exactly what a leader should do — responsive, decisive, effective.
+
+But look at what has actually happened. The team member who raised the Andon has learned that when they raise a problem, the leader comes and fixes it. They have not learned how to solve this type of problem. They have not developed the capability to identify root causes in this context. They have learned their role: to flag, and then to wait. Next time this happens — and it will happen again — they will flag again. And the leader will come and fix it again. The dependency is reinforced with every repetition.
+
+The humble response is harder in the moment and more powerful over time. The leader arrives. The problem is acknowledged. And then: what do you think is happening here? Not because the leader does not know the answer. Often they do. But because the answer delivered by the leader is forgotten. The answer reached by the team member through their own reasoning is retained. And more than that — it is theirs. They own it. They will apply it next time.
+
+Mark connects this directly to Habit 2 — Humility. The leader who consistently chooses the coaching response over the solving response is practising a form of humility that is, in his view, the most practical expression of that habit. They are subordinating the immediate satisfaction of being useful to the longer-term impact of being a developer of others.
+
+The Andon response that feeds the leader's ego is a failed Andon response. Not because the problem was not solved, but because the opportunity to develop was missed.
+--- SLIDE 7 ---
+HABIT 15 — ANDON — SUPPORTING OTHERS
+How to Build an Andon Culture
+What a leader does — consistently and visibly — to make problem-raising safe.
+Model it yourself
+Raise your own problems, mistakes, and uncertainties openly. If the leader hides their failures, the team hides theirs.
+Respond well — every time
+One bad response can undo months of good ones. The consistency of the response is the foundation of the trust Andon requires.
+Never shoot the messenger
+The person raising the problem is never the problem. Reinforce the behaviour of raising it — regardless of what was raised or when.
+Celebrate Andon calls
+Mark observed that healthy Andon cultures visibly celebrated problem-raising — not as a failure, but as evidence that the system was working.
+Follow up visibly
+When a problem is raised and resolved, communicate it. This closes the loop and demonstrates that raising problems produces results.
+[NOTES] NARRATION — Slide 7: How to Build an Andon Culture
+
+Building an Andon culture is not a one-time intervention. It is not a training session, a policy change, or a cultural communications campaign. It is the accumulation of consistent leader behaviours — small, repeated, visible — over an extended period.
+
+Mark identifies five behaviours that, practised consistently, build an Andon culture.
+
+The first is modelling. The leader who raises their own problems openly — who acknowledges when they made an error in judgement, who flags a concern they have about a decision being made above them, who admits uncertainty when they are uncertain — gives the team explicit permission to do the same. If the leader hides their own failures, the team will hide theirs. The culture is set from the top, by example, not by instruction.
+
+The second is consistent response quality. One bad Andon response can undo months of good ones. The team's trust in the Andon system is a function of the pattern of responses, not of any single incident. And because trust is built slowly and lost quickly, the consistency of the response is more important than its quality on any given day. A leader who responds well most of the time, but occasionally responds badly when they are under pressure or when the news is particularly unwelcome, will have a team that partially trusts the system — which is functionally similar to not trusting it at all.
+
+The third is never punishing the messenger. Regardless of what was raised, when it was raised, how it was raised, or whether it was convenient — the act of raising is always the right act. The person who raised it is never the problem.
+
+The fourth is celebrating Andon calls. Mark observed that the organisations with the healthiest Andon cultures were ones where problem-raising was visibly celebrated — where a well-handled Andon call was shared as an example of the system working correctly, where the person who raised it was recognised for doing so.
+
+The fifth is visible follow-up. When a problem is raised and resolved, communicate what happened. What was the problem? What was found? What changed as a result? This closes the loop publicly and demonstrates that raising problems produces visible results.
+--- SLIDE 8 ---
+HABIT 15 — ANDON — SUPPORTING OTHERS
+The healthiest organisations
+are not problem-free.
+They are organisations where
+problems surface quickly
+and are resolved well.
+Kaizen yourself first. Enjoy the journey.
+Mark Forkun  |  Genba Ikigai Foundations
+[NOTES] NARRATION — Slide 8: Closing
+
+Mark's closing point on Habit 15 is one of his most direct, and it challenges a deep assumption that most organisations hold about what health looks like.
+
+The healthiest organisations are not the ones with the fewest problems.
+
+This sounds counterintuitive. We tend to measure organisational health by the absence of problems — low defect rates, high on-time delivery, clean audits. And these are genuine indicators of performance. But they tell us almost nothing about the health of the culture beneath the performance. Because the performance numbers can look good even when problems are everywhere — as long as those problems are being hidden, absorbed, and managed quietly rather than raised and resolved.
+
+A truly healthy organisation is not one that has no problems. It is one where problems surface quickly and are resolved well. Where deviations are noticed early, raised without fear, addressed at the right level, and learned from. Where the Andon — in whatever form it takes — is a regular, expected, celebrated part of the working day.
+
+The Andon habit is what keeps the organisation's early warning system functional. It is what allows the PDCA Check phase to receive honest information. It is what makes the engagement that Habit 14 builds durable — because engagement built in an environment where problems are punished is not real engagement, it is managed performance.
+
+Building this culture is one of the most significant things a leader can do. Not because it is technically complex — the behaviours are simple and well-defined. But because it requires the leader to receive bad news consistently and respond well, every time, under pressure, even when the news is inconvenient or uncomfortable.
+
+That is the Andon habit. And it is how an organisation learns to see itself clearly.
+
+Kaizen yourself first. Enjoy the journey.

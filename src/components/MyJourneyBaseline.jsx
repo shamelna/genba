@@ -3,10 +3,10 @@ import { useAuth } from '../contexts/AuthContext';
 import { getBaselineHistory } from '../services/firestoreService';
 
 const DIMENSIONS = [
-  { key: 'leadershipPurpose', label: 'Leadership Purpose',     color: '#FFD559' },
-  { key: 'teamAutonomy',      label: 'Team Autonomy',          color: '#4AB3A0' },
+  { key: 'leadershipPurpose', label: 'Leadership Purpose',     color: '#F59E0B' },
+  { key: 'teamAutonomy',      label: 'Team Autonomy',          color: '#10B981' },
   { key: 'reflectionHabit',   label: 'Self-Reflection Habit',  color: '#60A5FA' },
-  { key: 'teamTrust',         label: 'Team Trust',             color: '#A78BFA' },
+  { key: 'teamTrust',         label: 'Team Trust',             color: '#8B5CF6' },
 ];
 
 // ── Helper: format a Firestore Timestamp or ISO string ────────────────────────
@@ -37,7 +37,7 @@ function ScoreBar({ label, value, prevValue, color }) {
           {delta != null && delta !== 0 && (
             <span
               className="text-xs font-medium"
-              style={{ color: delta > 0 ? '#4AB3A0' : '#F87171' }}
+              style={{ color: delta > 0 ? '#10B981' : '#F87171' }}
             >
               {delta > 0 ? `+${delta}` : delta}
             </span>
@@ -47,7 +47,7 @@ function ScoreBar({ label, value, prevValue, color }) {
       </div>
 
       {/* Track */}
-      <div className="relative h-2 rounded-full" style={{ background: 'rgba(74,100,120,0.3)' }}>
+      <div className="relative h-2 rounded-full" style={{ background: 'rgba(100,116,139,0.3)' }}>
         {/* Previous score ghost bar */}
         {prevPct != null && (
           <div
@@ -66,7 +66,7 @@ function ScoreBar({ label, value, prevValue, color }) {
           style={{
             left: `calc(${pct}% - 7px)`,
             background: color,
-            borderColor: '#1C2B3A',
+            borderColor: '#0F172A',
             boxShadow: `0 1px 6px ${color}55`,
           }}
         />
@@ -85,11 +85,11 @@ function SnapshotCard({ snapshot, prevSnapshot, isLatest }) {
       className="rounded-gi p-5 mb-4"
       style={{
         background: isLatest
-          ? 'linear-gradient(135deg, rgba(255,213,89,0.06), rgba(74,179,160,0.04))'
-          : 'rgba(37,53,69,0.6)',
+          ? 'rgba(245,158,11,0.06)'
+          : 'rgba(30,41,59,0.6)',
         border: isLatest
-          ? '1px solid rgba(255,213,89,0.25)'
-          : '1px solid rgba(46,65,86,0.6)',
+          ? '1px solid rgba(245,158,11,0.25)'
+          : '1px solid rgba(30,41,59,0.6)',
       }}
     >
       <div className="flex items-center justify-between mb-4">
@@ -102,7 +102,7 @@ function SnapshotCard({ snapshot, prevSnapshot, isLatest }) {
         {isLatest && (
           <span
             className="text-xs px-2 py-1 rounded"
-            style={{ background: 'rgba(255,213,89,0.12)', color: '#FFD559' }}
+            style={{ background: 'rgba(245,158,11,0.12)', color: '#F59E0B' }}
           >
             Current
           </span>
@@ -110,7 +110,7 @@ function SnapshotCard({ snapshot, prevSnapshot, isLatest }) {
         {snapshot.isOnboarding && !isLatest && (
           <span
             className="text-xs px-2 py-1 rounded"
-            style={{ background: 'rgba(74,179,160,0.12)', color: '#4AB3A0' }}
+            style={{ background: 'rgba(16,185,129,0.12)', color: '#10B981' }}
           >
             Starting point
           </span>
@@ -158,11 +158,11 @@ function GrowthSummary({ first, latest }) {
     <div
       className="rounded-gi p-5 mb-6"
       style={{
-        background: 'linear-gradient(135deg, #1a2a38, #1e3040)',
-        border: '1px solid rgba(74,179,160,0.2)',
+        background: '#1E293B',
+        border: '1px solid rgba(16,185,129,0.2)',
       }}
     >
-      <p className="text-xs uppercase tracking-widest mb-3" style={{ color: '#4AB3A0' }}>
+      <p className="text-xs uppercase tracking-widest mb-3" style={{ color: '#10B981' }}>
         Overall growth
       </p>
 
@@ -173,7 +173,7 @@ function GrowthSummary({ first, latest }) {
             <span className="text-gi-horizon text-xs flex-1 truncate">{g.label}</span>
             <span
               className="text-xs font-medium flex-shrink-0"
-              style={{ color: g.delta > 0 ? '#4AB3A0' : g.delta < 0 ? '#F87171' : '#8BA0B2' }}
+              style={{ color: g.delta > 0 ? '#10B981' : g.delta < 0 ? '#F87171' : '#94A3B8' }}
             >
               {g.delta > 0 ? `+${g.delta}` : g.delta === 0 ? '→' : g.delta}
             </span>
@@ -184,7 +184,7 @@ function GrowthSummary({ first, latest }) {
       {totalDelta > 0 ? (
         <p className="text-gi-white text-sm leading-relaxed">
           You've grown{' '}
-          <span style={{ color: '#FFD559' }}>{totalDelta} point{totalDelta !== 1 ? 's' : ''}</span>
+          <span style={{ color: '#F59E0B' }}>{totalDelta} point{totalDelta !== 1 ? 's' : ''}</span>
           {' '}across all dimensions since you started.
           {growthPct > 0 && (
             <span className="text-gi-mist"> That's meaningful progress.</span>
@@ -280,8 +280,8 @@ export default function MyJourneyBaseline({ onNewBaseline }) {
         onClick={onNewBaseline}
         className="w-full mt-2 py-3 rounded-gi text-sm transition-colors"
         style={{
-          border: '1px dashed rgba(255,213,89,0.25)',
-          color: '#FFD559',
+          border: '1px dashed rgba(245,158,11,0.25)',
+          color: '#F59E0B',
           background: 'transparent',
         }}
       >

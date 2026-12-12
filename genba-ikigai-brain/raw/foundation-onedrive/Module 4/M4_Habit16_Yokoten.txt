@@ -1,0 +1,242 @@
+# Source: OneDrive Foundation\Module 4\M4_Habit16_Yokoten.pptx
+# Extracted text digest (original stays in OneDrive)
+
+--- SLIDE 1 ---
+MODULE 4 — LEADING ORGANISATIONAL CULTURE CHANGE — HABIT 16
+Yokoten
+Sharing Best Practice
+Go. See. Understand. Ask why. Learn. Share wisdom.
+Mark Forkun  |  Genba Ikigai Foundations
+[NOTES] NARRATION — Slide 1: Title — Yokoten — Sharing Best Practice
+
+Habit 16 is Yokoten. The word comes from Japanese and means, literally, to spread sideways — to take what has been learned in one place and share it across the organisation, horizontally, so that the improvement that happened here becomes the foundation for improvement everywhere.
+
+Mark positions Yokoten as the final habit in the sixteen — and the positioning is intentional. Not because it is the least important, but because it is the habit that completes the system. Everything that came before — the self-development of Module 1, the team building of Module 2, the problem-solving habits of Module 3, the PDCA and engagement and Andon of Module 4 — produces knowledge. Produces improved standards. Produces better ways of doing things. Yokoten is the habit that ensures that knowledge does not stay local.
+
+Without Yokoten, every improvement is an island. One team climbs their mountain, reaches their peak, standardises their learning — and then stays there. The next team begins their own climb from the bottom, unaware that the first team has already navigated the same terrain.
+
+With Yokoten, every improvement becomes a platform. The first team's standard becomes the second team's baseline. The organisation learns faster than any individual can. The improvement compounds.
+
+This is the mechanism by which organisations move from Stage Two to Stage Three to Stage Four — not just by improving in one place, but by systematically spreading what has been learned from each improvement across every part of the organisation.
+
+Yokoten is also, in Mark's framing, the ultimate test of leadership. Because it asks the leader to make a choice that some find uncomfortable: to share knowledge rather than protect it. To give away the advantage that comes from knowing something others do not. To measure their success not by what they personally know or achieve, but by what the organisation around them can do.
+
+That is a different kind of leadership. And it is the kind this habit asks for.
+--- SLIDE 2 ---
+HABIT 16 — YOKOTEN — SHARING BEST PRACTICE
+What Yokoten Actually Means
+Not a briefing. Not a presentation. Not an email. Mark is specific about what the act of Yokoten requires.
+Go
+Yokoten begins with a physical act: go to the place where the best practice exists. Observe it directly. Yokoten cannot be done from a desk.
+See
+Observe what is actually happening — not the PowerPoint about it. The gap between documentation and the Genba is where the real learning is.
+Understand
+Understand why it works. What conditions make this practice effective? Understanding the 'why' is essential before the practice can be adapted elsewhere.
+Ask why
+Ask the people doing the work. They understand the practice at a level no report can capture. Yokoten that bypasses the people misses the point.
+Learn
+Integrate what you have observed into your own understanding. This is not copying — it is adapting. The practice must be understood to be modified for a new context.
+Share wisdom
+Bring the learning back. Share not just the what, but the why. Create the conditions for the practice to take root in the new context.
+[NOTES] NARRATION — Slide 2: What Yokoten Actually Means
+
+The most important thing to understand about Yokoten is what it is not.
+
+Yokoten is not a slide presentation about what worked somewhere else. It is not a summary email. It is not a manager describing a process improvement to another manager in a meeting. These things might be the beginning of a Yokoten conversation — but they are not Yokoten. They are the stage before Yokoten.
+
+Genuine Yokoten requires six steps — and all six are required. This is not a checklist where you can skip the ones that are inconvenient. Each step builds on the previous one, and the value of the whole process depends on all of them being present.
+
+Go: Yokoten begins with a physical act. You go to the place where the best practice exists. You visit the team. You see the operation. You are present on the floor where the improvement is happening. You cannot practise Yokoten from a desk.
+
+See: you observe what is actually happening — not what the PowerPoint says is happening. The gap between the documentation of a practice and the practice as it actually operates is often where the most important learning is. The documentation captures the intent. The observation reveals the reality.
+
+Understand: you develop an understanding of why this works. What specific conditions make this practice effective? What problem was it designed to solve? What has been tried that did not work before this solution was found? Without understanding the why, you cannot adapt the practice intelligently to a new context.
+
+Ask why: you ask the people doing the work. They have a level of knowledge about this practice that no report can capture. Their understanding of the nuances, the edge cases, the things that have gone wrong and been corrected — this is the knowledge that makes the practice robust.
+
+Learn: you integrate what you have observed into your own understanding. This is active, not passive. It requires thinking about how this applies to your context, what is transferable and what needs adapting.
+
+Share wisdom: and only then do you bring it back and share it — not just the what, but the why, and the understanding of how it needs to be adapted.
+--- SLIDE 3 ---
+HABIT 16 — YOKOTEN — SHARING BEST PRACTICE
+Yokoten and Standardisation — The Required Sequence
+You cannot share what has not been standardised. You cannot standardise what has not been tested.
+The required sequence — and why it is often skipped
+Most organisations share practices before they are standardised, spreading half-understood methods and anecdotal successes. Mark's view: share only what has been tested, proven, and standardised.
+1
+Test
+The practice is tried in one context against a specific problem or target. Not assumed to be good — it is tested.
+2
+Prove
+The result is measured. The improvement is confirmed with data, not enthusiasm. The 'why it works' is understood.
+3
+Standardise
+The practice is documented as a standard — describable, teachable, and followable consistently by anyone.
+4
+Yokoten
+Now, and only now, it is shared. The recipient goes to see it, understands it, and adapts it to their own context.
+[NOTES] NARRATION — Slide 3: Yokoten and Standardisation — The Required Sequence
+
+Before you can share a practice, you have to have a practice worth sharing. And before a practice is worth sharing, it has to have been standardised. These are not optional steps — they are the foundation on which effective Yokoten is built.
+
+Mark observes a consistent failure in organisations that attempt to share best practices without this foundation. They share too early, before the practice has been proven. They spread a partially-developed improvement — one that worked in specific circumstances, on a specific day, with a specific team — as though it were a reliable, repeatable method. The receiving team tries to apply it. The conditions are different. The results are inconsistent. The practice gets a reputation for not working. And the organisation learns, incorrectly, that the idea was wrong. What actually happened is that a good idea was shared before it was ready.
+
+The sequence that Mark insists on has four steps. Test: the practice is tried in one specific context. Not assumed to be correct because it seems logical or because someone senior advocated for it. Tried. Against a specific problem. With a specific target. Prove: the result is measured. The improvement is confirmed with data, not with enthusiasm. The question 'why does this work?' is investigated and answered. Standardise: the practice is documented as a standard. It is written in a form that can be taught, followed, and checked. Anyone — not just the person who developed it — can now replicate it. And then, and only then, Yokoten: the standard is shared with the next team, who goes to see it, understands why it works, and adapts it to their own context.
+
+This sequence has a logic that is easy to see but consistently hard to follow. The pressure to share quickly is real — particularly when an improvement has produced visible results and senior leaders are excited about it. Resisting that pressure, insisting on the full test-prove-standardise cycle before sharing, is one of the disciplines that separates organisations with consistent improvement from ones with episodic results.
+--- SLIDE 4 ---
+HABIT 16 — YOKOTEN — SHARING BEST PRACTICE
+Hoarding Knowledge — An Act of Cultural Damage
+Mark is direct: knowledge is not power when it is hoarded. It is organisational fragility.
+What hoarding looks like
+A team develops a significantly better changeover method. Their numbers improve. And they do not share it — because sharing it would reduce their competitive advantage within the organisation. The organisation as a whole continues at a lower capability than it could achieve.
+It signals that competition beats collaboration
+When knowledge is hoarded, the message is: my team's position matters more than the organisation's capability. That is a cultural signal that destroys collective improvement.
+It creates fragility
+Knowledge held by one person is one departure away from being lost. Yokoten is the defence against institutional amnesia.
+It prevents Stage 4
+An organisation in which knowledge is hoarded cannot reach Stage 4 — Excellence — because excellence requires lean DNA embedded everywhere.
+[NOTES] NARRATION — Slide 4: Hoarding Knowledge — An Act of Cultural Damage
+
+Mark's language on this point is deliberate and strong. He does not say that hoarding knowledge is inefficient, or that it represents a missed opportunity, or that it is suboptimal. He says it is an act of cultural damage. And he means it precisely.
+
+When a team or a leader chooses not to share knowledge — when they keep an effective practice to themselves because sharing it would reduce their competitive advantage within the organisation, or because sharing it requires effort they do not prioritise, or simply because it does not occur to them that sharing is part of their responsibility — they are communicating a value. The value they communicate is this: my team's position within this organisation matters more than the organisation's overall capability.
+
+That value, once established and reinforced, spreads. Other teams observe that knowledge is a source of power here, not a resource to be shared. They begin to protect their own knowledge. The organisation fragments into information silos. Improvement becomes local and competitive rather than systemic and collaborative. The culture becomes unhealthy in a way that is difficult to diagnose and even more difficult to reverse.
+
+The structural argument against hoarding is equally compelling. Knowledge that resides in one person or one team is one departure away from being lost. When the person who holds that knowledge moves roles, or leaves the organisation, or simply gets too busy to teach it to anyone else, it evaporates. The organisation that practises Yokoten is building redundancy and resilience into its capability — ensuring that what is known by the best team today becomes known by all teams over time. The organisation that hoards is building brittleness.
+
+And the Stage Four argument is perhaps the most direct: an organisation cannot reach Stage Four — Excellence — while knowledge is being hoarded. Because Stage Four requires lean DNA embedded everywhere. You cannot embed what you are not sharing.
+--- SLIDE 5 ---
+HABIT 16 — YOKOTEN — SHARING BEST PRACTICE
+Yokoten as the Act Phase — at Organisational Scale
+How Yokoten connects PDCA cycles across the entire organisation.
+Yokoten is what turns an individual PDCA cycle into an organisational one.
+When the Act phase of one team's PDCA cycle includes Yokoten, it seeds the Plan phase of another team's cycle. The organisation learns faster than any individual. The improvement compounds.
+1
+Team A reaches Act
+A changeover improvement is standardised. Time reduced from 90 minutes to 45. Method documented.
+2
+Yokoten begins
+Team B visits Team A. They observe the method, ask questions, understand why it works in this specific context.
+3
+Team B adapts
+The method is adapted for Team B's different equipment and workflow. A new PDCA cycle begins from a higher baseline.
+4
+Organisational capability rises
+Every Yokoten act raises the floor for the whole organisation. No team needs to start from zero on a problem another team has already solved.
+[NOTES] NARRATION — Slide 5: Yokoten as the Act Phase — at Organisational Scale
+
+In the PDCA culture loop at the heart of Module 4, Yokoten occupies the Act phase. And the Act phase, as Mark emphasised in the PDCA Integration lesson and in the Habit 13 lesson, does not mean finished. It means standardised, shared, and then the cycle restarts from a higher baseline.
+
+At the individual team level, this is how PDCA works: the improvement is achieved, it is standardised, and it becomes the new floor from which the next improvement cycle begins. The organisation is slightly better than it was before.
+
+At the organisational level — which is the level Yokoten operates at — something more powerful happens. The improvement achieved by Team A, once standardised and shared through Yokoten, becomes the new baseline for Team B. Team B does not need to repeat the discovery process. They do not need to work through the same trial and error, the same failed attempts, the same gradual convergence on an effective approach. They begin their PDCA cycle from a higher starting point — one that Team A's work has made possible.
+
+This means that the speed of improvement across the organisation is not limited by the speed at which each team can individually discover and develop new practices. It is accelerated by the rate at which best practices are identified, standardised, and shared. In an organisation with an active Yokoten culture, each team's improvement is a gift to every other team. The organisation as a whole improves faster than any individual team could.
+
+This is what makes Yokoten the completing habit in the sixteen. It is the mechanism by which the system becomes self-reinforcing. Every improvement cycle generates knowledge. Every piece of knowledge, shared well, raises the baseline for the next improvement cycle. The spiral rises.
+--- SLIDE 6 ---
+HABIT 16 — YOKOTEN — SHARING BEST PRACTICE
+The Bamboo Grove Parable
+Mark's metaphor for the leader who practises Yokoten.
+"In a bamboo grove, each stalk grows at its own pace. The grove does not grow evenly — some stalks rise quickly, others slowly. But the root system is shared. What nourishes one nourishes all. The leader who practises Yokoten is not the tallest stalk. They are the root system."
+— Mark Forkun
+The leader's impact is not in being the best. It is in building the conditions for everyone else to grow.
+[NOTES] NARRATION — Slide 6: The Bamboo Grove Parable
+
+Mark uses the image of a bamboo grove to describe the kind of leader that Yokoten, practised fully, produces. And it is one of the most memorable images in his writing on this programme.
+
+In a bamboo grove, the stalks grow at different rates and to different heights. Some rise quickly and tall; others are shorter and slower. The grove does not grow evenly. From the outside, what you see is variation — different heights, different paces, different levels of visible development.
+
+But beneath the ground, the root system is shared. The same network of roots connects every stalk. What nourishes one nourishes all. The nutrients, the water, the structural support — these move through the shared root system to every part of the grove.
+
+The leader who practises Yokoten is not the tallest stalk. They are not the most visible, the most celebrated, or the highest-achieving individual. They are the root system. They are the person through whom knowledge travels. Through whom learning is connected and distributed. Through whom the capability of the whole grove is maintained and grown, even as individual stalks rise and fall.
+
+Mark's vision of leadership excellence — the Stage Four leader, the leader who has internalised all sixteen habits — is not the heroic solver, the charismatic visionary, or the all-knowing expert. It is the leader whose impact is measured not by what they personally achieve, but by what the people around them can do. What they leave behind when they step away. How the organisation functions in their absence.
+
+Yokoten is the habit that makes that legacy possible. Not through grand gestures, but through the consistent act of going to see, understanding deeply, and sharing honestly — so that the root system grows a little stronger with each practice shared, and the whole grove rises a little higher with each cycle of learning.
+--- SLIDE 7 ---
+HABIT 16 — YOKOTEN — SHARING BEST PRACTICE
+Why Yokoten Fails in Practice
+The patterns Mark identified — and what to do instead.
+The presentation, not the Genba
+Instead: go to see the practice in action. Observe it. Ask questions. Documentation cannot replace direct observation.
+Sharing the what, not the why
+Instead: understand why the practice works before sharing it. A method without its rationale cannot be adapted.
+Mandating adoption
+Instead: share and let the receiving team adapt. Mandated copying without understanding produces compliance, not capability.
+Sharing too early
+Instead: standardise before sharing. A practice that has not been proven produces inconsistent results when spread.
+No time allocated
+Instead: schedule Yokoten visits explicitly. They will never happen in the margins. They must be a leadership priority.
+[NOTES] NARRATION — Slide 7: Why Yokoten Fails in Practice
+
+Mark identifies five failure patterns in Yokoten — patterns he has observed consistently in organisations that genuinely intend to share best practices but consistently fail to do so effectively.
+
+The first failure is the presentation instead of the Genba. A team has achieved something significant. A senior leader is excited. A presentation is prepared and delivered to other teams. The other teams nod and take notes. And then they return to their own work and implement what they understood of what they heard — which is an incomplete and partially incorrect version of the actual practice. Because what was shared was not the practice. It was a description of the practice. And a description is not sufficient.
+
+The second failure is sharing the what without the why. A team is told to implement a new changeover sequence. They are shown the steps. They follow them. The results are inconsistent. They modify the sequence to fit their own understanding. It degrades. The original improvement is lost. This happens because the recipients understood what to do but not why the sequence works — and without that understanding, they cannot maintain it under the inevitable variations and pressures of real operation.
+
+The third failure is mandating adoption. A central team develops an improvement. Leadership decides it should be standard practice across all sites. It is communicated as a requirement. Teams implement it because they are required to — without going to see it, without understanding it, without adapting it intelligently to their context. The implementation is superficial. The results are inconsistent. The practice gets a reputation for not working.
+
+The fourth failure is sharing too early — before the practice is proven and standardised. This was covered in the standardisation slide, but it bears repeating here because it is perhaps the most common failure of all.
+
+And the fifth failure is structural: no time is allocated. Yokoten visits — going to see another team's practice, spending real time understanding it — require leadership time. That time will never appear in the margins of a busy schedule. It must be a deliberate, protected, recurring investment.
+--- SLIDE 8 ---
+HABIT 16 — YOKOTEN — SHARING BEST PRACTICE
+Your Personal Yokoten
+The question Mark closes Habit 16 with — and what a genuine answer requires.
+"When you leave this role, this team, or this organisation — what will remain because of how you led?"
+— Mark Forkun
+What a genuine answer requires:
+1.  Identifying at least one practice you have developed or witnessed that others in your organisation do not yet know about
+2.  Deciding who should know — not 'everyone,' but which specific person, team, or function
+3.  Planning how you will share it — not a presentation, but a visit, a conversation, a coached experience on the Genba
+4.  Building Yokoten into your leadership diary as a recurring commitment — not a one-time act, but an ongoing habit
+[NOTES] NARRATION — Slide 8: Your Personal Yokoten
+
+Mark closes Habit 16 — and the entire sixteen-habit programme — with a question that is direct and difficult and worth sitting with: when you leave this role, this team, or this organisation, what will remain because of how you led?
+
+Not what results you achieved while you were present. Not what problems you solved or targets you hit. What you left behind. What capability exists in the people around you that would not exist without your leadership. What practices are now standard that were not standard before. What knowledge is now shared that was previously held by only one person.
+
+This is the Yokoten test at the personal level. And it requires action — not reflection alone.
+
+A genuine answer to this question begins with identifying something specific. At least one practice you have developed, observed, or improved that others in your organisation do not yet know about. Not a vague intention to be more collaborative or share more broadly — a specific practice, with a specific potential recipient, and a specific plan for how you will share it in a way that produces real understanding rather than just awareness.
+
+Then it requires a plan. Who specifically should know this? Not everyone — Yokoten is not broadcasting. It is a deliberate, personal, relational act. Which team? Which person? Which operation would benefit most from this knowledge?
+
+Then it requires a commitment to the method. Not a presentation. A visit. A conversation on the floor. A coaching experience in which the recipient observes the practice, asks questions, and understands why it works before adapting it to their own context.
+
+And finally, it requires building Yokoten into the leadership calendar — not as a one-time act, but as a recurring commitment. Scheduled. Protected. Treated with the same seriousness as any other strategic leadership priority.
+
+Because in the long run — and the long game is what this module has been about from the beginning — the most lasting measure of a leader is not what they achieved. It is what they grew.
+--- SLIDE 9 ---
+HABIT 16 — YOKOTEN — SHARING BEST PRACTICE
+The ultimate measure
+of a leader
+is the capability they leave behind
+when they walk away.
+Kaizen yourself first. Enjoy the journey.
+Mark Forkun  |  Genba Ikigai Foundations
+[NOTES] NARRATION — Slide 9: Closing
+
+Mark's closing statement on Habit 16 — and on the Genba Ikigai Foundations programme as a whole — is this: the ultimate measure of a leader is the capability they leave behind when they walk away.
+
+Not the results they achieved while present. Not the recognition they received. Not the problems they solved or the targets they hit. What remains. What is different because they were here. What the organisation can do, and what the people in it know, that they would not have without the investment this leader made.
+
+This is the long game. And it is what every habit in this programme has been building toward.
+
+The habits of Module 1 — Hansei, Humility, Integrity, Respect — built the internal foundation. The leader who practises these is someone others trust, and someone who can see themselves and their organisation honestly.
+
+The habits of Module 2 — Visual Management, Building and Leading the Tribe, Mendoumi, Celebrating — built the team. The leader who practises these has a team that functions with clarity, connection, and shared purpose.
+
+The habits of Module 3 — See the Genba, Ask Why Five Times, Make Data Visible, Engage People in Solutions — built the problem-solving engine. The leader who practises these has a team that faces problems with curiosity rather than avoidance, and with data rather than assumption.
+
+And the habits of Module 4 — Climbing the Mountain, Engaging Others, Andon, Yokoten — built the culture. The leader who practises these has an organisation that improves continuously, that raises its problems honestly, that develops its people genuinely, and that shares its learning so that the whole is greater than any of its parts.
+
+Yokoten is the habit that completes the system. It is how individual learning becomes organisational capability. It is how the improvement of one team becomes the baseline of many. It is how the work of one leader, sustained over time, leaves a mark that outlasts their presence.
+
+That is the long game. That is Genba Ikigai.
+
+Kaizen yourself first. Enjoy the journey.

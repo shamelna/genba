@@ -1,0 +1,122 @@
+# Source: OneDrive Foundation\Update\genba_ikigai_full_curriculum.docx
+# Extracted text digest (original stays in OneDrive)
+
+GENBA IKIGAI  —  LEADING TO SERVE
+Full Course Curriculum
+Genba Ikigai Foundations — Leading to Serve
+Mark Forkun  |  Author and Lean-TPS Sensei  |  Yokoten Publications
+Course Overview
+Module Overview
+Lesson Template — Applies to All Modules
+Every module follows the same 8-component structure. The sequence is fixed. Learners must complete each component in order before the next unlocks.
+Introduction Module — Detailed Lesson Plan
+Status: LIVE on Teachable. This is the reference lesson structure for all subsequent modules.
+Lesson 1 — Introduction by Mark Forkun + Learning Objectives
+Type: Video recorded by Mark + Text and Images block on Teachable.
+Duration: 2–3 minutes.
+Mark records a direct-to-camera welcome. No script, no slides. Talking points:
+Who you are — one sentence, about the work not the CV
+The problem the learner is probably feeling right now
+What makes this course different from just reading the book
+What this course will ask of them (honest reflection, not passive watching)
+A brief tease of Sarah and Kenji
+The one question: when you are not present — what actually happens?
+Close: Kaizen yourself first. Enjoy the journey.
+Lesson 2 — What is Genba Ikigai
+Type: Embed (AI-narrated presentation video) + PDF download (student workbook) + Custom Code (companion guide).
+The 10-slide narrated presentation covers: Genba, Ikigai, Leading to Serve, the 16 Habits overview, the two paths, where the habits come from, and an introduction to Sarah and Kenji. The student workbook PDF (14 pages) is available for download. The companion guide HTML embed provides a quick-reference summary of all key concepts.
+Lesson 3 — Introduction to the Genba Ikigai Companion™
+Type: 2 Custom Code blocks.
+Block 1: App quick start guide (HTML embed) — covers how to sign up, the five onboarding steps, the three core tools (Case Study, Journal, Progress), the three journal entry types with exact navigation paths, and five usage tips.
+Block 2: Sign-up instruction card directing learners to create their free account at genba.kaizenacademy.education before proceeding.
+Lesson 4 — Case Study Part 1 | Sarah and Kenji
+Type: Custom Code block with app deep-link.
+The custom code block gives learners five sequential instructions: open the app, navigate to Case Study → Introduction — Week 1: The Diagnosis, read each scene using the Continue button, answer at least one of the three reflection questions at the end, and write the pre-loaded journal entry. Links directly to genba.kaizenacademy.education.
+Case study content: Kenji meets Sarah for the first time. He walks the floor and says nothing. In her office, he asks one question: “When you are not here, Sarah — what happens?” The silence that follows is where the module begins.
+Lesson 5 — Learner Workspace: Your Baseline
+Type: Custom Code block with app deep-link.
+Learners are directed to My Journey → Baseline in the app to score themselves 1–10 on four dimensions: Leadership Purpose, Team Autonomy, Self-Reflection, and Team Trust. Scores are saved privately and revisited at the end of Module 4. The custom code block explains each dimension with a guiding question and reinforces that the only wrong score is the one given to look good.
+Lesson 6 — First Reflection: Your Genba Ikigai Moment
+Type: Custom Code block with app deep-link.
+Learners are directed to Journal → New Entry → Genba Ikigai Moment in the app. Four fields: the situation, what they noticed, what they did or tried, what they learned. Optionally tag the relevant Ikigai zone. The custom code block provides all four prompts as a reference before the learner opens the app.
+Lesson 7 — Featured | Book Review by Kaizen Made Easy™
+Type: Embed.
+A featured book review or podcast episode from Kaizen Made Easy, embedded via the Teachable embed block. This provides social proof, a different voice, and reinforcement of the module themes from a practitioner perspective. Duration: 10–15 minutes.
+Lesson 8 — Module Summary
+Type: Embed (NotebookLM video overview) + Custom Code block (completion checklist).
+The NotebookLM video overview (3–4 minutes) consolidates the three key ideas from the Introduction Module in Kaizen Academy voice. The custom code completion checklist reminds learners of the five items required before proceeding to Module 1: app onboarding, case study, Genba Ikigai moment journal entry, baseline scores, and knowledge check.
+Lesson 9 — Test Your Knowledge!
+Type: Teachable native quiz.
+5–7 questions. 80% pass threshold required to unlock Module 1. Questions test the key concepts from the Introduction Module: the definitions of Genba and Ikigai, the four pillars, the two paths, and the core philosophy of Leading to Serve. The quiz is built natively in Teachable — no custom code required.
+Modules 1–4 — Planned Structure
+Each of the four remaining modules follows the identical 9-lesson template above. The content differs per module; the structure does not. Below is the content outline for each module.
+Module 1 — Leading Self
+Module 2 — Leading the Tribe
+Module 3 — Leading Through Problem-Solving
+Module 4 — Leading Culture Change
+Companion App — Integration Notes
+The Genba Ikigai Companion App at genba.kaizenacademy.education runs alongside the Teachable course. Every module on Teachable has at least one lesson that directs learners into the app. The two platforms are complementary: Teachable delivers content, the app captures reflection and tracks growth.
+Production Status
+Genba Ikigai Foundations  |  Full Course Curriculum  |  Mark Forkun  |  Yokoten Publications  |  Confidential
+Course Title | Genba Ikigai Foundations — Leading to Serve
+Format | Self-paced online course  |  5 modules  |  ~50–60 minutes per module
+Platform | Teachable (course content)  +  Genba Ikigai Companion App (reflection and journal)
+Companion App | genba.kaizenacademy.education
+Target Learner | Practising managers and leaders ready to examine their own leadership habits honestly
+Certification | Certificate of completion issued via Teachable on passing all five module knowledge checks
+# | Module | Habits Covered | Duration | Status
+Intro | Introduction — What is Genba Ikigai? | Overview of all 16 Habits | ~50 min | LIVE
+1 | Leading Self | Habits 1–4: Hansei, Humility, Integrity, Respect | ~55 min | BUILDING
+2 | Leading the Tribe | Habits 5–8: Visual Mgmt, Tribe, Mendoumi, Celebrating | ~55 min | PLANNED
+3 | Leading Through Problem-Solving | Habits 9–12: Flow, Coach, Numbers, Facts | ~55 min | PLANNED
+4 | Leading Culture Change | Habits 13–16: PDCA, Engagement, Andon, Yokoten | ~55 min | PLANNED
+# | Type | Lesson Title | Notes
+1 | Video (by Mark) | Introduction by Mark Forkun + Learning Objectives | 2–3 min, recorded by Mark
+2 | Video + PDF | What is Genba Ikigai (Presentation + Workbook) | AI-narrated slides + downloadable workbook PDF
+3 | Custom Code x2 | Introduction to the Genba Ikigai Companion™ | App quick start guide + sign-up instructions
+4 | Custom Code | Case Study | Sarah and Kenji | Interactive story in companion app
+5 | Custom Code | Learner Workspace: Your Baseline | Baseline scoring in app — My Journey → Baseline
+6 | Custom Code | First Reflection: Your Genba Ikigai Moment | Journal entry in app — Genba Ikigai Moment type
+7 | Embed | Featured | Book Review by Kaizen Made Easy™ | Podcast/video embed — NotebookLM or Kaizen Made Easy
+8 | Embed + Custom Code | Module Summary | Wrap-up video + completion checklist
+9 | Quiz | Test Your Knowledge! | 5–7 questions, 80% pass threshold, Teachable native quiz
+Habits covered | 1: Hansei (Self-Reflection)  |  2: Humility (Inverted Pyramid)  |  3: Integrity  |  4: Respect and Mutual Trust
+Case study | Sarah and Kenji — Weeks 2–4: The Mirror. Kenji gives Sarah a three-day observation assignment. She breaks it in four hours. Hansei begins.
+Key question | What is one habit of yours that has made your team less capable?
+Journal prompt | Describe a moment this week when you reacted rather than responded. What habit was driving that reaction?
+Habits covered | 5: Visual Management  |  6: Building the Tribe  |  7: Mendoumi (Care for Others)  |  8: Celebrating
+Case study | Sarah and Kenji — Weeks 5–8: The Team She Never Built. Sarah discovers her senior operator stopped raising ideas three months ago. She had never noticed.
+Key question | Who on your team do you genuinely not know well enough?
+Journal prompt | Name one person on your team. What are their ambitions, frustrations, and what makes them feel valued at work? Write what you know and what you do not know.
+Habits covered | 9: Improving Flow  |  10: Problem-Solving Coach  |  11: Knowing the Numbers  |  12: Facts and Foxes
+Case study | Sarah and Kenji — Weeks 9–12: Stop Solving, Start Coaching. A quality crisis hits. Kenji stands beside Sarah and says: do not touch it. Ask a question instead.
+Key question | What is the last problem you solved that your team could have solved themselves?
+Journal prompt | Describe a current problem in your team. Write three questions you could ask to coach someone toward the solution rather than giving it.
+Habits covered | 13: PDCA (Climbing the Mountain)  |  14: Engaging Others  |  15: Andon (Surface Problems)  |  16: Yokoten (Share Best Practice)
+Case study | Sarah and Kenji — Weeks 13–16: The Long Game. Six months on. Sarah watches one of her team members coach a newer operator using Kenji's exact technique. She messages Kenji: it is spreading. He replies: that is Yokoten. That is the goal.
+Key question | Which stage of organisational development are you at right now? What would Stage 3 look like in your team?
+Journal prompt | Revisit your four baseline scores from the Introduction Module. Write your new scores and one sentence explaining what changed — and what did not.
+App URL | genba.kaizenacademy.education
+Sign-up | Learners create their own free account using their email address. Basic tier included with course enrolment.
+Basic tier features | Case Study (all modules), Journal (all 3 entry types), Baseline tracking, Progress, 16 Habits widget, Daily check-in
+Premium tier features | BUS Check-in, Ikigai Map (Compass tools) — not required for this course
+Key navigation paths | Journal → New Entry → Genba Ikigai Moment
+Journal → New Entry → Reflection — Stop and Think
+My Journey → Baseline
+Case Study → [Module Name]
+Asset | Status | Notes
+Introduction Module — Teachable lessons | LIVE | All 9 lessons published
+Introduction Module — Narrated presentation (PPTX) | COMPLETE | 10 slides, narration scripts embedded
+Introduction Module — Student workbook (DOCX, 14 pages) | COMPLETE | App-linked reflections, no write-in boxes
+Companion app — Basic tier features | LIVE | genba.kaizenacademy.education
+Companion app — Case study interactive (Intro) | LIVE | Sarah and Kenji Week 1
+Companion app — Onboarding flow | LIVE | 5-step, baseline sliders
+Companion app — Journal (all 3 entry types) | LIVE | Genba Moment, Stop and Think, Baseline
+AI narration style prompt (Google AI Studio) | COMPLETE | Pronunciation rules, voice guidance
+Sarah and Kenji narrative summary (DOCX) | COMPLETE | For Mark review — all 5 modules outlined
+App development prompt — Course Companion Mode | COMPLETE | Developer-ready specification
+Modules 1–4 — Presentations | PENDING | Content to be developed per module
+Modules 1–4 — Student workbooks | PENDING | Same structure as Introduction workbook
+Modules 1–4 — Case study content | PENDING | Story structure defined, writing pending
+NotebookLM wrap-up episodes | PENDING | Produced after each module is finalised
+Kaizen Made Easy podcast episodes | PENDING | Produced by Mark / podcast team

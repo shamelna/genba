@@ -56,6 +56,7 @@ const GI_COURSE_ID = '2959484'
 // Teachable does not sign its webhook payloads, so this shared-secret
 // query param is the only protection against spoofed requests.
 const WEBHOOK_SECRET =
+  process.env.TEACHABLE_WEBHOOK_SECRET ||
   (functions.config().teachable && functions.config().teachable.webhook_secret) ||
   '<<WEBHOOK_SECRET_TOKEN>>'
 

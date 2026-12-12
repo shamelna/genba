@@ -105,9 +105,9 @@ export default function PdcaWheel({
         const [iconX, iconY] = polar(CX, CY, 31, mid);
         const [labelX, labelY] = polar(CX, CY, R_LABEL, mid);
 
-        const nameColor = unlocked ? '#E8EFF5' : '#4A6478';
-        const subColor = unlocked ? '#8BA0B2' : '#3A5062';
-        const iconColor = unlocked ? '#FFD559' : '#3A5062';
+        const nameColor = unlocked ? '#FFFFFF' : '#64748B';
+        const subColor = unlocked ? '#94A3B8' : '#334155';
+        const iconColor = unlocked ? '#F59E0B' : '#334155';
         const nameLines = wrapName(s.label);
 
         return (
@@ -119,28 +119,28 @@ export default function PdcaWheel({
             {/* Label ring (inner zone — always dark) */}
             <path
               d={annularPath(CX, CY, R_HOLE, R_BAND_IN, a0, a1)}
-              fill={unlocked ? '#253545' : '#17212C'}
-              stroke={isSelected ? '#FFD559' : 'rgba(46,65,86,0.7)'}
+              fill={unlocked ? '#1E293B' : '#0F172A'}
+              stroke={isSelected ? '#F59E0B' : 'rgba(30,41,59,0.7)'}
               strokeWidth={isSelected ? 1.8 : 1}
             />
 
             {/* Progress band track */}
             <path
               d={annularPath(CX, CY, R_BAND_IN, R_OUTER, a0, a1)}
-              fill={unlocked ? '#16202B' : '#121B24'}
+              fill={unlocked ? '#0F172A' : '#0F172A'}
             />
             {/* Progress band fill — grows outward with answers counted */}
             {unlocked && frac > 0 && (
               <path
                 d={annularPath(CX, CY, R_BAND_IN, R_BAND_IN + (R_OUTER - R_BAND_IN) * frac, a0, a1)}
-                fill="#FFD559"
+                fill="#F59E0B"
                 opacity={0.92}
               />
             )}
             {/* Thin separator between label ring and band */}
             <path
               d={annularPath(CX, CY, R_BAND_IN, R_BAND_IN + 1.5, a0, a1)}
-              fill="rgba(255,213,89,0.35)"
+              fill="rgba(245,158,11,0.35)"
             />
 
             {/* Quadrant icon (or lock) inside the ring */}
@@ -176,11 +176,11 @@ export default function PdcaWheel({
       })}
 
       {/* Centre hole */}
-      <circle cx={CX} cy={CY} r={R_HOLE} fill="#1C2B3A" stroke="rgba(46,65,86,0.8)" strokeWidth="1" />
-      <text x={CX} y={CY - 1} textAnchor="middle" fontSize={9} fontWeight={700} fill="#FFD559">
+      <circle cx={CX} cy={CY} r={R_HOLE} fill="#0F172A" stroke="rgba(30,41,59,0.8)" strokeWidth="1" />
+      <text x={CX} y={CY - 1} textAnchor="middle" fontSize={9} fontWeight={700} fill="#F59E0B">
         PDCA
       </text>
-      <text x={CX} y={CY + 7} textAnchor="middle" fontSize={5.5} fill="#7A9BB0">
+      <text x={CX} y={CY + 7} textAnchor="middle" fontSize={5.5} fill="#94A3B8">
         loop
       </text>
     </svg>

@@ -1,0 +1,404 @@
+# Source: OneDrive Foundation\Certificates\genba_certificate_teachable.html
+# Extracted text digest (original stays in OneDrive)
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<!--
+  GENBA IKIGAI — TEACHABLE CUSTOM CERTIFICATE v4
+  Fixed canvas: 800x600px — ORIGINAL Midnight Slate design
+
+  Same visual design as genba_certificate_customizer.html (dark slate,
+  gold frame, Cinzel/Cormorant), rebuilt on the proven Teachable-safe
+  architecture: full html/body doc, solid colours only, <img> for all
+  artwork, absolute positioning with top/left/right/bottom (all proven
+  to render in Teachable's PDF path).
+
+  Not used (dropped by Teachable's renderer):
+  linear-gradient backgrounds, border-image, SVG, data-URI images,
+  flexbox. The concentric-circle watermark and dot-grid texture from
+  the customizer are omitted for that reason.
+
+  Liquid variables:
+    {{ block.student_name }}
+    {{ course.report_card.certificate_issued_at | date }}
+    {{ course.report_card.certificate_serial_number }}
+-->
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=DM+Sans:wght@400;500;700&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html, body {
+    width: 800px;
+    height: 600px;
+    background: transparent;
+    overflow: hidden;
+  }
+
+  .cert-wrapper {
+    position: relative;
+    width: 800px;
+    height: 600px;
+    overflow: hidden;
+    background-color: #0f172a;
+    color: #e2e8f0;
+  }
+
+  /* Metallic-look bars: dark gold base + bright centre strip */
+  .bar { position: absolute; left: 0; width: 800px; height: 4px; background-color: #92400e; }
+  .bar-hi { position: absolute; left: 240px; width: 320px; height: 4px; background-color: #fbbf24; }
+  .bar-t  { top: 0; }
+  .bar-b  { bottom: 0; }
+
+  .frame-outer {
+    position: absolute;
+    top: 10px; left: 10px;
+    width: 776px; height: 576px;
+    border: 2px solid #b45309;
+  }
+  .frame-inner {
+    position: absolute;
+    top: 15px; left: 15px;
+    width: 766px; height: 566px;
+    border: 1px solid rgba(252,211,77,0.3);
+  }
+  .panel {
+    position: absolute;
+    top: 22px; left: 22px;
+    width: 752px; height: 552px;
+    background-color: #111c33;
+    border: 1px solid #1a2740;
+  }
+
+  /* Corner accents (solid gold) */
+  .ck { position: absolute; background-color: #f59e0b; }
+  .ck-h { width: 30px; height: 2px; }
+  .ck-v { width: 2px; height: 30px; }
+  .ck-tl-h { top: 10px; left: 10px; }  .ck-tl-v { top: 10px; left: 10px; }
+  .ck-tr-h { top: 10px; right: 10px; } .ck-tr-v { top: 10px; right: 10px; }
+  .ck-bl-h { bottom: 10px; left: 10px; }  .ck-bl-v { bottom: 10px; left: 10px; }
+  .ck-br-h { bottom: 10px; right: 10px; } .ck-br-v { bottom: 10px; right: 10px; }
+
+  /* Header */
+  .logo-ka {
+    position: absolute;
+    top: 36px; left: 54px;
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    border: 2px solid rgba(245,158,11,0.4);
+  }
+  .logo-ka-text {
+    position: absolute;
+    top: 46px; left: 108px;
+    text-align: left;
+    white-space: nowrap;
+  }
+  .logo-ka-text .l1 {
+    font-family: 'Cinzel', 'Times New Roman', serif;
+    font-weight: 700;
+    font-size: 10px;
+    color: #f1f5f9;
+    letter-spacing: 0.2em;
+    white-space: nowrap;
+  }
+  .logo-ka-text .l2 {
+    font-family: 'DM Sans', Arial, sans-serif;
+    font-weight: 700;
+    font-size: 6.5px;
+    color: #d97706;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    margin-top: 3px;
+    white-space: nowrap;
+  }
+  .logo-lli {
+    position: absolute;
+    top: 42px; right: 54px;
+    height: 32px;
+  }
+
+  /* Main content — normal block flow, centred */
+  .cert-body {
+    position: absolute;
+    top: 116px; left: 0;
+    width: 800px;
+    text-align: center;
+  }
+  .cert-eyebrow {
+    font-family: 'Cinzel', 'Times New Roman', serif;
+    font-weight: 700;
+    font-size: 9px;
+    color: #fbbf24;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+  .cert-title {
+    font-family: 'Cinzel', 'Times New Roman', serif;
+    font-weight: 700;
+    font-size: 27px;
+    color: #ffffff;
+    letter-spacing: 0.05em;
+    line-height: 1.15;
+  }
+  .cert-subtitle {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 16px;
+    color: #fbbf24;
+    margin-top: 3px;
+    margin-bottom: 14px;
+  }
+  .rule-1 {
+    width: 540px; height: 1px;
+    background-color: rgba(245,158,11,0.4);
+    margin: 0 auto 16px;
+  }
+  .cert-awarded {
+    font-family: 'Cinzel', 'Times New Roman', serif;
+    font-weight: 600;
+    font-size: 7.5px;
+    color: #94a3b8;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+  .cert-name {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-style: italic;
+    font-weight: 700;
+    font-size: 36px;
+    color: #fcd34d;
+    line-height: 1.15;
+    max-width: 680px;
+    margin: 0 auto 12px;
+  }
+  .rule-2 {
+    width: 380px; height: 1px;
+    background-color: rgba(100,116,139,0.4);
+    margin: 0 auto 14px;
+  }
+  .cert-desc {
+    font-family: 'DM Sans', Arial, sans-serif;
+    font-weight: 400;
+    font-size: 9.5px;
+    color: #cbd5e1;
+    letter-spacing: 0.03em;
+    line-height: 1.7;
+    max-width: 590px;
+    margin: 0 auto;
+  }
+
+  /* Footer — signature (left) / date (right) */
+  .cert-sign {
+    position: absolute;
+    left: 110px; bottom: 92px;
+    width: 150px;
+    text-align: center;
+  }
+  .cert-sign-imgbox { height: 38px; }
+  .cert-sign-img { max-width: 120px; max-height: 38px; }
+  .cert-sign-rule {
+    width: 121px; height: 1px;
+    background-color: rgba(245,158,11,0.55);
+    margin: 0 auto 4px;
+  }
+  .cert-sign-name {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 12px;
+    color: #ffffff;
+  }
+  .cert-sign-role {
+    font-family: 'DM Sans', Arial, sans-serif;
+    font-weight: 700;
+    font-size: 6px;
+    color: #64748b;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-top: 2px;
+  }
+
+  .cert-datebox {
+    position: absolute;
+    right: 110px; bottom: 92px;
+    width: 150px;
+    text-align: center;
+  }
+  .cert-datepad { height: 38px; padding-top: 19px; }
+  .cert-date {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 13px;
+    color: #fcd34d;
+    letter-spacing: 0.03em;
+  }
+  .cert-date-rule {
+    width: 121px; height: 1px;
+    background-color: rgba(245,158,11,0.55);
+    margin: 0 auto 4px;
+  }
+  .cert-date-label {
+    font-family: 'DM Sans', Arial, sans-serif;
+    font-weight: 700;
+    font-size: 6px;
+    color: #64748b;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-top: 2px;
+  }
+
+  /* Footer metadata strip */
+  .meta-rule {
+    position: absolute;
+    bottom: 62px; left: 54px;
+    width: 692px; height: 1px;
+    background-color: #1e293b;
+  }
+  .cert-serial {
+    position: absolute;
+    bottom: 32px; left: 54px;
+    text-align: left;
+  }
+  .cert-serial .sl {
+    font-family: 'DM Sans', Arial, sans-serif;
+    font-weight: 700;
+    font-size: 6px;
+    color: #64748b;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+  }
+  .cert-serial .sv {
+    font-family: 'Cinzel', 'Times New Roman', serif;
+    font-weight: 700;
+    font-size: 8px;
+    color: #cbd5e1;
+    margin-top: 2px;
+  }
+  .cert-tagline {
+    position: absolute;
+    bottom: 30px; left: 0;
+    width: 800px;
+    text-align: center;
+  }
+  .cert-tagline .t1 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 11px;
+    color: #94a3b8;
+    letter-spacing: 0.05em;
+  }
+  .cert-tagline .t2 {
+    font-family: 'DM Sans', Arial, sans-serif;
+    font-weight: 700;
+    font-size: 6.5px;
+    color: #d97706;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    margin-top: 2px;
+  }
+</style>
+</head>
+<body>
+  <div class="cert-wrapper">
+
+    <div class="bar bar-t"></div>
+    <div class="bar-hi" style="top: 0;"></div>
+    <div class="bar bar-b"></div>
+    <div class="bar-hi" style="bottom: 0;"></div>
+
+    <div class="panel"></div>
+    <div class="frame-outer"></div>
+    <div class="frame-inner"></div>
+
+    <div class="ck ck-h ck-tl-h"></div><div class="ck ck-v ck-tl-v"></div>
+    <div class="ck ck-h ck-tr-h"></div><div class="ck ck-v ck-tr-v"></div>
+    <div class="ck ck-h ck-bl-h"></div><div class="ck ck-v ck-bl-v"></div>
+    <div class="ck ck-h ck-br-h"></div><div class="ck ck-v ck-br-v"></div>
+
+    <img class="logo-ka" src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Default%2Flogo_round.png?alt=media&token=5da7babb-b626-4f31-83b6-2075fa0be3bf" alt="Kaizen Academy" />
+    <div class="logo-ka-text">
+      <div class="l1">KAIZEN ACADEMY</div>
+      <div class="l2">Continuous Learning</div>
+    </div>
+
+    <img class="logo-lli" src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2Flean%20leadership%20insititute%20logo.png?alt=media&token=2509daa5-c2ea-4b4f-910f-3cff95518090" alt="Lean Leadership Institute" />
+
+    <div class="cert-body">
+      <div class="cert-eyebrow">Certificate of Completion</div>
+
+      <div class="cert-title">Genba Ikigai Foundations</div>
+      <div class="cert-subtitle">for Lean Leaders</div>
+
+      <div class="rule-1"></div>
+
+      <div class="cert-awarded">This qualification is proudly awarded to</div>
+
+      <div class="cert-name" id="certName">{{ block.student_name }}</div>
+
+      <div class="rule-2"></div>
+
+      <div class="cert-desc">For the successful completion of all four modules and mastery of the 16 Leadership Habits across Leading Self, Leading the Tribe, Leading Through Problem-Solving, and Leading Organisational Culture Change.</div>
+    </div>
+
+    <div class="cert-sign">
+      <div class="cert-sign-imgbox">
+        <img class="cert-sign-img" src="https://firebasestorage.googleapis.com/v0/b/image-upload-ka.firebasestorage.app/o/Genba%2FMark%20Signature%202.png?alt=media&token=db802ce8-fd5b-482a-800c-ff802cec5061" alt="Mark Forkun signature" />
+      </div>
+      <div class="cert-sign-rule"></div>
+      <div class="cert-sign-name">Mark Forkun</div>
+      <div class="cert-sign-role">Genba Sensei &amp; Author</div>
+    </div>
+
+    <div class="cert-datebox">
+      <div class="cert-datepad">
+        <span class="cert-date">{{ course.report_card.certificate_issued_at | date: "%d %B %Y" }}</span>
+      </div>
+      <div class="cert-date-rule"></div>
+      <div class="cert-date-label">Date of Issue</div>
+    </div>
+
+    <div class="meta-rule"></div>
+
+    <div class="cert-serial">
+      <div class="sl">Certificate Code</div>
+      <div class="sv">{{ course.report_card.certificate_serial_number }}</div>
+    </div>
+
+    <div class="cert-tagline">
+      <div class="t1">Genba Ikigai — Leading to Serve &#183; Mark Forkun</div>
+      <div class="t2">Kaizen Academy&#8482;</div>
+    </div>
+
+  </div>
+
+  <script>
+    // Progressive enhancement only — safe if it never executes.
+    function fitLine(el, max, min) {
+      if (!el) return;
+      var parentWidth = el.parentElement.clientWidth;
+      var size = max;
+      el.style.fontSize = size + 'px';
+      el.style.whiteSpace = 'nowrap';
+      while (el.scrollWidth > parentWidth && size > min) {
+        size -= 1;
+        el.style.fontSize = size + 'px';
+      }
+    }
+    function fitAll() {
+      fitLine(document.getElementById('certName'), 36, 22);
+    }
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(fitAll);
+    } else {
+      window.addEventListener('load', fitAll);
+    }
+  </script>
+</body>
+</html>

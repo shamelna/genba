@@ -5,7 +5,7 @@ title: Graph overview
 
 # Graph overview
 
-The most-connected relationships (top 40). Full list in [[edges]].
+The most-connected relationships (top 40). Full list in [[edges]]. In Obsidian, open `overview.canvas` for a draggable version.
 
 ```mermaid
 graph LR
@@ -14,6 +14,8 @@ graph LR
   habit_01_hansei["Habit 1: Hansei — Self-Reflection"] -->|is_listed_in| sixteen_habits["The 16 Habits — canonical list"]
   sixteen_habits["The 16 Habits — canonical list"] -->|contains| habit_01_hansei["Habit 1: Hansei — Self-Reflection"]
   hard_rules_checklist["Hard rules checklist (run before deliv"] -->|governs| write_marketing_post["Write a marketing post, email or ad"]
+  genba_ikigai_foundations_course["Genba Ikigai Foundations (the course)"] -->|is_delivered_on| companion_app["Genba Ikigai Companion app"]
+  companion_app["Genba Ikigai Companion app"] -->|is_accompanied_by| genba_ikigai_foundations_course["Genba Ikigai Foundations (the course)"]
   build_a_module["Build a module (Modules 1-4)"] -->|reads| sixteen_habits["The 16 Habits — canonical list"]
   pillar_1_leading_self["Pillar 1: Leading Self (Habits 1-4, Mo"] -->|is_part_of| sixteen_habits["The 16 Habits — canonical list"]
   pillar_2_leading_the_tribe["Pillar 2: Leading the Tribe (Habits 5-"] -->|is_part_of| sixteen_habits["The 16 Habits — canonical list"]
@@ -31,8 +33,10 @@ graph LR
   sixteen_habits["The 16 Habits — canonical list"] -->|contains| habit_10_problem_solving_coach["Habit 10: Being a Problem-Solving Coac"]
   genba_ikigai_book["Genba Ikigai — Leading to Serve, 2nd E"] -->|is_source_for| sixteen_habits["The 16 Habits — canonical list"]
   hard_rules_checklist["Hard rules checklist (run before deliv"] -->|governs| build_a_slide_deck["Build a slide deck (PPTX)"]
-  hard_rules_checklist["Hard rules checklist (run before deliv"] -->|governs| build_a_teachable_embed["Build a Teachable HTML embed"]
   genba_ikigai_framework["Genba Ikigai — Leading to Serve (the f"] -->|is_expressed_through| sixteen_habits["The 16 Habits — canonical list"]
+  hard_rules_checklist["Hard rules checklist (run before deliv"] -->|governs| build_a_teachable_embed["Build a Teachable HTML embed"]
+  hard_rules_checklist["Hard rules checklist (run before deliv"] -->|is_checked_against| rule_color_system["Genba Ikigai colour system (tokens.jso"]
+  rule_color_system["Genba Ikigai colour system (tokens.jso"] -->|is_checked_by| hard_rules_checklist["Hard rules checklist (run before deliv"]
   habit_06_building_the_tribe["Habit 6: Building and Leading the Trib"] -->|is_listed_in| sixteen_habits["The 16 Habits — canonical list"]
   habit_07_mendoumi["Habit 7: Mendoumi — Caring for Others"] -->|is_listed_in| sixteen_habits["The 16 Habits — canonical list"]
   habit_14_engaging_others["Habit 14: Engaging Others"] -->|is_listed_in| sixteen_habits["The 16 Habits — canonical list"]
@@ -45,8 +49,4 @@ graph LR
   habit_13_climbing_the_mountain["Habit 13: Climbing the Mountain — PDCA"] -->|is_listed_in| sixteen_habits["The 16 Habits — canonical list"]
   habit_15_andon["Habit 15: Andon — Supporting Others"] -->|is_listed_in| sixteen_habits["The 16 Habits — canonical list"]
   sixteen_habits["The 16 Habits — canonical list"] -->|contains| habit_03_integrity["Habit 3: Integrity — Building Your Wor"]
-  sixteen_habits["The 16 Habits — canonical list"] -->|contains| habit_05_visual_management["Habit 5: Visual Management"]
-  sixteen_habits["The 16 Habits — canonical list"] -->|contains| habit_13_climbing_the_mountain["Habit 13: Climbing the Mountain — PDCA"]
-  sixteen_habits["The 16 Habits — canonical list"] -->|contains| habit_15_andon["Habit 15: Andon — Supporting Others"]
-  hard_rules_checklist["Hard rules checklist (run before deliv"] -->|governs| build_a_module["Build a module (Modules 1-4)"]
 ```

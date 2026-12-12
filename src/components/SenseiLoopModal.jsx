@@ -406,8 +406,8 @@ export default function SenseiLoopModal({ challenge, onClose, onSaved }) {
                 disabled={locked || saving}
                 className="text-left rounded-lg p-5 transition-all disabled:cursor-default"
                 style={{
-                  background: chosen ? 'rgba(255,213,89,0.10)' : '#253545',
-                  border: `1px solid ${chosen ? '#FFD559' : 'rgba(46,65,86,0.8)'}`,
+                  background: chosen ? 'rgba(245,158,11,0.10)' : '#1E293B',
+                  border: `1px solid ${chosen ? '#F59E0B' : 'rgba(30,41,59,0.8)'}`,
                 }}
               >
                 <p className="text-gi-white font-medium">{r.label}</p>
@@ -424,7 +424,7 @@ export default function SenseiLoopModal({ challenge, onClose, onSaved }) {
   const renderSituation = () => (
     <div className="space-y-6">
       {challenge.situation.map((block, i) => (
-        <div key={i} className="rounded-lg p-5" style={{ background: '#253545', border: '1px solid rgba(46,65,86,0.8)' }}>
+        <div key={i} className="rounded-lg p-5" style={{ background: '#1E293B', border: '1px solid rgba(30,41,59,0.8)' }}>
           <h4 className="text-gi-white font-medium mb-3">{block.heading}</h4>
           {block.bullets && (
             <ul className="list-disc list-inside space-y-1 mb-3">
@@ -456,8 +456,8 @@ export default function SenseiLoopModal({ challenge, onClose, onSaved }) {
             key={s.roleId}
             className="rounded-lg p-5"
             style={{
-              background: '#253545',
-              border: `1px solid ${isYou ? 'rgba(255,213,89,0.5)' : 'rgba(46,65,86,0.8)'}`,
+              background: '#1E293B',
+              border: `1px solid ${isYou ? 'rgba(245,158,11,0.5)' : 'rgba(30,41,59,0.8)'}`,
             }}
           >
             <p className="text-gi-white font-medium mb-3">
@@ -492,7 +492,7 @@ export default function SenseiLoopModal({ challenge, onClose, onSaved }) {
       ))}
       {/* Read-only evidence tables (e.g. "what the numbers say") */}
       {(challenge.genbaBridge.tables || []).map((t, ti) => (
-        <div key={ti} className="rounded-lg p-4 overflow-x-auto" style={{ background: '#253545', border: '1px solid rgba(46,65,86,0.8)' }}>
+        <div key={ti} className="rounded-lg p-4 overflow-x-auto" style={{ background: '#1E293B', border: '1px solid rgba(30,41,59,0.8)' }}>
           {t.title && <p className="text-gi-white text-sm font-medium mb-3">{t.title}</p>}
           <table className="w-full text-sm">
             {t.columns && (
@@ -506,7 +506,7 @@ export default function SenseiLoopModal({ challenge, onClose, onSaved }) {
             )}
             <tbody>
               {t.rows.map((row, ri) => (
-                <tr key={ri} style={{ borderTop: '1px solid rgba(46,65,86,0.6)' }}>
+                <tr key={ri} style={{ borderTop: '1px solid rgba(30,41,59,0.6)' }}>
                   {row.map((cell, ci) => (
                     <td key={ci} className={`py-1.5 pr-4 ${ci === 0 ? 'text-gi-horizon' : 'text-gi-white'}`}>{cell}</td>
                   ))}
@@ -519,9 +519,9 @@ export default function SenseiLoopModal({ challenge, onClose, onSaved }) {
       {challenge.genbaBridge.message && (
         <div
           className="rounded-lg p-5"
-          style={{ background: '#16222E', borderLeft: '3px solid #4AB3A0' }}
+          style={{ background: '#0F172A', borderLeft: '3px solid #10B981' }}
         >
-          <p className="text-xs uppercase tracking-widest mb-2" style={{ color: '#4AB3A0' }}>
+          <p className="text-xs uppercase tracking-widest mb-2" style={{ color: '#10B981' }}>
             {challenge.genbaBridge.message.from}
           </p>
           <p className="text-gi-white text-sm leading-relaxed italic">
@@ -547,7 +547,7 @@ export default function SenseiLoopModal({ challenge, onClose, onSaved }) {
     <div className="space-y-6">
       <p className="text-gi-horizon text-sm leading-relaxed">{challenge.firstTake.intro}</p>
       {challenge.firstTake.questions.map((q) => (
-        <div key={q.id} className="rounded-lg p-4" style={{ background: '#253545', border: '1px solid rgba(46,65,86,0.8)' }}>
+        <div key={q.id} className="rounded-lg p-4" style={{ background: '#1E293B', border: '1px solid rgba(30,41,59,0.8)' }}>
           <p className="text-gi-white text-sm font-medium mb-3">{q.question}</p>
           <AnswerField
             value={answers[q.id]}
@@ -627,7 +627,7 @@ export default function SenseiLoopModal({ challenge, onClose, onSaved }) {
             {quadrant.habit} · {quadrant.pdca} — Reflect
           </p>
           {quadrant.reflect.map((item) => (
-            <div key={item.id} className="rounded-lg p-4" style={{ background: '#253545', border: '1px solid rgba(46,65,86,0.8)' }}>
+            <div key={item.id} className="rounded-lg p-4" style={{ background: '#1E293B', border: '1px solid rgba(30,41,59,0.8)' }}>
               <p className="text-gi-white text-sm font-medium mb-1">{item.question}</p>
               {item.subText && <p className="text-gi-mist text-xs italic mb-3">{item.subText}</p>}
               <div className="space-y-3 mt-3">
@@ -666,7 +666,7 @@ export default function SenseiLoopModal({ challenge, onClose, onSaved }) {
         <p className="text-gi-gold text-xs uppercase tracking-widest">
           {quadrant.habit} · {quadrant.pdca} — Commit
         </p>
-        <div className="rounded-lg p-5" style={{ background: 'rgba(255,213,89,0.06)', border: '1px solid rgba(255,213,89,0.2)' }}>
+        <div className="rounded-lg p-5" style={{ background: 'rgba(245,158,11,0.06)', border: '1px solid rgba(245,158,11,0.2)' }}>
           <h4 className="text-gi-white font-medium mb-1">{quadrant.commitment.title}</h4>
           {quadrant.commitment.intro && (
             <p className="text-gi-mist text-xs mb-4">{quadrant.commitment.intro}</p>
@@ -697,7 +697,7 @@ export default function SenseiLoopModal({ challenge, onClose, onSaved }) {
       </div>
       <div className="space-y-4">
         {challenge.redesign.steps.map((s, i) => (
-          <div key={i} className="rounded-lg p-5" style={{ background: '#253545', border: '1px solid rgba(46,65,86,0.8)' }}>
+          <div key={i} className="rounded-lg p-5" style={{ background: '#1E293B', border: '1px solid rgba(30,41,59,0.8)' }}>
             <p className="text-gi-gold text-xs uppercase tracking-widest mb-2">{s.title}</p>
             <p className="text-gi-horizon text-sm leading-relaxed mb-2">{s.text}</p>
             {s.bullets && (
@@ -718,7 +718,7 @@ export default function SenseiLoopModal({ challenge, onClose, onSaved }) {
           {challenge.redesign.agenda.map((item) => {
             const commitments = getAgendaCommitments(item, answers);
             return (
-              <div key={item.n} className="rounded-lg p-4" style={{ background: '#253545', border: '1px solid rgba(46,65,86,0.8)' }}>
+              <div key={item.n} className="rounded-lg p-4" style={{ background: '#1E293B', border: '1px solid rgba(30,41,59,0.8)' }}>
                 <div className="flex gap-3">
                   <span className="text-gi-gold font-semibold text-sm flex-shrink-0">{item.n}.</span>
                   <p className="text-gi-horizon text-sm leading-relaxed flex-1">{item.text}</p>
@@ -726,7 +726,7 @@ export default function SenseiLoopModal({ challenge, onClose, onSaved }) {
                 {commitments.length > 0 && (
                   <div
                     className="mt-3 ml-6 rounded p-3"
-                    style={{ background: 'rgba(255,213,89,0.07)', border: '1px solid rgba(255,213,89,0.2)' }}
+                    style={{ background: 'rgba(245,158,11,0.07)', border: '1px solid rgba(245,158,11,0.2)' }}
                   >
                     <p className="text-gi-gold text-xs font-semibold uppercase tracking-widest mb-1">You committed to…</p>
                     {commitments.map((c, j) => (
@@ -757,7 +757,7 @@ export default function SenseiLoopModal({ challenge, onClose, onSaved }) {
       {challenge.agreements
         .filter((row) => row.roleId !== roleId)
         .map((row) => (
-          <div key={row.roleId} className="rounded-lg p-4" style={{ background: '#253545', border: '1px solid rgba(46,65,86,0.8)' }}>
+          <div key={row.roleId} className="rounded-lg p-4" style={{ background: '#1E293B', border: '1px solid rgba(30,41,59,0.8)' }}>
             <p className="text-gi-white text-sm font-medium mb-3">{row.label}</p>
             <div className="space-y-4">
               {row.fields.map((f) => (
@@ -793,7 +793,7 @@ export default function SenseiLoopModal({ challenge, onClose, onSaved }) {
           </div>
 
           {sheet.grid && (
-            <div className="rounded-lg p-4 overflow-x-auto" style={{ background: '#253545', border: '1px solid rgba(46,65,86,0.8)' }}>
+            <div className="rounded-lg p-4 overflow-x-auto" style={{ background: '#1E293B', border: '1px solid rgba(30,41,59,0.8)' }}>
               <table className="w-full text-sm" style={{ minWidth: 520 }}>
                 <thead>
                   <tr>
@@ -804,7 +804,7 @@ export default function SenseiLoopModal({ challenge, onClose, onSaved }) {
                 </thead>
                 <tbody>
                   {Array.from({ length: sheet.grid.rowCount }).map((_, r) => (
-                    <tr key={r} style={{ borderTop: '1px solid rgba(46,65,86,0.6)' }}>
+                    <tr key={r} style={{ borderTop: '1px solid rgba(30,41,59,0.6)' }}>
                       {sheet.grid.columns.map((_, c) => (
                         <td key={c} className="py-1.5 pr-3">
                           {c === 0 && sheet.grid.rowLabels ? (
@@ -826,7 +826,7 @@ export default function SenseiLoopModal({ challenge, onClose, onSaved }) {
           )}
 
           {sheet.columns && !sheet.grid && (
-            <div className="rounded-lg p-4 overflow-x-auto" style={{ background: '#253545', border: '1px solid rgba(46,65,86,0.8)' }}>
+            <div className="rounded-lg p-4 overflow-x-auto" style={{ background: '#1E293B', border: '1px solid rgba(30,41,59,0.8)' }}>
               <table className="w-full text-sm">
                 <thead>
                   <tr>
@@ -837,7 +837,7 @@ export default function SenseiLoopModal({ challenge, onClose, onSaved }) {
                 </thead>
                 <tbody>
                   {(sheet.rows || []).map((row, ri) => (
-                    <tr key={ri} style={{ borderTop: '1px solid rgba(46,65,86,0.6)' }}>
+                    <tr key={ri} style={{ borderTop: '1px solid rgba(30,41,59,0.6)' }}>
                       {(row.cells || []).map((cell, ci) => (
                         <td key={ci} className="py-1.5 pr-4 text-gi-horizon">{cell}</td>
                       ))}
@@ -850,7 +850,7 @@ export default function SenseiLoopModal({ challenge, onClose, onSaved }) {
 
           {(sheet.rows || []).filter((row) => row.field || row.fields || row.label).map((row, ri) =>
             row.cells ? null : (
-              <div key={ri} className="rounded-lg p-4" style={{ background: '#253545', border: '1px solid rgba(46,65,86,0.8)' }}>
+              <div key={ri} className="rounded-lg p-4" style={{ background: '#1E293B', border: '1px solid rgba(30,41,59,0.8)' }}>
                 <p className="text-gi-white text-sm mb-1">{row.label}</p>
                 {row.hint && <p className="text-gi-mist text-xs italic mb-2">{row.hint}</p>}
                 {(row.fields || (row.field ? [row.field] : [])).map((f) => (
@@ -877,7 +877,7 @@ export default function SenseiLoopModal({ challenge, onClose, onSaved }) {
         <p className="text-gi-mist text-xs">Pre-filled from your commitments — edit as you like.</p>
       </div>
       {challenge.pdcaPlan.groups.map((g) => (
-        <div key={g.quadrantId} className="rounded-lg p-4" style={{ background: '#253545', border: '1px solid rgba(46,65,86,0.8)' }}>
+        <div key={g.quadrantId} className="rounded-lg p-4" style={{ background: '#1E293B', border: '1px solid rgba(30,41,59,0.8)' }}>
           <p className="text-gi-gold text-xs uppercase tracking-widest mb-3">{g.label}</p>
           <div className="space-y-4">
             {g.fields.map((f) => (
@@ -907,7 +907,7 @@ export default function SenseiLoopModal({ challenge, onClose, onSaved }) {
         </div>
         {/* Whole-series recap table (final case in a series) */}
         {challenge.seriesSummary && (
-          <div className="rounded-lg p-4 overflow-x-auto" style={{ background: '#16222E', border: '1px solid rgba(255,213,89,0.25)' }}>
+          <div className="rounded-lg p-4 overflow-x-auto" style={{ background: '#0F172A', border: '1px solid rgba(245,158,11,0.25)' }}>
             <p className="text-gi-gold text-xs uppercase tracking-widest mb-3">{challenge.seriesSummary.title}</p>
             <table className="w-full text-sm">
               <thead>
@@ -919,7 +919,7 @@ export default function SenseiLoopModal({ challenge, onClose, onSaved }) {
               </thead>
               <tbody>
                 {challenge.seriesSummary.rows.map((row, ri) => (
-                  <tr key={ri} style={{ borderTop: '1px solid rgba(46,65,86,0.6)' }}>
+                  <tr key={ri} style={{ borderTop: '1px solid rgba(30,41,59,0.6)' }}>
                     {row.map((cell, ci) => (
                       <td key={ci} className={`py-1.5 pr-4 align-top ${ci === 0 ? 'text-gi-horizon' : 'text-gi-white'}`}>{cell}</td>
                     ))}
@@ -930,7 +930,7 @@ export default function SenseiLoopModal({ challenge, onClose, onSaved }) {
           </div>
         )}
         {challenge.keyLearningPoints.fields.map((f) => (
-          <div key={f.id} className="rounded-lg p-4" style={{ background: '#253545', border: '1px solid rgba(46,65,86,0.8)' }}>
+          <div key={f.id} className="rounded-lg p-4" style={{ background: '#1E293B', border: '1px solid rgba(30,41,59,0.8)' }}>
             <AnswerField
               label={f.label + (f.optional ? ' (optional)' : '')}
               value={answers[f.id]}
@@ -940,7 +940,7 @@ export default function SenseiLoopModal({ challenge, onClose, onSaved }) {
           </div>
         ))}
         {!isChallengeComplete(challenge, roleId, answers) && unfinished.length > 0 && (
-          <div className="rounded-lg p-4" style={{ background: 'rgba(255,213,89,0.06)', border: '1px solid rgba(255,213,89,0.2)' }}>
+          <div className="rounded-lg p-4" style={{ background: 'rgba(245,158,11,0.06)', border: '1px solid rgba(245,158,11,0.2)' }}>
             <p className="text-gi-gold text-xs font-semibold mb-2">
               Still to finish ({progress.answered}/{progress.total}):
             </p>
@@ -950,7 +950,7 @@ export default function SenseiLoopModal({ challenge, onClose, onSaved }) {
                   key={stageId}
                   onClick={() => goTo(STAGE_TO_PAGE[stageId] || `${stageId}:dialogue`)}
                   className="text-xs px-3 py-1.5 rounded-full transition-all hover:opacity-80"
-                  style={{ background: '#253545', color: '#FFD559', border: '1px solid rgba(255,213,89,0.3)' }}
+                  style={{ background: '#1E293B', color: '#F59E0B', border: '1px solid rgba(245,158,11,0.3)' }}
                 >
                   {PAGE_LABELS[`${stageId}:dialogue`] || PAGE_LABELS[STAGE_TO_PAGE[stageId]] || stageId}
                 </button>
@@ -968,31 +968,31 @@ export default function SenseiLoopModal({ challenge, onClose, onSaved }) {
       {feedback.closing && (
         <div
           className="rounded-lg p-5 space-y-4 text-left"
-          style={{ background: '#16222E', borderLeft: '3px solid #FFD559' }}
+          style={{ background: '#0F172A', borderLeft: '3px solid #F59E0B' }}
         >
           <p className="text-gi-gold text-xs font-semibold uppercase tracking-widest">
             Your Genba Sensei — closing reflection
           </p>
           <div>
-            <p className="text-xs font-semibold uppercase tracking-widest mb-1" style={{ color: '#4AB3A0' }}>
+            <p className="text-xs font-semibold uppercase tracking-widest mb-1" style={{ color: '#10B981' }}>
               What runs through this
             </p>
             <p className="text-gi-white text-sm leading-relaxed">{feedback.closing.pattern}</p>
           </div>
           <div>
-            <p className="text-xs font-semibold uppercase tracking-widest mb-1" style={{ color: '#4AB3A0' }}>
+            <p className="text-xs font-semibold uppercase tracking-widest mb-1" style={{ color: '#10B981' }}>
               Strongest right now: {feedback.closing.strongestHabit?.habit}
             </p>
             <p className="text-gi-white text-sm leading-relaxed">{feedback.closing.strongestHabit?.why}</p>
           </div>
           <div>
-            <p className="text-xs font-semibold uppercase tracking-widest mb-1" style={{ color: '#4AB3A0' }}>
+            <p className="text-xs font-semibold uppercase tracking-widest mb-1" style={{ color: '#10B981' }}>
               Where to grow: {feedback.closing.growthEdge?.habit}
             </p>
             <p className="text-gi-white text-sm leading-relaxed">{feedback.closing.growthEdge?.why}</p>
           </div>
           <div>
-            <p className="text-xs font-semibold uppercase tracking-widest mb-1" style={{ color: '#4AB3A0' }}>
+            <p className="text-xs font-semibold uppercase tracking-widest mb-1" style={{ color: '#10B981' }}>
               Before your next meeting
             </p>
             <p className="text-gi-white text-sm leading-relaxed italic">{feedback.closing.closingChallenge}</p>
@@ -1001,8 +1001,8 @@ export default function SenseiLoopModal({ challenge, onClose, onSaved }) {
       )}
 
       <div className="text-center">
-        <div className="w-14 h-14 rounded-full mx-auto mb-4 flex items-center justify-center" style={{ background: 'rgba(74,179,160,0.15)', border: '1px solid rgba(74,179,160,0.3)' }}>
-          <span className="text-2xl" style={{ color: '#4AB3A0' }}>✓</span>
+        <div className="w-14 h-14 rounded-full mx-auto mb-4 flex items-center justify-center" style={{ background: 'rgba(16,185,129,0.15)', border: '1px solid rgba(16,185,129,0.3)' }}>
+          <span className="text-2xl" style={{ color: '#10B981' }}>✓</span>
         </div>
         <h3 className="text-gi-white text-xl font-light">Challenge complete</h3>
         {completedAt && (
@@ -1026,7 +1026,7 @@ export default function SenseiLoopModal({ challenge, onClose, onSaved }) {
             <React.Fragment key={i}>
               <span
                 className="px-3 py-1.5 rounded-full text-xs font-medium"
-                style={{ background: 'rgba(255,213,89,0.1)', color: '#FFD559', border: '1px solid rgba(255,213,89,0.3)' }}
+                style={{ background: 'rgba(245,158,11,0.1)', color: '#F59E0B', border: '1px solid rgba(245,158,11,0.3)' }}
               >
                 {h}
               </span>
@@ -1066,7 +1066,7 @@ export default function SenseiLoopModal({ challenge, onClose, onSaved }) {
               key={p}
               onClick={() => setPage(p)}
               className="text-xs px-3 py-1.5 rounded-full transition-all hover:opacity-80"
-              style={{ background: '#253545', color: '#8BA0B2', border: '1px solid rgba(46,65,86,0.8)' }}
+              style={{ background: '#1E293B', color: '#94A3B8', border: '1px solid rgba(30,41,59,0.8)' }}
             >
               {pageLabel(p, challenge)}
             </button>

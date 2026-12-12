@@ -1,0 +1,116 @@
+🎨 GENBA IKIGAI COLOR SYSTEM
+🌊 PRIMARY BRAND COLORS
+Deep Ocean Blue - Primary Background
+css
+--gi-deep: #0F172A;      /* Main background color */
+--gi-slate: #1E293B;     /* Card backgrounds, secondary elements */
+Sunset Horizon - Accent & Interactive
+css
+--gi-horizon: #F59E0B;   /* Buttons, links, highlights */
+--gi-gold: #FCD34D;      /* Success states, premium features */
+🪨 NEUTRAL & TEXT COLORS
+Text Hierarchy
+css
+--gi-white: #FFFFFF;     /* Primary text, headings */
+--gi-gray: #94A3B8;      /* Secondary text, subtitles */
+--gi-muted: #64748B;     /* Disabled text, placeholders */
+Background Layers
+css
+--gi-deep: #0F172A;      /* Deepest background */
+--gi-slate: #1E293B;     /* Card backgrounds */
+--gi-light: #334155;     /* Hover states, active elements */
+🎯 FUNCTIONAL COLORS
+Status Indicators
+css
+--gi-success: #10B981;   /* Success messages, completed states */
+--gi-warning: #F59E0B;   /* Warnings, pending states */
+--gi-error: #EF4444;     /* Error messages, failed states */
+--gi-info: #3B82F6;      /* Information, help text */
+Interactive States
+css
+--gi-primary: #F59E0B;   /* Primary buttons, CTAs */
+--gi-secondary: #1E293B; /* Secondary buttons */
+--gi-accent: #FCD34D;    /* Accent elements, highlights */
+🌅 INSPIRATION & MEANING
+Color Philosophy
+Deep Ocean: Represents depth, stability, and the foundation of personal growth
+Sunset Horizon: Symbolizes transformation, achievement, and reaching new heights
+Golden Accent: Represents premium value, success, and enlightenment
+Psychological Impact
+Calm & Professional: Deep blues create trust and focus
+Energetic & Optimistic: Warm golds inspire motivation
+Modern & Clean: High contrast ensures readability
+📱 APPLICATION EXAMPLES
+Button Styles
+css
+.gi-button-primary {
+  background: var(--gi-horizon);
+  color: var(--gi-white);
+  border: 1px solid var(--gi-horizon);
+}
+ 
+.gi-button-secondary {
+  background: var(--gi-slate);
+  color: var(--gi-white);
+  border: 1px solid var(--gi-horizon);
+}
+Card Components
+css
+.gi-card {
+  background: var(--gi-slate);
+  border: 1px solid rgba(245, 158, 11, 0.1);
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+Navigation Elements
+css
+.nav-active {
+  background: var(--gi-horizon);
+  color: var(--gi-white);
+}
+ 
+.nav-inactive {
+  background: transparent;
+  color: var(--gi-gray);
+}
+🎨 BRAND EXTENSIONS
+Gradient Options
+css
+.gi-gradient-sunset {
+  background: linear-gradient(135deg, #F59E0B, #FCD34D);
+}
+ 
+.gi-gradient-ocean {
+  background: linear-gradient(135deg, #0F172A, #1E293B);
+}
+Shadow System
+css
+.gi-shadow-soft {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+ 
+.gi-shadow-gold {
+  box-shadow: 0 0 20px rgba(245, 158, 11, 0.3);
+}
+🚀 USAGE GUIDELINES
+Primary Use Cases
+Backgrounds: Use --gi-deep for main areas, --gi-slate for cards
+Text: --gi-white for primary text, --gi-gray for secondary
+Actions: --gi-horizon for primary buttons, --gi-gold for highlights
+Accessibility
+High Contrast: All text meets WCAG AA standards
+Focus States: --gi-horizon for focus indicators
+Color Independence: Information not conveyed by color alone
+Consistency Rules
+Limit Accent Colors: Use --gi-horizon and --gi-gold sparingly
+Maintain Hierarchy: Dark to light progression for depth
+Brand Recognition: Consistent use across all touchpoints
+📋 QUICK REFERENCE
+Color	Hex	Usage
+Deep Blue	#0F172A	Main backgrounds
+Slate	#1E293B	Cards, panels
+Horizon	#F59E0B	Buttons, links
+Gold	#FCD34D	Highlights, premium
+White	#FFFFFF	Primary text
+Gray	#94A3B8	Secondary text
+This color system creates a professional, calming yet energizing brand identity perfect for a personal growth and development application.

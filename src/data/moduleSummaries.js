@@ -7,7 +7,7 @@ export const moduleSummaries = {
   introduction: `<div class="p-8 text-center"><p class="text-gi-mist">Introduction module summary content will be displayed here</p></div>`,
 
   // Module 1 - Leading Self
-  'leading-self': `<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet">
+  'leading-self': `<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet">
 
 <style>
 .m1app *{box-sizing:border-box;margin:0;padding:0}
@@ -26,7 +26,7 @@ export const moduleSummaries = {
 .m1app-topbar{height:3px;background:#1E293B}
 .m1app-topbar-fill{
   height:100%;
-  background:linear-gradient(90deg,#F59E0B,#FCD34D);
+  background:#F59E0B;
   transition:width .5s cubic-bezier(.4,0,.2,1);
   width:0%;
 }
@@ -47,7 +47,7 @@ export const moduleSummaries = {
   padding:5px 12px;border-radius:99px;margin-bottom:20px;
 }
 .m1home h1{
-  font-family:'Playfair Display',serif;
+  font-family:Georgia,'Times New Roman',serif;
   font-size:clamp(26px,5vw,36px);font-weight:700;line-height:1.2;
   color:#fff;margin-bottom:12px;
 }
@@ -61,7 +61,7 @@ export const moduleSummaries = {
 }
 .m1home-card:hover{background:#334155;transform:translateY(-2px)}
 .m1home-card-num{
-  font-family:'Playfair Display',serif;font-size:20px;font-weight:700;
+  font-family:Georgia,'Times New Roman',serif;font-size:20px;font-weight:700;
   color:#F59E0B;line-height:1;margin-bottom:5px;
 }
 .m1home-card-name{font-size:10px;color:#64748B;font-weight:500;line-height:1.3}
@@ -72,14 +72,14 @@ export const moduleSummaries = {
   font-family:'DM Sans',sans-serif;
   transition:background .2s,transform .15s;align-self:flex-start;
 }
-.m1home-btn:hover{background:#D97706;transform:translateY(-1px)}
+.m1home-btn:hover{background:#B45309;transform:translateY(-1px)}
 
 /* ── HABIT SCREEN ── */
 .m1habit-wrap{min-height:500px}
 .m1habit-header{padding:24px 32px 0}
 .m1habit-top{display:flex;align-items:center;gap:10px;margin-bottom:18px}
 .m1habit-num{
-  font-family:'Playfair Display',serif;font-size:38px;font-weight:700;
+  font-family:Georgia,'Times New Roman',serif;font-size:38px;font-weight:700;
   color:#F59E0B;line-height:1;min-width:40px;
 }
 .m1habit-tag{
@@ -87,7 +87,7 @@ export const moduleSummaries = {
   color:#64748B;padding:4px 10px;border:1px solid #334155;border-radius:99px;
 }
 .m1habit-header h2{
-  font-family:'Playfair Display',serif;
+  font-family:Georgia,'Times New Roman',serif;
   font-size:clamp(20px,3.5vw,26px);font-weight:700;color:#fff;line-height:1.25;margin-bottom:6px;
 }
 .m1habit-essence{
@@ -107,7 +107,7 @@ export const moduleSummaries = {
   padding:8px 14px;border-radius:8px;margin-bottom:20px;font-size:12px;
 }
 .m1habit-pdca-l{
-  font-family:'Playfair Display',serif;font-size:18px;font-weight:700;line-height:1;
+  font-family:Georgia,'Times New Roman',serif;font-size:18px;font-weight:700;line-height:1;
 }
 
 /* Key points */
@@ -122,7 +122,7 @@ export const moduleSummaries = {
 /* ── PDCA SCREEN ── */
 .m1pdca-wrap{padding:28px 32px 24px;min-height:460px}
 .m1pdca-wrap h2{
-  font-family:'Playfair Display',serif;font-size:22px;font-weight:700;
+  font-family:Georgia,'Times New Roman',serif;font-size:22px;font-weight:700;
   color:#fff;margin-bottom:6px;
 }
 .m1pdca-wrap .sub{font-size:13px;color:#64748B;margin-bottom:24px;font-weight:300}
@@ -132,7 +132,7 @@ export const moduleSummaries = {
 .m1pdca-letter{
   width:42px;flex-shrink:0;border-radius:8px;
   display:flex;align-items:center;justify-content:center;
-  font-family:'Playfair Display',serif;font-size:20px;font-weight:700;
+  font-family:Georgia,'Times New Roman',serif;font-size:20px;font-weight:700;
 }
 .m1pdca-body{flex:1;background:#1E293B;border-radius:8px;padding:13px 15px}
 .m1pdca-stage{font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;opacity:.65;margin-bottom:2px}
@@ -142,7 +142,7 @@ export const moduleSummaries = {
   background:#1A2744;border-left:3px solid #F59E0B;
   border-radius:0 8px 8px 0;padding:14px 16px;margin-top:18px;
   font-size:13px;font-style:italic;color:#FCD34D;
-  line-height:1.6;font-family:'Playfair Display',serif;
+  line-height:1.6;font-family:Georgia,'Times New Roman',serif;
 }
 
 /* ── CLOSING SCREEN ── */
@@ -155,7 +155,7 @@ export const moduleSummaries = {
   color:#64748B;margin-bottom:18px;
 }
 .m1close-q{
-  font-family:'Playfair Display',serif;
+  font-family:Georgia,'Times New Roman',serif;
   font-size:clamp(17px,3.2vw,22px);font-style:italic;color:#FCD34D;
   line-height:1.65;max-width:500px;margin-bottom:28px;
 }
@@ -164,7 +164,7 @@ export const moduleSummaries = {
 /* ── NAV ── */
 .m1nav{
   display:flex;align-items:center;justify-content:space-between;
-  padding:14px 20px;background:#0D1526;border-top:1px solid #1E293B;gap:10px;
+  padding:14px 20px;background:#0F172A;border-top:1px solid #1E293B;gap:10px;
 }
 .m1nav-dots{display:flex;gap:5px;flex:1;justify-content:center}
 .m1nav-dot{
@@ -181,7 +181,7 @@ export const moduleSummaries = {
 }
 .m1btn:hover{background:#334155;color:#fff}
 .m1btn.primary{background:#F59E0B;color:#0F172A;border-color:#F59E0B}
-.m1btn.primary:hover{background:#D97706;border-color:#D97706}
+.m1btn.primary:hover{background:#B45309;border-color:#B45309}
 .m1btn.done{background:#10B981;color:#fff;border-color:#10B981}
 .m1btn:disabled{opacity:.3;cursor:not-allowed;pointer-events:none}
 
@@ -194,7 +194,7 @@ export const moduleSummaries = {
 
 /* Body text paragraph in habit screens */
 .m1habit-body-text{
-  font-size:13.5px;color:#CBD5E1;line-height:1.78;font-weight:300;
+  font-size:13.5px;color:#E2E8F0;line-height:1.78;font-weight:300;
   margin-bottom:18px;
 }
 
@@ -212,7 +212,7 @@ export const moduleSummaries = {
 }
 .m1habit-reflect p{
   font-size:13px;color:#FCD34D;line-height:1.6;
-  font-style:italic;font-weight:300;font-family:'Playfair Display',serif;
+  font-style:italic;font-weight:300;font-family:Georgia,'Times New Roman',serif;
 }
 
 /* Closing — next module teaser */
@@ -230,7 +230,7 @@ export const moduleSummaries = {
   color:#64748B;margin-bottom:6px;
 }
 .m1close-next-title{
-  font-family:'Playfair Display',serif;
+  font-family:Georgia,'Times New Roman',serif;
   font-size:16px;font-weight:700;color:#fff;margin-bottom:4px;
 }
 .m1close-next-sub{font-size:12px;color:#64748B;font-weight:300}
@@ -400,15 +400,15 @@ export const moduleSummaries = {
         alt="Psychological Safety Chain" />
       <div class="m1habit-content">
         <div class="m1habit-pdca" style="background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.25)">
-          <span class="m1habit-pdca-l" style="color:#93C5FD">A</span>
-          <span style="color:#93C5FD;font-size:11px">ACT — The foundation of all sustainable improvement</span>
+          <span class="m1habit-pdca-l" style="color:#60A5FA">A</span>
+          <span style="color:#60A5FA;font-size:11px">ACT — The foundation of all sustainable improvement</span>
         </div>
         <p class="m1habit-body-text">Respect is not liking people or being nice. It is demonstrating through consistent action that you value their time, their thinking, and their effort to improve. When people feel respected, they speak up. When they don't, they withdraw — and the problems stay hidden. Every significant improvement begins with someone raising a problem. Every hidden problem begins with someone not trusting that it is safe to speak.</p>
         <div class="m1keys">
-          <div class="m1key"><div class="m1key-dot" style="background:#93C5FD"></div><div class="m1key-text"><strong>Go to the Genba to understand.</strong> A leader who respects their team shows up where the work happens. Not to watch. To understand. To ask. To listen.</div></div>
-          <div class="m1key"><div class="m1key-dot" style="background:#93C5FD"></div><div class="m1key-text"><strong>Ask before you decide.</strong> When you make decisions about their work without asking their perspective first, you signal that their thinking does not matter.</div></div>
-          <div class="m1key"><div class="m1key-dot" style="background:#93C5FD"></div><div class="m1key-text"><strong>Respond to problems with curiosity, not judgment.</strong> The first person to raise a problem should feel the most respected, not the most scrutinized.</div></div>
-          <div class="m1key"><div class="m1key-dot" style="background:#93C5FD"></div><div class="m1key-text"><strong>Protect their time.</strong> Respect is visible in how you guard the hours they have. A meeting they did not need, a task that does not serve them — these are disrespect dressed as efficiency.</div></div>
+          <div class="m1key"><div class="m1key-dot" style="background:#60A5FA"></div><div class="m1key-text"><strong>Go to the Genba to understand.</strong> A leader who respects their team shows up where the work happens. Not to watch. To understand. To ask. To listen.</div></div>
+          <div class="m1key"><div class="m1key-dot" style="background:#60A5FA"></div><div class="m1key-text"><strong>Ask before you decide.</strong> When you make decisions about their work without asking their perspective first, you signal that their thinking does not matter.</div></div>
+          <div class="m1key"><div class="m1key-dot" style="background:#60A5FA"></div><div class="m1key-text"><strong>Respond to problems with curiosity, not judgment.</strong> The first person to raise a problem should feel the most respected, not the most scrutinized.</div></div>
+          <div class="m1key"><div class="m1key-dot" style="background:#60A5FA"></div><div class="m1key-text"><strong>Protect their time.</strong> Respect is visible in how you guard the hours they have. A meeting they did not need, a task that does not serve them — these are disrespect dressed as efficiency.</div></div>
         </div>
         <div class="m1habit-reflect">
           <div class="m1habit-reflect-label">Reflect</div>
@@ -449,9 +449,9 @@ export const moduleSummaries = {
         </div>
       </div>
       <div class="m1pdca-row">
-        <div class="m1pdca-letter" style="background:#1e3a8a;color:#93C5FD">A</div>
+        <div class="m1pdca-letter" style="background:#1e3a8a;color:#60A5FA">A</div>
         <div class="m1pdca-body">
-          <div class="m1pdca-stage" style="color:#93C5FD">Act</div>
+          <div class="m1pdca-stage" style="color:#60A5FA">Act</div>
           <div class="m1pdca-name">Respect</div>
           <div class="m1pdca-desc">Act is where you close the loop — and open the next one. It is where people see whether you valued their work, their time, their ideas. Respect makes them willing to begin again.</div>
         </div>
@@ -516,7 +516,7 @@ export const moduleSummaries = {
 </script>`,
 
   // Module 2 - Leading the Tribe
-  'leading-tribe': `<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet">
+  'leading-tribe': `<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet">
 
 <style>
 .m2app *{box-sizing:border-box;margin:0;padding:0}
@@ -535,7 +535,7 @@ export const moduleSummaries = {
 .m2app-topbar{height:3px;background:#1E293B}
 .m2app-topbar-fill{
   height:100%;
-  background:linear-gradient(90deg,#F59E0B,#FCD34D);
+  background:#F59E0B;
   transition:width .5s cubic-bezier(.4,0,.2,1);
   width:0%;
 }
@@ -556,7 +556,7 @@ export const moduleSummaries = {
   padding:5px 12px;border-radius:99px;margin-bottom:20px;
 }
 .m2home h1{
-  font-family:'Playfair Display',serif;
+  font-family:Georgia,'Times New Roman',serif;
   font-size:clamp(26px,5vw,36px);font-weight:700;line-height:1.2;
   color:#fff;margin-bottom:12px;
 }
@@ -570,7 +570,7 @@ export const moduleSummaries = {
 }
 .m2home-card:hover{background:#334155;transform:translateY(-2px)}
 .m2home-card-num{
-  font-family:'Playfair Display',serif;font-size:20px;font-weight:700;
+  font-family:Georgia,'Times New Roman',serif;font-size:20px;font-weight:700;
   color:#F59E0B;line-height:1;margin-bottom:5px;
 }
 .m2home-card-name{font-size:10px;color:#64748B;font-weight:500;line-height:1.3}
@@ -581,14 +581,14 @@ export const moduleSummaries = {
   font-family:'DM Sans',sans-serif;
   transition:background .2s,transform .15s;align-self:flex-start;
 }
-.m2home-btn:hover{background:#D97706;transform:translateY(-1px)}
+.m2home-btn:hover{background:#B45309;transform:translateY(-1px)}
 
 /* ── HABIT SCREEN ── */
 .m2habit-wrap{min-height:500px}
 .m2habit-header{padding:24px 32px 0}
 .m2habit-top{display:flex;align-items:center;gap:10px;margin-bottom:18px}
 .m2habit-num{
-  font-family:'Playfair Display',serif;font-size:38px;font-weight:700;
+  font-family:Georgia,'Times New Roman',serif;font-size:38px;font-weight:700;
   color:#F59E0B;line-height:1;min-width:40px;
 }
 .m2habit-tag{
@@ -596,7 +596,7 @@ export const moduleSummaries = {
   color:#64748B;padding:4px 10px;border:1px solid #334155;border-radius:99px;
 }
 .m2habit-header h2{
-  font-family:'Playfair Display',serif;
+  font-family:Georgia,'Times New Roman',serif;
   font-size:clamp(20px,3.5vw,26px);font-weight:700;color:#fff;line-height:1.25;margin-bottom:6px;
 }
 .m2habit-essence{
@@ -616,7 +616,7 @@ export const moduleSummaries = {
   padding:8px 14px;border-radius:8px;margin-bottom:20px;font-size:12px;
 }
 .m2habit-pdca-l{
-  font-family:'Playfair Display',serif;font-size:18px;font-weight:700;line-height:1;
+  font-family:Georgia,'Times New Roman',serif;font-size:18px;font-weight:700;line-height:1;
 }
 
 /* Key points */
@@ -631,7 +631,7 @@ export const moduleSummaries = {
 /* ── PDCA SCREEN ── */
 .m2pdca-wrap{padding:28px 32px 24px;min-height:460px}
 .m2pdca-wrap h2{
-  font-family:'Playfair Display',serif;font-size:22px;font-weight:700;
+  font-family:Georgia,'Times New Roman',serif;font-size:22px;font-weight:700;
   color:#fff;margin-bottom:6px;
 }
 .m2pdca-wrap .sub{font-size:13px;color:#64748B;margin-bottom:24px;font-weight:300}
@@ -641,7 +641,7 @@ export const moduleSummaries = {
 .m2pdca-letter{
   width:42px;flex-shrink:0;border-radius:8px;
   display:flex;align-items:center;justify-content:center;
-  font-family:'Playfair Display',serif;font-size:20px;font-weight:700;
+  font-family:Georgia,'Times New Roman',serif;font-size:20px;font-weight:700;
 }
 .m2pdca-body{flex:1;background:#1E293B;border-radius:8px;padding:13px 15px}
 .m2pdca-stage{font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;opacity:.65;margin-bottom:2px}
@@ -651,7 +651,7 @@ export const moduleSummaries = {
   background:#1A2744;border-left:3px solid #F59E0B;
   border-radius:0 8px 8px 0;padding:14px 16px;margin-top:18px;
   font-size:13px;font-style:italic;color:#FCD34D;
-  line-height:1.6;font-family:'Playfair Display',serif;
+  line-height:1.6;font-family:Georgia,'Times New Roman',serif;
 }
 
 /* ── CLOSING SCREEN ── */
@@ -664,7 +664,7 @@ export const moduleSummaries = {
   color:#64748B;margin-bottom:18px;
 }
 .m2close-q{
-  font-family:'Playfair Display',serif;
+  font-family:Georgia,'Times New Roman',serif;
   font-size:clamp(17px,3.2vw,22px);font-style:italic;color:#FCD34D;
   line-height:1.65;max-width:500px;margin-bottom:28px;
 }
@@ -673,7 +673,7 @@ export const moduleSummaries = {
 /* ── NAV ── */
 .m2nav{
   display:flex;align-items:center;justify-content:space-between;
-  padding:14px 20px;background:#0D1526;border-top:1px solid #1E293B;gap:10px;
+  padding:14px 20px;background:#0F172A;border-top:1px solid #1E293B;gap:10px;
 }
 .m2nav-dots{display:flex;gap:5px;flex:1;justify-content:center}
 .m2nav-dot{
@@ -690,7 +690,7 @@ export const moduleSummaries = {
 }
 .m2btn:hover{background:#334155;color:#fff}
 .m2btn.primary{background:#F59E0B;color:#0F172A;border-color:#F59E0B}
-.m2btn.primary:hover{background:#D97706;border-color:#D97706}
+.m2btn.primary:hover{background:#B45309;border-color:#B45309}
 .m2btn.done{background:#10B981;color:#fff;border-color:#10B981}
 .m2btn:disabled{opacity:.3;cursor:not-allowed;pointer-events:none}
 
@@ -703,7 +703,7 @@ export const moduleSummaries = {
 
 /* Body text paragraph in habit screens */
 .m2habit-body-text{
-  font-size:13.5px;color:#CBD5E1;line-height:1.78;font-weight:300;
+  font-size:13.5px;color:#E2E8F0;line-height:1.78;font-weight:300;
   margin-bottom:18px;
 }
 
@@ -721,7 +721,7 @@ export const moduleSummaries = {
 }
 .m2habit-reflect p{
   font-size:13px;color:#FCD34D;line-height:1.6;
-  font-style:italic;font-weight:300;font-family:'Playfair Display',serif;
+  font-style:italic;font-weight:300;font-family:Georgia,'Times New Roman',serif;
 }
 
 /* Closing — next module teaser */
@@ -739,7 +739,7 @@ export const moduleSummaries = {
   color:#64748B;margin-bottom:6px;
 }
 .m2close-next-title{
-  font-family:'Playfair Display',serif;
+  font-family:Georgia,'Times New Roman',serif;
   font-size:16px;font-weight:700;color:#fff;margin-bottom:4px;
 }
 .m2close-next-sub{font-size:12px;color:#64748B;font-weight:300}
@@ -804,8 +804,8 @@ export const moduleSummaries = {
         alt="Visual Management" />
       <div class="m2habit-content">
         <div class="m2habit-pdca" style="background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.25)">
-          <span class="m2habit-pdca-l" style="color:#93C5FD">P</span>
-          <span style="color:#93C5FD;font-size:11px">PLAN — The board makes the plan visible to everyone, every day</span>
+          <span class="m2habit-pdca-l" style="color:#60A5FA">P</span>
+          <span style="color:#60A5FA;font-size:11px">PLAN — The board makes the plan visible to everyone, every day</span>
         </div>
         <p class="m2habit-body-text">Visual Management is often misunderstood as a whiteboard with numbers on it. That is the form, not the habit. The habit is the daily discipline of making your team's real situation visible — not the comfortable version, the actual one — so that every morning begins with an honest conversation about what is happening, what needs attention, and who owns the next step.</p>
         <div class="m2keys">
@@ -934,9 +934,9 @@ export const moduleSummaries = {
       <h2>Four Habits. One PDCA Cycle.</h2>
       <p class="sub">PDCA without these habits produces data. With them, it produces people who own the improvement.</p>
       <div class="m2pdca-row">
-        <div class="m2pdca-letter" style="background:#1e3a8a;color:#93C5FD">P</div>
+        <div class="m2pdca-letter" style="background:#1e3a8a;color:#60A5FA">P</div>
         <div class="m2pdca-body">
-          <div class="m2pdca-stage" style="color:#93C5FD">Plan</div>
+          <div class="m2pdca-stage" style="color:#60A5FA">Plan</div>
           <div class="m2pdca-name">Visual Management</div>
           <div class="m2pdca-desc">The board makes the plan visible — creating the shared reality the tribe needs to operate from. Without it, every person is working from a different version of the truth, and the plan belongs only to the leader's head.</div>
         </div>
@@ -958,7 +958,7 @@ export const moduleSummaries = {
         </div>
       </div>
       <div class="m2pdca-row">
-        <div class="m2pdca-letter" style="background:#713F12;color:#FDE68A">A</div>
+        <div class="m2pdca-letter" style="background:#78350F;color:#FDE68A">A</div>
         <div class="m2pdca-body">
           <div class="m2pdca-stage" style="color:#FDE68A">Act</div>
           <div class="m2pdca-name">Celebrating</div>
@@ -1042,7 +1042,7 @@ export const moduleSummaries = {
 .ms3-eyebrow{font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#F59E0B;margin-bottom:6px}
 .ms3-h1{font-size:26px;font-weight:700;color:#fff;line-height:1.18;margin-bottom:8px}
 .ms3-tagline{font-size:13px;color:#94A3B8;line-height:1.6;max-width:560px;margin-bottom:24px}
-.ms3-divider{height:2px;background:linear-gradient(90deg,#F59E0B 0%,rgba(245,158,11,0.1) 100%);border-radius:2px;margin-bottom:28px}
+.ms3-divider{height:2px;background:#F59E0B;border-radius:2px;margin-bottom:28px}
 
 /* ─── PILLAR SUMMARY ─────────────────────────────────────────────────────────*/
 .ms3-pillar{background:#1E293B;border-radius:10px;padding:16px 18px;margin:0 24px 28px;display:flex;align-items:center;gap:14px;border-left:4px solid #F59E0B}
@@ -1072,7 +1072,7 @@ export const moduleSummaries = {
 .ms3-panel-header{border-radius:10px;padding:18px 20px;margin-bottom:16px;border-left:5px solid var(--hc)}
 .ms3-panel-tag{font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--hc);margin-bottom:5px}
 .ms3-panel-title{font-size:20px;font-weight:700;color:#fff;line-height:1.2;margin-bottom:6px}
-.ms3-panel-essence{font-size:13px;color:#CBD5E1;line-height:1.6;font-style:italic}
+.ms3-panel-essence{font-size:13px;color:#E2E8F0;line-height:1.6;font-style:italic}
 
 /* ─── HABIT IMAGE ────────────────────────────────────────────────────────────*/
 .ms3-habit-img{width:100%;border-radius:8px;display:block;margin-bottom:16px}
@@ -1096,7 +1096,7 @@ export const moduleSummaries = {
 /* ─── REFLECT BOX ────────────────────────────────────────────────────────────*/
 .ms3-reflect{background:#0D2418;border:1px solid rgba(16,185,129,.25);border-radius:8px;padding:14px 16px;margin-bottom:6px}
 .ms3-reflect-label{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#10B981;margin-bottom:8px}
-.ms3-reflect-q{font-size:12px;color:#CBD5E1;line-height:1.65;font-style:italic}
+.ms3-reflect-q{font-size:12px;color:#E2E8F0;line-height:1.65;font-style:italic}
 
 /* ─── PDCA INTEGRATION PANEL ────────────────────────────────────────────────*/
 .ms3-integration{padding:0 24px;display:none;animation:ms3fadein .25s ease}
@@ -1120,8 +1120,8 @@ export const moduleSummaries = {
 .ms3-checklist{text-align:left;display:flex;flex-direction:column;gap:7px;margin-bottom:20px}
 .ms3-check-item{display:flex;align-items:center;gap:10px;background:#0F172A;border-radius:7px;padding:10px 14px}
 .ms3-check-color{width:10px;height:10px;border-radius:50%;flex-shrink:0}
-.ms3-check-text{font-size:12px;color:#CBD5E1}
-.ms3-quote-box{background:#2A1505;border-left:4px solid #F59E0B;border-radius:0 8px 8px 0;padding:14px 18px;margin-bottom:8px}
+.ms3-check-text{font-size:12px;color:#E2E8F0}
+.ms3-quote-box{background:#2A1A05;border-left:4px solid #F59E0B;border-radius:0 8px 8px 0;padding:14px 18px;margin-bottom:8px}
 .ms3-quote-text{font-family:'DM Sans',sans-serif;font-style:italic;font-size:14px;color:#fff;line-height:1.6;margin-bottom:6px}
 .ms3-quote-attr{font-size:11px;color:#94A3B8}
 
@@ -1286,7 +1286,7 @@ export const moduleSummaries = {
 
     <!-- Habit 10 Panel -->
     <div class="ms3-panel" id="ms3-panel-10">
-      <div class="ms3-panel-header" style="--hc:#3B82F6;background:#0D1A3A">
+      <div class="ms3-panel-header" style="--hc:#3B82F6;background:#1A2744">
         <div class="ms3-panel-tag">Habit 10</div>
         <div class="ms3-panel-title">Being a Problem-Solving Coach</div>
         <div class="ms3-panel-essence">A question develops capability. An answer prevents it. The Two-Wheel Concept: results and people — always both.</div>
@@ -1334,7 +1334,7 @@ export const moduleSummaries = {
 
     <!-- Habit 11 Panel -->
     <div class="ms3-panel" id="ms3-panel-11">
-      <div class="ms3-panel-header" style="--hc:#F59E0B;background:#2A1505">
+      <div class="ms3-panel-header" style="--hc:#F59E0B;background:#2A1A05">
         <div class="ms3-panel-tag">Habit 11</div>
         <div class="ms3-panel-title">Knowing the Numbers</div>
         <div class="ms3-panel-essence">Data created by the team creates ownership. Data gathered by management creates compliance. These are not the same thing.</div>
@@ -1382,7 +1382,7 @@ export const moduleSummaries = {
 
     <!-- Habit 12 Panel -->
     <div class="ms3-panel" id="ms3-panel-12">
-      <div class="ms3-panel-header" style="--hc:#FCD34D;background:#2A1505">
+      <div class="ms3-panel-header" style="--hc:#FCD34D;background:#2A1A05">
         <div class="ms3-panel-tag">Habit 12</div>
         <div class="ms3-panel-title">Focusing on Facts and Foxes</div>
         <div class="ms3-panel-essence">The Fox is the root cause. The Rabbits are the symptoms. Most leaders spend their careers hunting Rabbits — and never find the Fox.</div>
@@ -1460,7 +1460,7 @@ export const moduleSummaries = {
         </div>
       </div>
       <div class="ms3-pdca-card">
-        <div class="ms3-pdca-card-phase" style="background:#FCD34D;color:#1a1000;font-size:10px">ACT</div>
+        <div class="ms3-pdca-card-phase" style="background:#FCD34D;color:#2A1A05;font-size:10px">ACT</div>
         <div class="ms3-pdca-card-body">
           <div class="ms3-pdca-card-habit" style="color:#FCD34D">All Four Habits — Standardise and Spread</div>
           <div class="ms3-pdca-card-desc">Lock in the improvement. Coach the team through the new standard (H10). Protect flow during rollout (H9). Confirm the standard holds in the numbers (H11). Check whether the Fox exists elsewhere (H12).</div>
@@ -1608,7 +1608,7 @@ ms3UpdateProgress();
 .ms4-eyebrow{font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#F59E0B;margin-bottom:6px}
 .ms4-h1{font-size:26px;font-weight:700;color:#fff;line-height:1.18;margin-bottom:8px}
 .ms4-tagline{font-size:13px;color:#94A3B8;line-height:1.6;max-width:560px;margin-bottom:24px}
-.ms4-divider{height:2px;background:linear-gradient(90deg,#F59E0B 0%,rgba(245,158,11,0.1) 100%);border-radius:2px;margin-bottom:28px}
+.ms4-divider{height:2px;background:#F59E0B;border-radius:2px;margin-bottom:28px}
 
 /* ─── PILLAR SUMMARY ─────────────────────────────────────────────────────────*/
 .ms4-pillar{background:#1E293B;border-radius:10px;padding:16px 18px;margin:0 24px 28px;display:flex;align-items:center;gap:14px;border-left:4px solid #F59E0B}
@@ -1638,7 +1638,7 @@ ms3UpdateProgress();
 .ms4-panel-header{border-radius:10px;padding:18px 20px;margin-bottom:16px;border-left:5px solid var(--hc)}
 .ms4-panel-tag{font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--hc);margin-bottom:5px}
 .ms4-panel-title{font-size:20px;font-weight:700;color:#fff;line-height:1.2;margin-bottom:6px}
-.ms4-panel-essence{font-size:13px;color:#CBD5E1;line-height:1.6;font-style:italic}
+.ms4-panel-essence{font-size:13px;color:#E2E8F0;line-height:1.6;font-style:italic}
 
 /* ─── HABIT IMAGE ────────────────────────────────────────────────────────────*/
 .ms4-habit-img{width:100%;border-radius:8px;display:block;margin-bottom:16px;max-height:200px;object-fit:cover}
@@ -1662,7 +1662,7 @@ ms3UpdateProgress();
 /* ─── REFLECT BOX ────────────────────────────────────────────────────────────*/
 .ms4-reflect{background:#2A1A05;border:1px solid rgba(245,158,11,.2);border-radius:8px;padding:14px 16px;margin-bottom:6px}
 .ms4-reflect-label{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#F59E0B;margin-bottom:8px}
-.ms4-reflect-q{font-size:12px;color:#CBD5E1;line-height:1.65;font-style:italic}
+.ms4-reflect-q{font-size:12px;color:#E2E8F0;line-height:1.65;font-style:italic}
 
 /* ─── PDCA INTEGRATION PANEL ────────────────────────────────────────────────*/
 .ms4-integration{padding:0 24px;display:none;animation:ms4fadein .25s ease}
@@ -1686,8 +1686,8 @@ ms3UpdateProgress();
 .ms4-checklist{text-align:left;display:flex;flex-direction:column;gap:7px;margin-bottom:20px}
 .ms4-check-item{display:flex;align-items:center;gap:10px;background:#0F172A;border-radius:7px;padding:10px 14px}
 .ms4-check-color{width:10px;height:10px;border-radius:50%;flex-shrink:0}
-.ms4-check-text{font-size:12px;color:#CBD5E1}
-.ms4-quote-box{background:#2A1505;border-left:4px solid #F59E0B;border-radius:0 8px 8px 0;padding:14px 18px;margin-bottom:8px}
+.ms4-check-text{font-size:12px;color:#E2E8F0}
+.ms4-quote-box{background:#2A1A05;border-left:4px solid #F59E0B;border-radius:0 8px 8px 0;padding:14px 18px;margin-bottom:8px}
 .ms4-quote-text{font-family:'DM Sans',sans-serif;font-style:italic;font-size:14px;color:#fff;line-height:1.6;margin-bottom:6px}
 .ms4-quote-attr{font-size:11px;color:#94A3B8}
 
@@ -1712,7 +1712,7 @@ ms3UpdateProgress();
 .ms4-progress-fill{height:100%;background:#F59E0B;border-radius:2px;transition:width .4s ease}
 
 /* ─── COURSE COMPLETE BANNER ─────────────────────────────────────────────────*/
-.ms4-course-banner{background:linear-gradient(135deg,#1E293B 0%,#2A1A05 100%);border:1px solid rgba(252,211,77,.3);border-radius:10px;padding:20px;margin-bottom:20px;text-align:center}
+.ms4-course-banner{background:#1E293B;border:1px solid rgba(252,211,77,.3);border-radius:10px;padding:20px;margin-bottom:20px;text-align:center}
 .ms4-course-banner-title{font-size:16px;font-weight:700;color:#FCD34D;margin-bottom:6px}
 .ms4-course-banner-sub{font-size:12px;color:#94A3B8;line-height:1.6}
 
@@ -2041,7 +2041,7 @@ ms3UpdateProgress();
         </div>
       </div>
       <div class="ms4-pdca-card">
-        <div class="ms4-pdca-card-phase" style="background:#FCD34D;color:#1a1000;font-size:10px">ACT</div>
+        <div class="ms4-pdca-card-phase" style="background:#FCD34D;color:#2A1A05;font-size:10px">ACT</div>
         <div class="ms4-pdca-card-body">
           <div class="ms4-pdca-card-habit" style="color:#FCD34D">Habit 16 — Yokoten</div>
           <div class="ms4-pdca-card-desc">Act is not finished — it is shared. Yokoten turns one team's improvement into every team's new baseline. Without it, the organisation re-learns the same things repeatedly and never accumulates its own capability.</div>

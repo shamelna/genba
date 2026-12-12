@@ -267,7 +267,7 @@ const getScoreInterpretation = (score) => {
   if (score >= 4.5) return { color: '#10B981', advice: 'You embody the 16 habits with consistency. Your work now is to mentor others.' };
   if (score >= 3.8) return { color: '#3B82F6', advice: 'You show solid practice. Refine one pillar with intentional focus.' };
   if (score >= 3.0) return { color: '#F59E0B', advice: 'You\'re building the habits. Focused effort will accelerate growth.' };
-  if (score >= 2.0) return { color: '#F97316', advice: 'You\'re beginning the journey. Discipline and consistency are your foundation.' };
+  if (score >= 2.0) return { color: '#F59E0B', advice: 'You\'re beginning the journey. Discipline and consistency are your foundation.' };
   return { color: '#EF4444', advice: 'You\'re at the start. Begin with Hansei and build from there.' };
 };
 
@@ -932,9 +932,9 @@ const ResultsPage = ({ results, onRetake, onDownload }) => {
           </div>
 
           <div className="bg-gradient-to-br from-[#1E3A8A] to-[#1a2744] p-8 rounded-lg border-l-4 border-[#3B82F6]">
-            <h3 className="font-bold text-[#93C5FD] uppercase tracking-widest text-sm mb-3">Your Opportunity</h3>
+            <h3 className="font-bold text-[#60A5FA] uppercase tracking-widest text-sm mb-3">Your Opportunity</h3>
             <p className="text-lg font-semibold text-white mb-2">{growthPillar.name}</p>
-            <p className="text-[#93C5FD] text-sm leading-relaxed">
+            <p className="text-[#60A5FA] text-sm leading-relaxed">
               This is your biggest growth opportunity. Commit 30 days of focused practice and you'll see transformation.
             </p>
           </div>

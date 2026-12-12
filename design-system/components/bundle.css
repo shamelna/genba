@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,400&family=Cairo:wght@400;600;700&display=swap');
+
+/* Genba Ikigai — component styles. Every value is a token from tokens.json. Flat by default. */
+
+.gi-root { background: var(--surface); color: var(--text); font-family: var(--font-ui); }
+
+/* ---------- Button ---------- */
+.gi-btn {
+  display: inline-flex; align-items: center; gap: var(--space-2);
+  font-family: var(--font-ui); font-size: 15px; line-height: 20px; font-weight: 600;
+  padding: var(--space-3) var(--space-6); border-radius: var(--radius-md);
+  border: 1px solid transparent; cursor: pointer; text-decoration: none;
+}
+.gi-btn:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+.gi-btn--primary { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.gi-btn--primary:hover { background: var(--gold); border-color: var(--gold); }
+.gi-btn--secondary { background: transparent; color: var(--text); border-color: var(--border-control); }
+.gi-btn--secondary:hover { border-color: var(--accent); }
+.gi-btn--ghost { background: transparent; color: var(--accent-ink); padding-left: 0; padding-right: 0; }
+.gi-btn[disabled] { background: var(--surface-raised); color: var(--text-muted); border-color: var(--border); cursor: not-allowed; }
+
+/* ---------- Card ---------- */
+.gi-card {
+  background: var(--surface-raised); color: var(--text);
+  border: 1px solid var(--border); border-radius: var(--radius-md); padding: var(--space-6);
+}
+.gi-card__label { font: 600 11px/16px var(--font-ui); letter-spacing: .12em; text-transform: uppercase; color: var(--accent-ink); margin: 0 0 var(--space-2); }
+.gi-card__title { font: 700 24px/30px var(--font-display); margin: 0 0 var(--space-2); }
+.gi-card__body { font: 400 16px/26px var(--font-ui); color: var(--text-secondary); margin: 0; }
+
+/* ---------- Callout (always-dark fills from the source) ---------- */
+.gi-callout { border-radius: var(--radius-md); overflow: hidden; font-family: var(--font-ui); }
+.gi-callout__head { padding: var(--space-2) var(--space-4); font: 600 11px/16px var(--font-ui); letter-spacing: .12em; text-transform: uppercase; color: var(--white); }
+.gi-callout__body { padding: var(--space-4); font-size: 14px; line-height: 22px; margin: 0; }
+.gi-callout--green .gi-callout__head { background: var(--header-green); }
+.gi-callout--green .gi-callout__body { background: var(--callout-green-bg); color: var(--callout-green-text); }
+.gi-callout--blue .gi-callout__head { background: var(--header-blue); }
+.gi-callout--blue .gi-callout__body { background: var(--callout-blue-bg); color: var(--white); }
+.gi-callout--amber .gi-callout__head { background: var(--header-amber); }
+.gi-callout--amber .gi-callout__body { background: var(--callout-amber-bg); color: var(--callout-amber-text); }
+
+/* ---------- Brand anchors (slides, video frames, social tiles) ---------- */
+.gi-frame { position: relative; background: var(--deep); color: var(--white); overflow: hidden; aspect-ratio: 16 / 9; }
+.gi-frame__topbar { position: absolute; left: 0; top: 0; width: 100%; height: 1.4%; background: var(--amber); }
+.gi-frame__corner-h { position: absolute; right: 0; top: 0; width: 12%; height: 1.25%; background: var(--gold); }
+.gi-frame__corner-v { position: absolute; right: 0; top: 0; width: .7%; height: 19.5%; background: var(--gold); }
+.gi-frame__eyebrow { position: absolute; left: 5%; top: 3.2%; font: 700 12px/1.2 var(--font-slides); letter-spacing: .15em; text-transform: uppercase; color: var(--amber); }
+
+/* ---------- Pull quote ---------- */
+.gi-quote { border-left: 4px solid var(--amber); padding: var(--space-2) 0 var(--space-2) var(--space-6); margin: 0; }
+.gi-quote__text { font: italic 400 20px/30px var(--font-display); color: var(--text); margin: 0 0 var(--space-3); }
+.gi-quote__cite { font: 600 11px/16px var(--font-ui); letter-spacing: .12em; text-transform: uppercase; color: var(--text-secondary); font-style: normal; }
+
+/* ---------- PDCA badge ---------- */
+.gi-pdca { display: inline-flex; align-items: center; gap: var(--space-2); padding: var(--space-1) var(--space-3) var(--space-1) var(--space-1); border-radius: var(--radius-pill); background: var(--surface-raised); border: 1px solid var(--border); font: 600 13px/20px var(--font-ui); color: var(--text); }
+.gi-pdca__dot { width: 24px; height: 24px; border-radius: var(--radius-pill); display: grid; place-items: center; font: 700 13px/1 var(--font-display); color: var(--deep); }
+.gi-pdca--plan .gi-pdca__dot { background: var(--pdca-plan); }
+.gi-pdca--do .gi-pdca__dot { background: var(--pdca-do); }
+.gi-pdca--check .gi-pdca__dot { background: var(--pdca-check); }
+.gi-pdca--act .gi-pdca__dot { background: var(--pdca-act); }
+
+/* ---------- Progress ---------- */
+.gi-progress { font-family: var(--font-ui); }
+.gi-progress__row { display: flex; justify-content: space-between; font-size: 14px; line-height: 22px; color: var(--text-secondary); margin-bottom: var(--space-2); }
+.gi-progress__row b { color: var(--text); font-weight: 600; }
+.gi-progress__track { height: 8px; border-radius: var(--radius-sm); background: var(--border); overflow: hidden; }
+.gi-progress__fill { height: 100%; background: var(--accent); border-radius: var(--radius-sm); }
+.gi-progress__fill--done { background: var(--gold); }
+
+/* ---------- Photo backdrop (the dusk cairn photograph) ---------- */
+.gi-photo { position: relative; overflow: hidden; background: var(--deep); color: var(--white); isolation: isolate; }
+.gi-photo__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 72% 72%; z-index: -2; }
+.gi-photo::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--overlay-veil); }
+.gi-photo--scrim::before { background: var(--overlay-scrim); }
+.gi-photo__panel { background: var(--overlay-panel); border-radius: var(--radius-md); padding: var(--space-6); }
+
+/* ---------- Image placeholder (slides) ---------- */
+.gi-placeholder { background: var(--slate); border: 2px solid var(--amber); border-radius: 0; display: grid; place-items: center; text-align: center; padding: var(--space-4); font: 700 12px/1.4 var(--font-slides); letter-spacing: .1em; text-transform: uppercase; color: var(--amber); }

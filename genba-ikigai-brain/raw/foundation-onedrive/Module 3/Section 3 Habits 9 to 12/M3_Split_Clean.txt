@@ -1,0 +1,146 @@
+# Source: OneDrive Foundation\Module 3\Section 3 Habits 9 to 12\M3_Split_Clean.bat
+# Extracted text digest (original stays in OneDrive)
+
+@echo off
+echo ================================================
+echo  Genba Ikigai - Module 3 Habit Splitter
+echo  Removes: 2) Inter-habit gaps
+echo           4) Stutter patterns
+echo           5) Isolated fillers (Umm. Yeah. Hmm.)
+echo  Keeps:   Outros, all spoken content
+echo ================================================
+echo.
+
+set INPUT=final_output.mp4
+
+echo Checking input file...
+if not exist "%INPUT%" (
+    echo ERROR: %INPUT% not found in current directory.
+    pause
+    exit /b 1
+)
+
+echo Input file found. Processing...
+echo.
+
+REM ════════════════════════════════════════════════
+REM  HABIT 9 — Improving Flow
+REM  00:00:06 to 00:04:40 — single clean extract
+REM  No inter-habit gaps, stutters or fillers found
+REM ════════════════════════════════════════════════
+echo [HABIT 9] Extracting Improving Flow...
+
+ffmpeg -y -i %INPUT% ^
+  -ss 00:00:06 -to 00:04:40 ^
+  -c copy h9_clean.mp4
+
+echo [HABIT 9] Done.
+echo.
+
+REM ════════════════════════════════════════════════
+REM  HABIT 10 — Being a Problem-Solving Coach
+REM  REMOVE rule 2: gap 00:04:40-00:04:57
+REM  REMOVE rule 4: stutter 00:05:18-00:05:31
+REM  REMOVE rule 4: stutter 00:09:30-00:09:43
+REM  REMOVE rule 4: stutter 00:09:45-00:09:56
+REM  REMOVE rule 5: filler 00:06:31-00:06:34
+REM  REMOVE rule 5: filler 00:11:00-00:11:02
+REM ════════════════════════════════════════════════
+echo [HABIT 10] Extracting Being a Problem-Solving Coach...
+
+ffmpeg -y -i %INPUT% -ss 00:04:57 -to 00:05:18 -c copy h10_seg_a.mp4
+ffmpeg -y -i %INPUT% -ss 00:05:31 -to 00:06:31 -c copy h10_seg_b.mp4
+ffmpeg -y -i %INPUT% -ss 00:06:34 -to 00:09:30 -c copy h10_seg_c.mp4
+ffmpeg -y -i %INPUT% -ss 00:09:43 -to 00:09:45 -c copy h10_seg_d.mp4
+ffmpeg -y -i %INPUT% -ss 00:09:56 -to 00:11:00 -c copy h10_seg_e.mp4
+ffmpeg -y -i %INPUT% -ss 00:11:02 -to 00:11:28 -c copy h10_seg_f.mp4
+
+(
+echo file 'h10_seg_a.mp4'
+echo file 'h10_seg_b.mp4'
+echo file 'h10_seg_c.mp4'
+echo file 'h10_seg_d.mp4'
+echo file 'h10_seg_e.mp4'
+echo file 'h10_seg_f.mp4'
+) > h10_list.txt
+
+ffmpeg -y -f concat -safe 0 -i h10_list.txt -c copy h10_clean.mp4
+
+echo [HABIT 10] Done.
+echo.
+
+REM ════════════════════════════════════════════════
+REM  HABIT 11 — Knowing the Numbers
+REM  REMOVE rule 2: gap 00:11:28-00:11:55
+REM  REMOVE rule 4: stutter 00:12:44-00:12:47
+REM  REMOVE rule 5: filler 00:16:51-00:16:52
+REM ════════════════════════════════════════════════
+echo [HABIT 11] Extracting Knowing the Numbers...
+
+ffmpeg -y -i %INPUT% -ss 00:11:55 -to 00:12:44 -c copy h11_seg_a.mp4
+ffmpeg -y -i %INPUT% -ss 00:12:47 -to 00:16:51 -c copy h11_seg_b.mp4
+ffmpeg -y -i %INPUT% -ss 00:16:52 -to 00:17:31 -c copy h11_seg_c.mp4
+
+(
+echo file 'h11_seg_a.mp4'
+echo file 'h11_seg_b.mp4'
+echo file 'h11_seg_c.mp4'
+) > h11_list.txt
+
+ffmpeg -y -f concat -safe 0 -i h11_list.txt -c copy h11_clean.mp4
+
+echo [HABIT 11] Done.
+echo.
+
+REM ════════════════════════════════════════════════
+REM  HABIT 12 — Focusing on Facts and Foxes
+REM  REMOVE rule 2: gap 00:17:31-00:17:50
+REM  REMOVE rule 4: stutter 00:18:54-00:19:01
+REM  REMOVE rule 4: stutter 00:19:33-00:19:39
+REM  REMOVE rule 5: filler 00:21:24-00:21:26
+REM  REMOVE rule 5: filler 00:22:10-00:22:12
+REM ════════════════════════════════════════════════
+echo [HABIT 12] Extracting Focusing on Facts and Foxes...
+
+ffmpeg -y -i %INPUT% -ss 00:17:50 -to 00:18:54 -c copy h12_seg_a.mp4
+ffmpeg -y -i %INPUT% -ss 00:19:01 -to 00:19:33 -c copy h12_seg_b.mp4
+ffmpeg -y -i %INPUT% -ss 00:19:39 -to 00:21:24 -c copy h12_seg_c.mp4
+ffmpeg -y -i %INPUT% -ss 00:21:26 -to 00:22:10 -c copy h12_seg_d.mp4
+
+(
+echo file 'h12_seg_a.mp4'
+echo file 'h12_seg_b.mp4'
+echo file 'h12_seg_c.mp4'
+echo file 'h12_seg_d.mp4'
+) > h12_list.txt
+
+ffmpeg -y -f concat -safe 0 -i h12_list.txt -c copy h12_clean.mp4
+
+echo [HABIT 12] Done.
+echo.
+
+REM ════════════════════════════════════════════════
+REM  CLEANUP temp files
+REM ════════════════════════════════════════════════
+echo Cleaning up temp segment files...
+
+del h10_seg_a.mp4 h10_seg_b.mp4 h10_seg_c.mp4 2>nul
+del h10_seg_d.mp4 h10_seg_e.mp4 h10_seg_f.mp4 h10_list.txt 2>nul
+del h11_seg_a.mp4 h11_seg_b.mp4 h11_seg_c.mp4 h11_list.txt 2>nul
+del h12_seg_a.mp4 h12_seg_b.mp4 h12_seg_c.mp4 h12_seg_d.mp4 h12_list.txt 2>nul
+
+echo.
+echo ================================================
+echo  OUTPUT FILES:
+echo  h9_clean.mp4  - Habit 9:  Improving Flow
+echo  h10_clean.mp4 - Habit 10: Being a Problem-Solving Coach
+echo  h11_clean.mp4 - Habit 11: Knowing the Numbers
+echo  h12_clean.mp4 - Habit 12: Focusing on Facts and Foxes
+echo ================================================
+echo.
+if exist h9_clean.mp4  (echo  [OK] h9_clean.mp4)  else (echo  [FAIL] h9_clean.mp4)
+if exist h10_clean.mp4 (echo  [OK] h10_clean.mp4) else (echo  [FAIL] h10_clean.mp4)
+if exist h11_clean.mp4 (echo  [OK] h11_clean.mp4) else (echo  [FAIL] h11_clean.mp4)
+if exist h12_clean.mp4 (echo  [OK] h12_clean.mp4) else (echo  [FAIL] h12_clean.mp4)
+echo.
+pause

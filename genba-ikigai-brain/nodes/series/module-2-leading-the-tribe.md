@@ -16,3 +16,4 @@ Habits 5-8. Case study Chapter 3, The Team She Never Built. Image set includes h
 - This **builds on** [[module-1-leading-self]]
 - This **follows** [[standard-module-structure]]
 - This **applies** [[pdca]]
+- This **is documented in** [[foundation-slide-decks]]

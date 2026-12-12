@@ -115,23 +115,23 @@ export default function Progress() {
               <RadarChart data={prepareRadarData()}>
                 <PolarGrid 
                   gridType="polygon" 
-                  stroke="#4A6478" 
+                  stroke="#64748B" 
                   radialLines={true}
                 />
                 <PolarAngleAxis 
                   dataKey="habit" 
-                  tick={{ fill: '#7A9BB0', fontSize: 10 }}
+                  tick={{ fill: '#94A3B8', fontSize: 10 }}
                   className="text-xs"
                 />
                 <PolarRadiusAxis
                   angle={90}
                   domain={[0, 5]}
-                  tick={{ fill: '#4A6478', fontSize: 10 }}
+                  tick={{ fill: '#64748B', fontSize: 10 }}
                 />
                 <Radar
                   name="Score"
                   dataKey="score"
-                  stroke="#FFD559"
+                  stroke="#F59E0B"
                   fill="rgba(255, 213, 89, 0.15)"
                   strokeWidth={2}
                 />

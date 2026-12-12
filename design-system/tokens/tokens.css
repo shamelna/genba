@@ -1,0 +1,97 @@
+/* Genba Ikigai — generated from tokens.json */
+:root, [data-theme="dusk"] {
+  --deep: #0F172A;
+  --slate: #1E293B;
+  --light: #334155;
+  --amber: #F59E0B;
+  --gold: #FCD34D;
+  --white: #FFFFFF;
+  --gray: #94A3B8;
+  --muted: #64748B;
+  --green: #10B981;
+  --blue: #3B82F6;
+  --error: #EF4444;
+  --purple: #8B5CF6;
+  --callout-green-bg: #0D2418;
+  --callout-green-text: #6EE7B7;
+  --callout-blue-bg: #1A2744;
+  --callout-amber-bg: #2A1A05;
+  --callout-amber-text: #FDE68A;
+  --header-green: #065F46;
+  --header-blue: #1E3A8A;
+  --header-amber: #78350F;
+  --pdca-plan: var(--blue);
+  --pdca-do: var(--green);
+  --pdca-check: var(--amber);
+  --pdca-act: var(--gold);
+  --overlay-veil: rgba(15, 23, 42, 0.55);
+  --overlay-scrim: rgba(15, 23, 42, 0.72);
+  --overlay-panel: rgba(15, 23, 42, 0.8);
+  --surface: var(--deep);
+  --surface-raised: var(--slate);
+  --border: var(--light);
+  --border-control: var(--muted);
+  --text: var(--white);
+  --text-secondary: var(--gray);
+  --text-muted: var(--muted);
+  --accent: var(--amber);
+  --on-accent: var(--deep);
+  --accent-ink: var(--amber);
+  --focus-ring: var(--amber);
+  --success: var(--green);
+  --info-text: #60A5FA;
+  --danger-text: #F87171;
+  --shadow-soft: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.3);
+  --shadow-gold: 0 0 20px rgba(245, 158, 11, 0.3);
+}
+[data-theme="paper"] {
+  --surface: #F8FAFC;
+  --surface-raised: #FFFFFF;
+  --border: #E2E8F0;
+  --border-control: #64748B;
+  --text: var(--deep);
+  --text-secondary: #475569;
+  --text-muted: #64748B;
+  --accent-ink: #B45309;
+  --focus-ring: #B45309;
+  --success: #047857;
+  --info-text: #1D4ED8;
+  --danger-text: #B91C1C;
+}
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-pill: 999px;
+  --font-display: Georgia, "Times New Roman", serif;
+  --font-slides: "Trebuchet MS", "Segoe UI", sans-serif;
+  --font-ui: "DM Sans", "Trebuchet MS", system-ui, sans-serif;
+  --font-arabic: Cairo, "DM Sans", sans-serif;
+}
+.display-xl { font-family: var(--font-display); font-size: 56px; line-height: 60px; font-weight: 700; letter-spacing: -0.01em; }
+.display { font-family: var(--font-display); font-size: 32px; line-height: 38px; font-weight: 700; }
+.title { font-family: var(--font-display); font-size: 24px; line-height: 30px; font-weight: 700; }
+.quote { font-family: var(--font-display); font-size: 20px; line-height: 30px; font-weight: 400; font-style: italic; }
+.pdca-letter { font-family: var(--font-display); font-size: 96px; line-height: 1; font-weight: 700; }
+.slide-title { font-family: var(--font-display); font-size: 43px; line-height: 1.1; font-weight: 700; }
+.slide-section { font-family: var(--font-display); font-size: 32px; line-height: 1.15; font-weight: 700; }
+.slide-body { font-family: var(--font-slides); font-size: 19px; line-height: 1.45; font-weight: 400; }
+.slide-eyebrow { font-family: var(--font-slides); font-size: 12px; line-height: 1.2; font-weight: 700; letter-spacing: 0.15em; }
+.slide-caption { font-family: var(--font-slides); font-size: 14px; line-height: 1.35; font-weight: 400; }
+.heading { font-family: var(--font-ui); font-size: 18px; line-height: 26px; font-weight: 600; }
+.body { font-family: var(--font-ui); font-size: 16px; line-height: 26px; font-weight: 400; }
+.body-sm { font-family: var(--font-ui); font-size: 14px; line-height: 22px; font-weight: 400; }
+.label { font-family: var(--font-ui); font-size: 11px; line-height: 16px; font-weight: 600; letter-spacing: 0.12em; }
+.embed-card-heading { font-family: var(--font-ui); font-size: 13px; line-height: 18px; font-weight: 600; }
+.embed-body { font-family: var(--font-ui); font-size: 13px; line-height: 20px; font-weight: 400; }
+.button { font-family: var(--font-ui); font-size: 15px; line-height: 20px; font-weight: 600; }
+.arabic-body { font-family: var(--font-arabic); font-size: 17px; line-height: 1.8; font-weight: 400; }

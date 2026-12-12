@@ -356,14 +356,14 @@ export default function CaseStudyPage() {
     return (
       <div
         className="min-h-screen flex flex-col items-center justify-center px-6"
-        style={{ background: '#0e1c28' }}
+        style={{ background: '#0F172A' }}
       >
         <div
           className="w-full flex flex-col"
-          style={{ maxWidth: '560px', background: '#1C2B3A', borderRadius: '16px', overflow: 'hidden' }}
+          style={{ maxWidth: '560px', background: '#0F172A', borderRadius: '16px', overflow: 'hidden' }}
         >
           {/* Header */}
-          <div className="px-6 pt-8 pb-5" style={{ borderBottom: '1px solid rgba(46,65,86,0.6)' }}>
+          <div className="px-6 pt-8 pb-5" style={{ borderBottom: '1px solid rgba(30,41,59,0.6)' }}>
             <div className="flex items-center gap-3 mb-3">
               <span className="text-2xl">🎯</span>
               <h2 className="text-xl font-light text-gi-white tracking-wide">
@@ -381,18 +381,18 @@ export default function CaseStudyPage() {
               <div
                 key={idx}
                 className="flex items-start gap-4 py-4"
-                style={{ borderBottom: idx < checklistItems.length - 1 ? '1px solid rgba(46,65,86,0.4)' : 'none' }}
+                style={{ borderBottom: idx < checklistItems.length - 1 ? '1px solid rgba(30,41,59,0.4)' : 'none' }}
               >
                 {/* Checkbox */}
                 <div
                   className="flex-shrink-0 w-6 h-6 rounded-full flex items-center justify-center mt-0.5"
                   style={{
-                    background: item.done ? 'rgba(74,179,160,0.15)' : 'rgba(74,100,120,0.2)',
-                    border: `2px solid ${item.done ? '#4AB3A0' : 'rgba(74,100,120,0.5)'}`,
+                    background: item.done ? 'rgba(16,185,129,0.15)' : 'rgba(100,116,139,0.2)',
+                    border: `2px solid ${item.done ? '#10B981' : 'rgba(100,116,139,0.5)'}`,
                   }}
                 >
                   {item.done && (
-                    <span style={{ color: '#4AB3A0', fontSize: '11px', fontWeight: 700 }}>✓</span>
+                    <span style={{ color: '#10B981', fontSize: '11px', fontWeight: 700 }}>✓</span>
                   )}
                 </div>
 
@@ -400,7 +400,7 @@ export default function CaseStudyPage() {
                 <div className="flex-1 min-w-0">
                   <p
                     className="text-sm leading-snug"
-                    style={{ color: item.done ? '#7A9BB0' : '#E8EFF5' }}
+                    style={{ color: item.done ? '#94A3B8' : '#FFFFFF' }}
                   >
                     {item.label}
                   </p>
@@ -408,7 +408,7 @@ export default function CaseStudyPage() {
                     <button
                       onClick={item.ctaAction}
                       className="mt-2 text-xs font-medium transition-opacity hover:opacity-80"
-                      style={{ color: '#FFD559' }}
+                      style={{ color: '#F59E0B' }}
                     >
                       {item.cta}
                     </button>
@@ -461,7 +461,7 @@ export default function CaseStudyPage() {
           <div className="max-w-2xl mx-auto">
             <div
               className="rounded-gi p-5 mb-6"
-              style={{ background: 'rgba(255,213,89,0.06)', border: '1px solid rgba(255,213,89,0.15)' }}
+              style={{ background: 'rgba(245,158,11,0.06)', border: '1px solid rgba(245,158,11,0.15)' }}
             >
               <p className="text-gi-gold text-xs uppercase tracking-widest mb-3">Journal Prompt</p>
               <p className="text-gi-horizon text-sm leading-relaxed italic">{study.journalPrompt}</p>
@@ -522,7 +522,7 @@ export default function CaseStudyPage() {
         {/* Header */}
         <div
           className="px-5 py-4 flex items-center gap-3 flex-shrink-0"
-          style={{ borderBottom: '1px solid rgba(46,65,86,0.8)', background: '#1C2B3A' }}
+          style={{ borderBottom: '1px solid rgba(30,41,59,0.8)', background: '#0F172A' }}
         >
           <button
             onClick={() => navigate('/home')}
@@ -536,10 +536,10 @@ export default function CaseStudyPage() {
           </div>
           <div
             className="flex items-center gap-1.5 px-3 py-1 rounded-full"
-            style={{ background: 'rgba(74,179,160,0.15)', border: '1px solid rgba(74,179,160,0.3)' }}
+            style={{ background: 'rgba(16,185,129,0.15)', border: '1px solid rgba(16,185,129,0.3)' }}
           >
-            <span style={{ color: '#4AB3A0', fontSize: '10px', fontWeight: 700 }}>✓</span>
-            <span className="text-xs font-medium" style={{ color: '#4AB3A0' }}>Complete</span>
+            <span style={{ color: '#10B981', fontSize: '10px', fontWeight: 700 }}>✓</span>
+            <span className="text-xs font-medium" style={{ color: '#10B981' }}>Complete</span>
           </div>
         </div>
 
@@ -549,11 +549,11 @@ export default function CaseStudyPage() {
             {/* Completion badge */}
             <div
               className="rounded-gi p-5 mb-5 flex items-center gap-4"
-              style={{ background: 'rgba(74,179,160,0.08)', border: '1px solid rgba(74,179,160,0.2)' }}
+              style={{ background: 'rgba(16,185,129,0.08)', border: '1px solid rgba(16,185,129,0.2)' }}
             >
               <div
                 className="w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0"
-                style={{ background: 'rgba(74,179,160,0.2)' }}
+                style={{ background: 'rgba(16,185,129,0.2)' }}
               >
                 <span className="text-2xl">✓</span>
               </div>
@@ -576,7 +576,7 @@ export default function CaseStudyPage() {
                       <div
                         key={act.actNumber}
                         className="rounded-gi p-4"
-                        style={{ background: '#1C2B3A', border: '1px solid rgba(46,65,86,0.8)' }}
+                        style={{ background: '#0F172A', border: '1px solid rgba(30,41,59,0.8)' }}
                       >
                         <div className="flex items-center justify-between mb-2">
                           <div>
@@ -584,9 +584,9 @@ export default function CaseStudyPage() {
                             <p className="text-gi-horizon text-xs mt-0.5">{act.habitFocus}</p>
                           </div>
                           {saved ? (
-                            <span className="text-xs px-2 py-0.5 rounded-full" style={{ background: 'rgba(74,179,160,0.15)', color: '#4AB3A0', border: '1px solid rgba(74,179,160,0.3)' }}>✓ Reflected</span>
+                            <span className="text-xs px-2 py-0.5 rounded-full" style={{ background: 'rgba(16,185,129,0.15)', color: '#10B981', border: '1px solid rgba(16,185,129,0.3)' }}>✓ Reflected</span>
                           ) : (
-                            <span className="text-xs px-2 py-0.5 rounded-full" style={{ background: 'rgba(74,100,120,0.2)', color: '#7A9BB0', border: '1px solid rgba(74,100,120,0.3)' }}>Skipped</span>
+                            <span className="text-xs px-2 py-0.5 rounded-full" style={{ background: 'rgba(100,116,139,0.2)', color: '#94A3B8', border: '1px solid rgba(100,116,139,0.3)' }}>Skipped</span>
                           )}
                         </div>
                         {saved?.reflectionAnswers && (
@@ -594,7 +594,7 @@ export default function CaseStudyPage() {
                             {act.questions.map((q, qi) => {
                               const ans = saved.reflectionAnswers[qi];
                               return ans ? (
-                                <div key={qi} className="text-xs" style={{ borderLeft: '2px solid rgba(74,179,160,0.3)', paddingLeft: '8px' }}>
+                                <div key={qi} className="text-xs" style={{ borderLeft: '2px solid rgba(16,185,129,0.3)', paddingLeft: '8px' }}>
                                   <p className="text-gi-mist mb-0.5">{q.question}</p>
                                   <p className="text-gi-white italic">"{ans}"</p>
                                 </div>
@@ -620,7 +620,7 @@ export default function CaseStudyPage() {
                       <div
                         key={i}
                         className="rounded-gi p-4"
-                        style={{ background: '#1C2B3A', border: '1px solid rgba(46,65,86,0.8)' }}
+                        style={{ background: '#0F172A', border: '1px solid rgba(30,41,59,0.8)' }}
                       >
                         <p className="text-gi-mist text-xs mb-2 leading-snug">{question}</p>
                         {answer ? (
@@ -635,7 +635,7 @@ export default function CaseStudyPage() {
               ) : (
                 <div
                   className="rounded-gi p-4 text-center"
-                  style={{ background: '#1C2B3A', border: '1px solid rgba(46,65,86,0.8)' }}
+                  style={{ background: '#0F172A', border: '1px solid rgba(30,41,59,0.8)' }}
                 >
                   <p className="text-gi-mist text-sm">No reflection saved yet.</p>
                 </div>
@@ -650,7 +650,7 @@ export default function CaseStudyPage() {
                   setVisibleCount(scenes.length);
                 }}
                 className="w-full py-4 rounded-gi font-semibold text-base transition-opacity hover:opacity-90"
-                style={{ background: '#253545', color: '#E8EFF5', border: '1px solid rgba(74,100,120,0.5)' }}
+                style={{ background: '#1E293B', color: '#FFFFFF', border: '1px solid rgba(100,116,139,0.5)' }}
               >
                 Re-read the Story
               </button>
@@ -659,7 +659,7 @@ export default function CaseStudyPage() {
                   setShowReflection(true);
                 }}
                 className="w-full py-4 rounded-gi font-semibold text-base transition-opacity hover:opacity-90"
-                style={{ background: 'rgba(255,213,89,0.1)', color: '#FFD559', border: '1px solid rgba(255,213,89,0.3)' }}
+                style={{ background: 'rgba(245,158,11,0.1)', color: '#F59E0B', border: '1px solid rgba(245,158,11,0.3)' }}
               >
                 Redo Reflection
               </button>
@@ -707,7 +707,7 @@ export default function CaseStudyPage() {
      */
     <div
       className="min-h-screen flex flex-col items-center"
-      style={{ background: '#0e1c28' }}
+      style={{ background: '#0F172A' }}
     >
       {/* Progress bar — full width of the page */}
       <div className="w-full flex-shrink-0">
@@ -718,11 +718,11 @@ export default function CaseStudyPage() {
       {isReviewMode && (
         <div
           className="w-full flex-shrink-0 px-4 py-3"
-          style={{ background: 'linear-gradient(90deg, rgba(74,179,160,0.1) 0%, rgba(74,179,160,0.05) 100%)', borderBottom: '1px solid rgba(74,179,160,0.2)' }}
+          style={{ background: 'rgba(16,185,129,0.08)', borderBottom: '1px solid rgba(16,185,129,0.2)' }}
         >
           <div className="max-w-2xl mx-auto flex items-center justify-between">
             <div className="flex items-center gap-3">
-              <div className="w-8 h-8 rounded-full flex items-center justify-center" style={{ background: 'rgba(74,179,160,0.2)', color: '#4AB3A0' }}>
+              <div className="w-8 h-8 rounded-full flex items-center justify-center" style={{ background: 'rgba(16,185,129,0.2)', color: '#10B981' }}>
                 <span className="text-sm font-bold">✓</span>
               </div>
               <div>
@@ -771,7 +771,7 @@ export default function CaseStudyPage() {
           maxWidth: '680px',
           flex: 1,
           minHeight: 0,
-          background: '#1C2B3A',
+          background: '#0F172A',
           /* Subtle side shadows to make it "float" on desktop */
           boxShadow: '0 0 80px rgba(0,0,0,0.6)',
         }}
@@ -779,7 +779,7 @@ export default function CaseStudyPage() {
         {/* Header */}
         <div
           className="flex items-center justify-between px-5 py-4 flex-shrink-0"
-          style={{ borderBottom: '1px solid rgba(46,65,86,0.8)' }}
+          style={{ borderBottom: '1px solid rgba(30,41,59,0.8)' }}
         >
           <div className="flex items-center gap-3">
             <button
@@ -802,7 +802,7 @@ export default function CaseStudyPage() {
             <div className="flex gap-1 mt-1 justify-end">
               {isReviewMode ? (
                 <div className="flex items-center gap-1">
-                  <div className="w-2 h-2 rounded-full" style={{ background: '#4AB3A0' }} />
+                  <div className="w-2 h-2 rounded-full" style={{ background: '#10B981' }} />
                   <span className="text-xs text-gi-mist">All scenes visible</span>
                 </div>
               ) : (
@@ -813,7 +813,7 @@ export default function CaseStudyPage() {
                     style={{
                       width: i < visibleCount ? 6 : 4,
                       height: 4,
-                      background: i < visibleCount ? '#FFD559' : '#4A6478',
+                      background: i < visibleCount ? '#F59E0B' : '#64748B',
                       opacity: i < visibleCount ? 1 : 0.4,
                     }}
                   />
@@ -842,14 +842,14 @@ export default function CaseStudyPage() {
             <div
               className="mx-4 my-5 rounded-gi p-5"
               style={{
-                background: 'rgba(255,213,89,0.06)',
-                border: '1px solid rgba(255,213,89,0.2)',
+                background: 'rgba(245,158,11,0.06)',
+                border: '1px solid rgba(245,158,11,0.2)',
                 animation: 'fadeIn 0.5s ease',
               }}
             >
               <p
                 className="text-xs font-semibold uppercase tracking-widest mb-3"
-                style={{ color: '#FFD559', letterSpacing: '0.12em' }}
+                style={{ color: '#F59E0B', letterSpacing: '0.12em' }}
               >
                 PDCA — Your Next Step
               </p>
@@ -863,7 +863,7 @@ export default function CaseStudyPage() {
                   <div key={letter} className="flex items-start gap-3">
                     <div
                       className="flex-shrink-0 w-7 h-7 rounded-full flex items-center justify-center text-xs font-bold"
-                      style={{ background: 'rgba(255,213,89,0.15)', color: '#FFD559' }}
+                      style={{ background: 'rgba(245,158,11,0.15)', color: '#F59E0B' }}
                     >
                       {letter}
                     </div>
@@ -888,8 +888,8 @@ export default function CaseStudyPage() {
         <div
           className="px-5 pb-6 pt-3 flex-shrink-0"
           style={{
-            borderTop: '1px solid rgba(46,65,86,0.6)',
-            background: '#1C2B3A',
+            borderTop: '1px solid rgba(30,41,59,0.6)',
+            background: '#0F172A',
             position: 'sticky',
             bottom: 0,
           }}

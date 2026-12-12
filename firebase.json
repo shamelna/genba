@@ -33,6 +33,14 @@
         "destination": "/course/thankyou/index.html"
       },
       {
+        "source": "/course/checkout/**",
+        "destination": "/course/checkout/index.html"
+      },
+      {
+        "source": "/course/checkout-success/**",
+        "destination": "/course/checkout-success/index.html"
+      },
+      {
         "source": "/course/first-ground/**",
         "destination": "/course/first-ground/index.html"
       },

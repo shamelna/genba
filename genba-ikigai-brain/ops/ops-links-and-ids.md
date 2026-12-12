@@ -3,7 +3,7 @@ type: ops
 title: Links, IDs and endpoints
 source: MARKETING_RESOURCES §2; FIREBASE_IMAGE_LINKS §15; memory notes
 status: current
-updated: 2026-10-03
+updated: 2026-11-03
 aliases: []
 ---
 
@@ -23,6 +23,7 @@ No credentials are stored here.
 - Progress dashboard site: genba-progress (hosting target `progress` in progress/.firebaserc); deploy via [[deploy-genba-apps]] or progress/deploy_now.bat
 - Root Cloud Functions base: https://us-central1-genba-d778a.cloudfunctions.net — teachableCallback, saveAssessment, sendAssessmentEmail, getAssessmentResults, submitCohortLead, sendExamPassEmail, submitFeedback, senseiFeedback (callable)
 - Workspace root (all four codebases): C:\Users\eng_a\Documents\Genba Ikigai — structure in [[project-structure-and-deployment-doc]]
+- Course production corpus: OneDrive `Ahmed\Kaizen\Kaizen made Easy\Partnerships\Mark Forkun\Courses\Foundation` (second workspace root; ~20 GB; digests in raw/foundation-onedrive/, INDEX.md lists media) — [[foundation-onedrive-library]]
 
 ## Connects to
 - This **supports** [[write-marketing-post]], [[process-meeting-transcript]]

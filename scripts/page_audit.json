@@ -1,0 +1,269 @@
+{
+ "arabic-home1": {
+  "blocks": [
+   "video",
+   "pricing_v3",
+   "banner",
+   "banner",
+   "text_with_image_grid",
+   "image_with_text",
+   "curriculum_v2",
+   "banner",
+   "text",
+   "email_leads_form",
+   "featured_products"
+  ],
+  "heads": [
+   "ًمرحبا",
+   "Scientific Problem Solving using the 7 Quality Tools\nباللغة العربية",
+   "Scientific Problem Solving using the 7 Quality Tools",
+   "باللغة العربية",
+   "تعرف على المدرب",
+   "تعرف على المدرب"
+  ],
+  "cta": [
+   "Preview as public",
+   "Kaizen Academy",
+   "Less",
+   "Enroll now",
+   "اشترك الآن"
+  ],
+  "arabic": true,
+  "len": 3112
+ },
+ "en-home": {
+  "blocks": [
+   "banner",
+   "pricing_v3",
+   "curriculum_v2",
+   "image",
+   "banner",
+   "image",
+   "text"
+  ],
+  "heads": [
+   "Scientific Problem Solving using the 7 Quality Tools\n\n\nProvided by Kaizen Academy Australia",
+   "Scientific Problem Solving using the 7 Quality Tools",
+   "Your Coach: Ahmed Radwan",
+   "Your Coach: Ahmed Radwan",
+   "7-Day Money-Back Guarantee"
+  ],
+  "cta": [
+   "Preview as public",
+   "Kaizen Academy",
+   "Enrol Today",
+   "Less",
+   "Enrol Now!"
+  ],
+  "arabic": false,
+  "len": 3184
+ },
+ "en-home-1": {
+  "blocks": [
+   "video",
+   "pricing_v3",
+   "banner",
+   "banner",
+   "text_with_image_grid",
+   "curriculum_v2",
+   "banner",
+   "text",
+   "email_leads_form"
+  ],
+  "heads": [
+   "Welcome !",
+   "Scientific Problem Solving using the 7 Quality Tools",
+   "Scientific Problem Solving using the 7 Quality Tools",
+   "Your Coach: Ahmed Radwan",
+   "Your Coach: Ahmed Radwan"
+  ],
+  "cta": [
+   "Preview as public",
+   "Kaizen Academy",
+   "Less",
+   "Subscribe",
+   "Subscribe Now"
+  ],
+  "arabic": false,
+  "len": 3248
+ },
+ "advanced-value-stream-mapping": {
+  "blocks": [
+   "banner",
+   "curriculum_v2",
+   "pricing_v3",
+   "image",
+   "text_with_image_grid",
+   "featured_products",
+   "image",
+   "text"
+  ],
+  "heads": [
+   "Advanced Value Stream Mapping",
+   "Advanced Value Stream Mapping",
+   "7-Day Money-Back Guarantee"
+  ],
+  "cta": [
+   "Preview as public",
+   "Kaizen Academy",
+   "Enroll Now",
+   "PREVIEW",
+   "START"
+  ],
+  "arabic": false,
+  "len": 3603
+ },
+ "toyota-production-system-and-lean-fundamentals1": {
+  "blocks": [
+   "image",
+   "pricing_v3",
+   "curriculum_v2",
+   "text"
+  ],
+  "heads": [
+   "7-Day Money-Back Guarantee"
+  ],
+  "cta": [
+   "Preview as public",
+   "Kaizen Academy",
+   "Enroll now",
+   "PREVIEW",
+   "START"
+  ],
+  "arabic": false,
+  "len": 2455
+ },
+ "arabic-lean-six-sigma-yellow-belt-iassc": {
+  "blocks": [
+   "video",
+   "pricing_v3",
+   "banner",
+   "banner",
+   "curriculum_v2",
+   "text",
+   "text_with_image_grid",
+   "featured_products",
+   "email_leads_form",
+   "text"
+  ],
+  "heads": [
+   "مرحباً",
+   "كورس 6 سيجما - الحزام الأصفر\nالمؤهل للحصول على الشهادة الدولية من\nIASSC",
+   "كورس 6 سيجما - الحزام الأصفر",
+   "المؤهل للحصول على الشهادة الدولية من",
+   "IASSC",
+   "تعرف على المدرب",
+   "تعرف على المدرب",
+   "7-Day Money-Back Guarantee"
+  ],
+  "cta": [
+   "Preview as public",
+   "Kaizen Academy",
+   "Less",
+   "Enroll now",
+   "اشترك الآن"
+  ],
+  "arabic": true,
+  "len": 3966
+ },
+ "5s-learning-course": {
+  "blocks": [
+   "curriculum_v2",
+   "pricing_v3",
+   "featured_products",
+   "text"
+  ],
+  "heads": [
+   "This course is closed for enrollment.",
+   "7-Day Money-Back Guarantee"
+  ],
+  "cta": [
+   "Preview as public",
+   "Kaizen Academy",
+   "PREVIEW",
+   "START",
+   "START"
+  ],
+  "arabic": false,
+  "len": 1929
+ },
+ "tpm-fundamentals": {
+  "blocks": [
+   "banner",
+   "pricing_v3",
+   "curriculum_v2"
+  ],
+  "heads": [
+   "TPM Fundamentals"
+  ],
+  "cta": [
+   "Preview as public",
+   "Kaizen Academy",
+   "Enroll in course",
+   "Enroll now",
+   "START"
+  ],
+  "arabic": false,
+  "len": 729
+ },
+ "business-process-management": {
+  "blocks": [
+   "image",
+   "pricing_v3",
+   "curriculum_v2"
+  ],
+  "heads": [],
+  "cta": [
+   "Preview as public",
+   "Kaizen Academy",
+   "Enroll now",
+   "PREVIEW",
+   "PREVIEW"
+  ],
+  "arabic": false,
+  "len": 1261
+ },
+ "business-process-management1": {
+  "blocks": [
+   "pricing_v3",
+   "curriculum_v2"
+  ],
+  "heads": [],
+  "cta": [
+   "Preview as public",
+   "Kaizen Academy",
+   "Enroll now",
+   "PREVIEW",
+   "PREVIEW"
+  ],
+  "arabic": false,
+  "len": 1062
+ },
+ "biological-outbreak-management-assessment-and-support-biomass": {
+  "blocks": [
+   "banner",
+   "image_with_text",
+   "text",
+   "text_with_image_grid",
+   "curriculum_v2",
+   "pricing_v3",
+   "image_with_text",
+   "featured_products",
+   "email_leads_form"
+  ],
+  "heads": [
+   "Example Banner",
+   "Example Banner",
+   "This course is closed for enrollment."
+  ],
+  "cta": [
+   "Preview as public",
+   "Kaizen Academy",
+   "[Set a button action]",
+   "START",
+   "View All Products"
+  ],
+  "arabic": false,
+  "len": 2867
+ }
+}

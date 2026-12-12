@@ -1,0 +1,339 @@
+# Source: OneDrive Foundation\Case Study 2.0\Biotech\Genba Ikigai - Biotech Case Study 2  Leading the Tribe.docx
+# Extracted text digest (original stays in OneDrive)
+
+GENBA IKIGAI – LEADING TO SERVE
+CASE STUDY: ME, MY GENBA IKIGAI PDCA, AND MY REFLECTIVE INNER VOICE
+Global Biotech Manufacturing Series – Case Study 2
+Leading the Tribe: Visual Management, Building and Leading the Tribe, Mendoumi and Celebrating
+Based on Genba Ikigai – Leading to Serve and the Kaizen Academy 16 Habits learning programme
+INTRODUCTION
+Six weeks have passed since the difficult Launch Readiness Review described in Case Study 1.
+Something has changed. The stakeholders have stopped arguing about whose fault the PPQ deviations were. They have agreed that NVX-214 is a network problem, not a site problem. A joint Launch Recovery Team has been formed, with members from Site Alpha, Site Beta, Quality, engineering and the franchise supply team. An Obeya room has been set up at Site Beta. Three experienced operators and a process scientist from Site Alpha have been seconded to Site Beta for eight weeks.
+This is real progress. But forming a team is not the same as building a tribe.
+The Launch Recovery Team is now working hard, but not yet working as one. The visual boards in the Obeya are full of information that few people read. The members from the two sites are polite to each other in meetings and critical of each other in the canteen. Competency records say people are trained, while the Genba shows that only a few can perform the most critical steps consistently. People are tired. And the first real success—a repeat PPQ batch that met every specification—is about to be celebrated in a way that could damage trust rather than build it.
+You have completed Section One (Leading Self) and Section Two (Leading the Tribe) of the Genba Ikigai – Leading to Serve 16 Habits programme. In Case Study 1, you used Hansei, Humility, Integrity and Respect to examine your own leadership. In this case study, you move from leading yourself to leading others. You will use four habits as a PDCA cycle for leading the tribe:
+Habit 5: Managing through Visualisation
+Habit 6: Building and Leading the Tribe
+Habit 7: Caring for Others – Mendoumi
+Habit 8: Celebrating
+Remember what the tribe is: a group of people connected to one another, connected to a leader and connected to an idea. In this case, the idea is simple and powerful—a safe, reliable medicine for patients with a rare disease who are waiting for it.
+HOW TO USE THIS CASE STUDY
+As in Case Study 1, you may take the role of any one of the following stakeholders:
+Head of Global Biotech Manufacturing, Global Healthcare Operations
+Site Director, Sending Site (Site Alpha – experienced drug-substance site)
+Site Director, Receiving Site (Site Beta – newly expanded biotech site)
+Franchise Operations Director (commercial franchise responsible for the launch and supply to markets)
+Site Quality Director, Receiving Site
+If you completed Case Study 1, you may keep the same role, so that you can follow your own development through the series. Alternatively, choose a different role, to see the tribe from another seat.
+The case study can be used individually, in pairs or as a cross-functional group, with each participant taking a different role. General questions apply to every role. Where you see "Role lens", answer the questions for your chosen role—and read the others, because leading a tribe means understanding the pressures of every member.
+Before you begin, look back at your Personal PDCA Action Plan from Case Study 1. Which commitments did you keep? Which did you not? Keep your answer in mind; the Genba Sensei will ask.
+LEADING THE TRIBE: THE CHALLENGES THAT TEST EACH HABIT
+The table below shows how the four Leading the Tribe habits are tested in this case study. Read it before you begin, and return to it at the end.
+THE BUSINESS SITUATION SIX WEEKS LATER
+The Launch Recovery Team has made important progress:
+The root cause of the single-use bag leaks has been confirmed. It was linked to the way the new transfer lines were connected—the step the night-shift team leader described in Case Study 1. A revised connection method and a one-point lesson have been introduced.
+The bioburden excursion in PPQ batch 2 was traced to extended hold times caused by delays in cleaning the purification suite, where the cleaning team was two people short.
+A repeat PPQ batch (batch 4) has just met every specification, with titre close to the Site Alpha level.
+The regulatory submission timeline has been reset. Launch in the first wave of countries is now expected six weeks later than originally planned, using a combination of Site Alpha launch stock and Site Beta supply.
+However, the recovery is fragile. Two further PPQ batches are needed. The deviation and CAPA backlog is falling but is still high. The Operations leadership team has asked for "full confidence" before the next quarterly review.
+The Launch Recovery Team
+The Launch Recovery Team has 22 members:
+3 senior operators and 1 process scientist seconded from Site Alpha
+4 shift team leaders and 6 operators from Site Beta, across day and night shifts
+2 QA specialists and 1 QC analyst from Site Beta
+2 engineers (single-use systems and automation)
+1 supply planner from the franchise
+1 project manager from the global technology transfer office
+1 production manager from Site Beta, who leads the team day to day
+The team meets every morning in the Obeya room. A weekly steering meeting is held with the five senior stakeholders.
+WHAT THE GENBA SHOWS
+For the first time since the project began, the Head of Global Biotech Manufacturing visits Site Beta in person. The Site Beta Director, the Site Alpha Director (who has travelled for the day), the Site Quality Director and the Franchise Operations Director join the Genba walk. They begin in the Obeya room.
+The Obeya room
+The walls are covered. There are printed Gantt charts, a risk register in small font, a deviation list exported from the quality system, a printed copy of the global project dashboard and several pages of meeting minutes. Most of it was prepared by the project manager and printed on Monday. It is now Thursday.
+There is no simple view of Safety, People, Quality, Delivery and Cost. There is nothing on the walls that shows how the members are, how many hours they are working, or which skills the team has and lacks. There are no handwritten actions from this morning's meeting.
+The Genba walk
+The Head of Global Biotech Manufacturing asks a few simple questions as the group walks from the Obeya to the bioreactor suite. The answers are honest, but revealing.
+Q. How many transfer-line connections have been made since the new method was introduced, and how many were right first time?
+A. I believe they have all been fine. The engineers would know. I can check the system when we get back.
+Q. How many members on the night shift are qualified to make the connection without supervision?
+A. They have all been trained. Everyone has signed the procedure.
+Q. And how many of them could teach it to someone else?
+A. Honestly, I think only the colleagues from Site Alpha.
+Q. How many overtime hours has the team worked in the last four weeks?
+A. Quite a lot. HR has the figures.
+Q. When was the last time someone stopped the process to ask for help?
+A. Last week, I think. A new operator stopped before a connection because he was unsure. It delayed the batch by forty minutes. Some people were not happy.
+Q. What did we do to thank him?
+A. Thank him? Nothing, I suppose.
+Q. How are the colleagues from Site Alpha finding it here?
+A. They are very professional. They do not really mix with our teams outside the shift. Some of our people feel they are being watched.
+The morning stand-up
+The group then observes the next morning's Launch Recovery Team stand-up. It lasts forty minutes. The project manager reads through the printed dashboard line by line, facing the wall. The Site Alpha operators stand together on one side of the room; the Site Beta members on the other. Two people answer phone calls. The night-shift team leader, who has just finished a twelve-hour shift, is present but says nothing. No one asks her how the night went. Nobody writes anything on the board. Actions are captured in the project manager's laptop.
+At the end, the production manager says: "Good news, everyone—batch 4 passed. Well done." The meeting moves on to the next item.
+The celebration plan
+After the walk, the Head of Global Biotech Manufacturing tells the group that a thank-you message will go out that afternoon to the whole Healthcare Operations organisation. The draft, prepared by the communications team, thanks "the leadership of Site Alpha and Site Beta and the global technology transfer office for their outstanding commitment". It names five senior managers. It does not mention the night shift, the seconded operators, Quality, the cleaning team or the new operator who stopped the process to ask for help.
+The Site Quality Director says quietly that it is too early to celebrate; two batches are still needed. The Franchise Operations Director agrees: "Let us celebrate when patients have the medicine."
+The Site Beta Director is uncomfortable but says nothing.
+A message from the tribe
+That evening, one of the senior operators seconded from Site Alpha sends a short message to her own Site Director.
+"We are glad to help and we want this to succeed. But it is hard. We have been away from our families for five weeks. The Site Beta team are good people—they are learning fast—but they think we are here to check on them, and sometimes we make it feel that way. Nobody has really explained to them why we are here. The night shift are exhausted. One of their operators had a near miss last Tuesday with a hose under pressure; it was reported, but nobody talked to him about it afterwards. Today we heard batch 4 passed. Nobody said anything to us. We found out from the corridor."
+The Site Alpha Director reads the message twice. It says more about the state of the tribe than any report.
+YOUR ROLE
+You are one of the stakeholders on the Genba walk. Choose your role now:
+My chosen role: _________________________________________________
+If you completed Case Study 1, which commitment from your Personal PDCA Action Plan did you keep, and which did you not?
+Before continuing, pause and write a short description of what you saw on the Genba walk.
+What did you see as the main problem in how the Launch Recovery Team is being led?
+What did the Obeya room, the stand-up and the celebration plan tell you about the tribe?
+What is your own part in what you saw?
+Now return to your Genba Sensei: your reflective inner voice.
+THE GENBA SENSEI
+In Case Study 1, the Genba Sensei helped you examine how you lead yourself. Now it asks a different question: how do you lead others?
+The Genba Sensei knows that there are no poor teams, only poor leaders. It knows that a stand-up meeting has two goals—engaging people and monitoring results—and that most leaders attend only to the second. It knows that the member experiences the organisation's culture not through programmes and posters, but through daily touchpoints with their leader. It will not let you delegate the building of your tribe to HR, the project office or a training course.
+In this case, the Genba Sensei will guide you through a PDCA loop for leading the tribe:
+Habit 5: Managing through Visualisation – Plan: Make the real current state of the work and the people visible to everyone.
+Habit 6: Building and Leading the Tribe – Do: Build engaged, self-reliant problem solvers connected by a shared purpose.
+Habit 7: Mendoumi – Check: Check how members are, not only how the process is.
+Habit 8: Celebrating – Act: Reinforce the new standards and behaviours through sincere gratitude.
+PART ONE: MANAGING THROUGH VISUALISATION – PLAN
+"Delivering performance by developing others through clear, visually shared daily information."
+Visual management is not a whiteboard, a screen or a set of printed charts. It is the way a tribe sees its work, its problems and its progress together, so that it can discuss facts rather than opinions. The board is only as useful as the conversation it creates.
+In PDCA, visual management belongs to Plan. Before the tribe can act together, it must see the same current state. Remember the 180-second principle: anyone entering the area should be able to understand, within three minutes, what is happening, what happened in recent days, where the problems are and what is being done about them. Then they should go to the Genba to see for themselves.
+You leave the Obeya room. Your Genba Sensei speaks.
+GENBA SENSEI: You stood in the Obeya for ten minutes. Could you tell, within 180 seconds, whether the team was winning or losing today?
+YOU: Not really. There was a lot of information, but I could not see the story.
+GENBA SENSEI: Who is the board for? The members who do the work, the project office, or the senior leaders who visit?
+YOU: 
+GENBA SENSEI: The night-shift team leader discovered the root cause of the bag leaks. Where on the board can she see what happened to her observation?
+YOU: 
+GENBA SENSEI: What reports have you asked for in the last month that a good visual board would have made unnecessary?
+YOU: 
+Role lens: Visual management
+Head of Global Biotech Manufacturing
+GENBA SENSEI: The Operations leadership team wants "full confidence". Are you tempted to give them a twenty-slide report? What would it look like to show them the same simple visual board the tribe uses—and to invite them to the Genba?
+YOU: 
+GENBA SENSEI: Do you expect the same clarity of visual information in your own leadership meetings as you expect on the shop floor?
+YOU: 
+Site Director, Site Alpha (sending site)
+GENBA SENSEI: Your site's knowledge of this process is partly invisible—in people's heads. How could the tribe make that knowledge visible, so that it no longer depends on three seconded operators?
+YOU: 
+Site Director, Site Beta (receiving site)
+GENBA SENSEI: This is your Genba. Why does the Obeya reflect the project office's view rather than the view of your members? What would change if the team built the board themselves, by hand, every morning?
+YOU: 
+Franchise Operations Director
+GENBA SENSEI: What do you need to see to trust the supply plan? Could you read it from the tribe's board instead of asking for a separate update? What would you need to learn to understand what you see?
+YOU: 
+Site Quality Director, Site Beta
+GENBA SENSEI: The deviation list on the wall is an export from the system. Does it help the tribe see patterns, causes and progress? How could Quality make the state of quality visible in a way that engages rather than intimidates?
+YOU: 
+Reflective questions: Visual management
+1. Apply the 180-second test to one area or meeting I am responsible for. What can a visitor understand in three minutes, and what is invisible?
+2. Which of the following are visible to the tribe today, and which are missing: Safety, People, Quality, Delivery, Cost, problems and countermeasures, improvement ideas, skills, and the wellbeing of members?
+3. What information do I currently receive through reports, emails or presentations that should instead be on a board at the Genba?
+4. How are actions from meetings recorded? Would everyone in the room write down the same action, owner and date?
+5. When I read a board, do I then go to the Genba to see, listen, understand and support—or do I stay at the board?
+Visual management commitment
+The one change I will make to how my tribe sees its work is:
+PART TWO: BUILDING AND LEADING THE TRIBE – DO
+"Increase the engagement of members by knowing and building the tribe."
+A built tribe shows three attributes: its members are engaged, finding meaning and purpose in their work; they are self-reliant, knowing where they stand on the competency matrix and what they must develop; and they are problem solvers, able to see waste and remove it. Building such a tribe draws on three Toyota ideas: Monozukuri, the craft and pride of making things well; Hitozukuri, developing people; and Kotozukuri, making things happen.
+In PDCA, building the tribe belongs to Do. It happens through the leader's daily management—the standard work of the leader: going to the Genba, holding stand-up meetings, coaching, and supporting practical problem solving. It cannot be delegated to HR or to an external training course.
+The Genba Sensei continues.
+GENBA SENSEI: You have a team of 22 people. Do you have a tribe? Are they connected to one another, to a leader and to an idea?
+YOU: They are connected to the idea. They all want NVX-214 to succeed. But they are not yet connected to one another.
+GENBA SENSEI: Good. Then where is the team today: Forming, Storming, Norming or Performing? And what evidence do you have?
+YOU: 
+GENBA SENSEI: The competency records say everyone is trained. The Genba says only the Site Alpha colleagues could teach the critical connection. What is the difference between "trained" and "competent"?
+YOU: 
+GENBA SENSEI: Twenty-two people stood in the stand-up this morning. How many were mentally present and ready to perform? What did the way the meeting was led do to their heads, hearts and hands?
+YOU: 
+Role lens: Building and leading the tribe
+Head of Global Biotech Manufacturing
+GENBA SENSEI: The tribe needs a leader who is present and connected. You visit once. How will you lead a tribe you cannot see every day—and how will you develop the leaders who can?
+YOU: 
+Site Director, Site Alpha (sending site)
+GENBA SENSEI: Your seconded operators stand apart from the Site Beta members. Did anyone explain why they are there? How could you help them move from inspectors to coaches—and help the Site Beta members see them that way?
+YOU: 
+Site Director, Site Beta (receiving site)
+GENBA SENSEI: Only a few people can teach the critical steps. What would a simple Process, Behavioural and Performance (PBP) matrix show about your members? Who will be at grade 5 on the connection step when the Site Alpha colleagues go home?
+YOU: 
+Franchise Operations Director
+GENBA SENSEI: Your supply planner is a member of this tribe, but spends most of the day answering country teams. Is that person helping the tribe, or reporting on it? How could your franchise become part of the tribe rather than a customer waiting outside?
+YOU: 
+Site Quality Director, Site Beta
+GENBA SENSEI: Your QA specialists and QC analyst are members of the tribe. Do they stand with the operators at the stand-up, or apart? How could Quality help to build problem-solving capability, not only check compliance?
+YOU: 
+Reflective questions: Building and leading the tribe
+1. Where is my team on the Forming–Storming–Norming–Performing path? What would help it move forward, and what could make it slip back?
+2. What does a simple competency matrix show for my team's most critical skills? Who can perform the task consistently, who can teach it, and who still needs direct support?
+3. How will I personally support each member's development—not by emailing HR, but through specific activities, coaching and feedback in their Individual or Integrated Development Plan?
+4. What small improvement project does each member of my team own? If some members own none, why not?
+5. How will the next stand-up meeting engage people as well as review results? What will I do differently at the start of the meeting?
+Building the tribe commitment
+The one thing I will do this week to connect the members of my tribe to one another is:
+PART THREE: CARING FOR OTHERS – MENDOUMI – CHECK
+"Increasing member self-worth by supporting them as they work and develop."
+Mendoumi means member care. It is the organisation's collective responsibility, but it is the direct leader who must care for their members from the moment they arrive at work until they leave. At its heart is empathy: the ability to feel another person's difficulty and take action to help. Under pressure, and as people rise to positions of power, empathy is often the first thing to switch off.
+In PDCA, Mendoumi belongs to Check. A leader checks the process every day. Mendoumi asks whether you also check the people: how they are, whether they are safe, whether they are treated fairly and whether they are able to do their best work. Mendoumi is not about acting as a doctor or psychologist. It is about noticing, listening, giving time and space, and acting within your role and the organisation's policies.
+The Genba Sensei asks you to check what you have not been checking.
+GENBA SENSEI: The night-shift team leader finished a twelve-hour shift and stood silently in the stand-up. Nobody asked her how the night went. Who should have asked—and what stopped them?
+YOU: 
+GENBA SENSEI: An operator had a near miss with a hose under pressure. It was reported, but nobody spoke to him afterwards. What did the organisation teach him about how much he matters?
+YOU: 
+GENBA SENSEI: The seconded colleagues have been away from their families for five weeks. The Site Beta members feel watched. Both groups are working long hours. Is everyone in this tribe being treated fairly?
+YOU: 
+Role lens: Mendoumi
+Head of Global Biotech Manufacturing
+GENBA SENSEI: Under pressure from above, what happens to your empathy? When you visit the Genba, do members experience a leader who cares, or a leader who checks?
+YOU: 
+Site Director, Site Alpha (sending site)
+GENBA SENSEI: Your operator's message was addressed to you. What does Mendoumi require of you now—for her, for the other seconded members and for their families?
+YOU: 
+Site Director, Site Beta (receiving site)
+GENBA SENSEI: Sick leave is rising, two experienced operators have left and your team leaders are exhausted. What does your daily management show you about the wellbeing of your members? What will you check every day from now on?
+YOU: 
+Franchise Operations Director
+GENBA SENSEI: The pressure from your country teams flows down to the tribe. How could you protect the members from pressure that does not help them do better work?
+YOU: 
+Site Quality Director, Site Beta
+GENBA SENSEI: Your analysts are working late every day, and operators may fear Quality after a deviation. How could Quality practise Mendoumi—for its own people and for the operators it works with?
+YOU: 
+Reflective questions: Mendoumi
+1. How do I check, every day, how my members are—not only how the process is? What would I add to my daily management or the team board to make this visible?
+2. Which members of my tribe are most at risk of exhaustion, isolation or unfair treatment right now? What will I do this week?
+3. When I am under pressure, how do I behave towards the people I lead? What would they say about my empathy?
+4. Where is the boundary of my role? When should I listen and give space, and when should I refer a member to HR, occupational health or medical support?
+5. Are all members of my tribe treated with equal respect and fairness—whatever their site, function, contract or level?
+Mendoumi commitment
+At every daily touchpoint with my team, I will check the following about my members:
+______________________________________________________________
+______________________________________________________________
+______________________________________________________________
+PART FOUR: CELEBRATING – ACT
+"Learning to demonstrate gratitude in practice."
+Celebrating is not a once-a-year event, a corporate email or a reward for results alone. It is the regular, sincere practice of gratitude: a thank-you, a handshake, a smile, a shared coffee, a moment at the board to recognise what someone did. It comes from the heart, not the wallet. It builds an emotional bank account with every member. It is unconditional; you do not expect anything in return.
+In PDCA, celebrating belongs to Act. When the tribe solves a problem and establishes a better standard, gratitude reinforces the new standard and the behaviours that made it possible—including honesty, asking for help and pulling the Andon. What leaders recognise is what the tribe learns to repeat.
+The Genba Sensei asks the final difficult questions.
+GENBA SENSEI: Batch 4 passed. The seconded operators heard about it in the corridor. What did that teach them about their place in the tribe?
+YOU: 
+GENBA SENSEI: The draft thank-you message names five senior managers. Who actually made batch 4 possible? What would the night shift, the cleaning team and the new operator think when they read it?
+YOU: 
+GENBA SENSEI: A new operator stopped the process to ask for help, and some people were unhappy about the forty-minute delay. What behaviour will the tribe repeat if nobody thanks him?
+YOU: 
+GENBA SENSEI: Quality and the franchise say it is too early to celebrate. Are they right? Is there a difference between celebrating a final result and showing gratitude for the effort, learning and behaviours along the way?
+YOU: 
+Role lens: Celebrating
+Head of Global Biotech Manufacturing
+GENBA SENSEI: What would it look like to rewrite the thank-you message—or to replace it with something more personal, at the Genba, with the members who did the work?
+YOU: 
+Site Director, Site Alpha (sending site)
+GENBA SENSEI: How could you show gratitude to your seconded members—and to their families—in a way they would genuinely feel?
+YOU: 
+Site Director, Site Beta (receiving site)
+GENBA SENSEI: Your members have learned a great deal in a short time. How could you celebrate their learning, not only the batch result, and make gratitude part of the daily stand-up?
+YOU: 
+Franchise Operations Director
+GENBA SENSEI: The patients will not know the names of the people who made their medicine. How could the franchise connect the tribe to the patients they serve—and thank them on the patients' behalf?
+YOU: 
+Site Quality Director, Site Beta
+GENBA SENSEI: Quality is often seen as the function that finds fault. How could Quality be the first to thank someone for reporting a deviation honestly or for stopping the process to ask for help?
+YOU: 
+Reflective questions: Celebrating
+1. When did I last express gratitude to a member of my team unconditionally and sincerely? What did I say, and how did they respond?
+2. Which behaviours do I want my tribe to repeat—for example, honest reporting, asking for help, pulling the Andon, teaching others, cross-site cooperation? How will I recognise them when I see them?
+3. List at least ten non-material ways I could show gratitude to my members this month.
+4. Who is usually forgotten when success is recognised in my organisation? How will I make sure they are included?
+5. If some members respond with cynicism or complain that a pay rise would be better, how will I respond—and will I continue to celebrate anyway?
+Celebrating commitment
+One act of sincere gratitude I will carry out this week, and for whom, is:
+RE-DESIGNING THE LAUNCH RECOVERY TEAM STAND-UP
+The purpose of the morning stand-up is not to read the project dashboard aloud. It has two goals: to engage people and to monitor, verify and act on results. When heads, hearts and hands are engaged, the numbers follow.
+Use the four habits to redesign the stand-up.
+1. Plan with Visual Management
+The team builds and updates its own board by hand, every morning, in the Obeya and at the Genba. The board should show, at a glance:
+Safety: incidents, near misses and open safety actions.
+People: attendance, overtime, who is on shift, skills available on each shift, and how members are.
+Quality: right-first-time connections, open deviations and their status, key batch results.
+Delivery: batch schedule and PPQ progress against plan.
+Cost: overtime hours and lost batch time.
+Problems and countermeasures, with owner, date and PDCA status, written by the team at the board.
+Improvement ideas raised by members, and their status.
+2. Do with Building and Leading the Tribe
+Limit the stand-up to fifteen minutes. Stand in a circle, mixing members from both sites. Rotate the person who leads the meeting, with the production manager present. Face the people, not the board. Use a simple competency matrix on the wall to show who can perform, and who can teach, each critical step. Pair each seconded operator with a Site Beta member who will become the next trainer.
+3. Check with Mendoumi
+Begin by asking the night shift how the night went. Check who is tired, who is new, who has had a difficult day, and who needs support. Follow up every near miss personally with the member involved. Leaders stay behind for two minutes after the stand-up to speak to anyone who needs it.
+4. Act with Celebrating
+End every stand-up with one moment of gratitude: a member thanked by name for a specific action—an honest report, a question asked, a problem solved, a colleague taught. Mark milestones together at the Genba, with the whole tribe present.
+THE 180-SECOND TEST FOR YOUR BOARD
+Use this checklist when you visit any area or meeting that uses visual management. Tick each point you can answer within 180 seconds of looking at the board.
+A SIMPLE COMPETENCY MATRIX
+Use the Process, Behavioural and Performance (PBP) grades from Habit 6 to assess the members of your tribe on the most critical steps. Agree the current and target grades with each member—do not impose them.
+ROLE-TO-ROLE AGREEMENTS
+Complete the table for your chosen role. If you are working in a group, share your answers with the people who took the other roles and agree one commitment with each that will help build the tribe.
+YOUR PERSONAL PDCA ACTION PLAN
+PLAN — MANAGING THROUGH VISUALISATION
+What will I make visible so that my tribe sees the same current state—of the work and of the people?
+DO — BUILDING AND LEADING THE TRIBE
+How will I build engaged, self-reliant problem solvers, and how will I personally support their development?
+CHECK — MENDOUMI
+How will I check, every day, how my members are, and what will I do when I notice someone struggling?
+ACT — CELEBRATING
+How will I show sincere gratitude to reinforce the new standards and behaviours, and who will I make sure is not forgotten?
+FINAL REFLECTION: FOUR KEY LEARNING POINTS
+Write at least four Key Learning Points from this case study. Make them specific to your own leadership of your team or tribe—not general statements about what other people should do.
+Key Learning Point 1:
+Key Learning Point 2:
+Key Learning Point 3:
+Key Learning Point 4:
+Optional additional learning point:
+NOTES FOR FACILITATORS AND LINE MANAGERS
+When this case study is used as part of an Integrated Employee Development Plan (IEDP), the participant's line manager or facilitator can use the following prompts in a follow-up conversation:
+Which commitments from Case Study 1 did you keep, and what did you learn from those you did not keep?
+Take me to one of your visual boards. Can we pass the 180-second test together?
+Where is your team on the Forming–Storming–Norming–Performing path, and what evidence do you have?
+Show me the competency matrix for your team's most critical tasks. Who can teach, and who is next?
+How do you check, every day, how your members are? Tell me about a recent example.
+When did you last thank a member sincerely, and for what?
+Which one commitment from your Personal PDCA Action Plan will we review together in four weeks, and what evidence will show that it has happened?
+CLOSING THOUGHT
+The Launch Recovery Team will not become a tribe because it has been given a name, a room and a set of boards. It becomes a tribe through the daily behaviour of its leaders: what they make visible, how they build and develop people, how much they care and how sincerely they say thank you.
+Visual management helps the tribe see its work, its problems and its people together. Building and leading the tribe turns a group of individuals from different sites into engaged, self-reliant problem solvers. Mendoumi checks that every member is safe, respected and able to do their best work. Celebrating reinforces the standards and behaviours that made success possible—including honesty and asking for help.
+Know your tribe and look after them, for they will also look after you.
+Run this loop again at your next stand-up:
+Visualise → Build the Tribe → Mendoumi → Celebrate → Visualise
+This is not a one-time exercise. It is your Genba Ikigai PDCA reflective inner voice in practice—now serving not only yourself, but the tribe you lead.
+In the next case study in this series, the same stakeholders move from leading the tribe to leading through problem-solving.
+Habit and PDCA stage | What the habit asks of a leader | Challenges in this case that test it
+Habit 5: Managing through Visualisation – Plan | Make the real current state visible to everyone, so that the tribe discusses facts rather than opinions | An Obeya board of printed slides that nobody reads; a night shift that never sees the board; leaders asking for reports instead of reading boards; failing the 180-second test; managing from screens instead of the Genba
+Habit 6: Building and Leading the Tribe – Do | Increase the engagement of members by knowing and building the tribe: engaged, self-reliant problem solvers with a shared purpose | Two site subcultures in one team; seconded members who feel like inspectors; a competency matrix that shows training records rather than real competence; a team stuck in the Storming stage; stand-up meetings that report status but do not engage
+Habit 7: Caring for Others – Mendoumi – Check | Check, every day, how members are—not only how the process is—and increase their self-worth as they work and develop | Fatigue and rising sick leave; a near miss on the night shift; seconded members away from their families; Quality analysts working late every day; leaders whose empathy switches off under pressure; unfair treatment between the two sites
+Habit 8: Celebrating – Act | Demonstrate gratitude in practice, often and sincerely, so that good behaviours and new standards are reinforced | A corporate thank-you that names only managers; the operator whose honesty revealed the root cause is forgotten; Quality and the franchise seeing celebration as premature; no gratitude for pulling the Andon; celebration as a once-a-year event
+Question | Yes / No | What is missing
+Can I see whether the team is winning or losing today? |  | 
+Can I see what happened over recent days (trend), not just today? |  | 
+Can I see Safety, People, Quality, Delivery and Cost? |  | 
+Can I see the main problems, their owners and countermeasures? |  | 
+Were the board's contents written by the team, not printed by someone else? |  | 
+Can I see the skills available and who can teach them? |  | 
+Can I see anything about how the members are? |  | 
+Can I see improvement ideas and who raised them? |  | 
+Can I see recent recognition or thanks? |  | 
+Grade | Meaning
+5 | Consistent in the standard work and can teach others
+4 | Consistent, but cannot yet teach others
+3 | Consistent, but requires supervision
+2 | Inconsistent; needs direct supervision and training
+1 | Unaware of the gap; needs instruction and guidance
+Member | Critical step or behaviour | Current grade | Target grade and date | How I will support them
+ |  |  |  | 
+ |  |  |  | 
+ |  |  |  | 
+ |  |  |  | 
+Stakeholder | What the tribe needs from them | What I will offer them
+Head of Global Biotech Manufacturing |  | 
+Site Director, Site Alpha |  | 
+Site Director, Site Beta |  | 
+Franchise Operations Director |  | 
+Site Quality Director, Site Beta |  | 
+Seconded members from Site Alpha |  | 
+Night-shift team leaders and operators at Site Beta |  | 

@@ -1,0 +1,7 @@
+gap 1.56-1.90 (0.34s) after ' work.'
+gap 3.46-3.92 (0.46s) after ' money.'
+gap 10.30-10.66 (0.36s) after ' work,'
+gap 14.48-14.90 (0.42s) after ' you.'
+gap 17.86-18.18 (0.32s) after ' job.'
+gap 21.04-21.82 (0.78s) after ' and'
+gap 25.80-26.06 (0.26s) after ' solver.'

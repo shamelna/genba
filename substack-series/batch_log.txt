@@ -1,0 +1,225 @@
+===== 03-habit-2-humility.md 2026-12-14T09:00 =====
+title+subtitle ok
+image inserted: True
+pre-video pasted
+embed iframe: True
+body assembled
+mention picked: False
+datetime set: 2026-12-14T09:00 (wanted 2026-12-14T09:00)
+confirm button label: Send to everyone in 6 days
+chose publish-without-buttons
+post-confirm url: https://ahmedredwan.substack.com/publish/posts/detail/228236618/share-center
+VERIFY scheduled list contains title: True
+DONE OK
+
+===== 04-habit-3-integrity.md 2026-12-17T09:00 =====
+title+subtitle ok
+image inserted: True
+pre-video pasted
+embed iframe: True
+body assembled
+mention picked: False
+datetime set: 2026-12-17T09:00 (wanted 2026-12-17T09:00)
+confirm button label: Send to everyone in 9 days
+chose publish-without-buttons
+post-confirm url: https://ahmedredwan.substack.com/publish/posts/detail/228236789/share-center
+VERIFY scheduled list contains title: True
+DONE OK
+
+===== 05-habit-4-respect.md 2026-12-21T09:00 =====
+title+subtitle ok
+image inserted: True
+pre-video pasted
+embed iframe: True
+body assembled
+mention picked: False
+datetime set: 2026-12-21T09:00 (wanted 2026-12-21T09:00)
+confirm button label: Send to everyone in 13 days
+chose publish-without-buttons
+post-confirm url: https://ahmedredwan.substack.com/publish/posts/detail/228236991/share-center
+VERIFY scheduled list contains title: True
+DONE OK
+
+===== 06-habit-5-visualization.md 2026-12-24T09:00 =====
+title+subtitle ok
+image inserted: True
+pre-video pasted
+embed iframe: True
+body assembled
+mention picked: False
+datetime set: 2026-12-24T09:00 (wanted 2026-12-24T09:00)
+confirm button label: Send to everyone in 16 days
+chose publish-without-buttons
+post-confirm url: https://ahmedredwan.substack.com/publish/posts/detail/228237168/share-center
+VERIFY scheduled list contains title: True
+DONE OK
+
+===== 07-habit-6-tribe.md 2026-12-28T09:00 =====
+title+subtitle ok
+image inserted: True
+pre-video pasted
+embed iframe: True
+body assembled
+mention picked: False
+datetime set: 2026-12-28T09:00 (wanted 2026-12-28T09:00)
+confirm button label: Send to everyone in 20 days
+chose publish-without-buttons
+post-confirm url: https://ahmedredwan.substack.com/publish/posts/detail/228237389/share-center
+VERIFY scheduled list contains title: True
+DONE OK
+
+===== 08-habit-7-mendoumi.md 2026-12-31T09:00 =====
+title+subtitle ok
+image inserted: True
+pre-video pasted
+embed iframe: True
+body assembled
+mention picked: False
+datetime set: 2026-12-31T09:00 (wanted 2026-12-31T09:00)
+confirm button label: Send to everyone in 23 days
+chose publish-without-buttons
+post-confirm url: https://ahmedredwan.substack.com/publish/posts/detail/228237581/share-center
+VERIFY scheduled list contains title: True
+DONE OK
+
+===== 09-habit-8-celebrate.md 2027-01-04T09:00 =====
+title+subtitle ok
+image inserted: True
+pre-video pasted
+embed iframe: True
+body assembled
+mention picked: False
+datetime set: 2027-01-04T09:00 (wanted 2027-01-04T09:00)
+confirm button label: Send to everyone in a month
+chose publish-without-buttons
+post-confirm url: https://ahmedredwan.substack.com/publish/posts/detail/228237776/share-center
+VERIFY scheduled list contains title: True
+DONE OK
+
+===== 10-habit-9-flow.md 2027-01-07T09:00 =====
+title+subtitle ok
+image inserted: True
+pre-video pasted
+embed iframe: True
+body assembled
+mention picked: False
+datetime set: 2027-01-07T09:00 (wanted 2027-01-07T09:00)
+confirm button label: Send to everyone in a month
+chose publish-without-buttons
+post-confirm url: https://ahmedredwan.substack.com/publish/posts/detail/228237965/share-center
+VERIFY scheduled list contains title: True
+DONE OK
+
+===== 11-habit-10-coach.md 2027-01-11T09:00 =====
+title+subtitle ok
+image inserted: True
+pre-video pasted
+embed iframe: True
+body assembled
+mention picked: False
+datetime set: 2027-01-11T09:00 (wanted 2027-01-11T09:00)
+confirm button label: Send to everyone in a month
+chose publish-without-buttons
+post-confirm url: https://ahmedredwan.substack.com/publish/posts/detail/228238128/share-center
+VERIFY scheduled list contains title: True
+DONE OK
+
+===== 12-habit-11-numbers.md 2027-01-14T09:00 =====
+title+subtitle ok
+image inserted: True
+pre-video pasted
+embed iframe: True
+body assembled
+mention picked: False
+datetime set: 2027-01-14T09:00 (wanted 2027-01-14T09:00)
+confirm button label: Send to everyone in a month
+chose publish-without-buttons
+post-confirm url: https://ahmedredwan.substack.com/publish/posts/detail/228238337/share-center
+VERIFY scheduled list contains title: True
+DONE OK
+
+===== 13-habit-12-facts-foxes.md 2027-01-18T09:00 =====
+title+subtitle ok
+image inserted: True
+pre-video pasted
+embed iframe: True
+body assembled
+mention picked: False
+datetime set: 2027-01-18T09:00 (wanted 2027-01-18T09:00)
+confirm button label: Send to everyone in a month
+chose publish-without-buttons
+post-confirm url: https://ahmedredwan.substack.com/publish/posts/detail/228238519/share-center
+VERIFY scheduled list contains title: True
+DONE OK
+
+===== 14-habit-13-mountain.md 2027-01-21T09:00 =====
+title+subtitle ok
+image inserted: True
+pre-video pasted
+embed iframe: True
+body assembled
+mention picked: False
+datetime set: 2027-01-21T09:00 (wanted 2027-01-21T09:00)
+confirm button label: Send to everyone in a month
+chose publish-without-buttons
+post-confirm url: https://ahmedredwan.substack.com/publish/posts/detail/228238652/share-center
+VERIFY scheduled list contains title: True
+DONE OK
+
+===== 15-habit-14-engaging.md 2027-01-25T09:00 =====
+title+subtitle ok
+image inserted: True
+pre-video pasted
+embed iframe: True
+body assembled
+mention picked: False
+datetime set: 2027-01-25T09:00 (wanted 2027-01-25T09:00)
+confirm button label: Send to everyone in 2 months
+chose publish-without-buttons
+post-confirm url: https://ahmedredwan.substack.com/publish/posts/detail/228238788/share-center
+VERIFY scheduled list contains title: True
+DONE OK
+
+===== 16-habit-15-andon.md 2027-01-28T09:00 =====
+title+subtitle ok
+image inserted: True
+pre-video pasted
+embed iframe: True
+body assembled
+mention picked: False
+datetime set: 2027-01-28T09:00 (wanted 2027-01-28T09:00)
+confirm button label: Send to everyone in 2 months
+chose publish-without-buttons
+post-confirm url: https://ahmedredwan.substack.com/publish/posts/detail/228238944/share-center
+VERIFY scheduled list contains title: True
+DONE OK
+
+===== 17-habit-16-yokoten.md 2027-02-01T09:00 =====
+title+subtitle ok
+image inserted: True
+pre-video pasted
+embed iframe: True
+body assembled
+mention picked: False
+datetime set: 2027-02-01T09:00 (wanted 2027-02-01T09:00)
+confirm button label: Send to everyone in 2 months
+chose publish-without-buttons
+post-confirm url: https://ahmedredwan.substack.com/publish/posts/detail/228239074/share-center
+VERIFY scheduled list contains title: True
+DONE OK
+
+===== 18-conclusion-transformation.md 2027-02-04T09:00 =====
+title+subtitle ok
+image inserted: True
+pre-video pasted
+embed iframe: True
+body assembled
+mention picked: False
+datetime set: 2027-02-04T09:00 (wanted 2027-02-04T09:00)
+confirm button label: Send to everyone in 2 months
+chose publish-without-buttons
+post-confirm url: https://ahmedredwan.substack.com/publish/posts/detail/228239220/share-center
+VERIFY scheduled list contains title: True
+DONE OK
+
+BATCH COMPLETE

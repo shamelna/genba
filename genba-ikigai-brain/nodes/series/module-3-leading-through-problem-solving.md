@@ -16,3 +16,4 @@ Habits 9-12. Case study Chapter 4, Stop Solving, Start Coaching. Image set marke
 - This **builds on** [[module-2-leading-the-tribe]]
 - This **follows** [[standard-module-structure]]
 - This **applies** [[pdca]]
+- This **is documented in** [[foundation-slide-decks]]

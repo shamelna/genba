@@ -20,6 +20,7 @@ Start here. Add hand-written quick routes above the auto block; the block below 
 - **Student progress / cohort data** → [[progress-dashboard]] → [[ops-firestore-data-model]]
 - **Optional case studies (Sensei Loop)** → [[sensei-loop-leadership-challenges]] → [[leadership-challenge-content]], [[biotech-series-student-reference-doc]]
 - **Before delivering anything** → [[hard-rules-checklist]]
+- **Anything visual (colours, fonts, logos, icons, components)** → [[design-system-v2-package]] → the `design-system/` package is the gold standard; open migration work in [[ops-design-system-v2-gaps]]
 - **Where two files disagree** → [[known-discrepancies]]
 
 <!-- AUTO:START -->
@@ -46,7 +47,7 @@ Start here. Add hand-written quick routes above the auto block; the block below 
 - [[rule-approval-gates]]: Approval gates: never build a whole module at once
 - [[rule-book-purchase-link]]: Use only the approved book purchase link
 - [[rule-canonical-habit-names]]: Habit names must match the canonical list
-- [[rule-color-system]]: Genba Ikigai colour system (exact hex codes)
+- [[rule-color-system]]: Genba Ikigai colour system (tokens.json is source of truth)
 - [[rule-course-design-principles]]: Course design principles
 - [[rule-learning-objectives-taxonomy]]: Know / Understand / Be Able to Do taxonomy
 - [[rule-no-ai-or-tool-attribution]]: Never say content was made by AI or a named tool
@@ -70,6 +71,7 @@ Start here. Add hand-written quick routes above the auto block; the block below 
 ### decision
 - [[decision-book-is-sole-authority]]: The book is the sole authority for content
 - [[decision-casestudy-modal-over-page]]: CaseStudyModal is the case study renderer; CaseStudyPage family is deprecated
+- [[decision-design-system-v2-gold-standard]]: Design system v2 is the gold standard for Genba Ikigai
 - [[decision-intro-module-choices]]: Introduction Module choices carried into all modules
 - [[decision-marketing-default-style]]: Marketing defaults to Kaizen Academy style
 - [[decision-provenance-labels-removed]]: Provenance labels removed from the landing page
@@ -128,22 +130,31 @@ Start here. Add hand-written quick routes above the auto block; the block below 
 - [[two-wheel-concept]]: The Two-Wheel Concept
 
 ### source
+- [[biotech-case-studies-20-doc]]: Case Study 2.0 biotech docx series
 - [[biotech-series-student-reference-doc]]: Biotech case study series — student reference
 - [[color-system-file]]: __GENBA_IKIGAI_COLOR_SYSTEM.txt
+- [[design-system-v2-package]]: Genba Ikigai design system v2 (design-system/ package)
 - [[firebase-image-links]]: GENBA_IKIGAI_FIREBASE_IMAGE_LINKS.md and image_assets
+- [[foundation-full-curriculum-doc]]: Full Course Curriculum document
+- [[foundation-onedrive-library]]: Foundation course production folder (OneDrive)
+- [[foundation-slide-decks]]: Foundation slide decks (production PPTX set)
 - [[foundation-specifications-v2]]: FOUNDATION_SPECIFICATIONS_v2.md
 - [[genba-ikigai-book]]: Genba Ikigai — Leading to Serve, 2nd Edition (the book)
 - [[generic-module-template-v2]]: GENERIC_MODULE_TEMPLATE_v2.md
+- [[intro-workbook-doc]]: Introduction Module student workbook
 - [[leadership-challenge-content]]: Leadership Challenge content + integration spec
 - [[lean-production-simplified-dennis]]: Lean Production Simplified, 3rd Edition (Pascal Dennis)
 - [[learning-objectives-standard-file]]: LEARNING_OBJECTIVES_TAXONOMY_STANDARD.md
 - [[marketing-resources-sheet]]: Genba Ikigai Foundations — Marketing Resource Sheet
 - [[practice-reflection-guide-doc]]: Practice & Reflection student guide
+- [[programme-brochure-doc]]: Programme brochure (PDF + HTML)
 - [[project-structure-and-deployment-doc]]: PROJECT_STRUCTURE_AND_DEPLOYMENT.md (deployment bible)
+- [[sarah-kenji-scripts-doc]]: Sarah and Kenji script documents
 - [[student-experience-course-companion-doc]]: Student Experience — Course Companion App (doc)
 - [[teachable-embed-system]]: TEACHABLE_EMBED_SYSTEM (project file Teachable_Embed)
 - [[testimonials-reference]]: Testimonials Reference
 - [[the-toyota-way-liker]]: The Toyota Way, 2nd Edition (Jeffrey K. Liker)
+- [[webinar-transcript-doc]]: Webinar transcript and deck set
 - [[workspace-archive]]: Workspace archive (archive/)
 
 ### tool
@@ -172,6 +183,7 @@ Start here. Add hand-written quick routes above the auto block; the block below 
 ### asset
 - [[book-pull-quotes]]: Approved pull quotes from the book
 - [[brand-and-image-assets]]: Brand and image assets (summary)
+- [[course-completion-certificate]]: Course completion certificate
 - [[course-landing-pages]]: Course landing pages (public/course/)
 - [[raw-book-text]]: Raw book text (raw/ folder)
 
@@ -186,12 +198,15 @@ Start here. Add hand-written quick routes above the auto block; the block below 
 - [[event-webinar-16-habits-2026-08-25]]: Webinar: 16 Habits of Lean Leaders (25 August 2026)
 
 ### ops
+- [[ops-design-system-v2-gaps]]: Design system v2 — adoption gaps
 - [[ops-firestore-data-model]]: Firestore data model, env vars and test access
+- [[ops-industrial-associations-database]]: Industrial Associations outreach database
 - [[ops-links-and-ids]]: Links, IDs and endpoints
+- [[ops-pilot-list]]: Pilot List (Pilot List.xlsx)
 
 ### meta
 - [[changelog]]: Changelog
 - [[known-discrepancies]]: Known discrepancies
 
-Graph: [[edges]] · [[overview]]
+Graph: [[edges]] · [[overview]] · [[learning-path]]
 <!-- AUTO:END -->
