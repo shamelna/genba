@@ -32,3 +32,27 @@ Foundation/
 *.sln
 *.sw?
 /social-media/mark-reels/work/v1_archive/r04-the-end-of-day-question.gif
+
+# github_sync repair 2026-12-16 - media bulk + >30MB excluded (Kopia keeps them)
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.avi
+*.m4v
+*.wav
+*.mp3
+*.m4a
+*.aif
+*.aiff
+*.flac
+*.gif
+*.psd
+*.ai
+*.eps
+*.tif
+*.tiff
+*.zip
+*.rar
+*.7z
+*.onnx
