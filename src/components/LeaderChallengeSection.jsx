@@ -66,7 +66,9 @@ export default function LeaderChallengeSection({ moduleId, caseStudyCompleted })
 
   // Render when this module has cases OR the student has a saved series
   // (so "coming soon" still shows on modules without an entry yet).
-  if (challenges.length === 0 && (loading || !seriesChoice)) return null;
+  // Exception: the intro module never gets a case — a bare "coming soon"
+  // card there is a dead end, so hide it entirely.
+  if (challenges.length === 0 && (moduleId === 'introduction' || loading || !seriesChoice)) return null;
 
   const openChallenge = (challenge, setDefault) => {
     if (setDefault && currentUser) {
