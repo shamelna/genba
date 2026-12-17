@@ -43,6 +43,20 @@ function getOffers() {
       installments: intEnv('STRIPE_FIRST_GROUND_INSTALLMENTS', 3),
       instalmentLabel: '3 monthly payments',
     },
+    'webinar-1': {
+      key: 'webinar-1',
+      mode: 'payment',
+      kind: 'webinar',
+      productName: 'Genba Ikigai Webinar — Leading people through AI uncertainty and the role of the 16 Habits',
+      description: 'Live 60-minute webinar ticket — 7 Jan 2027, 21:00 Warsaw (20:00 London).',
+      amountCents: intEnv('STRIPE_WEBINAR_1_AMOUNT_CENTS', 999),
+      currency: (process.env.STRIPE_CURRENCY || 'usd').toLowerCase(),
+      priceId: process.env.STRIPE_PRICE_WEBINAR_1,
+      paymentLinkId: process.env.STRIPE_PAYMENT_LINK_WEBINAR_1,
+      teamsUrl: process.env.TEAMS_WEBINAR_1_REG_URL || 'https://events.teams.microsoft.com/event/e780b3b5-d0bf-4ad8-9489-8c89bdf02618@0788fec2-d32a-43af-8346-493ff3a637cd',
+      cancelPath: '/course/webinar/',
+      instalmentLabel: 'One-time payment',
+    },
   };
 }
 
@@ -277,6 +291,58 @@ function buildPurchaseEmail({ offer, name, amountCents, currency, firstPaymentCe
   `;
 }
 
+function buildWebinarEmail({ offer, name, session }) {
+  const firstName = escapeHtml(String(name || '').split(' ')[0] || 'there');
+  const amount = money(session.amount_total, session.currency);
+  const teamsUrl = escapeHtml(offer.teamsUrl || '');
+  return `
+    <!DOCTYPE html>
+    <html>
+      <body style="margin:0;padding:0;background:#f5f5f5;font-family:Arial,sans-serif;color:#333333;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="#f5f5f5" style="background:#f5f5f5;">
+          <tr>
+            <td align="center" style="padding:20px 10px;">
+              <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:600px;max-width:600px;">
+                <tr>
+                  <td bgcolor="#0F172A" style="background:#0F172A;padding:24px 30px;">
+                    <div style="color:#F59E0B;font-size:20px;font-weight:bold;letter-spacing:2px;">GENBA IKIGAI</div>
+                    <div style="color:#94A3B8;font-size:11px;letter-spacing:2px;padding-top:4px;">LEADING TO SERVE</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td bgcolor="#ffffff" style="background:#ffffff;padding:30px;line-height:1.6;font-size:15px;">
+                    <p style="margin:0 0 16px 0;">Hi ${firstName},</p>
+                    <p style="margin:0 0 16px 0;">Your ticket for <strong>${escapeHtml(offer.productName)}</strong> is confirmed. Payment: <strong>${escapeHtml(amount)}</strong> one-time.</p>
+                    <p style="margin:0 0 16px 0;"><strong>One step left:</strong> register on Microsoft Teams to receive your personal join link and calendar invite.</p>
+                    <table role="presentation" cellpadding="0" cellspacing="0" style="margin:24px 0;">
+                      <tr>
+                        <td bgcolor="#F59E0B" style="background:#F59E0B;padding:12px 28px;">
+                          <a href="${teamsUrl}" style="color:#0F172A;font-weight:bold;text-decoration:none;font-size:15px;">Register on Teams</a>
+                        </td>
+                      </tr>
+                    </table>
+                    <p style="margin:0 0 16px 0;"><strong>When:</strong> Thursday 7 January 2027, 21:00&ndash;22:00 Warsaw (20:00 UTC). That is New York 15:00, Mexico City 14:00, S&atilde;o Paulo 17:00, Dubai 00:00 (Fri) and India 01:30 (Fri) &mdash; the Teams page also shows the time in your own timezone.</p>
+                    <p style="margin:0 0 16px 0;"><strong>Where:</strong> Live on Microsoft Teams. Cameras and mics stay off for attendees &mdash; join in via chat, reactions and Q&amp;A.</p>
+                    <p style="margin:0 0 16px 0;"><strong>Can&rsquo;t make it live?</strong> The session recording is sent to every registrant, so your timezone never decides for you.</p>
+                    <p style="margin:0 0 16px 0;"><strong>Bonus:</strong> take the free <a href="https://genba.kaizenacademy.education/assessment/" style="color:#B45309;">20-question 16 Habits self-assessment</a> &mdash; it scores your leadership habits and sends a personal report. A good warm-up before the session.</p>
+                    <p style="margin:0 0 16px 0;">Please keep the registration link to yourself &mdash; it is your ticket in. Stripe will send your payment receipt separately.</p>
+                    <p style="margin:0;">Kaizen Academy Team</p>
+                  </td>
+                </tr>
+                <tr>
+                  <td align="center" style="padding:20px 0;color:#94A3B8;font-size:12px;">
+                    Genba Ikigai — Leading to Serve · Developed by Mark Forkun in partnership with Kaizen Academy
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </body>
+    </html>
+  `;
+}
+
 function buildAdminSaleEmail({ offer, email, name, session, enrolmentStatus }) {
   return `
     <div style="font-family:Arial,sans-serif;line-height:1.5;color:#333;">
@@ -285,7 +351,7 @@ function buildAdminSaleEmail({ offer, email, name, session, enrolmentStatus }) {
       <p><strong>Buyer:</strong> ${escapeHtml(name || '')} &lt;${escapeHtml(email)}&gt;</p>
       <p><strong>Amount:</strong> ${escapeHtml(money(session.amount_total, session.currency))}</p>
       <p><strong>Mode:</strong> ${escapeHtml(session.mode)}</p>
-      <p><strong>Teachable course:</strong> ${escapeHtml(offer.courseId)}</p>
+      <p><strong>Teachable course:</strong> ${escapeHtml(offer.courseId || 'n/a')}</p>
       <p><strong>Enrolment:</strong> ${escapeHtml(enrolmentStatus)}</p>
       <p><strong>Session:</strong> ${escapeHtml(session.id)}</p>
     </div>
@@ -293,17 +359,22 @@ function buildAdminSaleEmail({ offer, email, name, session, enrolmentStatus }) {
 }
 
 async function sendPurchaseEmails({ offer, email, name, session, enrolmentStatus }) {
+  const isWebinar = offer.kind === 'webinar';
   await getResend().emails.send({
     from: 'Kaizen Academy <learn@kaizenacademy.com.au>',
     to: email,
-    subject: `Your Genba Ikigai enrolment is active — ${offer.productName}`,
-    html: buildPurchaseEmail({
-      offer,
-      name,
-      amountCents: offer.amountCents,
-      currency: offer.currency,
-      firstPaymentCents: session.amount_total,
-    }),
+    subject: isWebinar
+      ? `Your ticket: ${offer.productName}`
+      : `Your Genba Ikigai enrolment is active — ${offer.productName}`,
+    html: isWebinar
+      ? buildWebinarEmail({ offer, name, session })
+      : buildPurchaseEmail({
+        offer,
+        name,
+        amountCents: offer.amountCents,
+        currency: offer.currency,
+        firstPaymentCents: session.amount_total,
+      }),
   });
 
   await getResend().emails.send({
@@ -357,7 +428,11 @@ function isSessionPaid(session) {
 }
 
 async function fulfilStripeCheckout(session, trigger) {
-  const offer = getOffer(session.metadata && session.metadata.offer);
+  let offer = getOffer(session.metadata && session.metadata.offer);
+  if (!offer && session.payment_link) {
+    const linkId = objectId(session.payment_link);
+    offer = Object.values(getOffers()).find((o) => o.paymentLinkId === linkId) || null;
+  }
   if (!offer) throw new Error(`Unknown Stripe offer in session ${session.id}`);
 
   if (!isSessionPaid(session)) {
@@ -368,7 +443,7 @@ async function fulfilStripeCheckout(session, trigger) {
   if (!email) throw new Error(`Stripe session ${session.id} has no customer email`);
 
   const name = sessionName(session);
-  const courseId = String((session.metadata && session.metadata.course_id) || offer.courseId);
+  const courseId = String((session.metadata && session.metadata.course_id) || offer.courseId || '');
   const purchaseRef = db().collection('stripePurchases').doc(session.id);
   const existingSnap = await purchaseRef.get();
   const existing = existingSnap.exists ? existingSnap.data() : {};
@@ -376,7 +451,9 @@ async function fulfilStripeCheckout(session, trigger) {
   let teachableUserId = existing.teachableUserId || '';
   let enrolmentStatus = existing.enrolmentStatus || '';
 
-  if (enrolmentStatus !== 'enrolled' && enrolmentStatus !== 'already-enrolled') {
+  if (offer.kind === 'webinar') {
+    enrolmentStatus = 'ticketed';
+  } else if (enrolmentStatus !== 'enrolled' && enrolmentStatus !== 'already-enrolled') {
     const { user, created } = await createOrFindTeachableUser({ email, name, offerKey: offer.key });
     if (!user || !user.id) throw new Error(`Could not create or find Teachable user for ${email}`);
     teachableUserId = String(user.id);
@@ -750,7 +827,7 @@ exports.createStripeCheckoutSession = async (req, res) => {
       'line_items[0][quantity]': '1',
       'line_items[0][price]': offer.priceId,
       'metadata[offer]': offer.key,
-      'metadata[course_id]': offer.courseId,
+      'metadata[course_id]': offer.courseId || '',
     };
 
     if (process.env.STRIPE_AUTOMATIC_TAX === 'true') {
@@ -767,7 +844,7 @@ exports.createStripeCheckoutSession = async (req, res) => {
       params['metadata[installments]'] = String(offer.installments || 3);
     } else {
       params['payment_intent_data[metadata][offer]'] = offer.key;
-      params['payment_intent_data[metadata][course_id]'] = offer.courseId;
+      params['payment_intent_data[metadata][course_id]'] = offer.courseId || '';
     }
 
     const session = await stripeRequest('/v1/checkout/sessions', { method: 'POST', params });

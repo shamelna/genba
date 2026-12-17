@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leading people through AI uncertainty | Genba Ikigai Webinar</title>
+    <meta name="description" content="A live 60-minute webinar from Genba Ikigai — leading people through AI uncertainty and the role of the 16 Habits of Lean Leaders. 7 January 2027, 21:00 Warsaw.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #0F172A;
+            --navy-2: #111C31;
+            --amber: #F59E0B;
+            --gold: #FBBF24;
+            --light: #CBD5E1;
+            --muted: #94A3B8;
+            --white: #F8FAFC;
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            color: var(--white);
+            background:
+                radial-gradient(circle at 20% 15%, rgba(245,158,11,.14), transparent 32rem),
+                radial-gradient(circle at 85% 75%, rgba(251,191,36,.07), transparent 30rem),
+                linear-gradient(160deg, #080D18 0%, var(--navy) 55%, #111827 100%);
+            min-height: 100vh;
+        }
+        .wrap { width: min(1060px, 92%); margin: 0 auto; }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1.4rem 0;
+            border-bottom: 1px solid rgba(255,255,255,.08);
+        }
+        header img { height: 42px; width: auto; }
+        .series-tag {
+            color: var(--amber);
+            font-size: .72rem;
+            font-weight: 800;
+            letter-spacing: .22em;
+            text-transform: uppercase;
+        }
+
+        .banner {
+            margin: 2.2rem 0 0;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid rgba(245,158,11,.22);
+            box-shadow: 0 24px 80px rgba(0,0,0,.42);
+        }
+        .banner img { display: block; width: 100%; height: auto; }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1.6fr 1fr;
+            gap: 3rem;
+            padding: 2.8rem 0 3.5rem;
+        }
+        @media (max-width: 860px) { .grid { grid-template-columns: 1fr; gap: 2rem; } }
+
+        h1 {
+            margin: 0 0 1rem;
+            font-size: clamp(1.7rem, 3.4vw, 2.5rem);
+            line-height: 1.15;
+            font-weight: 800;
+            letter-spacing: -.01em;
+        }
+        .meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: .6rem 1.4rem;
+            margin: 0 0 1.6rem;
+            color: var(--light);
+            font-size: .95rem;
+            font-weight: 500;
+        }
+        .meta strong { color: var(--white); font-weight: 700; }
+        .tzline {
+            margin: .7rem 0 0;
+            font-size: .9rem;
+            color: var(--muted);
+            letter-spacing: .01em;
+        }
+        .lede { color: var(--light); line-height: 1.7; font-size: 1.02rem; margin: 0 0 1.4rem; }
+        .lede strong { color: var(--white); }
+
+        .readiness {
+            border-left: 3px solid var(--amber);
+            padding: .9rem 1.2rem;
+            margin: 1.8rem 0;
+            background: rgba(245,158,11,.07);
+            border-radius: 0 12px 12px 0;
+            color: var(--white);
+            font-size: 1.02rem;
+            line-height: 1.65;
+            font-weight: 500;
+        }
+
+        h2 {
+            margin: 2.2rem 0 .9rem;
+            font-size: .82rem;
+            font-weight: 800;
+            letter-spacing: .18em;
+            text-transform: uppercase;
+            color: var(--amber);
+        }
+        ul.takeaways { margin: 0; padding: 0; list-style: none; }
+        ul.takeaways li {
+            position: relative;
+            padding: .55rem 0 .55rem 1.7rem;
+            color: var(--light);
+            line-height: 1.55;
+            border-bottom: 1px solid rgba(255,255,255,.06);
+        }
+        ul.takeaways li:last-child { border-bottom: none; }
+        ul.takeaways li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 1rem;
+            width: .55rem;
+            height: .55rem;
+            border-radius: 2px;
+            background: var(--amber);
+            transform: rotate(45deg);
+        }
+
+        .presenters {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-top: 2.4rem;
+        }
+        @media (max-width: 640px) { .presenters { grid-template-columns: 1fr; } }
+        .presenter {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+            padding: 1.1rem;
+            border: 1px solid rgba(255,255,255,.1);
+            border-radius: 16px;
+            background: rgba(255,255,255,.03);
+        }
+        .presenter img, .presenter .avatar {
+            width: 74px;
+            height: 74px;
+            border-radius: 12px;
+            object-fit: cover;
+            border: 1px solid rgba(245,158,11,.35);
+            flex-shrink: 0;
+        }
+        .presenter .avatar {
+            display: grid;
+            place-items: center;
+            background: rgba(245,158,11,.14);
+            color: var(--amber);
+            font-weight: 800;
+            font-size: 1.3rem;
+            letter-spacing: .04em;
+        }
+        .presenter .who { font-weight: 700; }
+        .presenter .what { color: var(--muted); font-size: .85rem; margin-top: .25rem; line-height: 1.5; }
+
+        .ticket {
+            position: sticky;
+            top: 2rem;
+            align-self: start;
+            border: 1px solid rgba(245,158,11,.28);
+            border-radius: 20px;
+            background: rgba(15,23,42,.85);
+            box-shadow: 0 24px 80px rgba(0,0,0,.42);
+            overflow: hidden;
+        }
+        .ticket-head {
+            padding: 1.2rem 1.6rem;
+            border-bottom: 1px solid rgba(255,255,255,.08);
+            color: var(--muted);
+            font-size: .72rem;
+            font-weight: 800;
+            letter-spacing: .2em;
+            text-transform: uppercase;
+        }
+        .ticket-body { padding: 1.6rem; }
+        .price { font-size: 2.4rem; font-weight: 800; letter-spacing: -.02em; }
+        .price span { font-size: .95rem; color: var(--muted); font-weight: 600; }
+        .cta {
+            display: block;
+            margin: 1.4rem 0 .9rem;
+            padding: 1rem;
+            border-radius: 12px;
+            background: var(--amber);
+            color: var(--navy);
+            text-align: center;
+            font-weight: 800;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: filter .15s ease, transform .15s ease;
+        }
+        .cta:hover { filter: brightness(1.07); transform: translateY(-1px); }
+        .cta-note { color: var(--muted); font-size: .8rem; line-height: 1.55; margin: 0; }
+        .cta-note strong { color: var(--light); }
+        .assessment {
+            margin-top: 1.3rem;
+            padding-top: 1.1rem;
+            border-top: 1px solid rgba(255,255,255,.08);
+            color: var(--light);
+            font-size: .85rem;
+            line-height: 1.55;
+        }
+        .assessment strong { color: var(--gold); }
+
+        footer {
+            border-top: 1px solid rgba(255,255,255,.08);
+            padding: 1.6rem 0 2.4rem;
+            color: var(--muted);
+            font-size: .78rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="wrap">
+        <header>
+            <img src="genba-ikigai-lockup-horizontal-on-dark.svg" alt="Genba Ikigai">
+            <div class="series-tag">Genba Ikigai &middot; Live Webinar</div>
+        </header>
+
+        <div class="banner">
+            <img src="genba-webinar-banner.png" alt="Leading people through AI uncertainty and the role of the 16 Habits">
+        </div>
+
+        <div class="grid">
+            <main>
+                <h1>Leading people through AI uncertainty and the role of the 16 Habits</h1>
+                <div class="meta">
+                    <span><strong>Thu 7 January 2027</strong></span>
+                    <span><strong>21:00&ndash;22:00 Warsaw</strong> (20:00 UTC)</span>
+                    <span><strong>60 min</strong> &middot; live on Microsoft Teams</span>
+                </div>
+                <p class="tzline">New York 15:00 &middot; Mexico City 14:00 &middot; S&atilde;o Paulo 17:00 &middot; Dubai 00:00 (Fri) &middot; India 01:30 (Fri) &mdash; wherever you are, the recording comes to every registrant.</p>
+                <p class="lede">
+                    A live 60-minute webinar from <strong>Genba Ikigai</strong>, based on the book
+                    <em>Genba Ikigai &ndash; Leading to Serve</em> and the 16 Habits of Lean Leaders.
+                </p>
+                <p class="lede">
+                    AI hands time back to the calendar, not automatically to the Genba. Where that time
+                    goes is a leadership choice. ERP, MES and AI accumulate data, standardise processes and
+                    generate reports &mdash; creativity, engagement and initiative come from people,
+                    and that is where the habits do their work.
+                </p>
+                <div class="readiness">
+                    The critical thinking, decisions and responsibilities remain with people &mdash;
+                    and we will explore this theme from a readiness perspective.
+                </div>
+
+                <h2>What you will take away</h2>
+                <ul class="takeaways">
+                    <li>A clear view of what systems do well and what only people can do</li>
+                    <li>Four habits to practise with the time AI gives back</li>
+                    <li>A rule of thumb for automation, and three actions for the coming week</li>
+                    <li>A readiness lens for keeping judgement, decisions and responsibility with your people</li>
+                </ul>
+
+                <div class="presenters">
+                    <div class="presenter">
+                        <img src="author-mark-forkun-portrait.jpg" alt="Mark Forkun">
+                        <div>
+                            <div class="who">Mark Forkun &middot; Co-host</div>
+                            <div class="what">Author of Genba Ikigai &ndash; Leading to Serve, LLW Institute. Cameras and mics stay off for attendees &mdash; the chat, reactions and Q&amp;A are open throughout.</div>
+                        </div>
+                    </div>
+                    <div class="presenter">
+                        <img src="ahmed-radwan-portrait.jpg" alt="Ahmed Radwan">
+                        <div>
+                            <div class="who">Ahmed Radwan &middot; Co-host</div>
+                            <div class="what">Founder of Kaizen Academy. Works with leadership teams on continuous improvement and the 16 Habits of Lean Leaders.</div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <aside class="ticket">
+                <div class="ticket-head">Live webinar ticket</div>
+                <div class="ticket-body">
+                    <div class="price">$9.99 <span>USD &middot; one-time</span></div>
+                    <a class="cta" href="https://buy.stripe.com/3cI5kDaZD3b4c6I2Dr3840g">Get your ticket</a>
+                    <p class="cta-note">
+                        Secure checkout by <strong>Stripe</strong>. After payment you are sent straight to
+                        the Microsoft Teams registration page &mdash; and we email you the same link,
+                        so you can register whenever suits you.
+                    </p>
+                    <div class="assessment">
+                        <strong>Bonus:</strong> every attendee gets the free 20-question 16 Habits
+                        self-assessment with a personal report &mdash; and the session recording lands
+                        in your inbox afterwards, so your timezone never decides for you.
+                    </div>
+                </div>
+            </aside>
+        </div>
+
+        <footer>
+            Genba Ikigai &mdash; Leading to Serve &middot; Developed by Mark Forkun in partnership with Kaizen Academy
+        </footer>
+    </div>
+</body>
+</html>

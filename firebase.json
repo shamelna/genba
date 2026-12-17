@@ -45,6 +45,10 @@
         "destination": "/course/first-ground/index.html"
       },
       {
+        "source": "/course/webinar/**",
+        "destination": "/course/webinar/index.html"
+      },
+      {
         "source": "/course/**",
         "destination": "/course/index.html"
       },
