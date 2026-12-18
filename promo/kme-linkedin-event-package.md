@@ -61,7 +61,7 @@ Details:
 • New York 15:00 · Mexico City 14:00 · São Paulo 17:00 · Dubai 00:00 (Fri) · India 01:30 (Fri)
 • Tickets $9.99 USD — secure Stripe checkout, then you are sent straight to Teams registration (also emailed to you)
 • Recording sent to every registrant — if your timezone makes live attendance hard, you miss nothing
-• Cameras and mics stay off for attendees — chat, reactions and Q&A are open throughout
+• Chat, reactions and Q&A are open throughout
 
 Bonus: every attendee gets the free 20-question 16 Habits self-assessment with a personal report. Try it now: https://genba.kaizenacademy.education/assessment/
 

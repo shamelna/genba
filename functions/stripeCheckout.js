@@ -322,7 +322,7 @@ function buildWebinarEmail({ offer, name, session }) {
                       </tr>
                     </table>
                     <p style="margin:0 0 16px 0;"><strong>When:</strong> Thursday 7 January 2027, 21:00&ndash;22:00 Warsaw (20:00 UTC). That is New York 15:00, Mexico City 14:00, S&atilde;o Paulo 17:00, Dubai 00:00 (Fri) and India 01:30 (Fri) &mdash; the Teams page also shows the time in your own timezone.</p>
-                    <p style="margin:0 0 16px 0;"><strong>Where:</strong> Live on Microsoft Teams. Cameras and mics stay off for attendees &mdash; join in via chat, reactions and Q&amp;A.</p>
+                    <p style="margin:0 0 16px 0;"><strong>Where:</strong> Live on Microsoft Teams &mdash; join in via chat, reactions and Q&amp;A.</p>
                     <p style="margin:0 0 16px 0;"><strong>Can&rsquo;t make it live?</strong> The session recording is sent to every registrant, so your timezone never decides for you.</p>
                     <p style="margin:0 0 16px 0;"><strong>Bonus:</strong> take the free <a href="https://genba.kaizenacademy.education/assessment/" style="color:#B45309;">20-question 16 Habits self-assessment</a> &mdash; it scores your leadership habits and sends a personal report. A good warm-up before the session.</p>
                     <p style="margin:0 0 16px 0;">Please keep the registration link to yourself &mdash; it is your ticket in. Stripe will send your payment receipt separately.</p>

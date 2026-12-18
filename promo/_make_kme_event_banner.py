@@ -21,7 +21,8 @@ def chev(d, x, y, s, col):
 
 W, H = 1920, 1080   # LinkedIn Event cover — official spec: 16:9, min 480w
 sc = H / 1350.0
-im = cg.navy_bg(W, H)
+im = Image.new("RGB", (W, H), cg.NAVY)   # plain navy + ghost arcs; kp card-grid reads as empty placeholders on a hero cover
+cg.ghost_arcs(ImageDraw.Draw(im), W, H, dark=True)
 d = ImageDraw.Draw(im)
 ftop = cg.footer_bar(im, W, H)
 
@@ -41,20 +42,33 @@ d.text((x0, y), "and the role of the 16 Habits", font=cg.F(int(52*sc)), fill=cg.
 y += int(74*sc)
 d.rounded_rectangle([x0, y, x0+int(220*sc), y+int(10*sc)], radius=int(5*sc), fill=cg.RED)
 y += int(40*sc)
-d.text((x0, y), "Thu 7 Jan 2027   •   9:00 PM Warsaw   •   60 min   •   Microsoft Teams",
-       font=cg.F(int(38*sc), bold=False), fill=cg.TXT_SOFT)
+d.text((x0, y), "Thursday 7 January 2027   •   60 min   •   Live on Microsoft Teams",
+       font=cg.F(int(38*sc), bold=False), fill=cg.TXT_SOFT); y += int(54*sc)
+_tz = "21:00 CET (20:00 UTC)  ·  New York 15:00  ·  Mexico City 14:00  ·  São Paulo 17:00  ·  Dubai 00:00 (Fri)  ·  India 01:30 (Fri)"
+_tzmax = int(1330*sc) - x0 - int(30*sc)          # stay clear of the host column
+_tfs = 26*sc
+while d.textlength(_tz, font=cg.F(int(_tfs), bold=False)) > _tzmax and _tfs > 16*sc:
+    _tfs -= 1
+d.text((x0, y), _tz, font=cg.F(int(_tfs), bold=False), fill=cg.TXT_SOFT)
 
 
-# lower-left: price-free framing line
-y += int(110*sc)
+# lower-left: framing lines, distributed down the left zone
+y += int(100*sc)
 d.text((x0, y), "A 60-minute session on keeping thinking, decisions and",
-       font=cg.F(int(40*sc), bold=False), fill=cg.LIGHT); y += int(56*sc)
+       font=cg.F(int(40*sc), bold=False), fill=cg.LIGHT); y += int(58*sc)
 d.text((x0, y), "responsibility with your people while AI does the rest.",
-       font=cg.F(int(40*sc), bold=False), fill=cg.LIGHT); y += int(72*sc)
+       font=cg.F(int(40*sc), bold=False), fill=cg.LIGHT); y += int(80*sc)
 d.text((x0, y), "Recording sent to every registrant",
-       font=cg.F(int(34*sc)), fill=cg.TXT_MID); y += int(56*sc)
+       font=cg.F(int(34*sc)), fill=cg.TXT_MID); y += int(62*sc)
 d.text((x0, y), "From Genba Ikigai and Kaizen Academy",
        font=cg.F(int(32*sc), bold=False), fill=cg.TXT_SOFT)
+
+# bottom-band anchor line, centred in the gap between mascot and QR panel
+anchor = "Teams registration link emailed after checkout"
+qr_left = W - x0 - (int(280*sc) + int(int(280*sc)*0.10)*2)
+aw = d.textlength(anchor, font=cg.F(int(30*sc), bold=False))
+d.text(((int(340*sc) + qr_left) / 2 - aw / 2, int(1050*sc)), anchor,
+       font=cg.F(int(30*sc), bold=False), fill=cg.TXT_SOFT)
 
 # hosts (right column)
 hx = int(1330*sc)
@@ -68,12 +82,13 @@ mcx, acx = hx, hx + diam + gap
 circ(im, mark, mcx + diam//2, hcy, diam)
 circ(im, port, acx + diam//2, hcy, diam)
 nf, rf = cg.F(int(34*sc)), cg.F(int(26*sc), bold=False)
-for cx, nm, rl in ((mcx, "Mark Forkun", "Author, Genba Ikigai"), (acx, "Ahmed Radwan", "Kaizen Academy")):
+for cx, nm, rl in ((mcx, "Mark Forkun", "Author, Genba Ikigai"), (acx, "Ahmed Radwan", "Founder of Kaizen Academy")):
     w = d.textlength(nm, font=nf); d.text((cx + diam/2 - w/2, hcy + diam/2 + int(66*sc)), nm, font=nf, fill=cg.WHITE)
     w = d.textlength(rl, font=rf); d.text((cx + diam/2 - w/2, hcy + diam/2 + int(114*sc)), rl, font=rf, fill=cg.TXT_SOFT)
 
-# QR panel bottom-right -> ticket link
-cg.qr_panel(im, int(1580*sc), int(790*sc), int(280*sc),
+# QR panel anchored to the bottom-right margin, clear of the host column
+_qs = int(280*sc); _pad = int(_qs*0.10); _pw = _qs + _pad*2
+cg.qr_panel(im, W - x0 - _pw, int(830*sc), _qs,
             "https://genba.kaizenacademy.education/course/webinar/", caption="SCAN FOR TICKETS")
 
 # mascot bottom-left of footer zone
