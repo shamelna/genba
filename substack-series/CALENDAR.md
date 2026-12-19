@@ -7,9 +7,9 @@ Grounding: book text at genba-ikigai-brain/raw/genba-ikigai-leading-to-serve-2nd
 | # | Date | Day | Piece | Video | Brain node | Status |
 |---|---|---|---|---|---|---|
 | 1 | 2026-12-07 | Mon | Leading Self - The Foundation | https://youtube.com/watch?v=NmRaafzcPCk | Foundation piece (Section 1 intro, habits 1-4 overview) | PUBLISHED https://ahmedredwan.substack.com/p/before-you-fix-the-process-look-in |
-| 2 | 2026-12-10 | Thu | Habit 1 | Self-Reflection (Hansei) | https://youtube.com/watch?v=K9nFcIoN6rI | habit-01-hansei | SCHEDULED 12-10 09:00 |
-| 3 | 2026-12-14 | Mon | Habit 2 | Humility & Gratitude | https://youtube.com/watch?v=FfmzmT7kLxY | habit-02-humility | SCHEDULED 12-14 09:00 |
-| 4 | 2026-12-17 | Thu | Habit 3 | Building your Integrity | https://youtube.com/watch?v=j0QOMv8ewCU | habit-03-integrity | SCHEDULED 12-17 09:00 |
+| 2 | 2026-12-10 | Thu | Habit 1 | Self-Reflection (Hansei) | https://youtube.com/watch?v=K9nFcIoN6rI | habit-01-hansei | PUBLISHED https://ahmedredwan.substack.com/p/no-hansei-no-kaizen |
+| 3 | 2026-12-14 | Mon | Habit 2 | Humility & Gratitude | https://youtube.com/watch?v=FfmzmT7kLxY | habit-02-humility | PUBLISHED https://ahmedredwan.substack.com/p/if-your-lean-coach-calls-himself |
+| 4 | 2026-12-17 | Thu | Habit 3 | Building your Integrity | https://youtube.com/watch?v=j0QOMv8ewCU | habit-03-integrity | PUBLISHED https://ahmedredwan.substack.com/p/the-washer-on-the-floor |
 | 5 | 2026-12-21 | Mon | Habit 4 | Respect & Mutual Trust | https://youtube.com/watch?v=VCIVFhfMExE | habit-04-respect | SCHEDULED 12-21 09:00 |
 | 6 | 2026-12-24 | Thu | Habit 5 | Managing through Visualisation | https://youtube.com/watch?v=EIwY3Mj_WFs | habit-05-visual-management | SCHEDULED 12-24 09:00 |
 | 7 | 2026-12-28 | Mon | Habit 6 | Building and Leading the Tribe | https://youtube.com/watch?v=z6qicXTv7FA | habit-06-building-the-tribe | SCHEDULED 12-28 09:00 |
