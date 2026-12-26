@@ -53,3 +53,7 @@
 - Live Stripe catalogue prices are used, checkout promotion codes are disabled, and Adaptive Pricing is disabled so offers remain denominated in USD ($999 one-time full programme; $150/month x 3 for First Ground).
 - Stripe webhook endpoint: `https://us-central1-genba-d778a.cloudfunctions.net/stripeWebhook`; events: checkout completion/async payment, invoice paid/failed, subscription deleted, charge refunded. First Ground access is grace-then-revoke: first failed invoice = grace, second failed attempt cancels and revokes; successful third instalment auto-cancels the Stripe subscription.
 - Teachable native paid pricing plans for Genba were archived on 11 Dec 2026 so direct Teachable purchase URLs return 404. Full course free 21-day plan was left active. Archived Teachable plans are reversible from Pricing → Show archived pricing plans; active enrollments are documented by Teachable to continue.
+
+
+## Backup & data-protection — see global rules
+- The binding backup/data-protection strategy (26 Dec 2026: tiers, single-copy rule, scratch whitelist, backup coverage map, verify-before-delete) lives in the global Devin rules file, section "Backup & data-protection strategy" (AppData/Roaming/devin/AGENTS.md). It applies in full to this workspace - in particular: new brains/corpora/indexes must be born inside backup-covered trees, never on scratch storage.
