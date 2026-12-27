@@ -1,0 +1,12 @@
+WEEKDAY 7 Jan 2027: Thursday
+slides with narration notes: 15/15
+mybook link: True
+21:00 CET present: True
+banned 'Sarah' hits: 0
+banned 'Kenji' hits: 0
+banned 'Yokoten Publications' hits: 0
+banned 'Warsaw' hits: 0
+banned 'Webinar 1' hits: 0
+banned 'cameras' hits: 0
+banned 'mics' hits: 0
+AI-generated mentions (context=content not attribution): 2
