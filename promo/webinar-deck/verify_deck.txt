@@ -1,12 +1,11 @@
-WEEKDAY 7 Jan 2027: Thursday
-slides with narration notes: 15/15
+slides: 17  |  narration notes: 17  |  media items: 36
+weekday 7 Jan 2027: Thursday
 mybook link: True
-21:00 CET present: True
-banned 'Sarah' hits: 0
-banned 'Kenji' hits: 0
-banned 'Yokoten Publications' hits: 0
-banned 'Warsaw' hits: 0
-banned 'Webinar 1' hits: 0
-banned 'cameras' hits: 0
-banned 'mics' hits: 0
-AI-generated mentions (context=content not attribution): 2
+learn@kaizenacademy.com.au: True
+banned 'Sarah': 0
+banned 'Kenji': 0
+banned 'Yokoten Publications': 0
+banned 'Warsaw': 0
+banned 'Webinar 1': 0
+banned 'cameras': 0
+banned 'mics': 0
