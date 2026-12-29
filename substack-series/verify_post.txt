@@ -1,0 +1,9 @@
+2027-01-07 weekday: Thursday | post says Thursday: True
+tz checks: True
+price $9.99: True
+landing URL status: 200
+all urls: ['https://genba.kaizenacademy.education/course/webinar/']
+names: True True
+certificate: True
+banned names: none
+body words: 312

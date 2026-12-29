@@ -57,3 +57,9 @@
 
 ## Backup & data-protection — see global rules
 - The binding backup/data-protection strategy (26 Dec 2026: tiers, single-copy rule, scratch whitelist, backup coverage map, verify-before-delete) lives in the global Devin rules file, section "Backup & data-protection strategy" (AppData/Roaming/devin/AGENTS.md). It applies in full to this workspace - in particular: new brains/corpora/indexes must be born inside backup-covered trees, never on scratch storage.
+
+## Landing-page images are self-hosted (set 29 Dec 2026)
+
+- The four static landing pages (`public/course/index.html`, `first-ground`, `about`, `thankyou`) serve images from `public/images/*.webp` — never hot-link Firebase Storage. The `Genba/` folder in the `image-upload-ka` bucket was deleted in Nov/Dec 2026 (cause unknown, rest of bucket intact), 404ing all 38 image refs at once.
+- Pristine sources live in `assets/remote/`; regenerate the WebP copies with `python scripts/sync-landing-images.py` (mirrors `sync-app-images.py` for the app embeds).
+- og:image meta tags must stay ABSOLUTE (`https://genba.kaizenacademy.education/images/...`) — crawlers can't use relative paths.
