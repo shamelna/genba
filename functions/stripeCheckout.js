@@ -812,6 +812,15 @@ exports.createStripeCheckoutSession = async (req, res) => {
     const email = typeof req.body.email === 'string' && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(req.body.email)
       ? req.body.email.trim().toLowerCase()
       : '';
+    const requestedPromo = typeof req.body.promo === 'string' ? req.body.promo.trim().toUpperCase() : '';
+    const webinarPromoCode = (process.env.STRIPE_PROMO_FOUNDATIONS_WEBINAR_CODE || '').trim().toUpperCase();
+    const webinarPromoId = process.env.STRIPE_PROMO_FOUNDATIONS_WEBINAR_ID || '';
+    if (requestedPromo) {
+      if (offer.key !== 'foundations' || !webinarPromoCode || !webinarPromoId || requestedPromo !== webinarPromoCode) {
+        res.status(400).json({ error: 'This promotion link is not valid for the selected enrolment offer' });
+        return;
+      }
+    }
     const base = checkoutBaseUrl();
     const successUrl = `${base}/course/checkout-success/?session_id={CHECKOUT_SESSION_ID}`;
     const cancelUrl = `${base}${offer.cancelPath}`;
@@ -821,7 +830,6 @@ exports.createStripeCheckoutSession = async (req, res) => {
       success_url: successUrl,
       cancel_url: cancelUrl,
       client_reference_id: offer.key,
-      allow_promotion_codes: 'false',
       'adaptive_pricing[enabled]': 'false',
       billing_address_collection: 'auto',
       'line_items[0][quantity]': '1',
@@ -829,6 +837,13 @@ exports.createStripeCheckoutSession = async (req, res) => {
       'metadata[offer]': offer.key,
       'metadata[course_id]': offer.courseId || '',
     };
+
+    if (requestedPromo) {
+      params['discounts[0][promotion_code]'] = webinarPromoId;
+      params['metadata[promo_code]'] = requestedPromo;
+    } else {
+      params.allow_promotion_codes = 'false';
+    }
 
     if (process.env.STRIPE_AUTOMATIC_TAX === 'true') {
       params['automatic_tax[enabled]'] = 'true';

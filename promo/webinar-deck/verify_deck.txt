@@ -1,11 +1,38 @@
-slides: 17  |  narration notes: 17  |  media items: 36
+file: genba-webinar-2027-01-07-v2.pptx
+file size MB: 1.14
+slides: 18
+narration notes: 18
+media items: 55
+media total MB: 0.76
+footer number mismatches: 0
 weekday 7 Jan 2027: Thursday
-mybook link: True
-learn@kaizenacademy.com.au: True
-banned 'Sarah': 0
-banned 'Kenji': 0
-banned 'Yokoten Publications': 0
-banned 'Warsaw': 0
-banned 'Webinar 1': 0
-banned 'cameras': 0
-banned 'mics': 0
+weekday 15 Jan 2027: Friday
+required course walkthrough title: True
+required module count: True
+required offer headline: True
+required price pair: True
+required expiry: True
+required corporate assessment: True
+required tailored proposal: True
+required book link: True
+required email: True
+required offer notes price: True
+required offer notes expiry: True
+banned/placeholder 'Sarah': 0
+banned/placeholder 'Kenji': 0
+banned/placeholder 'Yokoten Publications': 0
+banned/placeholder 'Warsaw': 0
+banned/placeholder 'Webinar 1': 0
+banned/placeholder 'cameras': 0
+banned/placeholder 'mics': 0
+banned/placeholder '(add price)': 0
+banned/placeholder '(+free consulting': 0
+banned/placeholder 'The course walkthrough — content': 0
+QR _qr_webinar_checkout.png: True (https://genba.kaizenacademy.education/course/checkout/?offer=foundations&promo=GENBA10JAN7)
+QR _qr_assessment.png: True (https://genba.kaizenacademy.education/assessment/)
+price arithmetic: 999.00 * 0.90 = 899.10
+stripe promo code: GENBA10JAN7 active=True expires_cet=2027-01-15T23:59:59+01:00
+live checkout test: amount_total=89910 currency=usd discount=9990 payment_status=unpaid
+live checkout metadata: offer=foundations promo=GENBA10JAN7
+deployed checkout promo parsing: True
+deployed checkout posts promo: True

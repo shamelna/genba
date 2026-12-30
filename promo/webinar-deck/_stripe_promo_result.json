@@ -1,0 +1,13 @@
+{
+  "coupon_action": "created",
+  "coupon_id": "OvCvsVhk",
+  "coupon_percent_off": 10.0,
+  "coupon_duration": "once",
+  "promotion_action": "created",
+  "promotion_code_id": "promo_1UsLnOEPmXfj7HQjJxkjFnBl",
+  "promotion_code": "GENBA10JAN7",
+  "active": true,
+  "expires_at": 1800053999,
+  "expires_cet": "2027-01-15T23:59:59+01:00",
+  "checkout_url": "https://genba.kaizenacademy.education/course/checkout/?offer=foundations&promo=GENBA10JAN7"
+}

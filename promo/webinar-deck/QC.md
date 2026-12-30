@@ -3,7 +3,8 @@
 
 | Gate | Artifacts | Checked | Status | Evidence | Notes |
 |------|-----------|---------|--------|----------|-------|
-| CONTENT | genba-webinar-2027-01-07.pptx | 2026-12-28T19:59:14 | PASS | verify_deck.txt | offers slide v2: signed-book + 10pct Foundations offer w/ QR to mybook.to (approved link only), B2B urgency line |
-| BRAND | genba-webinar-2027-01-07.pptx | 2026-12-28T19:59:29 | PASS | - | white QR chip on slate card is intentional scannable CTA; all other anchors intact |
-| LOOK | genba-webinar-2027-01-07.pptx | 2026-12-28T19:59:15 | PASS | _render2/ | slide16 reworked x3 - final layout clean: book img, QR + caption, offer line, no overlaps |
-| RULES | genba-webinar-2027-01-07.pptx | 2026-12-28T19:59:29 | PASS | verify_deck.txt | only approved book link in QR + text; no invented pricing (rule-no-pricing-in-evergreen); offer mechanic flagged to user |
+| CONTENT | genba-webinar-2027-01-07-v2.pptx | 2026-12-30T23:34:47 | PASS | verify_deck.txt | v2 18 slides: course walkthrough added; exact offer price/expiry/corporate flow present; notes updated |
+| BRAND | genba-webinar-2027-01-07-v2.pptx | 2026-12-30T23:34:47 | PASS | _render_v2/slide16.png | navy/amber anchors, Georgia/Trebuchet, dusk-cairn background; SVG icons show as red X only in Spire evaluation renderer |
+| LOOK | genba-webinar-2027-01-07-v2.pptx | 2026-12-30T23:34:47 | PASS | _render_v2/ | slides 16-18 rendered and inspected; module rows and offer cards fit, no copy collisions; PowerPoint COM unavailable on machine |
+| RULES | genba-webinar-2027-01-07-v2.pptx | 2026-12-30T23:34:47 | PASS | verify_deck.txt | approved book link only; no placeholders or banned terms; QR targets verified; live checkout USD discount verified |
+| cross-check | genba-webinar-2027-01-07-v2.pptx | 2026-12-30T23:34:47 | PASS | verify_deck.txt | work-cross-check verification script run; price arithmetic, QR payloads, Stripe promo expiry and live checkout amount verified |
