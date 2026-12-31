@@ -1,0 +1,12 @@
+Browser end-to-end checkout test
+Tested at: 2026-12-30T19:17:10.835725+00:00
+Input URL: https://genba.kaizenacademy.education/course/checkout/?offer=foundations&promo=GENBA10JAN7
+Result: redirected to live Stripe Checkout (cs_live session)
+Stripe page title: KAIZEN ACADEMY PTY LTD
+Displayed item: Genba Ikigai Foundations for Lean Leaders
+Displayed subtotal: $999.00
+Displayed promotion: GENBA10JAN7 -$99.90 (10% off)
+Displayed total due: $899.10
+Browser console errors: 0
+Payment completed: no — stopped before entering payment details
+Screenshot: _stripe_checkout_test.png
